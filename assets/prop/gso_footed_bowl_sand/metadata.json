@@ -1,0 +1,149 @@
+{
+  "asset_id": "gso_footed_bowl_sand",
+  "name": "Footed Bowl Sand",
+  "name_ko": "Footed Bowl Sand (Google 실측 스캔)",
+  "description": "Footed Bowl Sand",
+  "description_ko": "Google Research 고해상도 포토그래메트리 실측 3D 스캔 (Footed_Bowl_Sand).",
+  "category": "prop",
+  "subcategory": "photogrammetry_prop",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "",
+  "provider": "Google Research (Google Scanned Objects)",
+  "author": "Google Research",
+  "source_url": "https://app.gazebosim.org/GoogleResearch/fuel/models/Footed_Bowl_Sand",
+  "original_download_url": "https://fuel.gazebosim.org/1.0/GoogleResearch/models/Footed_Bowl_Sand/tip/Footed_Bowl_Sand.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Footed Bowl Sand' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/Footed_Bowl_Sand) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Footed Bowl Sand' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/Footed_Bowl_Sand) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "OBJ",
+    "vertices": 4930,
+    "triangles": 9468,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0805,
+        0,
+        -0.0544
+      ],
+      "max": [
+        0.0805,
+        0.1615,
+        0.0544
+      ],
+      "size": [
+        0.1609,
+        0.1615,
+        0.1088
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 75.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 5,932,979 B (9,468 tris) -> WEB 65,464 B (9,468 tris, meshopt) / VR 36,108 B (5,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "1bc647a18dac15c2daa98a83c2bf1662b157b486541fb01966cb8511255df13c",
+  "downloaded_at": "2026-12-21T16:28:26Z",
+  "verified_at": "2026-12-21T16:28:26Z",
+  "tags": [
+    "cc-by",
+    "scan",
+    "google-scanned-objects",
+    "photogrammetry",
+    "생활용품",
+    "실측"
+  ],
+  "preview_image": "assets/prop/gso_footed_bowl_sand/preview.png",
+  "turntable_image": "assets/prop/gso_footed_bowl_sand/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 8400,
+      "vertices": 204,
+      "triangles": 400,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "7fb1b91ce9ecbbbd9ec21d0971162711711480f8b883d70e363b1287b2bbd637",
+      "repo_file": "assets/prop/gso_footed_bowl_sand/gso_footed_bowl_sand_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_footed_bowl_sand/gso_footed_bowl_sand_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 233088,
+      "vertices": 4930,
+      "triangles": 9468,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "1a88b47af287821602aeb30d90c0c85f649e2f9ed568231c999f8bd01b01b771"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 233088,
+      "vertices": 4930,
+      "triangles": 9468,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "1a88b47af287821602aeb30d90c0c85f649e2f9ed568231c999f8bd01b01b771"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 5932979,
+      "vertices": 4930,
+      "triangles": 9468,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "1bc647a18dac15c2daa98a83c2bf1662b157b486541fb01966cb8511255df13c"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 36108,
+      "vertices": 2513,
+      "triangles": 5000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "83c558cca765f0b1b4888486d1f7a75273176dd7614dad2ac8ffbe7e5b202085",
+      "repo_file": "assets/prop/gso_footed_bowl_sand/gso_footed_bowl_sand_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_footed_bowl_sand/gso_footed_bowl_sand_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 65464,
+      "vertices": 4930,
+      "triangles": 9468,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "8206d314e128bc968ae3309386fe2e64e519af8ff2dc795e2f016526e3de42d5",
+      "repo_file": "assets/prop/gso_footed_bowl_sand/gso_footed_bowl_sand_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_footed_bowl_sand/gso_footed_bowl_sand_web.glb"
+    }
+  }
+}
