@@ -1,0 +1,149 @@
+{
+  "asset_id": "babylon_buildings_straight",
+  "name": "Babylon Straight",
+  "name_ko": "Straight (Babylon.js 건축·공간 모듈)",
+  "description": "Official Babylon.js PBR 3D asset (meshes/Buildings/straight.glb, CC BY 4.0).",
+  "description_ko": "Babylon.js 공식 오픈 3D 에셋 (Straight, CC BY 4.0).",
+  "category": "architecture",
+  "subcategory": "buildings",
+  "asset_tier": "S",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Babylon.js Official Assets",
+  "author": "Babylon.js Contributors",
+  "source_url": "https://github.com/BabylonJS/Assets/blob/master/meshes/Buildings/straight.glb",
+  "original_download_url": "https://raw.githubusercontent.com/BabylonJS/Assets/master/meshes/Buildings/straight.glb",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Babylon Straight' by Babylon.js Contributors (Babylon.js Official Assets, https://github.com/BabylonJS/Assets/blob/master/meshes/Buildings/straight.glb) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Babylon Straight' by Babylon.js Contributors (Babylon.js Official Assets, https://github.com/BabylonJS/Assets/blob/master/meshes/Buildings/straight.glb) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 324,
+    "triangles": 294,
+    "materials": 1,
+    "texture_resolution": 1920,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.1146,
+        0,
+        -0.5
+      ],
+      "max": [
+        0.1146,
+        1.0036,
+        0.5
+      ],
+      "size": [
+        0.2291,
+        1.0036,
+        1
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 97.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 573,248 B (294 tris) -> WEB 282,688 B (294 tris, meshopt) / VR 77,784 B (294 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "bf87bcb2ceb113d68b9927f686c9b2a5caa4d216c5e24e8d82c1e802db377555",
+  "downloaded_at": "2026-12-21T14:44:39Z",
+  "verified_at": "2026-12-21T14:44:39Z",
+  "tags": [
+    "babylonjs",
+    "glb",
+    "pbr",
+    "cc-by",
+    "architecture",
+    "straight"
+  ],
+  "preview_image": "assets/architecture/babylon_buildings_straight/preview.png",
+  "turntable_image": "assets/architecture/babylon_buildings_straight/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10568,
+      "vertices": 324,
+      "triangles": 294,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "e01d0bc46083b311df3227515ca49f97d9639dc56fd73e03f09c6f7f9bb47f37",
+      "repo_file": "assets/architecture/babylon_buildings_straight/babylon_buildings_straight_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/architecture/babylon_buildings_straight/babylon_buildings_straight_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 289816,
+      "vertices": 324,
+      "triangles": 294,
+      "draw_calls": 1,
+      "texture_max_res": 1920,
+      "compression": "none",
+      "checksum": "74054ece83737f1d6ea8b4fe2c34ef378568d45573321ca79ea0adfcfa2b7d17"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 573340,
+      "vertices": 324,
+      "triangles": 294,
+      "draw_calls": 1,
+      "texture_max_res": 1920,
+      "compression": "none",
+      "checksum": "66e986cf429d792c9b157aba20de552aefbdf7085caf8e8115983bbc68a631c0"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 573248,
+      "vertices": 324,
+      "triangles": 294,
+      "draw_calls": 1,
+      "texture_max_res": 1920,
+      "compression": "original",
+      "checksum": "bf87bcb2ceb113d68b9927f686c9b2a5caa4d216c5e24e8d82c1e802db377555"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 77784,
+      "vertices": 324,
+      "triangles": 294,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "82741d8cfbcfc3da2f2bcd957cc4e6d4a44f5b1c1f63b59280955c51f29f2b38",
+      "repo_file": "assets/architecture/babylon_buildings_straight/babylon_buildings_straight_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/architecture/babylon_buildings_straight/babylon_buildings_straight_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 282688,
+      "vertices": 324,
+      "triangles": 294,
+      "draw_calls": 1,
+      "texture_max_res": 1920,
+      "compression": "meshopt",
+      "checksum": "2b547d8c59b54fa26ee8f202e9b7a1271f9d40c30c8ea3e96e8c827207ef09f5",
+      "repo_file": "assets/architecture/babylon_buildings_straight/babylon_buildings_straight_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/architecture/babylon_buildings_straight/babylon_buildings_straight_web.glb"
+    }
+  }
+}

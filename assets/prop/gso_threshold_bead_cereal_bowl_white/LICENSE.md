@@ -9,8 +9,8 @@
 - **License**: CC BY 4.0 (`GREEN` / `cc_by`)
 - **License URL**: https://creativecommons.org/licenses/by/4.0/
 - **Copyright Notice**: 'Threshold Bead Cereal Bowl White' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/Threshold_Bead_Cereal_Bowl_White) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.
-- **Verified Date**: 2026-12-21T12:58:41Z
-- **Downloaded Date**: 2026-12-21T12:58:41Z
+- **Verified Date**: 2026-12-21T14:39:38Z
+- **Downloaded Date**: 2026-12-21T14:39:38Z
 - **Original SHA-256 Checksum**: `dbc667d1373cc7e4252bcdd21feab246f17794d17ebce3a2693568a6ea197379`
 
 ## Usage Rights Matrix

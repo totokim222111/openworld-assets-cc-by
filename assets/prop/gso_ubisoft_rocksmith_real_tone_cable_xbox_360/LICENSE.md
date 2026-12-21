@@ -9,8 +9,8 @@
 - **License**: CC BY 4.0 (`GREEN` / `cc_by`)
 - **License URL**: https://creativecommons.org/licenses/by/4.0/
 - **Copyright Notice**: 'Ubisoft RockSmith Real Tone Cable Xbox 360' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/Ubisoft_RockSmith_Real_Tone_Cable_Xbox_360) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.
-- **Verified Date**: 2026-12-21T12:58:28Z
-- **Downloaded Date**: 2026-12-21T12:58:28Z
+- **Verified Date**: 2026-12-21T14:39:14Z
+- **Downloaded Date**: 2026-12-21T14:39:14Z
 - **Original SHA-256 Checksum**: `3320cfa41c43bd192e3040a42c361931cd59ba78f7662d19203414598ca3da6c`
 
 ## Usage Rights Matrix

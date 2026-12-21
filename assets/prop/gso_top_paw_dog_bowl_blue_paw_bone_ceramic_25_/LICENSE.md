@@ -9,8 +9,8 @@
 - **License**: CC BY 4.0 (`GREEN` / `cc_by`)
 - **License URL**: https://creativecommons.org/licenses/by/4.0/
 - **Copyright Notice**: 'Top Paw Dog Bowl Blue Paw Bone Ceramic 25 fl oz total' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/Top_Paw_Dog_Bowl_Blue_Paw_Bone_Ceramic_25_fl_oz_total) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.
-- **Verified Date**: 2026-12-21T12:58:34Z
-- **Downloaded Date**: 2026-12-21T12:58:34Z
+- **Verified Date**: 2026-12-21T14:39:20Z
+- **Downloaded Date**: 2026-12-21T14:39:20Z
 - **Original SHA-256 Checksum**: `5f35724509b6c4a24889bf481d95343d6585ebd9b208d5cbe8c381a580db7505`
 
 ## Usage Rights Matrix

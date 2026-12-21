@@ -9,8 +9,8 @@
 - **License**: CC BY 4.0 (`GREEN` / `cc_by`)
 - **License URL**: https://creativecommons.org/licenses/by/4.0/
 - **Copyright Notice**: 'Sea to Summit Xl Bowl' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/Sea_to_Summit_Xl_Bowl) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.
-- **Verified Date**: 2026-12-21T12:58:45Z
-- **Downloaded Date**: 2026-12-21T12:58:45Z
+- **Verified Date**: 2026-12-21T14:39:45Z
+- **Downloaded Date**: 2026-12-21T14:39:45Z
 - **Original SHA-256 Checksum**: `cedfb6424b019a5dc3e929733103fd0f30ba7c27241b6faa0ad8a9b159b6f9d0`
 
 ## Usage Rights Matrix

@@ -1,0 +1,151 @@
+{
+  "asset_id": "khronos_cesiumman",
+  "name": "Cesium Man",
+  "name_ko": "리깅 캐릭터 모델",
+  "description": "Official Khronos Group glTF 2.0 PBR reference model (CesiumMan).",
+  "description_ko": "Khronos Group 공식 glTF 2.0 PBR 표준 모델 (리깅 캐릭터 모델).",
+  "category": "prop",
+  "subcategory": "pbr_reference",
+  "asset_tier": "A",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Khronos Group glTF Sample Assets",
+  "author": "Khronos Group Contributors",
+  "source_url": "https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/CesiumMan",
+  "original_download_url": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/main/Models/CesiumMan/glTF-Binary/CesiumMan.glb",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Cesium Man' by Khronos Group Contributors (Khronos Group glTF Sample Assets, https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/CesiumMan) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Cesium Man' by Khronos Group Contributors (Khronos Group glTF Sample Assets, https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/CesiumMan) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 3273,
+    "triangles": 4672,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": false,
+    "has_animation": true,
+    "bounding_box": {
+      "min": [
+        -0.5691,
+        0,
+        -0.156
+      ],
+      "max": [
+        0.5691,
+        1.5065,
+        0.156
+      ],
+      "size": [
+        1.1383,
+        1.5065,
+        0.312
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 83.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 438,044 B (4,672 tris) -> WEB 132,692 B (4,672 tris, meshopt) / VR 111,056 B (4,672 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "b7001eaeea8254bd44773bcd247e78696d94169388fbb2a1800fc69434e777d9",
+  "downloaded_at": "2026-12-21T14:42:40Z",
+  "verified_at": "2026-12-21T14:42:40Z",
+  "tags": [
+    "issues",
+    "khronos",
+    "core",
+    "prop",
+    "testing",
+    "pbr",
+    "cesiumman",
+    "gltf"
+  ],
+  "preview_image": "assets/prop/khronos_cesiumman/preview.png",
+  "turntable_image": "assets/prop/khronos_cesiumman/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 73416,
+      "vertices": 682,
+      "triangles": 574,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "4f7dec06631cb99fa0d0186b5dc5e49673726f135d0e1f5a5faaae0f36881264",
+      "repo_file": "assets/prop/khronos_cesiumman/khronos_cesiumman_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/khronos_cesiumman/khronos_cesiumman_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 314880,
+      "vertices": 3273,
+      "triangles": 4672,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "f2c2299ce500b83354ea6513f14dfd3705631d168f2fdf994c152fe411ba9301"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 422372,
+      "vertices": 3273,
+      "triangles": 4672,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "8875c8212ad12446748644bdf2ceddbfaa5c104af2d1036128dab34ff8914b9b"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 438044,
+      "vertices": 3273,
+      "triangles": 4672,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "b7001eaeea8254bd44773bcd247e78696d94169388fbb2a1800fc69434e777d9"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 111056,
+      "vertices": 3273,
+      "triangles": 4672,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "ebc905366fe7fd827e7822183c6d6418bb63163268a49fb0d65325673fd424a1",
+      "repo_file": "assets/prop/khronos_cesiumman/khronos_cesiumman_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/khronos_cesiumman/khronos_cesiumman_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 132692,
+      "vertices": 3273,
+      "triangles": 4672,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "fa6ca6ac5f8e8d1e3dc5bf8a4b9583abd86631fc4556c7ce44cffbfc2c8d335f",
+      "repo_file": "assets/prop/khronos_cesiumman/khronos_cesiumman_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/khronos_cesiumman/khronos_cesiumman_web.glb"
+    }
+  }
+}

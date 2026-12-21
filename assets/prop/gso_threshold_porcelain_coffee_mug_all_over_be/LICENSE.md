@@ -9,8 +9,8 @@
 - **License**: CC BY 4.0 (`GREEN` / `cc_by`)
 - **License URL**: https://creativecommons.org/licenses/by/4.0/
 - **Copyright Notice**: 'Threshold Porcelain Coffee Mug All Over Bead White' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/Threshold_Porcelain_Coffee_Mug_All_Over_Bead_White) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.
-- **Verified Date**: 2026-12-21T12:57:54Z
-- **Downloaded Date**: 2026-12-21T12:57:54Z
+- **Verified Date**: 2026-12-21T14:37:43Z
+- **Downloaded Date**: 2026-12-21T14:37:43Z
 - **Original SHA-256 Checksum**: `dc34f175364540e239ae74f71e5b951a48aa99ccb48aaaf8c8c11771c5c56aa1`
 
 ## Usage Rights Matrix

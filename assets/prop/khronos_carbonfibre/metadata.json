@@ -1,0 +1,149 @@
+{
+  "asset_id": "khronos_carbonfibre",
+  "name": "Carbon Fibre Ball",
+  "name_ko": "카본 파이버 재질 샘플",
+  "description": "Official Khronos Group glTF 2.0 PBR reference model (CarbonFibre).",
+  "description_ko": "Khronos Group 공식 glTF 2.0 PBR 표준 모델 (카본 파이버 재질 샘플).",
+  "category": "prop",
+  "subcategory": "pbr_reference",
+  "asset_tier": "B",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Khronos Group glTF Sample Assets",
+  "author": "Khronos Group Contributors",
+  "source_url": "https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/CarbonFibre",
+  "original_download_url": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/main/Models/CarbonFibre/glTF-Binary/CarbonFibre.glb",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Carbon Fibre Ball' by Khronos Group Contributors (Khronos Group glTF Sample Assets, https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/CarbonFibre) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Carbon Fibre Ball' by Khronos Group Contributors (Khronos Group glTF Sample Assets, https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/CarbonFibre) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 2129,
+    "triangles": 3968,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.5,
+        0,
+        -0.5
+      ],
+      "max": [
+        0.5,
+        1,
+        0.5
+      ],
+      "size": [
+        1,
+        1,
+        1
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 93.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 429,880 B (3,968 tris) -> WEB 58,936 B (3,968 tris, meshopt) / VR 58,864 B (3,968 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "2def0763e86c723bccdf6ad234f4f858c678f2f2c3beee7fd1f003a1881c656e",
+  "downloaded_at": "2026-12-21T14:42:51Z",
+  "verified_at": "2026-12-21T14:42:51Z",
+  "tags": [
+    "khronos",
+    "extension",
+    "prop",
+    "pbr",
+    "carbonfibre",
+    "gltf"
+  ],
+  "preview_image": "assets/prop/khronos_carbonfibre/preview.png",
+  "turntable_image": "assets/prop/khronos_carbonfibre/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 8488,
+      "vertices": 202,
+      "triangles": 400,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "88732fc2264199ba484877bb753a7cd74eec2e51d4de703bdcd61b6bec611e5b",
+      "repo_file": "assets/prop/khronos_carbonfibre/khronos_carbonfibre_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/khronos_carbonfibre/khronos_carbonfibre_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 124616,
+      "vertices": 2129,
+      "triangles": 3968,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "d03c257c50321feeaf119a15bce99c4d8b830f19eed9a3a9858ff60149ed5975"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 429692,
+      "vertices": 2129,
+      "triangles": 3968,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "cbc8a431b4e2f9e2c7378bad10863b35a320fb3b240de75da537fa1fcf9e8859"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 429880,
+      "vertices": 2129,
+      "triangles": 3968,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "2def0763e86c723bccdf6ad234f4f858c678f2f2c3beee7fd1f003a1881c656e"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 58864,
+      "vertices": 2129,
+      "triangles": 3968,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "633ece06e6209eb65e0ea23a3928ce116f9b174f265062c9c14b749855211d87",
+      "repo_file": "assets/prop/khronos_carbonfibre/khronos_carbonfibre_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/khronos_carbonfibre/khronos_carbonfibre_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 58936,
+      "vertices": 2129,
+      "triangles": 3968,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "30d461702c8f3a74b9073d47bd5c536072ceee87abb5d634b8e0fe4214955c2c",
+      "repo_file": "assets/prop/khronos_carbonfibre/khronos_carbonfibre_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/khronos_carbonfibre/khronos_carbonfibre_web.glb"
+    }
+  }
+}

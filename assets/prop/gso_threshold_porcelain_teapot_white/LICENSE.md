@@ -9,8 +9,8 @@
 - **License**: CC BY 4.0 (`GREEN` / `cc_by`)
 - **License URL**: https://creativecommons.org/licenses/by/4.0/
 - **Copyright Notice**: 'Threshold Porcelain Teapot White' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/Threshold_Porcelain_Teapot_White) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.
-- **Verified Date**: 2026-12-21T12:57:49Z
-- **Downloaded Date**: 2026-12-21T12:57:49Z
+- **Verified Date**: 2026-12-21T14:37:38Z
+- **Downloaded Date**: 2026-12-21T14:37:38Z
 - **Original SHA-256 Checksum**: `45c7f86892f983b59e28cfe80af5de473d7981bab321addae10bea7503e6b9cc`
 
 ## Usage Rights Matrix

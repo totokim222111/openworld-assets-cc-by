@@ -1,0 +1,149 @@
+{
+  "asset_id": "babylon_house_scene",
+  "name": "Babylon House Scene",
+  "name_ko": "House Scene (Babylon.js 건축·공간 모듈)",
+  "description": "Official Babylon.js PBR 3D asset (meshes/house_scene.glb, CC BY 4.0).",
+  "description_ko": "Babylon.js 공식 오픈 3D 에셋 (House Scene, CC BY 4.0).",
+  "category": "architecture",
+  "subcategory": "meshes",
+  "asset_tier": "S",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Babylon.js Official Assets",
+  "author": "Babylon.js Contributors",
+  "source_url": "https://github.com/BabylonJS/Assets/blob/master/meshes/house_scene.glb",
+  "original_download_url": "https://raw.githubusercontent.com/BabylonJS/Assets/master/meshes/house_scene.glb",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Babylon House Scene' by Babylon.js Contributors (Babylon.js Official Assets, https://github.com/BabylonJS/Assets/blob/master/meshes/house_scene.glb) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Babylon House Scene' by Babylon.js Contributors (Babylon.js Official Assets, https://github.com/BabylonJS/Assets/blob/master/meshes/house_scene.glb) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 88,
+    "triangles": 26,
+    "materials": 3,
+    "texture_resolution": 2612,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -5,
+        0,
+        -5
+      ],
+      "max": [
+        5,
+        1.7075,
+        5
+      ],
+      "size": [
+        10,
+        1.7075,
+        10
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 7,491,804 B (26 tris) -> WEB 513,872 B (26 tris, meshopt) / VR 167,200 B (26 tris, 3 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "8f236ea610317c6a60b49b3eb335749c3c6e137de53f7cb461dc0dc896b6c0c1",
+  "downloaded_at": "2026-12-21T14:43:34Z",
+  "verified_at": "2026-12-21T14:43:34Z",
+  "tags": [
+    "babylonjs",
+    "glb",
+    "pbr",
+    "cc-by",
+    "architecture",
+    "house_scene"
+  ],
+  "preview_image": "assets/architecture/babylon_house_scene/preview.png",
+  "turntable_image": "assets/architecture/babylon_house_scene/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 2208,
+      "vertices": 46,
+      "triangles": 26,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "4593cd37b37d3a304f0ac3728b88fc15ee66b207220dab5ba433736db9c9379a",
+      "repo_file": "assets/architecture/babylon_house_scene/babylon_house_scene_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/architecture/babylon_house_scene/babylon_house_scene_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 514816,
+      "vertices": 88,
+      "triangles": 26,
+      "draw_calls": 3,
+      "texture_max_res": 2612,
+      "compression": "none",
+      "checksum": "52a49e310ccf3bad7aec006139aeaff5aeb338b2413151ccc9a86dc9be6fbac7"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 7490920,
+      "vertices": 88,
+      "triangles": 26,
+      "draw_calls": 3,
+      "texture_max_res": 2612,
+      "compression": "none",
+      "checksum": "65352d3f0ed54ec5e8baaa06bf297deb1b1103f68d0ac19dc1785ce4ff302ca0"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 7491804,
+      "vertices": 88,
+      "triangles": 26,
+      "draw_calls": 3,
+      "texture_max_res": 2612,
+      "compression": "original",
+      "checksum": "8f236ea610317c6a60b49b3eb335749c3c6e137de53f7cb461dc0dc896b6c0c1"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 167200,
+      "vertices": 46,
+      "triangles": 26,
+      "draw_calls": 3,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "9e213fb2ffc19e4e4f1d0d330895ef40012c4aeb19ca7bcfbacdffe5526647a7",
+      "repo_file": "assets/architecture/babylon_house_scene/babylon_house_scene_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/architecture/babylon_house_scene/babylon_house_scene_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 513872,
+      "vertices": 46,
+      "triangles": 26,
+      "draw_calls": 3,
+      "texture_max_res": 2048,
+      "compression": "meshopt",
+      "checksum": "2e0162198a06894c478e9766c796f783244e5716b0ecfd5228727412be289602",
+      "repo_file": "assets/architecture/babylon_house_scene/babylon_house_scene_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/architecture/babylon_house_scene/babylon_house_scene_web.glb"
+    }
+  }
+}

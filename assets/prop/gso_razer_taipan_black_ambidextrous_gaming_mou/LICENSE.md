@@ -9,8 +9,8 @@
 - **License**: CC BY 4.0 (`GREEN` / `cc_by`)
 - **License URL**: https://creativecommons.org/licenses/by/4.0/
 - **Copyright Notice**: 'Razer Taipan Black Ambidextrous Gaming Mouse' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/Razer_Taipan_Black_Ambidextrous_Gaming_Mouse) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.
-- **Verified Date**: 2026-12-21T12:58:20Z
-- **Downloaded Date**: 2026-12-21T12:58:20Z
+- **Verified Date**: 2026-12-21T14:38:04Z
+- **Downloaded Date**: 2026-12-21T14:38:04Z
 - **Original SHA-256 Checksum**: `de59444420283808678b8445f0fb1131147080a1f4a1bf55085059313a41fd0d`
 
 ## Usage Rights Matrix

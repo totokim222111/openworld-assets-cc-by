@@ -9,8 +9,8 @@
 - **License**: CC BY 4.0 (`GREEN` / `cc_by`)
 - **License URL**: https://creativecommons.org/licenses/by/4.0/
 - **Copyright Notice**: 'Threshold Porcelain Serving Bowl Coupe White' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/Threshold_Porcelain_Serving_Bowl_Coupe_White) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.
-- **Verified Date**: 2026-12-21T12:58:38Z
-- **Downloaded Date**: 2026-12-21T12:58:38Z
+- **Verified Date**: 2026-12-21T14:39:31Z
+- **Downloaded Date**: 2026-12-21T14:39:31Z
 - **Original SHA-256 Checksum**: `9f18958313212a56edb33948cf4ec89eae7bd7392293ab27a6ca50ba7ef14098`
 
 ## Usage Rights Matrix

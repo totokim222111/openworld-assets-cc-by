@@ -1,0 +1,153 @@
+{
+  "asset_id": "nl_3dbag_groningen_grote_markt",
+  "name": "Groningen Grote Markt 3DBAG LoD2.2 Tile",
+  "name_ko": "네덜란드 흐로닝언 구도심 3DBAG 실측 타일",
+  "description": "Real-world LoD 2.2 3D city building tile from Netherlands 3DBAG OGC Features API (Groningen, Netherlands, CC BY 4.0).",
+  "description_ko": "네덜란드 3DBAG 공식 API 실측 LoD2.2 3D 도시 건축 타일 (Groningen, Netherlands, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "european_city",
+  "asset_tier": "S",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Groningen, Netherlands",
+  "provider": "3DBAG (TU Delft / 3D Geoinformation)",
+  "author": "3D Geoinformation Research Group, TU Delft (3DBAG)",
+  "source_url": "https://3dbag.nl/en/download",
+  "original_download_url": "https://api.3dbag.nl/collections/pand/items?bbox=233700,581800,234050,582150&limit=45",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Groningen Grote Markt 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Groningen Grote Markt 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "CityJSON/GLB",
+    "vertices": 2428,
+    "triangles": 4340,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -176.4415,
+        0,
+        -176.558
+      ],
+      "max": [
+        176.4415,
+        43.015,
+        176.558
+      ],
+      "size": [
+        352.883,
+        43.015,
+        353.116
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 296,959 B (4,340 tris) -> WEB 81,800 B (4,340 tris, meshopt) / VR 86,296 B (4,340 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "d809efbef37b7fbdc4a8f08dee167e8637cb63178cb5fa6ef6b7aa238e745dad",
+  "downloaded_at": "2026-12-21T14:42:02Z",
+  "verified_at": "2026-12-21T14:42:02Z",
+  "tags": [
+    "3dbag",
+    "netherlands",
+    "city",
+    "digital-twin",
+    "cityjson",
+    "lod2",
+    "europe",
+    "cc-by",
+    "도시",
+    "건축"
+  ],
+  "preview_image": "assets/city_tile/nl_3dbag_groningen_grote_markt/preview.png",
+  "turntable_image": "assets/city_tile/nl_3dbag_groningen_grote_markt/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 27248,
+      "vertices": 1187,
+      "triangles": 2000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "78a6562fc8b2e3b4b2bdc3cd377ab2583083dc815c5eb01f1ee823fcff2516bd",
+      "repo_file": "assets/city_tile/nl_3dbag_groningen_grote_markt/nl_3dbag_groningen_grote_markt_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_groningen_grote_markt/nl_3dbag_groningen_grote_markt_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 313540,
+      "vertices": 13020,
+      "triangles": 4340,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "74500073375df0594833369ea66ae0261765fa206d5d1122df941c75c3771681"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 313540,
+      "vertices": 13020,
+      "triangles": 4340,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "74500073375df0594833369ea66ae0261765fa206d5d1122df941c75c3771681"
+    },
+    "SOURCE": {
+      "format": "JSON",
+      "file_size": 296959,
+      "vertices": 2428,
+      "triangles": 4340,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "d809efbef37b7fbdc4a8f08dee167e8637cb63178cb5fa6ef6b7aa238e745dad"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 86296,
+      "vertices": 13020,
+      "triangles": 4340,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "27a21bc9f5a791c4c7df4e95cad48eedf8a0182c3158dd85c57e97299a902941",
+      "repo_file": "assets/city_tile/nl_3dbag_groningen_grote_markt/nl_3dbag_groningen_grote_markt_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_groningen_grote_markt/nl_3dbag_groningen_grote_markt_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 81800,
+      "vertices": 13020,
+      "triangles": 4340,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "5e1b2ca71deeef854804c201ca9e7dca85d9132d22f0bb0e8df1269bf97edf44",
+      "repo_file": "assets/city_tile/nl_3dbag_groningen_grote_markt/nl_3dbag_groningen_grote_markt_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_groningen_grote_markt/nl_3dbag_groningen_grote_markt_web.glb"
+    }
+  }
+}

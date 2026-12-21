@@ -9,8 +9,8 @@
 - **License**: CC BY 4.0 (`GREEN` / `cc_by`)
 - **License URL**: https://creativecommons.org/licenses/by/4.0/
 - **Copyright Notice**: 'Sapota Threshold 4 Ceramic Round Planter Red' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/Sapota_Threshold_4_Ceramic_Round_Planter_Red) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.
-- **Verified Date**: 2026-12-21T12:58:00Z
-- **Downloaded Date**: 2026-12-21T12:58:00Z
+- **Verified Date**: 2026-12-21T14:37:51Z
+- **Downloaded Date**: 2026-12-21T14:37:51Z
 - **Original SHA-256 Checksum**: `cf8cebacdd9aad1bd62e66ffa6f495a18577c23177c8b4f8f330c3af239ba226`
 
 ## Usage Rights Matrix
