@@ -1,0 +1,149 @@
+{
+  "asset_id": "gso_android_figure_panda",
+  "name": "Android Figure Panda",
+  "name_ko": "Android Figure Panda (Google 실측 스캔)",
+  "description": "Android Figure, Panda",
+  "description_ko": "Google Research 고해상도 포토그래메트리 실측 3D 스캔 (Android_Figure_Panda).",
+  "category": "prop",
+  "subcategory": "photogrammetry_prop",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "",
+  "provider": "Google Research (Google Scanned Objects)",
+  "author": "Google Research",
+  "source_url": "https://app.gazebosim.org/GoogleResearch/fuel/models/Android_Figure_Panda",
+  "original_download_url": "https://fuel.gazebosim.org/1.0/GoogleResearch/models/Android_Figure_Panda/tip/Android_Figure_Panda.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Android Figure Panda' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/Android_Figure_Panda) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Android Figure Panda' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/Android_Figure_Panda) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "OBJ",
+    "vertices": 5669,
+    "triangles": 10618,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0304,
+        0,
+        -0.0379
+      ],
+      "max": [
+        0.0304,
+        0.0463,
+        0.0379
+      ],
+      "size": [
+        0.0608,
+        0.0463,
+        0.0757
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 75.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 4,299,171 B (10,618 tris) -> WEB 74,908 B (10,618 tris, meshopt) / VR 35,512 B (5,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "ee0a06071695d2d3094840b979f3451ff35f77ce003deac04df1993b29c21b62",
+  "downloaded_at": "2026-12-22T07:14:08Z",
+  "verified_at": "2026-12-22T07:14:08Z",
+  "tags": [
+    "scan",
+    "실측",
+    "cc-by",
+    "생활용품",
+    "photogrammetry",
+    "google-scanned-objects"
+  ],
+  "preview_image": "assets/prop/gso_android_figure_panda/preview.png",
+  "turntable_image": "assets/prop/gso_android_figure_panda/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 8352,
+      "vertices": 202,
+      "triangles": 400,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "3fbcefe1eebf373628b33fa65f20760b52df26d58276029dfaefa23a0578d35a",
+      "repo_file": "assets/prop/gso_android_figure_panda/gso_android_figure_panda_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_android_figure_panda/gso_android_figure_panda_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 264628,
+      "vertices": 5669,
+      "triangles": 10618,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "8fbd2cfd448636c91b566de1c0a9cc239dfe4f26d6c99a2e5f10a7492cdbc3ab"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 264628,
+      "vertices": 5669,
+      "triangles": 10618,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "8fbd2cfd448636c91b566de1c0a9cc239dfe4f26d6c99a2e5f10a7492cdbc3ab"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 4299171,
+      "vertices": 5669,
+      "triangles": 10618,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "ee0a06071695d2d3094840b979f3451ff35f77ce003deac04df1993b29c21b62"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 35512,
+      "vertices": 2505,
+      "triangles": 5000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "4f0c59b26eb49743b1b5f4382002333a49f7f9d705306a32e0939cd90f510144",
+      "repo_file": "assets/prop/gso_android_figure_panda/gso_android_figure_panda_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_android_figure_panda/gso_android_figure_panda_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 74908,
+      "vertices": 5669,
+      "triangles": 10618,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "a134630b208ea9b6a5805a876d0e690bd5ba3a77660c82661d742becf17c58d2",
+      "repo_file": "assets/prop/gso_android_figure_panda/gso_android_figure_panda_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_android_figure_panda/gso_android_figure_panda_web.glb"
+    }
+  }
+}

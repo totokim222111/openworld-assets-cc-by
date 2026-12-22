@@ -1,0 +1,149 @@
+{
+  "asset_id": "gso_3d_dollhouse_lamp",
+  "name": "3D Dollhouse Lamp",
+  "name_ko": "3D Dollhouse Lamp (Google 실측 스캔)",
+  "description": "3D Dollhouse Lamp",
+  "description_ko": "Google Research 고해상도 포토그래메트리 실측 3D 스캔 (3D_Dollhouse_Lamp).",
+  "category": "furniture",
+  "subcategory": "photogrammetry_prop",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "",
+  "provider": "Google Research (Google Scanned Objects)",
+  "author": "Google Research",
+  "source_url": "https://app.gazebosim.org/GoogleResearch/fuel/models/3D_Dollhouse_Lamp",
+  "original_download_url": "https://fuel.gazebosim.org/1.0/GoogleResearch/models/3D_Dollhouse_Lamp/tip/3D_Dollhouse_Lamp.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'3D Dollhouse Lamp' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/3D_Dollhouse_Lamp) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'3D Dollhouse Lamp' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/3D_Dollhouse_Lamp) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "OBJ",
+    "vertices": 5500,
+    "triangles": 10490,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.024,
+        0,
+        -0.0834
+      ],
+      "max": [
+        0.024,
+        0.0466,
+        0.0834
+      ],
+      "size": [
+        0.048,
+        0.0466,
+        0.1668
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 75.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 4,890,334 B (10,490 tris) -> WEB 70,304 B (10,490 tris, meshopt) / VR 40,632 B (6,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "8a3b44f87a83959e595fdd204a966fc867e05de66b26e70e5f9b0833d02ee170",
+  "downloaded_at": "2026-12-22T07:14:21Z",
+  "verified_at": "2026-12-22T07:14:21Z",
+  "tags": [
+    "scan",
+    "실측",
+    "cc-by",
+    "생활용품",
+    "photogrammetry",
+    "google-scanned-objects"
+  ],
+  "preview_image": "assets/furniture/gso_3d_dollhouse_lamp/preview.png",
+  "turntable_image": "assets/furniture/gso_3d_dollhouse_lamp/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10156,
+      "vertices": 252,
+      "triangles": 500,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "90c2a568e4304563aa428508e73f0c6c3807714cd981dfeb06a378f30707544c",
+      "repo_file": "assets/furniture/gso_3d_dollhouse_lamp/gso_3d_dollhouse_lamp_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/furniture/gso_3d_dollhouse_lamp/gso_3d_dollhouse_lamp_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 259036,
+      "vertices": 5500,
+      "triangles": 10490,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "37ae7fc9ffe5b0b74e7ca3add28b0bb0b2c582421ada3472906e99e25283867c"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 259036,
+      "vertices": 5500,
+      "triangles": 10490,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "37ae7fc9ffe5b0b74e7ca3add28b0bb0b2c582421ada3472906e99e25283867c"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 4890334,
+      "vertices": 5500,
+      "triangles": 10490,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "8a3b44f87a83959e595fdd204a966fc867e05de66b26e70e5f9b0833d02ee170"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 40632,
+      "vertices": 3002,
+      "triangles": 6000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "5265205c52c822d79a999bcbd5172ed7ccb96b37ae9bdb0895fad7d3a95b95a1",
+      "repo_file": "assets/furniture/gso_3d_dollhouse_lamp/gso_3d_dollhouse_lamp_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/furniture/gso_3d_dollhouse_lamp/gso_3d_dollhouse_lamp_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 70304,
+      "vertices": 5500,
+      "triangles": 10490,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "29a062ffe93380121b80012a73c7db0e0dc232e610336f59655653b1304ea31a",
+      "repo_file": "assets/furniture/gso_3d_dollhouse_lamp/gso_3d_dollhouse_lamp_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/furniture/gso_3d_dollhouse_lamp/gso_3d_dollhouse_lamp_web.glb"
+    }
+  }
+}

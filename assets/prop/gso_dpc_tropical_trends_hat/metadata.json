@@ -1,0 +1,149 @@
+{
+  "asset_id": "gso_dpc_tropical_trends_hat",
+  "name": "DPC tropical Trends Hat",
+  "name_ko": "DPC tropical Trends Hat (Google 실측 스캔)",
+  "description": "DPC tropical Trends, Hat",
+  "description_ko": "Google Research 고해상도 포토그래메트리 실측 3D 스캔 (DPC_tropical_Trends_Hat).",
+  "category": "prop",
+  "subcategory": "photogrammetry_prop",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "",
+  "provider": "Google Research (Google Scanned Objects)",
+  "author": "Google Research",
+  "source_url": "https://app.gazebosim.org/GoogleResearch/fuel/models/DPC_tropical_Trends_Hat",
+  "original_download_url": "https://fuel.gazebosim.org/1.0/GoogleResearch/models/DPC_tropical_Trends_Hat/tip/DPC_tropical_Trends_Hat.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'DPC tropical Trends Hat' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/DPC_tropical_Trends_Hat) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'DPC tropical Trends Hat' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/DPC_tropical_Trends_Hat) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "OBJ",
+    "vertices": 41153,
+    "triangles": 55206,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.1882,
+        0,
+        -0.0859
+      ],
+      "max": [
+        0.1882,
+        0.4039,
+        0.0859
+      ],
+      "size": [
+        0.3764,
+        0.4039,
+        0.1718
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 75.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 10,864,484 B (55,206 tris) -> WEB 126,628 B (14,998 tris, meshopt) / VR 56,080 B (5,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "cb068036a89548c5aaf029591a6d35d476cf9898de13cdfcf7531cad33cd29ae",
+  "downloaded_at": "2026-12-22T07:09:53Z",
+  "verified_at": "2026-12-22T07:09:53Z",
+  "tags": [
+    "scan",
+    "실측",
+    "cc-by",
+    "생활용품",
+    "photogrammetry",
+    "google-scanned-objects"
+  ],
+  "preview_image": "assets/prop/gso_dpc_tropical_trends_hat/preview.png",
+  "turntable_image": "assets/prop/gso_dpc_tropical_trends_hat/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 130744,
+      "vertices": 4250,
+      "triangles": 4606,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "8e29859d18dba62d9d653057c1029ce4c331ff950f6e7f4f83af88271c9fbcc1",
+      "repo_file": "assets/prop/gso_dpc_tropical_trends_hat/gso_dpc_tropical_trends_hat_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_dpc_tropical_trends_hat/gso_dpc_tropical_trends_hat_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 807600,
+      "vertices": 23602,
+      "triangles": 40000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "7b090362722f77ec702b5d520ea2915f0f7e23e4d3a1752ca57813e3e744eb78"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1651296,
+      "vertices": 41153,
+      "triangles": 55206,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "d61212704887fb51dcc9b39b1ae7bd4de01a684172e5414b09518a04d2959369"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 10864484,
+      "vertices": 41153,
+      "triangles": 55206,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "cb068036a89548c5aaf029591a6d35d476cf9898de13cdfcf7531cad33cd29ae"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 56080,
+      "vertices": 4449,
+      "triangles": 5000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "218e54715d94f5bfc26992e78958dcb5e057a437ba83c4e8f2dd229ee358f9be",
+      "repo_file": "assets/prop/gso_dpc_tropical_trends_hat/gso_dpc_tropical_trends_hat_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_dpc_tropical_trends_hat/gso_dpc_tropical_trends_hat_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 126628,
+      "vertices": 9939,
+      "triangles": 14998,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "d6dd5f996687bb59f446e4e39996c28e9c8d8cc86f3829ae996e0f6f3bd48265",
+      "repo_file": "assets/prop/gso_dpc_tropical_trends_hat/gso_dpc_tropical_trends_hat_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_dpc_tropical_trends_hat/gso_dpc_tropical_trends_hat_web.glb"
+    }
+  }
+}

@@ -1,0 +1,149 @@
+{
+  "asset_id": "gso_chefmate_8_frypan",
+  "name": "Chefmate 8 Frypan",
+  "name_ko": "Chefmate 8 Frypan (Google 실측 스캔)",
+  "description": "Chefmate 8\" Frypan",
+  "description_ko": "Google Research 고해상도 포토그래메트리 실측 3D 스캔 (Chefmate_8_Frypan).",
+  "category": "prop",
+  "subcategory": "photogrammetry_prop",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "",
+  "provider": "Google Research (Google Scanned Objects)",
+  "author": "Google Research",
+  "source_url": "https://app.gazebosim.org/GoogleResearch/fuel/models/Chefmate_8_Frypan",
+  "original_download_url": "https://fuel.gazebosim.org/1.0/GoogleResearch/models/Chefmate_8_Frypan/tip/Chefmate_8_Frypan.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Chefmate 8 Frypan' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/Chefmate_8_Frypan) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Chefmate 8 Frypan' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/Chefmate_8_Frypan) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "OBJ",
+    "vertices": 5086,
+    "triangles": 9320,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.1779,
+        0,
+        -0.0275
+      ],
+      "max": [
+        0.1779,
+        0.2043,
+        0.0275
+      ],
+      "size": [
+        0.3558,
+        0.2043,
+        0.055
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 75.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 7,733,360 B (9,320 tris) -> WEB 64,864 B (9,320 tris, meshopt) / VR 35,404 B (4,998 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "1c7ab7e1bb44c51926828ed2527293a5003d4364faf991c4f113b2070d96e73b",
+  "downloaded_at": "2026-12-22T07:12:59Z",
+  "verified_at": "2026-12-22T07:12:59Z",
+  "tags": [
+    "scan",
+    "실측",
+    "cc-by",
+    "생활용품",
+    "photogrammetry",
+    "google-scanned-objects"
+  ],
+  "preview_image": "assets/prop/gso_chefmate_8_frypan/preview.png",
+  "turntable_image": "assets/prop/gso_chefmate_8_frypan/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 9764,
+      "vertices": 261,
+      "triangles": 400,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "775be6a35c682f0ae69782401b372548b7f0135ab56bdd74460a495f9c857192",
+      "repo_file": "assets/prop/gso_chefmate_8_frypan/gso_chefmate_8_frypan_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_chefmate_8_frypan/gso_chefmate_8_frypan_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 235056,
+      "vertices": 5086,
+      "triangles": 9320,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "3a852778f29bd6e488f2684b7a1d2865ad2ff7e2a27903086842e8fe54fd80ba"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 235056,
+      "vertices": 5086,
+      "triangles": 9320,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "3a852778f29bd6e488f2684b7a1d2865ad2ff7e2a27903086842e8fe54fd80ba"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 7733360,
+      "vertices": 5086,
+      "triangles": 9320,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "1c7ab7e1bb44c51926828ed2527293a5003d4364faf991c4f113b2070d96e73b"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 35404,
+      "vertices": 2596,
+      "triangles": 4998,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "daff4357a8b353b0a7db287decec9e409bcebae13c8f97d0253f2c1843a9836f",
+      "repo_file": "assets/prop/gso_chefmate_8_frypan/gso_chefmate_8_frypan_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_chefmate_8_frypan/gso_chefmate_8_frypan_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 64864,
+      "vertices": 5086,
+      "triangles": 9320,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "f13beb8628cee6efed6c3351673d1621f960d741e6182a6165d00399b0390ba5",
+      "repo_file": "assets/prop/gso_chefmate_8_frypan/gso_chefmate_8_frypan_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_chefmate_8_frypan/gso_chefmate_8_frypan_web.glb"
+    }
+  }
+}

@@ -1,0 +1,149 @@
+{
+  "asset_id": "gso_cole_hardware_hammer_black",
+  "name": "Cole Hardware Hammer Black",
+  "name_ko": "Cole Hardware Hammer Black (Google 실측 스캔)",
+  "description": "Cole Hardware Hammer, Black",
+  "description_ko": "Google Research 고해상도 포토그래메트리 실측 3D 스캔 (Cole_Hardware_Hammer_Black).",
+  "category": "prop",
+  "subcategory": "photogrammetry_prop",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "",
+  "provider": "Google Research (Google Scanned Objects)",
+  "author": "Google Research",
+  "source_url": "https://app.gazebosim.org/GoogleResearch/fuel/models/Cole_Hardware_Hammer_Black",
+  "original_download_url": "https://fuel.gazebosim.org/1.0/GoogleResearch/models/Cole_Hardware_Hammer_Black/tip/Cole_Hardware_Hammer_Black.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Cole Hardware Hammer Black' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/Cole_Hardware_Hammer_Black) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Cole Hardware Hammer Black' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/Cole_Hardware_Hammer_Black) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "OBJ",
+    "vertices": 4142,
+    "triangles": 7836,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.1459,
+        0,
+        -0.048
+      ],
+      "max": [
+        0.1459,
+        0.06,
+        0.048
+      ],
+      "size": [
+        0.2917,
+        0.06,
+        0.0961
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 75.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 2,359,266 B (7,836 tris) -> WEB 53,188 B (7,836 tris, meshopt) / VR 33,836 B (5,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "25c50a09ce6461cfd390aed6854ebaf4575e20eb5af6604459142c0a0bbe36e3",
+  "downloaded_at": "2026-12-22T07:11:30Z",
+  "verified_at": "2026-12-22T07:11:30Z",
+  "tags": [
+    "scan",
+    "실측",
+    "cc-by",
+    "생활용품",
+    "photogrammetry",
+    "google-scanned-objects"
+  ],
+  "preview_image": "assets/prop/gso_cole_hardware_hammer_black/preview.png",
+  "turntable_image": "assets/prop/gso_cole_hardware_hammer_black/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 8328,
+      "vertices": 201,
+      "triangles": 400,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "5241823c51dda31ba2c3b73e7bacdde048a856ba834f8ffc095d2c647fb03c91",
+      "repo_file": "assets/prop/gso_cole_hardware_hammer_black/gso_cole_hardware_hammer_black_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_cole_hardware_hammer_black/gso_cole_hardware_hammer_black_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 194588,
+      "vertices": 4142,
+      "triangles": 7836,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "da42a1a82562b9f82dfc562a11d6ae458d9a99cfa023e811df38813aa636d536"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 194588,
+      "vertices": 4142,
+      "triangles": 7836,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "da42a1a82562b9f82dfc562a11d6ae458d9a99cfa023e811df38813aa636d536"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 2359266,
+      "vertices": 4142,
+      "triangles": 7836,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "25c50a09ce6461cfd390aed6854ebaf4575e20eb5af6604459142c0a0bbe36e3"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 33836,
+      "vertices": 2504,
+      "triangles": 5000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "c0b11e2dfe1a261011b750bb844b262676da4ba1988bb86278819e9b5b946fa9",
+      "repo_file": "assets/prop/gso_cole_hardware_hammer_black/gso_cole_hardware_hammer_black_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_cole_hardware_hammer_black/gso_cole_hardware_hammer_black_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 53188,
+      "vertices": 4142,
+      "triangles": 7836,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "b4664f2ba444da4831ca4043c9859b85163cd4f42f5a07b7b4c2236a21545bbc",
+      "repo_file": "assets/prop/gso_cole_hardware_hammer_black/gso_cole_hardware_hammer_black_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_cole_hardware_hammer_black/gso_cole_hardware_hammer_black_web.glb"
+    }
+  }
+}
