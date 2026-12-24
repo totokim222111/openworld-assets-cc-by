@@ -1,0 +1,154 @@
+{
+  "asset_id": "jp_plateau_tokyo_533935",
+  "name": "Tokyo PLATEAU 3D City Tile — Shinagawa / Meguro / Shibuya South (533935)",
+  "name_ko": "일본 국토교통성 PLATEAU 3D 도시 타일 — 도쿄 시나가와·메구로 지구 (533935)",
+  "description": "Official Japan MLIT Project PLATEAU real-world 3D city model OBJ tile for Shinagawa / Meguro / Shibuya South (Tokyo 23 Wards, mesh 533935). Licensed under CC BY 4.0 (PLATEAU Site Policy).",
+  "description_ko": "일본 국토교통성 Project PLATEAU 공식 실측 3D 도시 모델 타일 (도쿄 시나가와·메구로 지구, 메쉬 533935, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "japanese_city",
+  "asset_tier": "S",
+  "country": "JP",
+  "region": "Asia",
+  "location": "Shinagawa / Meguro / Shibuya South, Tokyo, Japan",
+  "provider": "Japan MLIT Project PLATEAU (国土交通省)",
+  "author": "Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU)",
+  "source_url": "https://www.geospatial.jp/ckan/dataset/plateau-tokyo23ku-obj4-2020",
+  "original_download_url": "https://gsic-opendata.s3.ap-northeast-1.amazonaws.com/national-gov/mlit/city-bureau/3d-city-model/2020/plateau-tokyo23ku-obj4-2020/Tokyo23kuOBJ4/533935_2.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://www.mlit.go.jp/plateau/site-policy/",
+  "copyright_notice": "'Tokyo PLATEAU 3D City Tile — Shinagawa / Meguro / Shibuya South (533935)' by Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU) (Japan MLIT Project PLATEAU (国土交通省), https://www.geospatial.jp/ckan/dataset/plateau-tokyo23ku-obj4-2020) is licensed under CC BY 4.0 (https://www.mlit.go.jp/plateau/site-policy/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Tokyo PLATEAU 3D City Tile — Shinagawa / Meguro / Shibuya South (533935)' by Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU) (Japan MLIT Project PLATEAU (国土交通省), https://www.geospatial.jp/ckan/dataset/plateau-tokyo23ku-obj4-2020) is licensed under CC BY 4.0 (https://www.mlit.go.jp/plateau/site-policy/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "OBJ/GLB",
+    "vertices": 87351,
+    "triangles": 70202,
+    "materials": 520,
+    "texture_resolution": 4096,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -318.8982,
+        0,
+        -264.3446
+      ],
+      "max": [
+        318.8982,
+        197.695,
+        264.3446
+      ],
+      "size": [
+        637.7964,
+        197.695,
+        528.6893
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 95.0,
+    "game_ready_score": 60.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 375,610,780 B (70,202 tris) -> WEB 15,866,912 B (70,202 tris, meshopt) / VR 9,226,412 B (67,891 tris, 520 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "c26dfcc381819e9faacc00c671100ec926dd48ab7508175c4f6f54c698def3d9",
+  "downloaded_at": "2026-12-24T08:01:14Z",
+  "verified_at": "2026-12-24T08:01:14Z",
+  "tags": [
+    "japan",
+    "tokyo",
+    "plateau",
+    "mlit",
+    "city",
+    "digital-twin",
+    "urban",
+    "cc-by",
+    "일본",
+    "도쿄",
+    "도시",
+    "건축"
+  ],
+  "preview_image": "assets/city_tile/jp_plateau_tokyo_533935/preview.png",
+  "turntable_image": "assets/city_tile/jp_plateau_tokyo_533935/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 702368,
+      "vertices": 38641,
+      "triangles": 39623,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "cb0432ab83cb05559651023a5ee2216f2fdc75ae8b4ffd32266299684ec32bd9",
+      "repo_file": "assets/city_tile/jp_plateau_tokyo_533935/jp_plateau_tokyo_533935_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_tokyo_533935/jp_plateau_tokyo_533935_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 28611880,
+      "vertices": 210606,
+      "triangles": 70202,
+      "draw_calls": 1086,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "33308a6612a5efe68753cdbbe4784ea6bb4fc3f76ebd142b57ce804e5e197a62"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 37702392,
+      "vertices": 210606,
+      "triangles": 70202,
+      "draw_calls": 1086,
+      "texture_max_res": 4096,
+      "compression": "none",
+      "checksum": "c6961ea427f2a33fd0f35d441f1eadcd7be7f384282405abf03251cbc8f4f93e"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 375610780,
+      "vertices": 87351,
+      "triangles": 70202,
+      "draw_calls": 1086,
+      "texture_max_res": 4096,
+      "compression": "original",
+      "checksum": "c26dfcc381819e9faacc00c671100ec926dd48ab7508175c4f6f54c698def3d9"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 9226412,
+      "vertices": 198256,
+      "triangles": 67891,
+      "draw_calls": 520,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "ac52534ba33078047bb0c3616edfe2585cb90f0e405746dc622c42f714fa5efa",
+      "repo_file": "assets/city_tile/jp_plateau_tokyo_533935/jp_plateau_tokyo_533935_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_tokyo_533935/jp_plateau_tokyo_533935_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 15866912,
+      "vertices": 210606,
+      "triangles": 70202,
+      "draw_calls": 1086,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "a39dc85ff1506d7bb11793df87b51c77e558658b2f7beb5524d7cbaf7f7cdedf",
+      "download_url": "https://github.com/totokim222111/openworld-assets-cc-by/releases/download/assets-cc_by-v1/jp_plateau_tokyo_533935_web.glb"
+    }
+  }
+}
