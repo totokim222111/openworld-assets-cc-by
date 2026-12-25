@@ -1,0 +1,154 @@
+{
+  "asset_id": "nl_3dbag_zwolle_sassenpoort",
+  "name": "Zwolle Historic Center 3DBAG LoD2.2 Tile",
+  "name_ko": "네덜란드 즈볼러 구도심 3DBAG 실측 타일",
+  "description": "Real-world LoD 2.2 3D city building tile from Netherlands 3DBAG OGC Features API (Zwolle, Netherlands, CC BY 4.0).",
+  "description_ko": "네덜란드 3DBAG 공식 API에서 수집한 실측 LoD2.2 3D 도시 건축 타일 (Zwolle, Netherlands, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "european_city",
+  "asset_tier": "S",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Zwolle, Netherlands",
+  "provider": "3DBAG (TU Delft / 3D Geoinformation)",
+  "author": "3D Geoinformation Research Group, TU Delft (3DBAG)",
+  "source_url": "https://3dbag.nl/en/download",
+  "original_download_url": "https://api.3dbag.nl/collections/pand/items?bbox=202800,502800,203200,503200&limit=45",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Zwolle Historic Center 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Zwolle Historic Center 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "CityJSON/GLB",
+    "vertices": 3310,
+    "triangles": 5942,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -188.26,
+        0,
+        -174.2655
+      ],
+      "max": [
+        188.26,
+        33.635,
+        174.2655
+      ],
+      "size": [
+        376.52,
+        33.635,
+        348.531
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 453,724 B (5,942 tris) -> WEB 110,104 B (5,942 tris, meshopt) / VR 116,196 B (5,942 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "7304b7960ddc2ceca03de35bdc293b51ce9766ce96460f1b7fa664737137cbd2",
+  "downloaded_at": "2026-12-25T03:49:11Z",
+  "verified_at": "2026-12-25T03:49:11Z",
+  "tags": [
+    "3dbag",
+    "netherlands",
+    "city",
+    "digital-twin",
+    "cityjson",
+    "lod2",
+    "europe",
+    "cc-by",
+    "도시",
+    "건축",
+    "유럽"
+  ],
+  "preview_image": "assets/city_tile/nl_3dbag_zwolle_sassenpoort/preview.png",
+  "turntable_image": "assets/city_tile/nl_3dbag_zwolle_sassenpoort/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 27744,
+      "vertices": 1229,
+      "triangles": 1999,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "0713dfd8b84d1f35204f86cafd1eedb723aab60f0a036627143a6bfc90732fec",
+      "repo_file": "assets/city_tile/nl_3dbag_zwolle_sassenpoort/nl_3dbag_zwolle_sassenpoort_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_zwolle_sassenpoort/nl_3dbag_zwolle_sassenpoort_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 428880,
+      "vertices": 17826,
+      "triangles": 5942,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "21674a5b8c056386bd65387a857165a64dcbd8b3a4507c355dbb47cf2b55a01b"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 428880,
+      "vertices": 17826,
+      "triangles": 5942,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "21674a5b8c056386bd65387a857165a64dcbd8b3a4507c355dbb47cf2b55a01b"
+    },
+    "SOURCE": {
+      "format": "JSON",
+      "file_size": 453724,
+      "vertices": 3310,
+      "triangles": 5942,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "7304b7960ddc2ceca03de35bdc293b51ce9766ce96460f1b7fa664737137cbd2"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 116196,
+      "vertices": 17826,
+      "triangles": 5942,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "e651947df9fd6942fd125fd9d8cc0d7a52557befab0bc874750647d39e9c0b7f",
+      "repo_file": "assets/city_tile/nl_3dbag_zwolle_sassenpoort/nl_3dbag_zwolle_sassenpoort_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_zwolle_sassenpoort/nl_3dbag_zwolle_sassenpoort_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 110104,
+      "vertices": 17826,
+      "triangles": 5942,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "6729ce083205b54cc73ca93eda5144f00b5f114115b8522568d7ca4d6aab8271",
+      "repo_file": "assets/city_tile/nl_3dbag_zwolle_sassenpoort/nl_3dbag_zwolle_sassenpoort_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_zwolle_sassenpoort/nl_3dbag_zwolle_sassenpoort_web.glb"
+    }
+  }
+}

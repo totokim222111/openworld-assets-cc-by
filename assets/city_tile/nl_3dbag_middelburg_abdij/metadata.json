@@ -1,0 +1,154 @@
+{
+  "asset_id": "nl_3dbag_middelburg_abdij",
+  "name": "Middelburg Abbey Quarter 3DBAG LoD2.2 Tile",
+  "name_ko": "네덜란드 미델뷔르흐 수도원 지구 3DBAG 실측 타일",
+  "description": "Real-world LoD 2.2 3D city building tile from Netherlands 3DBAG OGC Features API (Middelburg, Netherlands, CC BY 4.0).",
+  "description_ko": "네덜란드 3DBAG 공식 API에서 수집한 실측 LoD2.2 3D 도시 건축 타일 (Middelburg, Netherlands, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "european_city",
+  "asset_tier": "S",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Middelburg, Netherlands",
+  "provider": "3DBAG (TU Delft / 3D Geoinformation)",
+  "author": "3D Geoinformation Research Group, TU Delft (3DBAG)",
+  "source_url": "https://3dbag.nl/en/download",
+  "original_download_url": "https://api.3dbag.nl/collections/pand/items?bbox=31300,391400,31700,391800&limit=45",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Middelburg Abbey Quarter 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Middelburg Abbey Quarter 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "CityJSON/GLB",
+    "vertices": 565,
+    "triangles": 695,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -145.767,
+        0,
+        -201.1285
+      ],
+      "max": [
+        145.767,
+        6.441,
+        201.1285
+      ],
+      "size": [
+        291.534,
+        6.441,
+        402.257
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 197,691 B (695 tris) -> WEB 15,032 B (695 tris, meshopt) / VR 15,872 B (695 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "8e74749cdb1296705fb761b6352d60adb54a2cb501dd30c18ae64e19802f98ce",
+  "downloaded_at": "2026-12-25T03:49:20Z",
+  "verified_at": "2026-12-25T03:49:20Z",
+  "tags": [
+    "3dbag",
+    "netherlands",
+    "city",
+    "digital-twin",
+    "cityjson",
+    "lod2",
+    "europe",
+    "cc-by",
+    "도시",
+    "건축",
+    "유럽"
+  ],
+  "preview_image": "assets/city_tile/nl_3dbag_middelburg_abdij/preview.png",
+  "turntable_image": "assets/city_tile/nl_3dbag_middelburg_abdij/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 11944,
+      "vertices": 565,
+      "triangles": 695,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "c82069b5273b1d176128d7b3d6d3f71eccd3b2b568146ab10fb5da4d9878f78c",
+      "repo_file": "assets/city_tile/nl_3dbag_middelburg_abdij/nl_3dbag_middelburg_abdij_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_middelburg_abdij/nl_3dbag_middelburg_abdij_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 51088,
+      "vertices": 2085,
+      "triangles": 695,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "a78dc7707f60e3101dc75e57614064b79e1dfc45399c318581571f7c3831662c"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 51088,
+      "vertices": 2085,
+      "triangles": 695,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "a78dc7707f60e3101dc75e57614064b79e1dfc45399c318581571f7c3831662c"
+    },
+    "SOURCE": {
+      "format": "JSON",
+      "file_size": 197691,
+      "vertices": 565,
+      "triangles": 695,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "8e74749cdb1296705fb761b6352d60adb54a2cb501dd30c18ae64e19802f98ce"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 15872,
+      "vertices": 2085,
+      "triangles": 695,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "c9076c1c9bb62c3567202550768b350d59b9161f827632ac847ae9eae3615fab",
+      "repo_file": "assets/city_tile/nl_3dbag_middelburg_abdij/nl_3dbag_middelburg_abdij_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_middelburg_abdij/nl_3dbag_middelburg_abdij_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 15032,
+      "vertices": 2085,
+      "triangles": 695,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "6ab071bcffe6f28455b7230d15abf09046b1bca2d49b3c9cd0d4ac37dc88d6bd",
+      "repo_file": "assets/city_tile/nl_3dbag_middelburg_abdij/nl_3dbag_middelburg_abdij_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_middelburg_abdij/nl_3dbag_middelburg_abdij_web.glb"
+    }
+  }
+}

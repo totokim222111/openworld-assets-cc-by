@@ -3,8 +3,8 @@
   "license_bucket": "cc_by",
   "license_summary": "CC BY 4.0 / CC BY 3.0 / Compatible Open Government Licenses (Attribution Required). Commercial use, modification, and redistribution permitted WITH mandatory attribution (`CREDITS.txt`).",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
-  "generated_at": "2026-12-24T08:29:41Z",
-  "total_assets": 171,
+  "generated_at": "2026-12-25T06:02:19Z",
+  "total_assets": 179,
   "assets": [
     {
       "asset_id": "babylon_aerobatic_plane",
@@ -23971,6 +23971,314 @@
       }
     },
     {
+      "asset_id": "nl_3dbag_alkmaar_kaasmarkt",
+      "name": "Alkmaar Cheese Market 3DBAG LoD2.2 Tile",
+      "name_ko": "네덜란드 알크마르 구도심 3DBAG 실측 타일",
+      "description": "Real-world LoD 2.2 3D city building tile from Netherlands 3DBAG OGC Features API (Alkmaar, Netherlands, CC BY 4.0).",
+      "description_ko": "네덜란드 3DBAG 공식 API에서 수집한 실측 LoD2.2 3D 도시 건축 타일 (Alkmaar, Netherlands, CC BY 4.0).",
+      "category": "city_tile",
+      "subcategory": "european_city",
+      "asset_tier": "S",
+      "country": "NL",
+      "region": "Europe",
+      "location": "Alkmaar, Netherlands",
+      "provider": "3DBAG (TU Delft / 3D Geoinformation)",
+      "author": "3D Geoinformation Research Group, TU Delft (3DBAG)",
+      "source_url": "https://3dbag.nl/en/download",
+      "original_download_url": "https://api.3dbag.nl/collections/pand/items?bbox=111800,516100,112200,516500&limit=45",
+      "license": "CC BY 4.0",
+      "license_bucket": "cc_by",
+      "license_grade": "GREEN",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "copyright_notice": "'Alkmaar Cheese Market 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+      "attribution": "'Alkmaar Cheese Market 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+      "rights": {
+        "free_download": "allowed",
+        "commercial_use": "allowed",
+        "modification": "allowed",
+        "youtube_monetization": "allowed",
+        "commercial_game": "allowed",
+        "web_distribution": "allowed",
+        "redistribution": "allowed",
+        "derived_redistribution": "allowed",
+        "ai_training": "allowed",
+        "attribution_required": "allowed",
+        "share_alike_required": "denied"
+      },
+      "geometry": {
+        "format": "CityJSON/GLB",
+        "vertices": 2339,
+        "triangles": 4145,
+        "materials": 1,
+        "texture_resolution": 0,
+        "has_texture": false,
+        "has_pbr": true,
+        "has_animation": false,
+        "bounding_box": {
+          "min": [
+            -213.5195,
+            0,
+            -168.4575
+          ],
+          "max": [
+            213.5195,
+            43.803,
+            168.4575
+          ],
+          "size": [
+            427.039,
+            43.803,
+            336.915
+          ],
+          "unit": "m"
+        },
+        "real_world_scale": true,
+        "quality_score": 64.0,
+        "game_ready_score": 90.0
+      },
+      "optimization_notes": "Normalized (meter-scale preserved); SOURCE 371,378 B (4,145 tris) -> WEB 76,456 B (4,145 tris, meshopt) / VR 80,756 B (4,145 tris, 1 drawcalls) + COLLISION mesh.",
+      "original_checksum_sha256": "ca327cee7010d1e13c66a911887ac1a4d748a707858c4d384f5a6578784424ce",
+      "downloaded_at": "2026-12-25T03:49:00Z",
+      "verified_at": "2026-12-25T03:49:00Z",
+      "tags": [
+        "3dbag",
+        "netherlands",
+        "city",
+        "digital-twin",
+        "cityjson",
+        "lod2",
+        "europe",
+        "cc-by",
+        "도시",
+        "건축",
+        "유럽"
+      ],
+      "preview_image": "assets/city_tile/nl_3dbag_alkmaar_kaasmarkt/preview.png",
+      "turntable_image": "assets/city_tile/nl_3dbag_alkmaar_kaasmarkt/turntable.png",
+      "variants": {
+        "COLLISION": {
+          "format": "GLB",
+          "file_size": 27748,
+          "vertices": 1229,
+          "triangles": 2000,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "ad648959d6ee74d9807e9091e379d5fc984fa3c66bd7e6ece048a2d7e188d351",
+          "repo_file": "assets/city_tile/nl_3dbag_alkmaar_kaasmarkt/nl_3dbag_alkmaar_kaasmarkt_collision.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_alkmaar_kaasmarkt/nl_3dbag_alkmaar_kaasmarkt_collision.glb"
+        },
+        "DESKTOP": {
+          "format": "GLB",
+          "file_size": 299500,
+          "vertices": 12435,
+          "triangles": 4145,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "10bcfda3abfcc0d17554fdefe90da1a0b1df192ec1ded14282a260d7b3d8151b"
+        },
+        "MASTER": {
+          "format": "GLB",
+          "file_size": 299500,
+          "vertices": 12435,
+          "triangles": 4145,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "10bcfda3abfcc0d17554fdefe90da1a0b1df192ec1ded14282a260d7b3d8151b"
+        },
+        "SOURCE": {
+          "format": "JSON",
+          "file_size": 371378,
+          "vertices": 2339,
+          "triangles": 4145,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "original",
+          "checksum": "ca327cee7010d1e13c66a911887ac1a4d748a707858c4d384f5a6578784424ce"
+        },
+        "VR": {
+          "format": "GLB",
+          "file_size": 80756,
+          "vertices": 12435,
+          "triangles": 4145,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "meshopt",
+          "checksum": "199bb8e28e8de19f4485456871bc0c4c1baf0d0bfea5e031872c7f7ca3bc29bf",
+          "repo_file": "assets/city_tile/nl_3dbag_alkmaar_kaasmarkt/nl_3dbag_alkmaar_kaasmarkt_vr.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_alkmaar_kaasmarkt/nl_3dbag_alkmaar_kaasmarkt_vr.glb"
+        },
+        "WEB": {
+          "format": "GLB",
+          "file_size": 76456,
+          "vertices": 12435,
+          "triangles": 4145,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "meshopt",
+          "checksum": "cb39e39b21c1d61fd155565cc82bba223a4300d46426fbff11e8d34bf9ac1526",
+          "repo_file": "assets/city_tile/nl_3dbag_alkmaar_kaasmarkt/nl_3dbag_alkmaar_kaasmarkt_web.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_alkmaar_kaasmarkt/nl_3dbag_alkmaar_kaasmarkt_web.glb"
+        }
+      }
+    },
+    {
+      "asset_id": "nl_3dbag_amersfoort_koppelpoort",
+      "name": "Amersfoort Old Town 3DBAG LoD2.2 Tile",
+      "name_ko": "네덜란드 아메르스포르트 구도심 3DBAG 실측 타일",
+      "description": "Real-world LoD 2.2 3D city building tile from Netherlands 3DBAG OGC Features API (Amersfoort, Netherlands, CC BY 4.0).",
+      "description_ko": "네덜란드 3DBAG 공식 API에서 수집한 실측 LoD2.2 3D 도시 건축 타일 (Amersfoort, Netherlands, CC BY 4.0).",
+      "category": "city_tile",
+      "subcategory": "european_city",
+      "asset_tier": "S",
+      "country": "NL",
+      "region": "Europe",
+      "location": "Amersfoort, Netherlands",
+      "provider": "3DBAG (TU Delft / 3D Geoinformation)",
+      "author": "3D Geoinformation Research Group, TU Delft (3DBAG)",
+      "source_url": "https://3dbag.nl/en/download",
+      "original_download_url": "https://api.3dbag.nl/collections/pand/items?bbox=154800,463000,155200,463400&limit=45",
+      "license": "CC BY 4.0",
+      "license_bucket": "cc_by",
+      "license_grade": "GREEN",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "copyright_notice": "'Amersfoort Old Town 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+      "attribution": "'Amersfoort Old Town 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+      "rights": {
+        "free_download": "allowed",
+        "commercial_use": "allowed",
+        "modification": "allowed",
+        "youtube_monetization": "allowed",
+        "commercial_game": "allowed",
+        "web_distribution": "allowed",
+        "redistribution": "allowed",
+        "derived_redistribution": "allowed",
+        "ai_training": "allowed",
+        "attribution_required": "allowed",
+        "share_alike_required": "denied"
+      },
+      "geometry": {
+        "format": "CityJSON/GLB",
+        "vertices": 2319,
+        "triangles": 3977,
+        "materials": 1,
+        "texture_resolution": 0,
+        "has_texture": false,
+        "has_pbr": true,
+        "has_animation": false,
+        "bounding_box": {
+          "min": [
+            -169.3585,
+            0,
+            -212.1535
+          ],
+          "max": [
+            169.3585,
+            19.939,
+            212.1535
+          ],
+          "size": [
+            338.717,
+            19.939,
+            424.307
+          ],
+          "unit": "m"
+        },
+        "real_world_scale": true,
+        "quality_score": 64.0,
+        "game_ready_score": 90.0
+      },
+      "optimization_notes": "Normalized (meter-scale preserved); SOURCE 367,361 B (3,977 tris) -> WEB 72,896 B (3,977 tris, meshopt) / VR 77,024 B (3,977 tris, 1 drawcalls) + COLLISION mesh.",
+      "original_checksum_sha256": "546da70db3e130d59679c18c61c9a5d6ae6b5c4064b34424d509ea1c9d4bea43",
+      "downloaded_at": "2026-12-25T03:49:30Z",
+      "verified_at": "2026-12-25T03:49:30Z",
+      "tags": [
+        "3dbag",
+        "netherlands",
+        "city",
+        "digital-twin",
+        "cityjson",
+        "lod2",
+        "europe",
+        "cc-by",
+        "도시",
+        "건축",
+        "유럽"
+      ],
+      "preview_image": "assets/city_tile/nl_3dbag_amersfoort_koppelpoort/preview.png",
+      "turntable_image": "assets/city_tile/nl_3dbag_amersfoort_koppelpoort/turntable.png",
+      "variants": {
+        "COLLISION": {
+          "format": "GLB",
+          "file_size": 28196,
+          "vertices": 1267,
+          "triangles": 1999,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "981c525065461b8ff7dc4553a65a02f42b65e3fdfc3c159d933a2593fe5b1d77",
+          "repo_file": "assets/city_tile/nl_3dbag_amersfoort_koppelpoort/nl_3dbag_amersfoort_koppelpoort_collision.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_amersfoort_koppelpoort/nl_3dbag_amersfoort_koppelpoort_collision.glb"
+        },
+        "DESKTOP": {
+          "format": "GLB",
+          "file_size": 287400,
+          "vertices": 11931,
+          "triangles": 3977,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "c17d500e70c1010cef1aa4a078f6b21cb260273161782542fd461fd40e63e38c"
+        },
+        "MASTER": {
+          "format": "GLB",
+          "file_size": 287400,
+          "vertices": 11931,
+          "triangles": 3977,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "c17d500e70c1010cef1aa4a078f6b21cb260273161782542fd461fd40e63e38c"
+        },
+        "SOURCE": {
+          "format": "JSON",
+          "file_size": 367361,
+          "vertices": 2319,
+          "triangles": 3977,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "original",
+          "checksum": "546da70db3e130d59679c18c61c9a5d6ae6b5c4064b34424d509ea1c9d4bea43"
+        },
+        "VR": {
+          "format": "GLB",
+          "file_size": 77024,
+          "vertices": 11931,
+          "triangles": 3977,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "meshopt",
+          "checksum": "c2d430b47925432630ba61e08c646fe177fc7eb64bd05350cb49ad315f40a78b",
+          "repo_file": "assets/city_tile/nl_3dbag_amersfoort_koppelpoort/nl_3dbag_amersfoort_koppelpoort_vr.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_amersfoort_koppelpoort/nl_3dbag_amersfoort_koppelpoort_vr.glb"
+        },
+        "WEB": {
+          "format": "GLB",
+          "file_size": 72896,
+          "vertices": 11931,
+          "triangles": 3977,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "meshopt",
+          "checksum": "cd17f67d2ea4f03515783f14b7aea8b1c5019c2fe813c2a368b02268da8a1d29",
+          "repo_file": "assets/city_tile/nl_3dbag_amersfoort_koppelpoort/nl_3dbag_amersfoort_koppelpoort_web.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_amersfoort_koppelpoort/nl_3dbag_amersfoort_koppelpoort_web.glb"
+        }
+      }
+    },
+    {
       "asset_id": "nl_3dbag_amsterdam_canal",
       "name": "Amsterdam Canal Ring 3DBAG LoD2.2 Tile",
       "name_ko": "네덜란드 암스테르담 운하 지구 3DBAG 실측 타일",
@@ -24274,6 +24582,160 @@
           "checksum": "90f5814d68d84a80dcd183ecc4a1bc2a8bd0c456e068a48f2848700d0c54c5d8",
           "repo_file": "assets/city_tile/nl_3dbag_arnhem_centrum/nl_3dbag_arnhem_centrum_web.glb",
           "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_arnhem_centrum/nl_3dbag_arnhem_centrum_web.glb"
+        }
+      }
+    },
+    {
+      "asset_id": "nl_3dbag_breda_centrum",
+      "name": "Breda Historic Center 3DBAG LoD2.2 Tile",
+      "name_ko": "네덜란드 브레다 구도심 3DBAG 실측 타일",
+      "description": "Real-world LoD 2.2 3D city building tile from Netherlands 3DBAG OGC Features API (Breda, Netherlands, CC BY 4.0).",
+      "description_ko": "네덜란드 3DBAG 공식 API에서 수집한 실측 LoD2.2 3D 도시 건축 타일 (Breda, Netherlands, CC BY 4.0).",
+      "category": "city_tile",
+      "subcategory": "european_city",
+      "asset_tier": "S",
+      "country": "NL",
+      "region": "Europe",
+      "location": "Breda, Netherlands",
+      "provider": "3DBAG (TU Delft / 3D Geoinformation)",
+      "author": "3D Geoinformation Research Group, TU Delft (3DBAG)",
+      "source_url": "https://3dbag.nl/en/download",
+      "original_download_url": "https://api.3dbag.nl/collections/pand/items?bbox=112500,399900,112900,400300&limit=45",
+      "license": "CC BY 4.0",
+      "license_bucket": "cc_by",
+      "license_grade": "GREEN",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "copyright_notice": "'Breda Historic Center 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+      "attribution": "'Breda Historic Center 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+      "rights": {
+        "free_download": "allowed",
+        "commercial_use": "allowed",
+        "modification": "allowed",
+        "youtube_monetization": "allowed",
+        "commercial_game": "allowed",
+        "web_distribution": "allowed",
+        "redistribution": "allowed",
+        "derived_redistribution": "allowed",
+        "ai_training": "allowed",
+        "attribution_required": "allowed",
+        "share_alike_required": "denied"
+      },
+      "geometry": {
+        "format": "CityJSON/GLB",
+        "vertices": 3675,
+        "triangles": 6793,
+        "materials": 1,
+        "texture_resolution": 0,
+        "has_texture": false,
+        "has_pbr": true,
+        "has_animation": false,
+        "bounding_box": {
+          "min": [
+            -182.6205,
+            0,
+            -198.9245
+          ],
+          "max": [
+            182.6205,
+            28.558,
+            198.9245
+          ],
+          "size": [
+            365.241,
+            28.558,
+            397.849
+          ],
+          "unit": "m"
+        },
+        "real_world_scale": true,
+        "quality_score": 64.0,
+        "game_ready_score": 90.0
+      },
+      "optimization_notes": "Normalized (meter-scale preserved); SOURCE 502,309 B (6,793 tris) -> WEB 124,404 B (6,793 tris, meshopt) / VR 131,352 B (6,793 tris, 1 drawcalls) + COLLISION mesh.",
+      "original_checksum_sha256": "eff80dd32d1a06abb9661a05aa3914318d48d3c2f13ad3073d412ff6f2ad3a34",
+      "downloaded_at": "2026-12-25T03:49:07Z",
+      "verified_at": "2026-12-25T03:49:07Z",
+      "tags": [
+        "3dbag",
+        "netherlands",
+        "city",
+        "digital-twin",
+        "cityjson",
+        "lod2",
+        "europe",
+        "cc-by",
+        "도시",
+        "건축",
+        "유럽"
+      ],
+      "preview_image": "assets/city_tile/nl_3dbag_breda_centrum/preview.png",
+      "turntable_image": "assets/city_tile/nl_3dbag_breda_centrum/turntable.png",
+      "variants": {
+        "COLLISION": {
+          "format": "GLB",
+          "file_size": 27272,
+          "vertices": 1190,
+          "triangles": 1999,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "7236e203c5a6d9b614f30bdafa70774590603a5edc9b34017934000ab815e196",
+          "repo_file": "assets/city_tile/nl_3dbag_breda_centrum/nl_3dbag_breda_centrum_collision.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_breda_centrum/nl_3dbag_breda_centrum_collision.glb"
+        },
+        "DESKTOP": {
+          "format": "GLB",
+          "file_size": 490152,
+          "vertices": 20379,
+          "triangles": 6793,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "b76b4a1260bdf3bfa37d73b37a0faa41ed32678ef0647ee2306c1bdf9b153a54"
+        },
+        "MASTER": {
+          "format": "GLB",
+          "file_size": 490152,
+          "vertices": 20379,
+          "triangles": 6793,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "b76b4a1260bdf3bfa37d73b37a0faa41ed32678ef0647ee2306c1bdf9b153a54"
+        },
+        "SOURCE": {
+          "format": "JSON",
+          "file_size": 502309,
+          "vertices": 3675,
+          "triangles": 6793,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "original",
+          "checksum": "eff80dd32d1a06abb9661a05aa3914318d48d3c2f13ad3073d412ff6f2ad3a34"
+        },
+        "VR": {
+          "format": "GLB",
+          "file_size": 131352,
+          "vertices": 20379,
+          "triangles": 6793,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "meshopt",
+          "checksum": "0de86dc33cf100a9c87bd8a4e4ce3c7c452125db24687408e2a381aba99c19b1",
+          "repo_file": "assets/city_tile/nl_3dbag_breda_centrum/nl_3dbag_breda_centrum_vr.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_breda_centrum/nl_3dbag_breda_centrum_vr.glb"
+        },
+        "WEB": {
+          "format": "GLB",
+          "file_size": 124404,
+          "vertices": 20379,
+          "triangles": 6793,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "meshopt",
+          "checksum": "a9c67e5398bf42c83248831f08e09d2f8be1f6320d28568de414aad360a20b4d",
+          "repo_file": "assets/city_tile/nl_3dbag_breda_centrum/nl_3dbag_breda_centrum_web.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_breda_centrum/nl_3dbag_breda_centrum_web.glb"
         }
       }
     },
@@ -24738,6 +25200,314 @@
       }
     },
     {
+      "asset_id": "nl_3dbag_gouda_markt",
+      "name": "Gouda Market Square 3DBAG LoD2.2 Tile",
+      "name_ko": "네덜란드 하우다 광장 3DBAG 실측 타일",
+      "description": "Real-world LoD 2.2 3D city building tile from Netherlands 3DBAG OGC Features API (Gouda, Netherlands, CC BY 4.0).",
+      "description_ko": "네덜란드 3DBAG 공식 API에서 수집한 실측 LoD2.2 3D 도시 건축 타일 (Gouda, Netherlands, CC BY 4.0).",
+      "category": "city_tile",
+      "subcategory": "european_city",
+      "asset_tier": "S",
+      "country": "NL",
+      "region": "Europe",
+      "location": "Gouda, Netherlands",
+      "provider": "3DBAG (TU Delft / 3D Geoinformation)",
+      "author": "3D Geoinformation Research Group, TU Delft (3DBAG)",
+      "source_url": "https://3dbag.nl/en/download",
+      "original_download_url": "https://api.3dbag.nl/collections/pand/items?bbox=108300,447200,108700,447600&limit=45",
+      "license": "CC BY 4.0",
+      "license_bucket": "cc_by",
+      "license_grade": "GREEN",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "copyright_notice": "'Gouda Market Square 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+      "attribution": "'Gouda Market Square 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+      "rights": {
+        "free_download": "allowed",
+        "commercial_use": "allowed",
+        "modification": "allowed",
+        "youtube_monetization": "allowed",
+        "commercial_game": "allowed",
+        "web_distribution": "allowed",
+        "redistribution": "allowed",
+        "derived_redistribution": "allowed",
+        "ai_training": "allowed",
+        "attribution_required": "allowed",
+        "share_alike_required": "denied"
+      },
+      "geometry": {
+        "format": "CityJSON/GLB",
+        "vertices": 2398,
+        "triangles": 4326,
+        "materials": 1,
+        "texture_resolution": 0,
+        "has_texture": false,
+        "has_pbr": true,
+        "has_animation": false,
+        "bounding_box": {
+          "min": [
+            -106.873,
+            0,
+            -72.502
+          ],
+          "max": [
+            106.873,
+            16.334,
+            72.502
+          ],
+          "size": [
+            213.746,
+            16.334,
+            145.004
+          ],
+          "unit": "m"
+        },
+        "real_world_scale": true,
+        "quality_score": 64.0,
+        "game_ready_score": 90.0
+      },
+      "optimization_notes": "Normalized (meter-scale preserved); SOURCE 377,846 B (4,326 tris) -> WEB 85,128 B (4,326 tris, meshopt) / VR 89,604 B (4,326 tris, 1 drawcalls) + COLLISION mesh.",
+      "original_checksum_sha256": "a8ab720c8288764664cb25774cfb16cec443e5c187222457ae4f9f3473503dd7",
+      "downloaded_at": "2026-12-25T03:49:15Z",
+      "verified_at": "2026-12-25T03:49:15Z",
+      "tags": [
+        "3dbag",
+        "netherlands",
+        "city",
+        "digital-twin",
+        "cityjson",
+        "lod2",
+        "europe",
+        "cc-by",
+        "도시",
+        "건축",
+        "유럽"
+      ],
+      "preview_image": "assets/city_tile/nl_3dbag_gouda_markt/preview.png",
+      "turntable_image": "assets/city_tile/nl_3dbag_gouda_markt/turntable.png",
+      "variants": {
+        "COLLISION": {
+          "format": "GLB",
+          "file_size": 27292,
+          "vertices": 1191,
+          "triangles": 2000,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "4257bd5f683beabf1fb16fa6d692bf0c0b9396e40fc40cb7fd226559da43271d",
+          "repo_file": "assets/city_tile/nl_3dbag_gouda_markt/nl_3dbag_gouda_markt_collision.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_gouda_markt/nl_3dbag_gouda_markt_collision.glb"
+        },
+        "DESKTOP": {
+          "format": "GLB",
+          "file_size": 312528,
+          "vertices": 12978,
+          "triangles": 4326,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "378da498993a1f669deabfb7a92085a4cd1d1355a1b4647e233c80fd171755d4"
+        },
+        "MASTER": {
+          "format": "GLB",
+          "file_size": 312528,
+          "vertices": 12978,
+          "triangles": 4326,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "378da498993a1f669deabfb7a92085a4cd1d1355a1b4647e233c80fd171755d4"
+        },
+        "SOURCE": {
+          "format": "JSON",
+          "file_size": 377846,
+          "vertices": 2398,
+          "triangles": 4326,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "original",
+          "checksum": "a8ab720c8288764664cb25774cfb16cec443e5c187222457ae4f9f3473503dd7"
+        },
+        "VR": {
+          "format": "GLB",
+          "file_size": 89604,
+          "vertices": 12978,
+          "triangles": 4326,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "meshopt",
+          "checksum": "2d506ebf19cdeb3d48cc14bb66a2a88e4cd8f9f1a5d0e33fad465349b725c715",
+          "repo_file": "assets/city_tile/nl_3dbag_gouda_markt/nl_3dbag_gouda_markt_vr.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_gouda_markt/nl_3dbag_gouda_markt_vr.glb"
+        },
+        "WEB": {
+          "format": "GLB",
+          "file_size": 85128,
+          "vertices": 12978,
+          "triangles": 4326,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "meshopt",
+          "checksum": "b1252784097d74b7156c32c36dde9016ae5c76c81bdcf40a25083aede6d1594c",
+          "repo_file": "assets/city_tile/nl_3dbag_gouda_markt/nl_3dbag_gouda_markt_web.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_gouda_markt/nl_3dbag_gouda_markt_web.glb"
+        }
+      }
+    },
+    {
+      "asset_id": "nl_3dbag_groningen_center",
+      "name": "Groningen City Center 3DBAG LoD2.2 Tile",
+      "name_ko": "네덜란드 흐로닝언 도심 3DBAG 실측 타일",
+      "description": "Real-world LoD 2.2 3D city building tile from Netherlands 3DBAG OGC Features API (Groningen, Netherlands, CC BY 4.0).",
+      "description_ko": "네덜란드 3DBAG 공식 API에서 수집한 실측 LoD2.2 3D 도시 건축 타일 (Groningen, Netherlands, CC BY 4.0).",
+      "category": "city_tile",
+      "subcategory": "european_city",
+      "asset_tier": "S",
+      "country": "NL",
+      "region": "Europe",
+      "location": "Groningen, Netherlands",
+      "provider": "3DBAG (TU Delft / 3D Geoinformation)",
+      "author": "3D Geoinformation Research Group, TU Delft (3DBAG)",
+      "source_url": "https://3dbag.nl/en/download",
+      "original_download_url": "https://api.3dbag.nl/collections/pand/items?bbox=233600,581900,234000,582300&limit=45",
+      "license": "CC BY 4.0",
+      "license_bucket": "cc_by",
+      "license_grade": "GREEN",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "copyright_notice": "'Groningen City Center 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+      "attribution": "'Groningen City Center 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+      "rights": {
+        "free_download": "allowed",
+        "commercial_use": "allowed",
+        "modification": "allowed",
+        "youtube_monetization": "allowed",
+        "commercial_game": "allowed",
+        "web_distribution": "allowed",
+        "redistribution": "allowed",
+        "derived_redistribution": "allowed",
+        "ai_training": "allowed",
+        "attribution_required": "allowed",
+        "share_alike_required": "denied"
+      },
+      "geometry": {
+        "format": "CityJSON/GLB",
+        "vertices": 3879,
+        "triangles": 6950,
+        "materials": 1,
+        "texture_resolution": 0,
+        "has_texture": false,
+        "has_pbr": true,
+        "has_animation": false,
+        "bounding_box": {
+          "min": [
+            -224.708,
+            0,
+            -218.4675
+          ],
+          "max": [
+            224.708,
+            43.015,
+            218.4675
+          ],
+          "size": [
+            449.416,
+            43.015,
+            436.935
+          ],
+          "unit": "m"
+        },
+        "real_world_scale": true,
+        "quality_score": 64.0,
+        "game_ready_score": 90.0
+      },
+      "optimization_notes": "Normalized (meter-scale preserved); SOURCE 514,679 B (6,950 tris) -> WEB 127,508 B (6,950 tris, meshopt) / VR 134,608 B (6,950 tris, 1 drawcalls) + COLLISION mesh.",
+      "original_checksum_sha256": "c0bbf7729ed1b0c7f929a5649a7cd7dfc4190d38513b5cf11bbedd48d47a8964",
+      "downloaded_at": "2026-12-25T03:48:55Z",
+      "verified_at": "2026-12-25T03:48:55Z",
+      "tags": [
+        "3dbag",
+        "netherlands",
+        "city",
+        "digital-twin",
+        "cityjson",
+        "lod2",
+        "europe",
+        "cc-by",
+        "도시",
+        "건축",
+        "유럽"
+      ],
+      "preview_image": "assets/city_tile/nl_3dbag_groningen_center/preview.png",
+      "turntable_image": "assets/city_tile/nl_3dbag_groningen_center/turntable.png",
+      "variants": {
+        "COLLISION": {
+          "format": "GLB",
+          "file_size": 28260,
+          "vertices": 1272,
+          "triangles": 1999,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "298c784778abff32fcae1016a665430391d7f6d483f562a66239ddccd0f9b8b8",
+          "repo_file": "assets/city_tile/nl_3dbag_groningen_center/nl_3dbag_groningen_center_collision.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_groningen_center/nl_3dbag_groningen_center_collision.glb"
+        },
+        "DESKTOP": {
+          "format": "GLB",
+          "file_size": 501456,
+          "vertices": 20850,
+          "triangles": 6950,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "d676dd844288a68328c084e041036428976419a23257eb757950749a848c478f"
+        },
+        "MASTER": {
+          "format": "GLB",
+          "file_size": 501456,
+          "vertices": 20850,
+          "triangles": 6950,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "d676dd844288a68328c084e041036428976419a23257eb757950749a848c478f"
+        },
+        "SOURCE": {
+          "format": "JSON",
+          "file_size": 514679,
+          "vertices": 3879,
+          "triangles": 6950,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "original",
+          "checksum": "c0bbf7729ed1b0c7f929a5649a7cd7dfc4190d38513b5cf11bbedd48d47a8964"
+        },
+        "VR": {
+          "format": "GLB",
+          "file_size": 134608,
+          "vertices": 20850,
+          "triangles": 6950,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "meshopt",
+          "checksum": "f4bac3bd46af4ea61b006e6e080be1e3754d2ec6b522a61ea6c503d0a89ebd4a",
+          "repo_file": "assets/city_tile/nl_3dbag_groningen_center/nl_3dbag_groningen_center_vr.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_groningen_center/nl_3dbag_groningen_center_vr.glb"
+        },
+        "WEB": {
+          "format": "GLB",
+          "file_size": 127508,
+          "vertices": 20850,
+          "triangles": 6950,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "meshopt",
+          "checksum": "1282ab122b2f02d9dc7db076e975cb22c3e8e30511ba5e233e8297ed492285c1",
+          "repo_file": "assets/city_tile/nl_3dbag_groningen_center/nl_3dbag_groningen_center_web.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_groningen_center/nl_3dbag_groningen_center_web.glb"
+        }
+      }
+    },
+    {
       "asset_id": "nl_3dbag_groningen_grote_markt",
       "name": "Groningen Grote Markt 3DBAG LoD2.2 Tile",
       "name_ko": "네덜란드 흐로닝언 구도심 3DBAG 실측 타일",
@@ -24887,6 +25657,160 @@
           "checksum": "5e1b2ca71deeef854804c201ca9e7dca85d9132d22f0bb0e8df1269bf97edf44",
           "repo_file": "assets/city_tile/nl_3dbag_groningen_grote_markt/nl_3dbag_groningen_grote_markt_web.glb",
           "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_groningen_grote_markt/nl_3dbag_groningen_grote_markt_web.glb"
+        }
+      }
+    },
+    {
+      "asset_id": "nl_3dbag_haarlem_grote_markt",
+      "name": "Haarlem Grote Markt 3DBAG LoD2.2 Tile",
+      "name_ko": "네덜란드 하를럼 광장 3DBAG 실측 타일",
+      "description": "Real-world LoD 2.2 3D city building tile from Netherlands 3DBAG OGC Features API (Haarlem, Netherlands, CC BY 4.0).",
+      "description_ko": "네덜란드 3DBAG 공식 API에서 수집한 실측 LoD2.2 3D 도시 건축 타일 (Haarlem, Netherlands, CC BY 4.0).",
+      "category": "city_tile",
+      "subcategory": "european_city",
+      "asset_tier": "S",
+      "country": "NL",
+      "region": "Europe",
+      "location": "Haarlem, Netherlands",
+      "provider": "3DBAG (TU Delft / 3D Geoinformation)",
+      "author": "3D Geoinformation Research Group, TU Delft (3DBAG)",
+      "source_url": "https://3dbag.nl/en/download",
+      "original_download_url": "https://api.3dbag.nl/collections/pand/items?bbox=103600,488200,104000,488600&limit=45",
+      "license": "CC BY 4.0",
+      "license_bucket": "cc_by",
+      "license_grade": "GREEN",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "copyright_notice": "'Haarlem Grote Markt 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+      "attribution": "'Haarlem Grote Markt 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+      "rights": {
+        "free_download": "allowed",
+        "commercial_use": "allowed",
+        "modification": "allowed",
+        "youtube_monetization": "allowed",
+        "commercial_game": "allowed",
+        "web_distribution": "allowed",
+        "redistribution": "allowed",
+        "derived_redistribution": "allowed",
+        "ai_training": "allowed",
+        "attribution_required": "allowed",
+        "share_alike_required": "denied"
+      },
+      "geometry": {
+        "format": "CityJSON/GLB",
+        "vertices": 1081,
+        "triangles": 1663,
+        "materials": 1,
+        "texture_resolution": 0,
+        "has_texture": false,
+        "has_pbr": true,
+        "has_animation": false,
+        "bounding_box": {
+          "min": [
+            -193.447,
+            0,
+            -180.8875
+          ],
+          "max": [
+            193.447,
+            19.888,
+            180.8875
+          ],
+          "size": [
+            386.894,
+            19.888,
+            361.775
+          ],
+          "unit": "m"
+        },
+        "real_world_scale": true,
+        "quality_score": 64.0,
+        "game_ready_score": 90.0
+      },
+      "optimization_notes": "Normalized (meter-scale preserved); SOURCE 244,063 B (1,663 tris) -> WEB 32,056 B (1,663 tris, meshopt) / VR 33,868 B (1,663 tris, 1 drawcalls) + COLLISION mesh.",
+      "original_checksum_sha256": "96864c306dd575316c963a81bdbb1083db875b0cbba9d05ae4d934f8ffe2611a",
+      "downloaded_at": "2026-12-25T03:48:47Z",
+      "verified_at": "2026-12-25T03:48:47Z",
+      "tags": [
+        "3dbag",
+        "netherlands",
+        "city",
+        "digital-twin",
+        "cityjson",
+        "lod2",
+        "europe",
+        "cc-by",
+        "도시",
+        "건축",
+        "유럽"
+      ],
+      "preview_image": "assets/city_tile/nl_3dbag_haarlem_grote_markt/preview.png",
+      "turntable_image": "assets/city_tile/nl_3dbag_haarlem_grote_markt/turntable.png",
+      "variants": {
+        "COLLISION": {
+          "format": "GLB",
+          "file_size": 23948,
+          "vertices": 1081,
+          "triangles": 1663,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "162942bf1086c30c89dfe90a1c3ccd354aa9ffcf0a805bf0dab1ec97cf37ff54",
+          "repo_file": "assets/city_tile/nl_3dbag_haarlem_grote_markt/nl_3dbag_haarlem_grote_markt_collision.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_haarlem_grote_markt/nl_3dbag_haarlem_grote_markt_collision.glb"
+        },
+        "DESKTOP": {
+          "format": "GLB",
+          "file_size": 120788,
+          "vertices": 4989,
+          "triangles": 1663,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "9c6e17579a4e4d5ec885969b0e892be66bad9fb1843be757d70d232e4f53a416"
+        },
+        "MASTER": {
+          "format": "GLB",
+          "file_size": 120788,
+          "vertices": 4989,
+          "triangles": 1663,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "9c6e17579a4e4d5ec885969b0e892be66bad9fb1843be757d70d232e4f53a416"
+        },
+        "SOURCE": {
+          "format": "JSON",
+          "file_size": 244063,
+          "vertices": 1081,
+          "triangles": 1663,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "original",
+          "checksum": "96864c306dd575316c963a81bdbb1083db875b0cbba9d05ae4d934f8ffe2611a"
+        },
+        "VR": {
+          "format": "GLB",
+          "file_size": 33868,
+          "vertices": 4989,
+          "triangles": 1663,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "meshopt",
+          "checksum": "5a0a0246a1adcc1cf97d97990e2aed09613be1f9018cc77710eaabd0bca5ccd4",
+          "repo_file": "assets/city_tile/nl_3dbag_haarlem_grote_markt/nl_3dbag_haarlem_grote_markt_vr.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_haarlem_grote_markt/nl_3dbag_haarlem_grote_markt_vr.glb"
+        },
+        "WEB": {
+          "format": "GLB",
+          "file_size": 32056,
+          "vertices": 4989,
+          "triangles": 1663,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "meshopt",
+          "checksum": "5f1a9f9681ac60ced8dad522b2399ea1287dcae0f39f9108926a9a0e6b9746cd",
+          "repo_file": "assets/city_tile/nl_3dbag_haarlem_grote_markt/nl_3dbag_haarlem_grote_markt_web.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_haarlem_grote_markt/nl_3dbag_haarlem_grote_markt_web.glb"
         }
       }
     },
@@ -25193,6 +26117,160 @@
           "checksum": "07294bc5640c5f497a35c865da561c63c711a8b9c70976a0da232d09ebb1612a",
           "repo_file": "assets/city_tile/nl_3dbag_maastricht_vrijthof/nl_3dbag_maastricht_vrijthof_web.glb",
           "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_maastricht_vrijthof/nl_3dbag_maastricht_vrijthof_web.glb"
+        }
+      }
+    },
+    {
+      "asset_id": "nl_3dbag_middelburg_abdij",
+      "name": "Middelburg Abbey Quarter 3DBAG LoD2.2 Tile",
+      "name_ko": "네덜란드 미델뷔르흐 수도원 지구 3DBAG 실측 타일",
+      "description": "Real-world LoD 2.2 3D city building tile from Netherlands 3DBAG OGC Features API (Middelburg, Netherlands, CC BY 4.0).",
+      "description_ko": "네덜란드 3DBAG 공식 API에서 수집한 실측 LoD2.2 3D 도시 건축 타일 (Middelburg, Netherlands, CC BY 4.0).",
+      "category": "city_tile",
+      "subcategory": "european_city",
+      "asset_tier": "S",
+      "country": "NL",
+      "region": "Europe",
+      "location": "Middelburg, Netherlands",
+      "provider": "3DBAG (TU Delft / 3D Geoinformation)",
+      "author": "3D Geoinformation Research Group, TU Delft (3DBAG)",
+      "source_url": "https://3dbag.nl/en/download",
+      "original_download_url": "https://api.3dbag.nl/collections/pand/items?bbox=31300,391400,31700,391800&limit=45",
+      "license": "CC BY 4.0",
+      "license_bucket": "cc_by",
+      "license_grade": "GREEN",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "copyright_notice": "'Middelburg Abbey Quarter 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+      "attribution": "'Middelburg Abbey Quarter 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+      "rights": {
+        "free_download": "allowed",
+        "commercial_use": "allowed",
+        "modification": "allowed",
+        "youtube_monetization": "allowed",
+        "commercial_game": "allowed",
+        "web_distribution": "allowed",
+        "redistribution": "allowed",
+        "derived_redistribution": "allowed",
+        "ai_training": "allowed",
+        "attribution_required": "allowed",
+        "share_alike_required": "denied"
+      },
+      "geometry": {
+        "format": "CityJSON/GLB",
+        "vertices": 565,
+        "triangles": 695,
+        "materials": 1,
+        "texture_resolution": 0,
+        "has_texture": false,
+        "has_pbr": true,
+        "has_animation": false,
+        "bounding_box": {
+          "min": [
+            -145.767,
+            0,
+            -201.1285
+          ],
+          "max": [
+            145.767,
+            6.441,
+            201.1285
+          ],
+          "size": [
+            291.534,
+            6.441,
+            402.257
+          ],
+          "unit": "m"
+        },
+        "real_world_scale": true,
+        "quality_score": 64.0,
+        "game_ready_score": 90.0
+      },
+      "optimization_notes": "Normalized (meter-scale preserved); SOURCE 197,691 B (695 tris) -> WEB 15,032 B (695 tris, meshopt) / VR 15,872 B (695 tris, 1 drawcalls) + COLLISION mesh.",
+      "original_checksum_sha256": "8e74749cdb1296705fb761b6352d60adb54a2cb501dd30c18ae64e19802f98ce",
+      "downloaded_at": "2026-12-25T03:49:20Z",
+      "verified_at": "2026-12-25T03:49:20Z",
+      "tags": [
+        "3dbag",
+        "netherlands",
+        "city",
+        "digital-twin",
+        "cityjson",
+        "lod2",
+        "europe",
+        "cc-by",
+        "도시",
+        "건축",
+        "유럽"
+      ],
+      "preview_image": "assets/city_tile/nl_3dbag_middelburg_abdij/preview.png",
+      "turntable_image": "assets/city_tile/nl_3dbag_middelburg_abdij/turntable.png",
+      "variants": {
+        "COLLISION": {
+          "format": "GLB",
+          "file_size": 11944,
+          "vertices": 565,
+          "triangles": 695,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "c82069b5273b1d176128d7b3d6d3f71eccd3b2b568146ab10fb5da4d9878f78c",
+          "repo_file": "assets/city_tile/nl_3dbag_middelburg_abdij/nl_3dbag_middelburg_abdij_collision.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_middelburg_abdij/nl_3dbag_middelburg_abdij_collision.glb"
+        },
+        "DESKTOP": {
+          "format": "GLB",
+          "file_size": 51088,
+          "vertices": 2085,
+          "triangles": 695,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "a78dc7707f60e3101dc75e57614064b79e1dfc45399c318581571f7c3831662c"
+        },
+        "MASTER": {
+          "format": "GLB",
+          "file_size": 51088,
+          "vertices": 2085,
+          "triangles": 695,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "a78dc7707f60e3101dc75e57614064b79e1dfc45399c318581571f7c3831662c"
+        },
+        "SOURCE": {
+          "format": "JSON",
+          "file_size": 197691,
+          "vertices": 565,
+          "triangles": 695,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "original",
+          "checksum": "8e74749cdb1296705fb761b6352d60adb54a2cb501dd30c18ae64e19802f98ce"
+        },
+        "VR": {
+          "format": "GLB",
+          "file_size": 15872,
+          "vertices": 2085,
+          "triangles": 695,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "meshopt",
+          "checksum": "c9076c1c9bb62c3567202550768b350d59b9161f827632ac847ae9eae3615fab",
+          "repo_file": "assets/city_tile/nl_3dbag_middelburg_abdij/nl_3dbag_middelburg_abdij_vr.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_middelburg_abdij/nl_3dbag_middelburg_abdij_vr.glb"
+        },
+        "WEB": {
+          "format": "GLB",
+          "file_size": 15032,
+          "vertices": 2085,
+          "triangles": 695,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "meshopt",
+          "checksum": "6ab071bcffe6f28455b7230d15abf09046b1bca2d49b3c9cd0d4ac37dc88d6bd",
+          "repo_file": "assets/city_tile/nl_3dbag_middelburg_abdij/nl_3dbag_middelburg_abdij_web.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_middelburg_abdij/nl_3dbag_middelburg_abdij_web.glb"
         }
       }
     },
@@ -25654,6 +26732,160 @@
           "checksum": "6fd392ca11cbc4d0d764e8878c81d24ac2d986e890eafbfaeae40e5c21c39869",
           "repo_file": "assets/city_tile/nl_3dbag_utrecht_dom/nl_3dbag_utrecht_dom_web.glb",
           "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_utrecht_dom/nl_3dbag_utrecht_dom_web.glb"
+        }
+      }
+    },
+    {
+      "asset_id": "nl_3dbag_zwolle_sassenpoort",
+      "name": "Zwolle Historic Center 3DBAG LoD2.2 Tile",
+      "name_ko": "네덜란드 즈볼러 구도심 3DBAG 실측 타일",
+      "description": "Real-world LoD 2.2 3D city building tile from Netherlands 3DBAG OGC Features API (Zwolle, Netherlands, CC BY 4.0).",
+      "description_ko": "네덜란드 3DBAG 공식 API에서 수집한 실측 LoD2.2 3D 도시 건축 타일 (Zwolle, Netherlands, CC BY 4.0).",
+      "category": "city_tile",
+      "subcategory": "european_city",
+      "asset_tier": "S",
+      "country": "NL",
+      "region": "Europe",
+      "location": "Zwolle, Netherlands",
+      "provider": "3DBAG (TU Delft / 3D Geoinformation)",
+      "author": "3D Geoinformation Research Group, TU Delft (3DBAG)",
+      "source_url": "https://3dbag.nl/en/download",
+      "original_download_url": "https://api.3dbag.nl/collections/pand/items?bbox=202800,502800,203200,503200&limit=45",
+      "license": "CC BY 4.0",
+      "license_bucket": "cc_by",
+      "license_grade": "GREEN",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "copyright_notice": "'Zwolle Historic Center 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+      "attribution": "'Zwolle Historic Center 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+      "rights": {
+        "free_download": "allowed",
+        "commercial_use": "allowed",
+        "modification": "allowed",
+        "youtube_monetization": "allowed",
+        "commercial_game": "allowed",
+        "web_distribution": "allowed",
+        "redistribution": "allowed",
+        "derived_redistribution": "allowed",
+        "ai_training": "allowed",
+        "attribution_required": "allowed",
+        "share_alike_required": "denied"
+      },
+      "geometry": {
+        "format": "CityJSON/GLB",
+        "vertices": 3310,
+        "triangles": 5942,
+        "materials": 1,
+        "texture_resolution": 0,
+        "has_texture": false,
+        "has_pbr": true,
+        "has_animation": false,
+        "bounding_box": {
+          "min": [
+            -188.26,
+            0,
+            -174.2655
+          ],
+          "max": [
+            188.26,
+            33.635,
+            174.2655
+          ],
+          "size": [
+            376.52,
+            33.635,
+            348.531
+          ],
+          "unit": "m"
+        },
+        "real_world_scale": true,
+        "quality_score": 64.0,
+        "game_ready_score": 90.0
+      },
+      "optimization_notes": "Normalized (meter-scale preserved); SOURCE 453,724 B (5,942 tris) -> WEB 110,104 B (5,942 tris, meshopt) / VR 116,196 B (5,942 tris, 1 drawcalls) + COLLISION mesh.",
+      "original_checksum_sha256": "7304b7960ddc2ceca03de35bdc293b51ce9766ce96460f1b7fa664737137cbd2",
+      "downloaded_at": "2026-12-25T03:49:11Z",
+      "verified_at": "2026-12-25T03:49:11Z",
+      "tags": [
+        "3dbag",
+        "netherlands",
+        "city",
+        "digital-twin",
+        "cityjson",
+        "lod2",
+        "europe",
+        "cc-by",
+        "도시",
+        "건축",
+        "유럽"
+      ],
+      "preview_image": "assets/city_tile/nl_3dbag_zwolle_sassenpoort/preview.png",
+      "turntable_image": "assets/city_tile/nl_3dbag_zwolle_sassenpoort/turntable.png",
+      "variants": {
+        "COLLISION": {
+          "format": "GLB",
+          "file_size": 27744,
+          "vertices": 1229,
+          "triangles": 1999,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "0713dfd8b84d1f35204f86cafd1eedb723aab60f0a036627143a6bfc90732fec",
+          "repo_file": "assets/city_tile/nl_3dbag_zwolle_sassenpoort/nl_3dbag_zwolle_sassenpoort_collision.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_zwolle_sassenpoort/nl_3dbag_zwolle_sassenpoort_collision.glb"
+        },
+        "DESKTOP": {
+          "format": "GLB",
+          "file_size": 428880,
+          "vertices": 17826,
+          "triangles": 5942,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "21674a5b8c056386bd65387a857165a64dcbd8b3a4507c355dbb47cf2b55a01b"
+        },
+        "MASTER": {
+          "format": "GLB",
+          "file_size": 428880,
+          "vertices": 17826,
+          "triangles": 5942,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "21674a5b8c056386bd65387a857165a64dcbd8b3a4507c355dbb47cf2b55a01b"
+        },
+        "SOURCE": {
+          "format": "JSON",
+          "file_size": 453724,
+          "vertices": 3310,
+          "triangles": 5942,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "original",
+          "checksum": "7304b7960ddc2ceca03de35bdc293b51ce9766ce96460f1b7fa664737137cbd2"
+        },
+        "VR": {
+          "format": "GLB",
+          "file_size": 116196,
+          "vertices": 17826,
+          "triangles": 5942,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "meshopt",
+          "checksum": "e651947df9fd6942fd125fd9d8cc0d7a52557befab0bc874750647d39e9c0b7f",
+          "repo_file": "assets/city_tile/nl_3dbag_zwolle_sassenpoort/nl_3dbag_zwolle_sassenpoort_vr.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_zwolle_sassenpoort/nl_3dbag_zwolle_sassenpoort_vr.glb"
+        },
+        "WEB": {
+          "format": "GLB",
+          "file_size": 110104,
+          "vertices": 17826,
+          "triangles": 5942,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "meshopt",
+          "checksum": "6729ce083205b54cc73ca93eda5144f00b5f114115b8522568d7ca4d6aab8271",
+          "repo_file": "assets/city_tile/nl_3dbag_zwolle_sassenpoort/nl_3dbag_zwolle_sassenpoort_web.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_zwolle_sassenpoort/nl_3dbag_zwolle_sassenpoort_web.glb"
         }
       }
     }

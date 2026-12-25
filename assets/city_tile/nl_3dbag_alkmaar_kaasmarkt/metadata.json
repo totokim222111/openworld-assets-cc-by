@@ -1,0 +1,154 @@
+{
+  "asset_id": "nl_3dbag_alkmaar_kaasmarkt",
+  "name": "Alkmaar Cheese Market 3DBAG LoD2.2 Tile",
+  "name_ko": "네덜란드 알크마르 구도심 3DBAG 실측 타일",
+  "description": "Real-world LoD 2.2 3D city building tile from Netherlands 3DBAG OGC Features API (Alkmaar, Netherlands, CC BY 4.0).",
+  "description_ko": "네덜란드 3DBAG 공식 API에서 수집한 실측 LoD2.2 3D 도시 건축 타일 (Alkmaar, Netherlands, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "european_city",
+  "asset_tier": "S",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Alkmaar, Netherlands",
+  "provider": "3DBAG (TU Delft / 3D Geoinformation)",
+  "author": "3D Geoinformation Research Group, TU Delft (3DBAG)",
+  "source_url": "https://3dbag.nl/en/download",
+  "original_download_url": "https://api.3dbag.nl/collections/pand/items?bbox=111800,516100,112200,516500&limit=45",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Alkmaar Cheese Market 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Alkmaar Cheese Market 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "CityJSON/GLB",
+    "vertices": 2339,
+    "triangles": 4145,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -213.5195,
+        0,
+        -168.4575
+      ],
+      "max": [
+        213.5195,
+        43.803,
+        168.4575
+      ],
+      "size": [
+        427.039,
+        43.803,
+        336.915
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 371,378 B (4,145 tris) -> WEB 76,456 B (4,145 tris, meshopt) / VR 80,756 B (4,145 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "ca327cee7010d1e13c66a911887ac1a4d748a707858c4d384f5a6578784424ce",
+  "downloaded_at": "2026-12-25T03:49:00Z",
+  "verified_at": "2026-12-25T03:49:00Z",
+  "tags": [
+    "3dbag",
+    "netherlands",
+    "city",
+    "digital-twin",
+    "cityjson",
+    "lod2",
+    "europe",
+    "cc-by",
+    "도시",
+    "건축",
+    "유럽"
+  ],
+  "preview_image": "assets/city_tile/nl_3dbag_alkmaar_kaasmarkt/preview.png",
+  "turntable_image": "assets/city_tile/nl_3dbag_alkmaar_kaasmarkt/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 27748,
+      "vertices": 1229,
+      "triangles": 2000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "ad648959d6ee74d9807e9091e379d5fc984fa3c66bd7e6ece048a2d7e188d351",
+      "repo_file": "assets/city_tile/nl_3dbag_alkmaar_kaasmarkt/nl_3dbag_alkmaar_kaasmarkt_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_alkmaar_kaasmarkt/nl_3dbag_alkmaar_kaasmarkt_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 299500,
+      "vertices": 12435,
+      "triangles": 4145,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "10bcfda3abfcc0d17554fdefe90da1a0b1df192ec1ded14282a260d7b3d8151b"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 299500,
+      "vertices": 12435,
+      "triangles": 4145,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "10bcfda3abfcc0d17554fdefe90da1a0b1df192ec1ded14282a260d7b3d8151b"
+    },
+    "SOURCE": {
+      "format": "JSON",
+      "file_size": 371378,
+      "vertices": 2339,
+      "triangles": 4145,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "ca327cee7010d1e13c66a911887ac1a4d748a707858c4d384f5a6578784424ce"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 80756,
+      "vertices": 12435,
+      "triangles": 4145,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "199bb8e28e8de19f4485456871bc0c4c1baf0d0bfea5e031872c7f7ca3bc29bf",
+      "repo_file": "assets/city_tile/nl_3dbag_alkmaar_kaasmarkt/nl_3dbag_alkmaar_kaasmarkt_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_alkmaar_kaasmarkt/nl_3dbag_alkmaar_kaasmarkt_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 76456,
+      "vertices": 12435,
+      "triangles": 4145,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "cb39e39b21c1d61fd155565cc82bba223a4300d46426fbff11e8d34bf9ac1526",
+      "repo_file": "assets/city_tile/nl_3dbag_alkmaar_kaasmarkt/nl_3dbag_alkmaar_kaasmarkt_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_alkmaar_kaasmarkt/nl_3dbag_alkmaar_kaasmarkt_web.glb"
+    }
+  }
+}
