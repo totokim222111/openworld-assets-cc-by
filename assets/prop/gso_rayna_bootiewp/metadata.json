@@ -1,0 +1,149 @@
+{
+  "asset_id": "gso_rayna_bootiewp",
+  "name": "Rayna BootieWP",
+  "name_ko": "Rayna BootieWP (Google 실측 스캔)",
+  "description": "Rayna Bootie.WP",
+  "description_ko": "Google Research 고해상도 포토그래메트리 실측 3D 스캔 (Rayna_BootieWP).",
+  "category": "prop",
+  "subcategory": "photogrammetry_prop",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "",
+  "provider": "Google Research (Google Scanned Objects)",
+  "author": "Google Research",
+  "source_url": "https://app.gazebosim.org/GoogleResearch/fuel/models/Rayna_BootieWP",
+  "original_download_url": "https://fuel.gazebosim.org/1.0/GoogleResearch/models/Rayna_BootieWP/tip/Rayna_BootieWP.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Rayna BootieWP' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/Rayna_BootieWP) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Rayna BootieWP' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/Rayna_BootieWP) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "OBJ",
+    "vertices": 6749,
+    "triangles": 12754,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0437,
+        0,
+        -0.1004
+      ],
+      "max": [
+        0.0437,
+        0.2413,
+        0.1004
+      ],
+      "size": [
+        0.0873,
+        0.2413,
+        0.2007
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 75.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 7,148,676 B (12,754 tris) -> WEB 87,892 B (12,754 tris, meshopt) / VR 36,000 B (5,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "0b4eed7b7b1e536240e6aaae2c856ba075bf579c34597676520dba009deb4ad2",
+  "downloaded_at": "2026-12-25T09:52:01Z",
+  "verified_at": "2026-12-25T09:52:01Z",
+  "tags": [
+    "google-scanned-objects",
+    "cc-by",
+    "생활용품",
+    "실측",
+    "scan",
+    "photogrammetry"
+  ],
+  "preview_image": "assets/prop/gso_rayna_bootiewp/preview.png",
+  "turntable_image": "assets/prop/gso_rayna_bootiewp/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 8736,
+      "vertices": 218,
+      "triangles": 400,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "027a1b21b13d7d9760aaa6aeb952930caffdd14eb1166178b721eda651931c3d",
+      "repo_file": "assets/prop/gso_rayna_bootiewp/gso_rayna_bootiewp_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_rayna_bootiewp/gso_rayna_bootiewp_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 316176,
+      "vertices": 6749,
+      "triangles": 12754,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "dba225455e1a0138f7f06c9e164eee4d3a8aa0baaf888089c229fed1cbd5151e"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 316176,
+      "vertices": 6749,
+      "triangles": 12754,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "dba225455e1a0138f7f06c9e164eee4d3a8aa0baaf888089c229fed1cbd5151e"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 7148676,
+      "vertices": 6749,
+      "triangles": 12754,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "0b4eed7b7b1e536240e6aaae2c856ba075bf579c34597676520dba009deb4ad2"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 36000,
+      "vertices": 2565,
+      "triangles": 5000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "edcf80faef669a7c9f665f6267eada9787f741c51fde17ca29ae1786f0edbb34",
+      "repo_file": "assets/prop/gso_rayna_bootiewp/gso_rayna_bootiewp_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_rayna_bootiewp/gso_rayna_bootiewp_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 87892,
+      "vertices": 6749,
+      "triangles": 12754,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "c8e3fc909a35515840fb69bbc1889e755df3466c08a4f925d165a62375b122b1",
+      "repo_file": "assets/prop/gso_rayna_bootiewp/gso_rayna_bootiewp_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_rayna_bootiewp/gso_rayna_bootiewp_web.glb"
+    }
+  }
+}

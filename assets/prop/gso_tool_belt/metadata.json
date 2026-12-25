@@ -1,0 +1,149 @@
+{
+  "asset_id": "gso_tool_belt",
+  "name": "TOOL BELT",
+  "name_ko": "TOOL BELT (Google 실측 스캔)",
+  "description": "TOOL BELT\nBuild a bridge or fix a door. This handy, children?s tool belt fits up to a 25? waist. Includes a hammer, wrench, screwdriver, level tool, and a measuring tape. The fabric tool belt is hand and machine washable.",
+  "description_ko": "Google Research 고해상도 포토그래메트리 실측 3D 스캔 (TOOL_BELT).",
+  "category": "prop",
+  "subcategory": "photogrammetry_prop",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "",
+  "provider": "Google Research (Google Scanned Objects)",
+  "author": "Google Research",
+  "source_url": "https://app.gazebosim.org/GoogleResearch/fuel/models/TOOL_BELT",
+  "original_download_url": "https://fuel.gazebosim.org/1.0/GoogleResearch/models/TOOL_BELT/tip/TOOL_BELT.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'TOOL BELT' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/TOOL_BELT) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'TOOL BELT' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/TOOL_BELT) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "OBJ",
+    "vertices": 15247,
+    "triangles": 24358,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.1307,
+        0,
+        -0.0803
+      ],
+      "max": [
+        0.1307,
+        0.1632,
+        0.0803
+      ],
+      "size": [
+        0.2613,
+        0.1632,
+        0.1606
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 75.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 11,156,681 B (24,358 tris) -> WEB 111,264 B (15,000 tris, meshopt) / VR 42,316 B (4,998 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "dbd649ccaa4815199e548f5e9152b4b4c9ff8345d7169307ae1fd380c0c54b28",
+  "downloaded_at": "2026-12-25T09:51:41Z",
+  "verified_at": "2026-12-25T09:51:41Z",
+  "tags": [
+    "google-scanned-objects",
+    "cc-by",
+    "생활용품",
+    "실측",
+    "scan",
+    "photogrammetry"
+  ],
+  "preview_image": "assets/prop/gso_tool_belt/preview.png",
+  "turntable_image": "assets/prop/gso_tool_belt/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 35676,
+      "vertices": 1119,
+      "triangles": 1286,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "2034132b7475296cc64fd1845caaf9585287085c0e4d4735ee75529bade767b5",
+      "repo_file": "assets/prop/gso_tool_belt/gso_tool_belt_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_tool_belt/gso_tool_belt_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 659376,
+      "vertices": 15247,
+      "triangles": 24358,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "277fae9e5b606d03ad51c5fdffca01b4dc4ca9e4f76d0496298dc9c2c7b09a6a"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 659376,
+      "vertices": 15247,
+      "triangles": 24358,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "277fae9e5b606d03ad51c5fdffca01b4dc4ca9e4f76d0496298dc9c2c7b09a6a"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 11156681,
+      "vertices": 15247,
+      "triangles": 24358,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "dbd649ccaa4815199e548f5e9152b4b4c9ff8345d7169307ae1fd380c0c54b28"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 42316,
+      "vertices": 3100,
+      "triangles": 4998,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "69206fc49c223a559db97fbdf03d662b68e842562646c21e229db6a9851fc94e",
+      "repo_file": "assets/prop/gso_tool_belt/gso_tool_belt_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_tool_belt/gso_tool_belt_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 111264,
+      "vertices": 8475,
+      "triangles": 15000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "a3fd2535237fd24e3feb13ca792d61ad4147c33cb19af04da31fe7eeb5fc4997",
+      "repo_file": "assets/prop/gso_tool_belt/gso_tool_belt_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_tool_belt/gso_tool_belt_web.glb"
+    }
+  }
+}
