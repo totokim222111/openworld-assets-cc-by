@@ -1,0 +1,147 @@
+{
+  "asset_id": "gso_rubbermaid_large_drainer",
+  "name": "Rubbermaid Large Drainer",
+  "name_ko": "Rubbermaid Large Drainer (Google 실측 스캔)",
+  "description": "Rubbermaid Large Drainer",
+  "description_ko": "Google Research 고해상도 포토그래메트리 실측 3D 스캔 (Rubbermaid_Large_Drainer).",
+  "category": "prop",
+  "subcategory": "photogrammetry_prop",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "",
+  "provider": "Google Research (Google Scanned Objects)",
+  "author": "Google Research",
+  "source_url": "https://app.gazebosim.org/GoogleResearch/fuel/models/Rubbermaid_Large_Drainer",
+  "original_download_url": "https://fuel.gazebosim.org/1.0/GoogleResearch/models/Rubbermaid_Large_Drainer/tip/Rubbermaid_Large_Drainer.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Rubbermaid Large Drainer' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/Rubbermaid_Large_Drainer) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Rubbermaid Large Drainer' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/Rubbermaid_Large_Drainer) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "OBJ",
+    "vertices": 27897,
+    "triangles": 40146,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.1696,
+        0,
+        -0.0603
+      ],
+      "max": [
+        0.1696,
+        0.4423,
+        0.0603
+      ],
+      "size": [
+        0.3393,
+        0.4423,
+        0.1207
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 75.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 6,468,895 B (40,146 tris) -> WEB 115,824 B (15,000 tris, meshopt) / VR 45,772 B (4,998 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "0395e1e0dbe8445df37d7924ba01bc5f5af757e4fa41bdbe868a7897545f75e4",
+  "downloaded_at": "2026-12-25T19:40:31Z",
+  "verified_at": "2026-12-25T19:40:31Z",
+  "tags": [
+    "photogrammetry",
+    "google-scanned-objects",
+    "실측",
+    "생활용품",
+    "cc-by",
+    "scan"
+  ],
+  "preview_image": "assets/prop/gso_rubbermaid_large_drainer/preview.png",
+  "turntable_image": "assets/prop/gso_rubbermaid_large_drainer/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 72180,
+      "vertices": 2288,
+      "triangles": 2694,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "db52c2657fd3d1e4f6037182d7c8ba32bb5c634bffb6c0546853377718c177e5"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 743700,
+      "vertices": 21405,
+      "triangles": 38138,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "936c18c8d137744dccc4989930564e02b2e855b08f8a0c4d18728f210e5521ad"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1152432,
+      "vertices": 27897,
+      "triangles": 40146,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "2788163cfbe879fe95b03c232b80b19a6f9837f0e60106b5023bc4502f042b13"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 6468895,
+      "vertices": 27897,
+      "triangles": 40146,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "0395e1e0dbe8445df37d7924ba01bc5f5af757e4fa41bdbe868a7897545f75e4"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 45772,
+      "vertices": 3436,
+      "triangles": 4998,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "0590eef076f2782fce025c090c6833d24a019cd70c18f20d319119422a9d9806",
+      "repo_file": "assets/prop/gso_rubbermaid_large_drainer/gso_rubbermaid_large_drainer_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_rubbermaid_large_drainer/gso_rubbermaid_large_drainer_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 115824,
+      "vertices": 8885,
+      "triangles": 15000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "335b8d46b57725f26c9e88b995dc52babafc55b7c81786f980938ef6366530b4",
+      "repo_file": "assets/prop/gso_rubbermaid_large_drainer/gso_rubbermaid_large_drainer_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_rubbermaid_large_drainer/gso_rubbermaid_large_drainer_web.glb"
+    }
+  }
+}

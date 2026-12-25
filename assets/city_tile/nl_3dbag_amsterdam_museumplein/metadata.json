@@ -1,0 +1,152 @@
+{
+  "asset_id": "nl_3dbag_amsterdam_museumplein",
+  "name": "Amsterdam Museum Quarter 3DBAG LoD2.2 Tile",
+  "name_ko": "네덜란드 암스테르담 박물관 지구 3DBAG 실측 타일",
+  "description": "Real-world LoD 2.2 3D city building tile from Netherlands 3DBAG OGC Features API (Amsterdam, Netherlands, CC BY 4.0).",
+  "description_ko": "네덜란드 3DBAG 공식 API에서 수집한 실측 LoD2.2 3D 도시 건축 타일 (Amsterdam, Netherlands, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "european_city",
+  "asset_tier": "S",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Amsterdam, Netherlands",
+  "provider": "3DBAG (TU Delft / 3D Geoinformation)",
+  "author": "3D Geoinformation Research Group, TU Delft (3DBAG)",
+  "source_url": "https://3dbag.nl/en/download",
+  "original_download_url": "https://api.3dbag.nl/collections/pand/items?bbox=120200,485400,120600,485800&limit=45",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Amsterdam Museum Quarter 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Amsterdam Museum Quarter 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "CityJSON/GLB",
+    "vertices": 4584,
+    "triangles": 8351,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -214.208,
+        0,
+        -216.4565
+      ],
+      "max": [
+        214.208,
+        35.859,
+        216.4565
+      ],
+      "size": [
+        428.416,
+        35.859,
+        432.913
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 558,619 B (8,351 tris) -> WEB 152,268 B (8,351 tris, meshopt) / VR 160,772 B (8,351 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "b5cd6b7a31fb033a3a2726d1fae3a8b04366d6aaffb6a50454091e5c8e4a541f",
+  "downloaded_at": "2026-12-25T19:39:17Z",
+  "verified_at": "2026-12-25T19:39:17Z",
+  "tags": [
+    "3dbag",
+    "netherlands",
+    "city",
+    "digital-twin",
+    "cityjson",
+    "lod2",
+    "europe",
+    "cc-by",
+    "도시",
+    "건축",
+    "유럽"
+  ],
+  "preview_image": "assets/city_tile/nl_3dbag_amsterdam_museumplein/preview.png",
+  "turntable_image": "assets/city_tile/nl_3dbag_amsterdam_museumplein/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 27800,
+      "vertices": 1234,
+      "triangles": 1999,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "510664d798728e13d5ac05e7d4b7cf413ad741681330f0d829b061bae4dcf387"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 602328,
+      "vertices": 25053,
+      "triangles": 8351,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "bf088aa16bf9aa329d4a6f26238c5b5f69193c201f7139d730019e5c47e0e96a"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 602328,
+      "vertices": 25053,
+      "triangles": 8351,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "bf088aa16bf9aa329d4a6f26238c5b5f69193c201f7139d730019e5c47e0e96a"
+    },
+    "SOURCE": {
+      "format": "JSON",
+      "file_size": 558619,
+      "vertices": 4584,
+      "triangles": 8351,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "b5cd6b7a31fb033a3a2726d1fae3a8b04366d6aaffb6a50454091e5c8e4a541f"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 160772,
+      "vertices": 25053,
+      "triangles": 8351,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "b7c25203ec39ddcf301a1a5d893efc6a6d9c57cbb6ac909a4ce462ee40d505aa",
+      "repo_file": "assets/city_tile/nl_3dbag_amsterdam_museumplein/nl_3dbag_amsterdam_museumplein_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_amsterdam_museumplein/nl_3dbag_amsterdam_museumplein_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 152268,
+      "vertices": 25053,
+      "triangles": 8351,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "6800a0bf2131429e56141b5619f27a48fdab9f6f02077d0822e2d2ff791ac2b8",
+      "repo_file": "assets/city_tile/nl_3dbag_amsterdam_museumplein/nl_3dbag_amsterdam_museumplein_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_amsterdam_museumplein/nl_3dbag_amsterdam_museumplein_web.glb"
+    }
+  }
+}

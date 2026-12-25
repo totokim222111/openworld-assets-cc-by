@@ -1,0 +1,147 @@
+{
+  "asset_id": "gso_squirrel",
+  "name": "Squirrel",
+  "name_ko": "Squirrel (Google 실측 스캔)",
+  "description": "Squirrel\nSquirrel",
+  "description_ko": "Google Research 고해상도 포토그래메트리 실측 3D 스캔 (Squirrel).",
+  "category": "prop",
+  "subcategory": "photogrammetry_prop",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "",
+  "provider": "Google Research (Google Scanned Objects)",
+  "author": "Google Research",
+  "source_url": "https://app.gazebosim.org/GoogleResearch/fuel/models/Squirrel",
+  "original_download_url": "https://fuel.gazebosim.org/1.0/GoogleResearch/models/Squirrel/tip/Squirrel.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Squirrel' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/Squirrel) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Squirrel' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/Squirrel) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "OBJ",
+    "vertices": 52247,
+    "triangles": 67434,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0499,
+        0,
+        -0.0658
+      ],
+      "max": [
+        0.0499,
+        0.1411,
+        0.0658
+      ],
+      "size": [
+        0.0998,
+        0.1411,
+        0.1317
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 75.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 8,119,859 B (67,434 tris) -> WEB 136,416 B (14,998 tris, meshopt) / VR 81,024 B (7,388 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "f225b803009985c3490ad26a41b4d51b03b2ff28b75029e2fcea6ec6f1e81d2b",
+  "downloaded_at": "2026-12-25T19:27:34Z",
+  "verified_at": "2026-12-25T19:27:34Z",
+  "tags": [
+    "photogrammetry",
+    "google-scanned-objects",
+    "실측",
+    "생활용품",
+    "cc-by",
+    "scan"
+  ],
+  "preview_image": "assets/prop/gso_squirrel/preview.png",
+  "turntable_image": "assets/prop/gso_squirrel/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 179432,
+      "vertices": 5849,
+      "triangles": 6324,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b9c00aeaa828fa49b9a4be9aab9997eac3c6c761a05012e988a1071d3b839bc4"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 847492,
+      "vertices": 25265,
+      "triangles": 39996,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "61a7e62b4acb67365c3066440a28e0d7bab95729973e76172cccc8cf4d1d3d5f"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 2064292,
+      "vertices": 52247,
+      "triangles": 67434,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "9c9185d2379f40b10125d399f7b318e166637dbefa777788006e6c510b047749"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 8119859,
+      "vertices": 52247,
+      "triangles": 67434,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "f225b803009985c3490ad26a41b4d51b03b2ff28b75029e2fcea6ec6f1e81d2b"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 81024,
+      "vertices": 6399,
+      "triangles": 7388,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "9e42b7cde4f558471715bce62b7256a65a03beb99dd0d633e48492ae548c34a3",
+      "repo_file": "assets/prop/gso_squirrel/gso_squirrel_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_squirrel/gso_squirrel_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 136416,
+      "vertices": 10666,
+      "triangles": 14998,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "1d6406ccafc0bf398405e40f0a61e5d1396e77749e0fa008a69c5c43a00ec2d4",
+      "repo_file": "assets/prop/gso_squirrel/gso_squirrel_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_squirrel/gso_squirrel_web.glb"
+    }
+  }
+}

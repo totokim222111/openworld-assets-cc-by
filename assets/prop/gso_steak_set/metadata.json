@@ -1,0 +1,147 @@
+{
+  "asset_id": "gso_steak_set",
+  "name": "STEAK SET",
+  "name_ko": "STEAK SET (Google 실측 스캔)",
+  "description": "STEAK SET\nIncludes 1 plate, 1 fork, 1 knife, 1 steak, 1 roll, 1 piece of corn, and 2 slices of onion and mushrooms.",
+  "description_ko": "Google Research 고해상도 포토그래메트리 실측 3D 스캔 (STEAK_SET).",
+  "category": "prop",
+  "subcategory": "photogrammetry_prop",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "",
+  "provider": "Google Research (Google Scanned Objects)",
+  "author": "Google Research",
+  "source_url": "https://app.gazebosim.org/GoogleResearch/fuel/models/STEAK_SET",
+  "original_download_url": "https://fuel.gazebosim.org/1.0/GoogleResearch/models/STEAK_SET/tip/STEAK_SET.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'STEAK SET' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/STEAK_SET) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'STEAK SET' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/STEAK_SET) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "OBJ",
+    "vertices": 6815,
+    "triangles": 11304,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.1006,
+        0,
+        -0.0202
+      ],
+      "max": [
+        0.1006,
+        0.1388,
+        0.0202
+      ],
+      "size": [
+        0.2011,
+        0.1388,
+        0.0404
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 75.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 9,386,171 B (11,304 tris) -> WEB 86,848 B (11,304 tris, meshopt) / VR 37,884 B (5,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "7bf3bd650c13f02aa7a1de7ba55dba566999f4dbfa8355ee7af0fc475262be73",
+  "downloaded_at": "2026-12-25T19:35:21Z",
+  "verified_at": "2026-12-25T19:35:21Z",
+  "tags": [
+    "photogrammetry",
+    "google-scanned-objects",
+    "실측",
+    "생활용품",
+    "cc-by",
+    "scan"
+  ],
+  "preview_image": "assets/prop/gso_steak_set/preview.png",
+  "turntable_image": "assets/prop/gso_steak_set/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 13028,
+      "vertices": 394,
+      "triangles": 412,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "ffa9e2cb3444cabaa1ce43fe3611e4c34859fb6060340ca8fb46804b01069fe3"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 300356,
+      "vertices": 6815,
+      "triangles": 11304,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "0a6bd8174a57de52a19406cd20668deb5c970b5b4bcf912a0b05fcab8e6c1a5c"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 300356,
+      "vertices": 6815,
+      "triangles": 11304,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "0a6bd8174a57de52a19406cd20668deb5c970b5b4bcf912a0b05fcab8e6c1a5c"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 9386171,
+      "vertices": 6815,
+      "triangles": 11304,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "7bf3bd650c13f02aa7a1de7ba55dba566999f4dbfa8355ee7af0fc475262be73"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 37884,
+      "vertices": 2771,
+      "triangles": 5000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "e7738fb45d280bf66ce7e962ceef9fde16c1fd6598a893212c3bcd9fb2aea49f",
+      "repo_file": "assets/prop/gso_steak_set/gso_steak_set_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_steak_set/gso_steak_set_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 86848,
+      "vertices": 6815,
+      "triangles": 11304,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "a562b9f28847425f6064932575948e2db25c705b5f284ef988f7a20a82e0e4bf",
+      "repo_file": "assets/prop/gso_steak_set/gso_steak_set_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_steak_set/gso_steak_set_web.glb"
+    }
+  }
+}

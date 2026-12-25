@@ -1,0 +1,147 @@
+{
+  "asset_id": "gso_dino_5",
+  "name": "Dino 5",
+  "name_ko": "Dino 5 (Google 실측 스캔)",
+  "description": "Dino 5",
+  "description_ko": "Google Research 고해상도 포토그래메트리 실측 3D 스캔 (Dino_5).",
+  "category": "prop",
+  "subcategory": "photogrammetry_prop",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "",
+  "provider": "Google Research (Google Scanned Objects)",
+  "author": "Google Research",
+  "source_url": "https://app.gazebosim.org/GoogleResearch/fuel/models/Dino_5",
+  "original_download_url": "https://fuel.gazebosim.org/1.0/GoogleResearch/models/Dino_5/tip/Dino_5.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Dino 5' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/Dino_5) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Dino 5' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/Dino_5) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "OBJ",
+    "vertices": 8846,
+    "triangles": 16162,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.1099,
+        0,
+        -0.0562
+      ],
+      "max": [
+        0.1099,
+        0.0846,
+        0.0562
+      ],
+      "size": [
+        0.2197,
+        0.0846,
+        0.1124
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 75.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 13,485,649 B (16,162 tris) -> WEB 99,368 B (15,000 tris, meshopt) / VR 35,244 B (5,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "6ebd8705cb4c63e0584b3c2365529e196d3b4531aab4a55c787acd332bdda68c",
+  "downloaded_at": "2026-12-25T20:43:40Z",
+  "verified_at": "2026-12-25T20:43:40Z",
+  "tags": [
+    "cc-by",
+    "생활용품",
+    "photogrammetry",
+    "실측",
+    "google-scanned-objects",
+    "scan"
+  ],
+  "preview_image": "assets/prop/gso_dino_5/preview.png",
+  "turntable_image": "assets/prop/gso_dino_5/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 8316,
+      "vertices": 201,
+      "triangles": 398,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b1599fc4595db86fc2e7e7da375a71f6369c02c473e443fdaf7b25403542fdef"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 407396,
+      "vertices": 8846,
+      "triangles": 16162,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "c4d616b69013f991b92c23f2cabfca1c0b141f39faae4fd787e6d17df78343a6"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 407396,
+      "vertices": 8846,
+      "triangles": 16162,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "c4d616b69013f991b92c23f2cabfca1c0b141f39faae4fd787e6d17df78343a6"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 13485649,
+      "vertices": 8846,
+      "triangles": 16162,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "6ebd8705cb4c63e0584b3c2365529e196d3b4531aab4a55c787acd332bdda68c"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 35244,
+      "vertices": 2513,
+      "triangles": 5000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "eebbfc660c65f51852253828f5d8115e29b925f23ea79bf7dbbf9d13bf20a39f",
+      "repo_file": "assets/prop/gso_dino_5/gso_dino_5_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_dino_5/gso_dino_5_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 99368,
+      "vertices": 7524,
+      "triangles": 15000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "2cd2452c7dc9fe02f0d61a5be5c69eb6cda09ea65d7805faaf1095b65cb08877",
+      "repo_file": "assets/prop/gso_dino_5/gso_dino_5_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_dino_5/gso_dino_5_web.glb"
+    }
+  }
+}

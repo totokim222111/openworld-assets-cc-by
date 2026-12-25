@@ -1,0 +1,147 @@
+{
+  "asset_id": "gso_stacking_bear",
+  "name": "STACKING BEAR",
+  "name_ko": "STACKING BEAR (Google 실측 스캔)",
+  "description": "STACKING BEAR\nBuild the colorful bear by stacking and matching ?the blocks with the corresponding grooves.",
+  "description_ko": "Google Research 고해상도 포토그래메트리 실측 3D 스캔 (STACKING_BEAR).",
+  "category": "prop",
+  "subcategory": "photogrammetry_prop",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "",
+  "provider": "Google Research (Google Scanned Objects)",
+  "author": "Google Research",
+  "source_url": "https://app.gazebosim.org/GoogleResearch/fuel/models/STACKING_BEAR",
+  "original_download_url": "https://fuel.gazebosim.org/1.0/GoogleResearch/models/STACKING_BEAR/tip/STACKING_BEAR.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'STACKING BEAR' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/STACKING_BEAR) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'STACKING BEAR' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/STACKING_BEAR) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "OBJ",
+    "vertices": 7941,
+    "triangles": 14018,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.054,
+        0,
+        -0.089
+      ],
+      "max": [
+        0.054,
+        0.1012,
+        0.089
+      ],
+      "size": [
+        0.1081,
+        0.1012,
+        0.178
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 75.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 9,824,874 B (14,018 tris) -> WEB 102,256 B (14,018 tris, meshopt) / VR 38,236 B (5,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "afb3b9dd84011f463666e1c9a9d848cbcb87721fdcf2f1c8293cc99ca88f498d",
+  "downloaded_at": "2026-12-25T19:36:23Z",
+  "verified_at": "2026-12-25T19:36:23Z",
+  "tags": [
+    "photogrammetry",
+    "google-scanned-objects",
+    "실측",
+    "생활용품",
+    "cc-by",
+    "scan"
+  ],
+  "preview_image": "assets/prop/gso_stacking_bear/preview.png",
+  "turntable_image": "assets/prop/gso_stacking_bear/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 13100,
+      "vertices": 384,
+      "triangles": 464,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "fdb7c88eb3e307764178d968257e6ec21bcc7274bab4afce2da81e4518bee505"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 359952,
+      "vertices": 7941,
+      "triangles": 14018,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "77915b51684da9abd73514e635761ba7b63523f155870e2ba315b6136895a699"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 359952,
+      "vertices": 7941,
+      "triangles": 14018,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "77915b51684da9abd73514e635761ba7b63523f155870e2ba315b6136895a699"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 9824874,
+      "vertices": 7941,
+      "triangles": 14018,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "afb3b9dd84011f463666e1c9a9d848cbcb87721fdcf2f1c8293cc99ca88f498d"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 38236,
+      "vertices": 2734,
+      "triangles": 5000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "f8e9a90f82dd3f310ac20740db97a36170c2b28ea4536be166bf817b4d5fdf1f",
+      "repo_file": "assets/prop/gso_stacking_bear/gso_stacking_bear_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_stacking_bear/gso_stacking_bear_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 102256,
+      "vertices": 7941,
+      "triangles": 14018,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "14f9b63bda414b512300ae26f3cedb50821e18cc2e49a231e2009d36cc32128d",
+      "repo_file": "assets/prop/gso_stacking_bear/gso_stacking_bear_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_stacking_bear/gso_stacking_bear_web.glb"
+    }
+  }
+}

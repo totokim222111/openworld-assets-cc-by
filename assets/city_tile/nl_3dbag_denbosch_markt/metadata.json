@@ -1,0 +1,152 @@
+{
+  "asset_id": "nl_3dbag_denbosch_markt",
+  "name": "s-Hertogenbosch Historic Center 3DBAG LoD2.2 Tile",
+  "name_ko": "네덜란드 스헤르토헨보스 구도심 3DBAG 실측 타일",
+  "description": "Real-world LoD 2.2 3D city building tile from Netherlands 3DBAG OGC Features API ('s-Hertogenbosch, Netherlands, CC BY 4.0).",
+  "description_ko": "네덜란드 3DBAG 공식 API에서 수집한 실측 LoD2.2 3D 도시 건축 타일 ('s-Hertogenbosch, Netherlands, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "european_city",
+  "asset_tier": "S",
+  "country": "NL",
+  "region": "Europe",
+  "location": "'s-Hertogenbosch, Netherlands",
+  "provider": "3DBAG (TU Delft / 3D Geoinformation)",
+  "author": "3D Geoinformation Research Group, TU Delft (3DBAG)",
+  "source_url": "https://3dbag.nl/en/download",
+  "original_download_url": "https://api.3dbag.nl/collections/pand/items?bbox=149100,410800,149500,411200&limit=45",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'s-Hertogenbosch Historic Center 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'s-Hertogenbosch Historic Center 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "CityJSON/GLB",
+    "vertices": 2464,
+    "triangles": 4284,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -200.0835,
+        0,
+        -198.4495
+      ],
+      "max": [
+        200.0835,
+        27.1,
+        198.4495
+      ],
+      "size": [
+        400.167,
+        27.1,
+        396.899
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 385,155 B (4,284 tris) -> WEB 78,816 B (4,284 tris, meshopt) / VR 83,252 B (4,284 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "c648813b58ff3e3ebab86a84f3ec787788a87689cf618c859feb8173e5d1097e",
+  "downloaded_at": "2026-12-25T19:39:44Z",
+  "verified_at": "2026-12-25T19:39:44Z",
+  "tags": [
+    "3dbag",
+    "netherlands",
+    "city",
+    "digital-twin",
+    "cityjson",
+    "lod2",
+    "europe",
+    "cc-by",
+    "도시",
+    "건축",
+    "유럽"
+  ],
+  "preview_image": "assets/city_tile/nl_3dbag_denbosch_markt/preview.png",
+  "turntable_image": "assets/city_tile/nl_3dbag_denbosch_markt/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 28020,
+      "vertices": 1252,
+      "triangles": 1999,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "8202f9f6471ff9664659331bbe01420e07cdd0e607b556cbcf408a6c84080f74"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 309508,
+      "vertices": 12852,
+      "triangles": 4284,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "a23a3cf369d7a05181b63c05e1c48a5f4a6c4befd9cc0d1910e6f0d07261daac"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 309508,
+      "vertices": 12852,
+      "triangles": 4284,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "a23a3cf369d7a05181b63c05e1c48a5f4a6c4befd9cc0d1910e6f0d07261daac"
+    },
+    "SOURCE": {
+      "format": "JSON",
+      "file_size": 385155,
+      "vertices": 2464,
+      "triangles": 4284,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "c648813b58ff3e3ebab86a84f3ec787788a87689cf618c859feb8173e5d1097e"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 83252,
+      "vertices": 12852,
+      "triangles": 4284,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "b9cd6c3762d33b6e786f2ba6b1e5608292b8a17dd996767e8340936ac41ba0d8",
+      "repo_file": "assets/city_tile/nl_3dbag_denbosch_markt/nl_3dbag_denbosch_markt_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_denbosch_markt/nl_3dbag_denbosch_markt_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 78816,
+      "vertices": 12852,
+      "triangles": 4284,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "3f2d4e4d931cd3982e544fcd27d582b24b4d429978487da3aab94962364ba04a",
+      "repo_file": "assets/city_tile/nl_3dbag_denbosch_markt/nl_3dbag_denbosch_markt_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_denbosch_markt/nl_3dbag_denbosch_markt_web.glb"
+    }
+  }
+}

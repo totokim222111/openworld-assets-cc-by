@@ -1,0 +1,147 @@
+{
+  "asset_id": "gso_geometric_sorting_board",
+  "name": "GEOMETRIC SORTING BOARD",
+  "name_ko": "GEOMETRIC SORTING BOARD (Google 실측 스캔)",
+  "description": "GEOMETRIC SORTING BOARD\nA set of four geometric shapes which can be stacked together according to the number of holes in the middle of each one.",
+  "description_ko": "Google Research 고해상도 포토그래메트리 실측 3D 스캔 (GEOMETRIC_SORTING_BOARD).",
+  "category": "prop",
+  "subcategory": "photogrammetry_prop",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "",
+  "provider": "Google Research (Google Scanned Objects)",
+  "author": "Google Research",
+  "source_url": "https://app.gazebosim.org/GoogleResearch/fuel/models/GEOMETRIC_SORTING_BOARD",
+  "original_download_url": "https://fuel.gazebosim.org/1.0/GoogleResearch/models/GEOMETRIC_SORTING_BOARD/tip/GEOMETRIC_SORTING_BOARD.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'GEOMETRIC SORTING BOARD' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/GEOMETRIC_SORTING_BOARD) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'GEOMETRIC SORTING BOARD' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/GEOMETRIC_SORTING_BOARD) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "OBJ",
+    "vertices": 7298,
+    "triangles": 11274,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0874,
+        0,
+        -0.0304
+      ],
+      "max": [
+        0.0874,
+        0.1737,
+        0.0304
+      ],
+      "size": [
+        0.1747,
+        0.1737,
+        0.0608
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 75.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 10,060,421 B (11,274 tris) -> WEB 91,936 B (11,274 tris, meshopt) / VR 39,032 B (5,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "18bd02e4e0b2f4a9d0fea7adb77b24f8de9cbfaa13d32d51a8a59e948eb716cd",
+  "downloaded_at": "2026-12-25T20:34:49Z",
+  "verified_at": "2026-12-25T20:34:49Z",
+  "tags": [
+    "cc-by",
+    "생활용품",
+    "photogrammetry",
+    "실측",
+    "google-scanned-objects",
+    "scan"
+  ],
+  "preview_image": "assets/prop/gso_geometric_sorting_board/preview.png",
+  "turntable_image": "assets/prop/gso_geometric_sorting_board/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 16424,
+      "vertices": 485,
+      "triangles": 614,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "9fd647c86b402a22d74959ff83535cd84801f2e34114a43519f595d1b31faf2e"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 311592,
+      "vertices": 7298,
+      "triangles": 11274,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "0b7d023e93e5042bda77898b27878510a7ec3217e2c9aab52f6a7995ace31c2a"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 311592,
+      "vertices": 7298,
+      "triangles": 11274,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "0b7d023e93e5042bda77898b27878510a7ec3217e2c9aab52f6a7995ace31c2a"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 10060421,
+      "vertices": 7298,
+      "triangles": 11274,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "18bd02e4e0b2f4a9d0fea7adb77b24f8de9cbfaa13d32d51a8a59e948eb716cd"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 39032,
+      "vertices": 2857,
+      "triangles": 5000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "1a4c820a43653483965ab2b46ce35072ee0d0f59b07efc3b499e5fc9b5ec2abf",
+      "repo_file": "assets/prop/gso_geometric_sorting_board/gso_geometric_sorting_board_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_geometric_sorting_board/gso_geometric_sorting_board_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 91936,
+      "vertices": 7298,
+      "triangles": 11274,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "7213eb7bf1ee2f81ebadc5cdb5f201c9772c46a104bdef90b50b4cdebc4b1f99",
+      "repo_file": "assets/prop/gso_geometric_sorting_board/gso_geometric_sorting_board_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_geometric_sorting_board/gso_geometric_sorting_board_web.glb"
+    }
+  }
+}

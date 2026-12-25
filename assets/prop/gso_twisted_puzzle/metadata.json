@@ -1,0 +1,147 @@
+{
+  "asset_id": "gso_twisted_puzzle",
+  "name": "TWISTED PUZZLE",
+  "name_ko": "TWISTED PUZZLE (Google 실측 스캔)",
+  "description": "TWISTED PUZZLE\nTwisted and turn the blocks to complete the patterns on the guide. Go wild and create your own designs.",
+  "description_ko": "Google Research 고해상도 포토그래메트리 실측 3D 스캔 (TWISTED_PUZZLE).",
+  "category": "prop",
+  "subcategory": "photogrammetry_prop",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "",
+  "provider": "Google Research (Google Scanned Objects)",
+  "author": "Google Research",
+  "source_url": "https://app.gazebosim.org/GoogleResearch/fuel/models/TWISTED_PUZZLE",
+  "original_download_url": "https://fuel.gazebosim.org/1.0/GoogleResearch/models/TWISTED_PUZZLE/tip/TWISTED_PUZZLE.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'TWISTED PUZZLE' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/TWISTED_PUZZLE) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'TWISTED PUZZLE' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/TWISTED_PUZZLE) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "OBJ",
+    "vertices": 2453,
+    "triangles": 4314,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0873,
+        0,
+        -0.0176
+      ],
+      "max": [
+        0.0873,
+        0.1887,
+        0.0176
+      ],
+      "size": [
+        0.1745,
+        0.1887,
+        0.0351
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 75.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 12,381,766 B (4,314 tris) -> WEB 33,284 B (4,314 tris, meshopt) / VR 33,084 B (4,314 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "a7f364be5b83a7528d4a63014bebff28161bc7d36422ffe3f2236ac0c9cef7ae",
+  "downloaded_at": "2026-12-25T19:24:32Z",
+  "verified_at": "2026-12-25T19:24:32Z",
+  "tags": [
+    "photogrammetry",
+    "google-scanned-objects",
+    "실측",
+    "생활용품",
+    "cc-by",
+    "scan"
+  ],
+  "preview_image": "assets/prop/gso_twisted_puzzle/preview.png",
+  "turntable_image": "assets/prop/gso_twisted_puzzle/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 8592,
+      "vertices": 212,
+      "triangles": 400,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "0bb79173354c81740f58d9abc43287249a7eca677d037a7599066874861f857c"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 111784,
+      "vertices": 2453,
+      "triangles": 4314,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "f6db5f032cab8cf9741cc89d8ac7b9fac810cf4774563f57bc8c3d3afa59252f"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 111784,
+      "vertices": 2453,
+      "triangles": 4314,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "f6db5f032cab8cf9741cc89d8ac7b9fac810cf4774563f57bc8c3d3afa59252f"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 12381766,
+      "vertices": 2453,
+      "triangles": 4314,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "a7f364be5b83a7528d4a63014bebff28161bc7d36422ffe3f2236ac0c9cef7ae"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 33084,
+      "vertices": 2453,
+      "triangles": 4314,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "61f6da95eb03af44258a9c36193a4a6b15b1b500696c55ad232402566b626db0",
+      "repo_file": "assets/prop/gso_twisted_puzzle/gso_twisted_puzzle_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_twisted_puzzle/gso_twisted_puzzle_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 33284,
+      "vertices": 2453,
+      "triangles": 4314,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "8c07bd7324f3eb54b62030efca6f836c4cc22ae24af439ba6ab157cfdb844e56",
+      "repo_file": "assets/prop/gso_twisted_puzzle/gso_twisted_puzzle_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_twisted_puzzle/gso_twisted_puzzle_web.glb"
+    }
+  }
+}

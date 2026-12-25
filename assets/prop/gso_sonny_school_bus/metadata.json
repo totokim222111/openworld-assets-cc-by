@@ -1,0 +1,147 @@
+{
+  "asset_id": "gso_sonny_school_bus",
+  "name": "Sonny School Bus",
+  "name_ko": "Sonny School Bus (Google 실측 스캔)",
+  "description": "Sonny School Bus",
+  "description_ko": "Google Research 고해상도 포토그래메트리 실측 3D 스캔 (Sonny_School_Bus).",
+  "category": "prop",
+  "subcategory": "photogrammetry_prop",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "",
+  "provider": "Google Research (Google Scanned Objects)",
+  "author": "Google Research",
+  "source_url": "https://app.gazebosim.org/GoogleResearch/fuel/models/Sonny_School_Bus",
+  "original_download_url": "https://fuel.gazebosim.org/1.0/GoogleResearch/models/Sonny_School_Bus/tip/Sonny_School_Bus.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Sonny School Bus' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/Sonny_School_Bus) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Sonny School Bus' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/Sonny_School_Bus) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "OBJ",
+    "vertices": 23117,
+    "triangles": 38052,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0814,
+        0,
+        -0.1152
+      ],
+      "max": [
+        0.0814,
+        0.24,
+        0.1152
+      ],
+      "size": [
+        0.1628,
+        0.24,
+        0.2304
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 75.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 6,955,020 B (38,052 tris) -> WEB 109,736 B (15,000 tris, meshopt) / VR 41,172 B (4,996 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "32efcf256bce3fdc1774b2190f47c9ccbb645c226cb44c3ea63caeeffaf9568c",
+  "downloaded_at": "2026-12-25T19:29:38Z",
+  "verified_at": "2026-12-25T19:29:38Z",
+  "tags": [
+    "photogrammetry",
+    "google-scanned-objects",
+    "실측",
+    "생활용품",
+    "cc-by",
+    "scan"
+  ],
+  "preview_image": "assets/prop/gso_sonny_school_bus/preview.png",
+  "turntable_image": "assets/prop/gso_sonny_school_bus/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 31652,
+      "vertices": 958,
+      "triangles": 1260,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "9fa25963ee080d7aa5070b120a05b8cc243836f758c8ea7bc3d5d5631f22fa6d"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1012584,
+      "vertices": 23117,
+      "triangles": 38052,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "7cad7578699f6e80411b9faa89439a4406fb98aec9df2aa0e318726f4585364d"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1012584,
+      "vertices": 23117,
+      "triangles": 38052,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "7cad7578699f6e80411b9faa89439a4406fb98aec9df2aa0e318726f4585364d"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 6955020,
+      "vertices": 23117,
+      "triangles": 38052,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "32efcf256bce3fdc1774b2190f47c9ccbb645c226cb44c3ea63caeeffaf9568c"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 41172,
+      "vertices": 2905,
+      "triangles": 4996,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "4833cb5514129616edfedacf7b075c19f801cfe91f657e1ad648432ad214a08d",
+      "repo_file": "assets/prop/gso_sonny_school_bus/gso_sonny_school_bus_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_sonny_school_bus/gso_sonny_school_bus_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 109736,
+      "vertices": 8129,
+      "triangles": 15000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "3c2b4f687f9968e29e1f5b46beaefbb6230f9c79ae97c1498ed6337a1f9ff6a4",
+      "repo_file": "assets/prop/gso_sonny_school_bus/gso_sonny_school_bus_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_sonny_school_bus/gso_sonny_school_bus_web.glb"
+    }
+  }
+}

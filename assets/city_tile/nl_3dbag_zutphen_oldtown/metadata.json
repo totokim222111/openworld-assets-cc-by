@@ -1,0 +1,152 @@
+{
+  "asset_id": "nl_3dbag_zutphen_oldtown",
+  "name": "Zutphen Medieval Old Town 3DBAG LoD2.2 Tile",
+  "name_ko": "네덜란드 쥣펀 중세 구도심 3DBAG 실측 타일",
+  "description": "Real-world LoD 2.2 3D city building tile from Netherlands 3DBAG OGC Features API (Zutphen, Netherlands, CC BY 4.0).",
+  "description_ko": "네덜란드 3DBAG 공식 API에서 수집한 실측 LoD2.2 3D 도시 건축 타일 (Zutphen, Netherlands, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "european_city",
+  "asset_tier": "S",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Zutphen, Netherlands",
+  "provider": "3DBAG (TU Delft / 3D Geoinformation)",
+  "author": "3D Geoinformation Research Group, TU Delft (3DBAG)",
+  "source_url": "https://3dbag.nl/en/download",
+  "original_download_url": "https://api.3dbag.nl/collections/pand/items?bbox=210100,461500,210500,461900&limit=45",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Zutphen Medieval Old Town 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Zutphen Medieval Old Town 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "CityJSON/GLB",
+    "vertices": 4196,
+    "triangles": 7575,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -211.6115,
+        0,
+        -206.0315
+      ],
+      "max": [
+        211.6115,
+        80.483,
+        206.0315
+      ],
+      "size": [
+        423.223,
+        80.483,
+        412.063
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 539,177 B (7,575 tris) -> WEB 141,132 B (7,575 tris, meshopt) / VR 148,856 B (7,575 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "fb543c2097453361c6a562a0565d35d4808a7b1e3ae58d0de2b362ef2121197c",
+  "downloaded_at": "2026-12-25T19:39:39Z",
+  "verified_at": "2026-12-25T19:39:39Z",
+  "tags": [
+    "3dbag",
+    "netherlands",
+    "city",
+    "digital-twin",
+    "cityjson",
+    "lod2",
+    "europe",
+    "cc-by",
+    "도시",
+    "건축",
+    "유럽"
+  ],
+  "preview_image": "assets/city_tile/nl_3dbag_zutphen_oldtown/preview.png",
+  "turntable_image": "assets/city_tile/nl_3dbag_zutphen_oldtown/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 28128,
+      "vertices": 1262,
+      "triangles": 1998,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "6da4f9b0c47a9a9f7a2329ae260e057b20a348d4107797eeb8a9776c2f970d15"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 546456,
+      "vertices": 22725,
+      "triangles": 7575,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "41462d4ad4e1c7b99e53aaa2ad9857db12f5dfcd4e8da7a834546db3d0684712"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 546456,
+      "vertices": 22725,
+      "triangles": 7575,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "41462d4ad4e1c7b99e53aaa2ad9857db12f5dfcd4e8da7a834546db3d0684712"
+    },
+    "SOURCE": {
+      "format": "JSON",
+      "file_size": 539177,
+      "vertices": 4196,
+      "triangles": 7575,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "fb543c2097453361c6a562a0565d35d4808a7b1e3ae58d0de2b362ef2121197c"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 148856,
+      "vertices": 22725,
+      "triangles": 7575,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "7d69af04295f3dae77d3f3b36f942890b9acc45ed50fc9b19b62a0b5cce81fd6",
+      "repo_file": "assets/city_tile/nl_3dbag_zutphen_oldtown/nl_3dbag_zutphen_oldtown_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_zutphen_oldtown/nl_3dbag_zutphen_oldtown_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 141132,
+      "vertices": 22725,
+      "triangles": 7575,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "68a37db65861dc7c2c5f91c7e9d4216ee4f2df91fe4f26f6bdb7980447c9ef43",
+      "repo_file": "assets/city_tile/nl_3dbag_zutphen_oldtown/nl_3dbag_zutphen_oldtown_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_zutphen_oldtown/nl_3dbag_zutphen_oldtown_web.glb"
+    }
+  }
+}

@@ -1,0 +1,147 @@
+{
+  "asset_id": "gso_monkey_bowling",
+  "name": "MONKEY BOWLING",
+  "name_ko": "MONKEY BOWLING (Google 실측 스캔)",
+  "description": "MONKEY BOWLING\nThis game features 5 funky monkey pins and a monkey ball. Knock as many of the pins down to win!",
+  "description_ko": "Google Research 고해상도 포토그래메트리 실측 3D 스캔 (MONKEY_BOWLING).",
+  "category": "prop",
+  "subcategory": "photogrammetry_prop",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "",
+  "provider": "Google Research (Google Scanned Objects)",
+  "author": "Google Research",
+  "source_url": "https://app.gazebosim.org/GoogleResearch/fuel/models/MONKEY_BOWLING",
+  "original_download_url": "https://fuel.gazebosim.org/1.0/GoogleResearch/models/MONKEY_BOWLING/tip/MONKEY_BOWLING.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'MONKEY BOWLING' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/MONKEY_BOWLING) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'MONKEY BOWLING' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/MONKEY_BOWLING) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "OBJ",
+    "vertices": 10839,
+    "triangles": 18946,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.1621,
+        0,
+        -0.087
+      ],
+      "max": [
+        0.1621,
+        0.2257,
+        0.087
+      ],
+      "size": [
+        0.3242,
+        0.2257,
+        0.1741
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 75.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 9,968,701 B (18,946 tris) -> WEB 100,936 B (15,000 tris, meshopt) / VR 35,508 B (5,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "4fa3f4cbd850ca27c4adb54bac15739be91f143379c1638b4f41c6fe7ede21b9",
+  "downloaded_at": "2026-12-25T19:03:13Z",
+  "verified_at": "2026-12-25T19:03:13Z",
+  "tags": [
+    "photogrammetry",
+    "google-scanned-objects",
+    "실측",
+    "생활용품",
+    "cc-by",
+    "scan"
+  ],
+  "preview_image": "assets/prop/gso_monkey_bowling/preview.png",
+  "turntable_image": "assets/prop/gso_monkey_bowling/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 8996,
+      "vertices": 230,
+      "triangles": 396,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "a932662b0ffd9c834386e9999e1a03fee245d59d963c6fafb2ca4c9d7d29ace5"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 488640,
+      "vertices": 10839,
+      "triangles": 18946,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "9947481e5bba32e5bf5e4ad157caa06c0fcc51522516eb761ce11ce77db4dca8"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 488640,
+      "vertices": 10839,
+      "triangles": 18946,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "9947481e5bba32e5bf5e4ad157caa06c0fcc51522516eb761ce11ce77db4dca8"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 9968701,
+      "vertices": 10839,
+      "triangles": 18946,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "4fa3f4cbd850ca27c4adb54bac15739be91f143379c1638b4f41c6fe7ede21b9"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 35508,
+      "vertices": 2530,
+      "triangles": 5000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "d6e2cde68386d2ef7f2e484c65aba1a052884a03942f42a22f77018c9458bf7a",
+      "repo_file": "assets/prop/gso_monkey_bowling/gso_monkey_bowling_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_monkey_bowling/gso_monkey_bowling_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 100936,
+      "vertices": 7585,
+      "triangles": 15000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "a753b23d1f592475a65d38cc4abd6df6d5045d9b134e2afd9076efd7919a0602",
+      "repo_file": "assets/prop/gso_monkey_bowling/gso_monkey_bowling_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_monkey_bowling/gso_monkey_bowling_web.glb"
+    }
+  }
+}

@@ -1,0 +1,147 @@
+{
+  "asset_id": "gso_ortho_forward_facing",
+  "name": "Ortho Forward Facing",
+  "name_ko": "Ortho Forward Facing (Google 실측 스캔)",
+  "description": "Ortho Forward Facing",
+  "description_ko": "Google Research 고해상도 포토그래메트리 실측 3D 스캔 (Ortho_Forward_Facing).",
+  "category": "prop",
+  "subcategory": "photogrammetry_prop",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "",
+  "provider": "Google Research (Google Scanned Objects)",
+  "author": "Google Research",
+  "source_url": "https://app.gazebosim.org/GoogleResearch/fuel/models/Ortho_Forward_Facing",
+  "original_download_url": "https://fuel.gazebosim.org/1.0/GoogleResearch/models/Ortho_Forward_Facing/tip/Ortho_Forward_Facing.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Ortho Forward Facing' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/Ortho_Forward_Facing) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Ortho Forward Facing' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/Ortho_Forward_Facing) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "OBJ",
+    "vertices": 17123,
+    "triangles": 31238,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.1013,
+        0,
+        -0.0952
+      ],
+      "max": [
+        0.1013,
+        0.2347,
+        0.0952
+      ],
+      "size": [
+        0.2025,
+        0.2347,
+        0.1903
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 75.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 7,495,148 B (31,238 tris) -> WEB 102,756 B (15,000 tris, meshopt) / VR 36,972 B (5,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "ea27aaf4fadaf2febd31669ef1f41353340528f4e2a79ca44743c35a89e5ebe7",
+  "downloaded_at": "2026-12-25T20:24:34Z",
+  "verified_at": "2026-12-25T20:24:34Z",
+  "tags": [
+    "cc-by",
+    "생활용품",
+    "photogrammetry",
+    "실측",
+    "google-scanned-objects",
+    "scan"
+  ],
+  "preview_image": "assets/prop/gso_ortho_forward_facing/preview.png",
+  "turntable_image": "assets/prop/gso_ortho_forward_facing/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 13196,
+      "vertices": 348,
+      "triangles": 624,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "1b874c3c706c769ff9b1e008fe83f937ed3d322d56285ad94751722c5fe660f2"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 786956,
+      "vertices": 17123,
+      "triangles": 31238,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b4eee239fbe54d2a599219ae98b86464127c49e86c2d855b5bf4b0d1deb1242f"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 786956,
+      "vertices": 17123,
+      "triangles": 31238,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b4eee239fbe54d2a599219ae98b86464127c49e86c2d855b5bf4b0d1deb1242f"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 7495148,
+      "vertices": 17123,
+      "triangles": 31238,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "ea27aaf4fadaf2febd31669ef1f41353340528f4e2a79ca44743c35a89e5ebe7"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 36972,
+      "vertices": 2565,
+      "triangles": 5000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "add568cb8181354563e7b2c6fa464ba1e49b6a78dc46f54fd243702ad65bdab7",
+      "repo_file": "assets/prop/gso_ortho_forward_facing/gso_ortho_forward_facing_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_ortho_forward_facing/gso_ortho_forward_facing_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 102756,
+      "vertices": 7645,
+      "triangles": 15000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "5f9f33d96264abc7f9bb6c964550b56ce93b8dc6be784e518ce43ffec5b28cc0",
+      "repo_file": "assets/prop/gso_ortho_forward_facing/gso_ortho_forward_facing_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_ortho_forward_facing/gso_ortho_forward_facing_web.glb"
+    }
+  }
+}

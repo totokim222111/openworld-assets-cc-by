@@ -1,0 +1,147 @@
+{
+  "asset_id": "gso_shape_matching",
+  "name": "SHAPE MATCHING",
+  "name_ko": "SHAPE MATCHING (Google 실측 스캔)",
+  "description": "SHAPE MATCHING\nSet included 8 different puzzles blocks with two-sided curved base. Matching the corresponding halves and places the complete shape on the board. Good for differentiating colors, shapes, and forms.  Curved base for easy flip over.",
+  "description_ko": "Google Research 고해상도 포토그래메트리 실측 3D 스캔 (SHAPE_MATCHING).",
+  "category": "prop",
+  "subcategory": "photogrammetry_prop",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "",
+  "provider": "Google Research (Google Scanned Objects)",
+  "author": "Google Research",
+  "source_url": "https://app.gazebosim.org/GoogleResearch/fuel/models/SHAPE_MATCHING",
+  "original_download_url": "https://fuel.gazebosim.org/1.0/GoogleResearch/models/SHAPE_MATCHING/tip/SHAPE_MATCHING.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'SHAPE MATCHING' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/SHAPE_MATCHING) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'SHAPE MATCHING' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/SHAPE_MATCHING) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "OBJ",
+    "vertices": 2821,
+    "triangles": 5048,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.1271,
+        0,
+        -0.017
+      ],
+      "max": [
+        0.1271,
+        0.1893,
+        0.017
+      ],
+      "size": [
+        0.2541,
+        0.1893,
+        0.034
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 75.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 11,071,856 B (5,048 tris) -> WEB 38,380 B (5,048 tris, meshopt) / VR 33,856 B (4,794 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "6b02bfe44155719dfa258155760e287eddc5b859baee3945de7a0a7fe854d870",
+  "downloaded_at": "2026-12-25T19:38:31Z",
+  "verified_at": "2026-12-25T19:38:31Z",
+  "tags": [
+    "photogrammetry",
+    "google-scanned-objects",
+    "실측",
+    "생활용품",
+    "cc-by",
+    "scan"
+  ],
+  "preview_image": "assets/prop/gso_shape_matching/preview.png",
+  "turntable_image": "assets/prop/gso_shape_matching/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 8616,
+      "vertices": 213,
+      "triangles": 400,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "5089fab3ec445c5dad592adc4948145c1c87d86bde6daf594cba9c6bd6ef49d7"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 129428,
+      "vertices": 2821,
+      "triangles": 5048,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "4a53a8e5ac8ec3e21cd0a2e71b28c8111d15f3e74e8cd392aa503653c1a38d2f"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 129428,
+      "vertices": 2821,
+      "triangles": 5048,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "4a53a8e5ac8ec3e21cd0a2e71b28c8111d15f3e74e8cd392aa503653c1a38d2f"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 11071856,
+      "vertices": 2821,
+      "triangles": 5048,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "6b02bfe44155719dfa258155760e287eddc5b859baee3945de7a0a7fe854d870"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 33856,
+      "vertices": 2447,
+      "triangles": 4794,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "57130abc477e09cadd06649c21c1fef6690e300e977d4ac280beef3ed189381e",
+      "repo_file": "assets/prop/gso_shape_matching/gso_shape_matching_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_shape_matching/gso_shape_matching_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 38380,
+      "vertices": 2821,
+      "triangles": 5048,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "2ddbae7d8e20eafc281b88349ae9b4eb07bd139573ee149e8aae110d5346f985",
+      "repo_file": "assets/prop/gso_shape_matching/gso_shape_matching_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_shape_matching/gso_shape_matching_web.glb"
+    }
+  }
+}

@@ -1,0 +1,147 @@
+{
+  "asset_id": "gso_hilary",
+  "name": "Hilary",
+  "name_ko": "Hilary (Google 실측 스캔)",
+  "description": "Hilary",
+  "description_ko": "Google Research 고해상도 포토그래메트리 실측 3D 스캔 (Hilary).",
+  "category": "prop",
+  "subcategory": "photogrammetry_prop",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "",
+  "provider": "Google Research (Google Scanned Objects)",
+  "author": "Google Research",
+  "source_url": "https://app.gazebosim.org/GoogleResearch/fuel/models/Hilary",
+  "original_download_url": "https://fuel.gazebosim.org/1.0/GoogleResearch/models/Hilary/tip/Hilary.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Hilary' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/Hilary) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Hilary' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/Hilary) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "OBJ",
+    "vertices": 6738,
+    "triangles": 12072,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0414,
+        0,
+        -0.0861
+      ],
+      "max": [
+        0.0414,
+        0.2355,
+        0.0861
+      ],
+      "size": [
+        0.0827,
+        0.2355,
+        0.1722
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 75.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 5,769,243 B (12,072 tris) -> WEB 87,492 B (12,072 tris, meshopt) / VR 36,916 B (5,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "0563d84a222863a91ea650c091d2d6cc2ead6b396738113a38ce8f582f95646c",
+  "downloaded_at": "2026-12-25T20:30:34Z",
+  "verified_at": "2026-12-25T20:30:34Z",
+  "tags": [
+    "cc-by",
+    "생활용품",
+    "photogrammetry",
+    "실측",
+    "google-scanned-objects",
+    "scan"
+  ],
+  "preview_image": "assets/prop/gso_hilary/preview.png",
+  "turntable_image": "assets/prop/gso_hilary/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 9336,
+      "vertices": 243,
+      "triangles": 400,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "681d73949b38e78d3d18a02135a3badac36ec70954b6c37686fb64712bf89096"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 307728,
+      "vertices": 6738,
+      "triangles": 12072,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "650d8f9dc920561a3f4b0a4b12ec79953c97587982e4815df127c04bcb8c3bcc"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 307728,
+      "vertices": 6738,
+      "triangles": 12072,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "650d8f9dc920561a3f4b0a4b12ec79953c97587982e4815df127c04bcb8c3bcc"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 5769243,
+      "vertices": 6738,
+      "triangles": 12072,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "0563d84a222863a91ea650c091d2d6cc2ead6b396738113a38ce8f582f95646c"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 36916,
+      "vertices": 2626,
+      "triangles": 5000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "e7acf97a843e0884d66272c8df3233fbcc3df29ab3232c9f87492c52d1330354",
+      "repo_file": "assets/prop/gso_hilary/gso_hilary_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_hilary/gso_hilary_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 87492,
+      "vertices": 6738,
+      "triangles": 12072,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "793e5c6abf99e2b224518dd8bd661f17e3545761383f0a0855579755cde7ca87",
+      "repo_file": "assets/prop/gso_hilary/gso_hilary_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_hilary/gso_hilary_web.glb"
+    }
+  }
+}

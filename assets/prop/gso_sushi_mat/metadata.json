@@ -1,0 +1,147 @@
+{
+  "asset_id": "gso_sushi_mat",
+  "name": "Sushi Mat",
+  "name_ko": "Sushi Mat (Google 실측 스캔)",
+  "description": "Sushi Mat",
+  "description_ko": "Google Research 고해상도 포토그래메트리 실측 3D 스캔 (Sushi_Mat).",
+  "category": "prop",
+  "subcategory": "photogrammetry_prop",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "",
+  "provider": "Google Research (Google Scanned Objects)",
+  "author": "Google Research",
+  "source_url": "https://app.gazebosim.org/GoogleResearch/fuel/models/Sushi_Mat",
+  "original_download_url": "https://fuel.gazebosim.org/1.0/GoogleResearch/models/Sushi_Mat/tip/Sushi_Mat.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Sushi Mat' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/Sushi_Mat) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Sushi Mat' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/Sushi_Mat) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "OBJ",
+    "vertices": 11310,
+    "triangles": 18076,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0595,
+        0,
+        -0.0075
+      ],
+      "max": [
+        0.0595,
+        0.2489,
+        0.0075
+      ],
+      "size": [
+        0.1191,
+        0.2489,
+        0.0151
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 75.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 6,092,981 B (18,076 tris) -> WEB 101,784 B (14,998 tris, meshopt) / VR 37,060 B (4,998 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "26da3bc8f8aba17429e45c341a077f789bea232555ff4adca7d0cf61fb63df15",
+  "downloaded_at": "2026-12-25T19:27:04Z",
+  "verified_at": "2026-12-25T19:27:04Z",
+  "tags": [
+    "photogrammetry",
+    "google-scanned-objects",
+    "실측",
+    "생활용품",
+    "cc-by",
+    "scan"
+  ],
+  "preview_image": "assets/prop/gso_sushi_mat/preview.png",
+  "turntable_image": "assets/prop/gso_sushi_mat/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 13248,
+      "vertices": 386,
+      "triangles": 480,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "de5f1496cff94718c6b2b9481684093df84e535d5a8ed3405b1b1bb1e6158e5a"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 489508,
+      "vertices": 11310,
+      "triangles": 18076,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "55413f4d0545f3b458f30703afe6b276b1bc7e165a91238dcb9f00db8cb6cc3b"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 489508,
+      "vertices": 11310,
+      "triangles": 18076,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "55413f4d0545f3b458f30703afe6b276b1bc7e165a91238dcb9f00db8cb6cc3b"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 6092981,
+      "vertices": 11310,
+      "triangles": 18076,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "26da3bc8f8aba17429e45c341a077f789bea232555ff4adca7d0cf61fb63df15"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 37060,
+      "vertices": 2713,
+      "triangles": 4998,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "07f1dd26868642e27dbe437e469493bbce550d89ccf10771165a84186f1d39cd",
+      "repo_file": "assets/prop/gso_sushi_mat/gso_sushi_mat_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_sushi_mat/gso_sushi_mat_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 101784,
+      "vertices": 7906,
+      "triangles": 14998,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "e74c4e90f5c01d16acbac29700efc1804863af0c642a00b1932c1473b0968d21",
+      "repo_file": "assets/prop/gso_sushi_mat/gso_sushi_mat_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_sushi_mat/gso_sushi_mat_web.glb"
+    }
+  }
+}

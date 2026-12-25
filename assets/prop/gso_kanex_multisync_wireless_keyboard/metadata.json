@@ -1,0 +1,147 @@
+{
+  "asset_id": "gso_kanex_multisync_wireless_keyboard",
+  "name": "Kanex MultiSync Wireless Keyboard",
+  "name_ko": "Kanex MultiSync Wireless Keyboard (Google 실측 스캔)",
+  "description": "Kanex Multi-Sync - Wireless Keyboard",
+  "description_ko": "Google Research 고해상도 포토그래메트리 실측 3D 스캔 (Kanex_MultiSync_Wireless_Keyboard).",
+  "category": "prop",
+  "subcategory": "photogrammetry_prop",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "",
+  "provider": "Google Research (Google Scanned Objects)",
+  "author": "Google Research",
+  "source_url": "https://app.gazebosim.org/GoogleResearch/fuel/models/Kanex_MultiSync_Wireless_Keyboard",
+  "original_download_url": "https://fuel.gazebosim.org/1.0/GoogleResearch/models/Kanex_MultiSync_Wireless_Keyboard/tip/Kanex_MultiSync_Wireless_Keyboard.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Kanex MultiSync Wireless Keyboard' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/Kanex_MultiSync_Wireless_Keyboard) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Kanex MultiSync Wireless Keyboard' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/Kanex_MultiSync_Wireless_Keyboard) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "OBJ",
+    "vertices": 4826,
+    "triangles": 8556,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.2209,
+        0,
+        -0.0118
+      ],
+      "max": [
+        0.2209,
+        0.1243,
+        0.0118
+      ],
+      "size": [
+        0.4418,
+        0.1243,
+        0.0236
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 75.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 8,370,111 B (8,556 tris) -> WEB 62,728 B (8,556 tris, meshopt) / VR 37,532 B (5,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "30e61128a9079902c7fdefeb6e11a4b4b62f6a6e901ff468704132a62cc57631",
+  "downloaded_at": "2026-12-25T19:04:25Z",
+  "verified_at": "2026-12-25T19:04:25Z",
+  "tags": [
+    "photogrammetry",
+    "google-scanned-objects",
+    "실측",
+    "생활용품",
+    "cc-by",
+    "scan"
+  ],
+  "preview_image": "assets/prop/gso_kanex_multisync_wireless_keyboard/preview.png",
+  "turntable_image": "assets/prop/gso_kanex_multisync_wireless_keyboard/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 9924,
+      "vertices": 267,
+      "triangles": 402,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "1f1e865ab7400e010f049380e7fe758ec27ca4e5aea98d26fc796aa7a27ad58a"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 219648,
+      "vertices": 4826,
+      "triangles": 8556,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "8230e4b2d3fe123a18bbc702a92c782cf943b3f663073c625e76215787108c97"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 219648,
+      "vertices": 4826,
+      "triangles": 8556,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "8230e4b2d3fe123a18bbc702a92c782cf943b3f663073c625e76215787108c97"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 8370111,
+      "vertices": 4826,
+      "triangles": 8556,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "30e61128a9079902c7fdefeb6e11a4b4b62f6a6e901ff468704132a62cc57631"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 37532,
+      "vertices": 2790,
+      "triangles": 5000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "019c589e275bf66286491f05be772062c2264afdd70662aa233cdad787b8ce62",
+      "repo_file": "assets/prop/gso_kanex_multisync_wireless_keyboard/gso_kanex_multisync_wireless_keyboard_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_kanex_multisync_wireless_keyboard/gso_kanex_multisync_wireless_keyboard_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 62728,
+      "vertices": 4826,
+      "triangles": 8556,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "767fd93b125ec485518e725ffbe74c65fc717a4c9b8894546a5c444b087fe7ee",
+      "repo_file": "assets/prop/gso_kanex_multisync_wireless_keyboard/gso_kanex_multisync_wireless_keyboard_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_kanex_multisync_wireless_keyboard/gso_kanex_multisync_wireless_keyboard_web.glb"
+    }
+  }
+}

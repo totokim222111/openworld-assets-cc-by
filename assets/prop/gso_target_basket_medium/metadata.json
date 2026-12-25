@@ -1,0 +1,147 @@
+{
+  "asset_id": "gso_target_basket_medium",
+  "name": "Target Basket Medium",
+  "name_ko": "Target Basket Medium (Google 실측 스캔)",
+  "description": "Target Basket, Medium",
+  "description_ko": "Google Research 고해상도 포토그래메트리 실측 3D 스캔 (Target_Basket_Medium).",
+  "category": "prop",
+  "subcategory": "photogrammetry_prop",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "",
+  "provider": "Google Research (Google Scanned Objects)",
+  "author": "Google Research",
+  "source_url": "https://app.gazebosim.org/GoogleResearch/fuel/models/Target_Basket_Medium",
+  "original_download_url": "https://fuel.gazebosim.org/1.0/GoogleResearch/models/Target_Basket_Medium/tip/Target_Basket_Medium.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Target Basket Medium' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/Target_Basket_Medium) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Target Basket Medium' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/Target_Basket_Medium) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "OBJ",
+    "vertices": 53832,
+    "triangles": 85812,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.1352,
+        0,
+        -0.1088
+      ],
+      "max": [
+        0.1352,
+        0.268,
+        0.1088
+      ],
+      "size": [
+        0.2705,
+        0.268,
+        0.2175
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 75.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 10,758,831 B (85,812 tris) -> WEB 122,044 B (15,000 tris, meshopt) / VR 65,784 B (7,364 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "cb9e5b39db0e5498ec4eeeae978294197a9ea630969cbe2468e27762fc09d1b6",
+  "downloaded_at": "2026-12-25T19:17:04Z",
+  "verified_at": "2026-12-25T19:17:04Z",
+  "tags": [
+    "photogrammetry",
+    "google-scanned-objects",
+    "실측",
+    "생활용품",
+    "cc-by",
+    "scan"
+  ],
+  "preview_image": "assets/prop/gso_target_basket_medium/preview.png",
+  "turntable_image": "assets/prop/gso_target_basket_medium/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 108016,
+      "vertices": 3271,
+      "triangles": 4734,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "0031e4ad362567c24d173da278929959f5be9bcde9ce50a5ad5256eaec0ec782"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 787368,
+      "vertices": 22759,
+      "triangles": 40000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "02e002623b9e49c013b09d8883981247443d3771f19afeb9cdfa044d73e3a3b7"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 2322872,
+      "vertices": 53832,
+      "triangles": 85812,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "d6c37a56de66c7463042ac87d0b4dc23f8bb09f057f338998d9f8a62e7fd69b1"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 10758831,
+      "vertices": 53832,
+      "triangles": 85812,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "cb9e5b39db0e5498ec4eeeae978294197a9ea630969cbe2468e27762fc09d1b6"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 65784,
+      "vertices": 4741,
+      "triangles": 7364,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "43b07f302de8486de4548faf070391ec863cc7c50eba118912e5a3973c603697",
+      "repo_file": "assets/prop/gso_target_basket_medium/gso_target_basket_medium_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_target_basket_medium/gso_target_basket_medium_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 122044,
+      "vertices": 8983,
+      "triangles": 15000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "a6754c16df5f6806129cc2161097682469ffbda24520c424fe1eecc2fc96a76e",
+      "repo_file": "assets/prop/gso_target_basket_medium/gso_target_basket_medium_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_target_basket_medium/gso_target_basket_medium_web.glb"
+    }
+  }
+}

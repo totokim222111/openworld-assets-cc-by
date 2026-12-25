@@ -1,0 +1,152 @@
+{
+  "asset_id": "nl_3dbag_hoorn_harbor",
+  "name": "Hoorn Historic Port 3DBAG LoD2.2 Tile",
+  "name_ko": "네덜란드 호른 역사 항구 3DBAG 실측 타일",
+  "description": "Real-world LoD 2.2 3D city building tile from Netherlands 3DBAG OGC Features API (Hoorn, Netherlands, CC BY 4.0).",
+  "description_ko": "네덜란드 3DBAG 공식 API에서 수집한 실측 LoD2.2 3D 도시 건축 타일 (Hoorn, Netherlands, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "european_city",
+  "asset_tier": "S",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Hoorn, Netherlands",
+  "provider": "3DBAG (TU Delft / 3D Geoinformation)",
+  "author": "3D Geoinformation Research Group, TU Delft (3DBAG)",
+  "source_url": "https://3dbag.nl/en/download",
+  "original_download_url": "https://api.3dbag.nl/collections/pand/items?bbox=132500,516700,132900,517100&limit=45",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Hoorn Historic Port 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Hoorn Historic Port 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "CityJSON/GLB",
+    "vertices": 1931,
+    "triangles": 3360,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -185.222,
+        0,
+        -197.784
+      ],
+      "max": [
+        185.222,
+        13.143,
+        197.784
+      ],
+      "size": [
+        370.444,
+        13.143,
+        395.568
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 329,920 B (3,360 tris) -> WEB 62,500 B (3,360 tris, meshopt) / VR 66,012 B (3,360 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "9667ea9a507a4f00746d93accc77423060f31a6964ed50ff8ba1f7c8f323f0ca",
+  "downloaded_at": "2026-12-25T19:40:12Z",
+  "verified_at": "2026-12-25T19:40:12Z",
+  "tags": [
+    "3dbag",
+    "netherlands",
+    "city",
+    "digital-twin",
+    "cityjson",
+    "lod2",
+    "europe",
+    "cc-by",
+    "도시",
+    "건축",
+    "유럽"
+  ],
+  "preview_image": "assets/city_tile/nl_3dbag_hoorn_harbor/preview.png",
+  "turntable_image": "assets/city_tile/nl_3dbag_hoorn_harbor/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 27456,
+      "vertices": 1205,
+      "triangles": 1999,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "76bb5f9e9976d49bdff34b5db2554be21ad7eba0b01939f2e76ce92f564eb333"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 242976,
+      "vertices": 10080,
+      "triangles": 3360,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "8a3e4722664c28fbe9280cae4a31f87c08ff8bde0f8baec672dac9db4fd9b7b8"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 242976,
+      "vertices": 10080,
+      "triangles": 3360,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "8a3e4722664c28fbe9280cae4a31f87c08ff8bde0f8baec672dac9db4fd9b7b8"
+    },
+    "SOURCE": {
+      "format": "JSON",
+      "file_size": 329920,
+      "vertices": 1931,
+      "triangles": 3360,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "9667ea9a507a4f00746d93accc77423060f31a6964ed50ff8ba1f7c8f323f0ca"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 66012,
+      "vertices": 10080,
+      "triangles": 3360,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "da0cc3af581d5f5fc690c8e33b8ad6620862d1cc1a56f19880cc36f9a08bace3",
+      "repo_file": "assets/city_tile/nl_3dbag_hoorn_harbor/nl_3dbag_hoorn_harbor_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_hoorn_harbor/nl_3dbag_hoorn_harbor_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 62500,
+      "vertices": 10080,
+      "triangles": 3360,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "79f30e62d957d9d2aca7d92ca7d1471c577238426012d0eee4d00951cac6b35d",
+      "repo_file": "assets/city_tile/nl_3dbag_hoorn_harbor/nl_3dbag_hoorn_harbor_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_hoorn_harbor/nl_3dbag_hoorn_harbor_web.glb"
+    }
+  }
+}

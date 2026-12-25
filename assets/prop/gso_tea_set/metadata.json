@@ -1,0 +1,147 @@
+{
+  "asset_id": "gso_tea_set",
+  "name": "TEA SET",
+  "name_ko": "TEA SET (Google 실측 스캔)",
+  "description": "TEA SET\nHave tea-time with friends. Includes two place settings - teapot, sugar bowl, milk pitcher, 2 tea cups, 2 saucers, 2 tea spoons, ?2 tea bags, and 2 cubes of sugar.",
+  "description_ko": "Google Research 고해상도 포토그래메트리 실측 3D 스캔 (TEA_SET).",
+  "category": "prop",
+  "subcategory": "photogrammetry_prop",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "",
+  "provider": "Google Research (Google Scanned Objects)",
+  "author": "Google Research",
+  "source_url": "https://app.gazebosim.org/GoogleResearch/fuel/models/TEA_SET",
+  "original_download_url": "https://fuel.gazebosim.org/1.0/GoogleResearch/models/TEA_SET/tip/TEA_SET.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'TEA SET' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/TEA_SET) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'TEA SET' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/TEA_SET) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "OBJ",
+    "vertices": 8590,
+    "triangles": 14476,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.1304,
+        0,
+        -0.0483
+      ],
+      "max": [
+        0.1304,
+        0.1551,
+        0.0483
+      ],
+      "size": [
+        0.2609,
+        0.1551,
+        0.0966
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 75.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 8,963,953 B (14,476 tris) -> WEB 110,168 B (14,476 tris, meshopt) / VR 37,136 B (5,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "0c77d97ac71457cd3b284bb7be084fbe95df2050e1b80fcacebe2c95666fc2ee",
+  "downloaded_at": "2026-12-25T19:25:09Z",
+  "verified_at": "2026-12-25T19:25:09Z",
+  "tags": [
+    "photogrammetry",
+    "google-scanned-objects",
+    "실측",
+    "생활용품",
+    "cc-by",
+    "scan"
+  ],
+  "preview_image": "assets/prop/gso_tea_set/preview.png",
+  "turntable_image": "assets/prop/gso_tea_set/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10164,
+      "vertices": 278,
+      "triangles": 398,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "e290d1747df3906040e96a40c4f78ab6eb32bf0c0a46b9d0d6db246a769b50b3"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 381024,
+      "vertices": 8590,
+      "triangles": 14476,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "27dccb5d3d9477f8c0f7ca7a6382bedf8e325c52c112a8f38b1bca1c85ea49be"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 381024,
+      "vertices": 8590,
+      "triangles": 14476,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "27dccb5d3d9477f8c0f7ca7a6382bedf8e325c52c112a8f38b1bca1c85ea49be"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 8963953,
+      "vertices": 8590,
+      "triangles": 14476,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "0c77d97ac71457cd3b284bb7be084fbe95df2050e1b80fcacebe2c95666fc2ee"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 37136,
+      "vertices": 2668,
+      "triangles": 5000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "45094ba9a892db58843348edb871f4ddb412cf56cb133d193429fcdd7771b1eb",
+      "repo_file": "assets/prop/gso_tea_set/gso_tea_set_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_tea_set/gso_tea_set_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 110168,
+      "vertices": 8590,
+      "triangles": 14476,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "40bed5e108b41305226463ec63a9980153d7be0617f381bf5afe015c32445533",
+      "repo_file": "assets/prop/gso_tea_set/gso_tea_set_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_tea_set/gso_tea_set_web.glb"
+    }
+  }
+}

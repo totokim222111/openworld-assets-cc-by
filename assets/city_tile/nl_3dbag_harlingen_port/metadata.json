@@ -1,0 +1,152 @@
+{
+  "asset_id": "nl_3dbag_harlingen_port",
+  "name": "Harlingen Historic Port 3DBAG LoD2.2 Tile",
+  "name_ko": "네덜란드 하를링언 역사 항구 3DBAG 실측 타일",
+  "description": "Real-world LoD 2.2 3D city building tile from Netherlands 3DBAG OGC Features API (Harlingen, Netherlands, CC BY 4.0).",
+  "description_ko": "네덜란드 3DBAG 공식 API에서 수집한 실측 LoD2.2 3D 도시 건축 타일 (Harlingen, Netherlands, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "european_city",
+  "asset_tier": "S",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Harlingen, Netherlands",
+  "provider": "3DBAG (TU Delft / 3D Geoinformation)",
+  "author": "3D Geoinformation Research Group, TU Delft (3DBAG)",
+  "source_url": "https://3dbag.nl/en/download",
+  "original_download_url": "https://api.3dbag.nl/collections/pand/items?bbox=156700,576300,157100,576700&limit=45",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Harlingen Historic Port 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Harlingen Historic Port 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "CityJSON/GLB",
+    "vertices": 2288,
+    "triangles": 3949,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -193.261,
+        0,
+        -204.621
+      ],
+      "max": [
+        193.261,
+        18.392,
+        204.621
+      ],
+      "size": [
+        386.522,
+        18.392,
+        409.242
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 369,295 B (3,949 tris) -> WEB 72,348 B (3,949 tris, meshopt) / VR 76,472 B (3,949 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "dd09895f6938e29bc323e0d4ecef44524f48f3e86ccf888b2dd9e106ed3c8713",
+  "downloaded_at": "2026-12-25T19:40:16Z",
+  "verified_at": "2026-12-25T19:40:16Z",
+  "tags": [
+    "3dbag",
+    "netherlands",
+    "city",
+    "digital-twin",
+    "cityjson",
+    "lod2",
+    "europe",
+    "cc-by",
+    "도시",
+    "건축",
+    "유럽"
+  ],
+  "preview_image": "assets/city_tile/nl_3dbag_harlingen_port/preview.png",
+  "turntable_image": "assets/city_tile/nl_3dbag_harlingen_port/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 28144,
+      "vertices": 1264,
+      "triangles": 1998,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "855d6c014691be7daec560b3f5678d638032e9dc8534d3d6e490e992004f9b62"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 285372,
+      "vertices": 11847,
+      "triangles": 3949,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b240b485a8cad64876d7c4bd1c4031fd6dc22d629e47eedfccfa3d66f34ff337"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 285372,
+      "vertices": 11847,
+      "triangles": 3949,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b240b485a8cad64876d7c4bd1c4031fd6dc22d629e47eedfccfa3d66f34ff337"
+    },
+    "SOURCE": {
+      "format": "JSON",
+      "file_size": 369295,
+      "vertices": 2288,
+      "triangles": 3949,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "dd09895f6938e29bc323e0d4ecef44524f48f3e86ccf888b2dd9e106ed3c8713"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 76472,
+      "vertices": 11847,
+      "triangles": 3949,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "272f053a0f67214c5fdb2ee78fad11c65337e8a3a3e75b0d7225e872bb325e82",
+      "repo_file": "assets/city_tile/nl_3dbag_harlingen_port/nl_3dbag_harlingen_port_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_harlingen_port/nl_3dbag_harlingen_port_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 72348,
+      "vertices": 11847,
+      "triangles": 3949,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "433a77681074d9146ea1d4bc8ac23b90d2c6a94e35a4635d3df89bf9c6b89cc7",
+      "repo_file": "assets/city_tile/nl_3dbag_harlingen_port/nl_3dbag_harlingen_port_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_harlingen_port/nl_3dbag_harlingen_port_web.glb"
+    }
+  }
+}

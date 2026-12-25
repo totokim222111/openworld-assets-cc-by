@@ -1,0 +1,147 @@
+{
+  "asset_id": "gso_dog",
+  "name": "Dog",
+  "name_ko": "Dog (Google 실측 스캔)",
+  "description": "Dog\nDog",
+  "description_ko": "Google Research 고해상도 포토그래메트리 실측 3D 스캔 (Dog).",
+  "category": "prop",
+  "subcategory": "photogrammetry_prop",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "",
+  "provider": "Google Research (Google Scanned Objects)",
+  "author": "Google Research",
+  "source_url": "https://app.gazebosim.org/GoogleResearch/fuel/models/Dog",
+  "original_download_url": "https://fuel.gazebosim.org/1.0/GoogleResearch/models/Dog/tip/Dog.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Dog' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/Dog) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Dog' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/Dog) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "OBJ",
+    "vertices": 55986,
+    "triangles": 67204,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.116,
+        0,
+        -0.0996
+      ],
+      "max": [
+        0.116,
+        0.1861,
+        0.0996
+      ],
+      "size": [
+        0.232,
+        0.1861,
+        0.1993
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 75.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 8,024,840 B (67,204 tris) -> WEB 154,420 B (14,996 tris, meshopt) / VR 123,436 B (11,174 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "a73e995ea267d6b78ca3e3717cdeaf1d552c5bdda3eb4c32cf76cfd2b6cd8f86",
+  "downloaded_at": "2026-12-25T20:43:09Z",
+  "verified_at": "2026-12-25T20:43:09Z",
+  "tags": [
+    "cc-by",
+    "생활용품",
+    "photogrammetry",
+    "실측",
+    "google-scanned-objects",
+    "scan"
+  ],
+  "preview_image": "assets/prop/gso_dog/preview.png",
+  "turntable_image": "assets/prop/gso_dog/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 266524,
+      "vertices": 8676,
+      "triangles": 9532,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "5fb09b90a7f9675e5f40f8e542699b5dd389c3ff3a09375c58b58a866dde20ec"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 909144,
+      "vertices": 27835,
+      "triangles": 39992,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "a51248529a4e00ccc023a216d2a2639c57acdee9b21b81f68715cafd4ed0603e"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 2151264,
+      "vertices": 55986,
+      "triangles": 67204,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "8db6ded78f8b7a67bee209da56696e6e0fc84251e99d011cdcee0d9961eed4aa"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 8024840,
+      "vertices": 55986,
+      "triangles": 67204,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "a73e995ea267d6b78ca3e3717cdeaf1d552c5bdda3eb4c32cf76cfd2b6cd8f86"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 123436,
+      "vertices": 9700,
+      "triangles": 11174,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "6d5567726c577e0a1c130ac2c43fd461bcbf5022904e7622c4ce18d8796df825",
+      "repo_file": "assets/prop/gso_dog/gso_dog_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_dog/gso_dog_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 154420,
+      "vertices": 12123,
+      "triangles": 14996,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "ff3bb144db74d814f46a21d37b6753331042e8348546c667875fa5e4c6ccadb4",
+      "repo_file": "assets/prop/gso_dog/gso_dog_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_dog/gso_dog_web.glb"
+    }
+  }
+}

@@ -1,0 +1,147 @@
+{
+  "asset_id": "gso_food_beverage_set",
+  "name": "FOOD BEVERAGE SET",
+  "name_ko": "FOOD BEVERAGE SET (Google 실측 스캔)",
+  "description": "FOOD & BEVERAGE SET\nIncludes orange juice, water, milk, ketchup, jam,?and honey.",
+  "description_ko": "Google Research 고해상도 포토그래메트리 실측 3D 스캔 (FOOD_BEVERAGE_SET).",
+  "category": "prop",
+  "subcategory": "photogrammetry_prop",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "",
+  "provider": "Google Research (Google Scanned Objects)",
+  "author": "Google Research",
+  "source_url": "https://app.gazebosim.org/GoogleResearch/fuel/models/FOOD_BEVERAGE_SET",
+  "original_download_url": "https://fuel.gazebosim.org/1.0/GoogleResearch/models/FOOD_BEVERAGE_SET/tip/FOOD_BEVERAGE_SET.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'FOOD BEVERAGE SET' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/FOOD_BEVERAGE_SET) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'FOOD BEVERAGE SET' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/FOOD_BEVERAGE_SET) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "OBJ",
+    "vertices": 4214,
+    "triangles": 7730,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.1336,
+        0,
+        -0.0601
+      ],
+      "max": [
+        0.1336,
+        0.1275,
+        0.0601
+      ],
+      "size": [
+        0.2671,
+        0.1275,
+        0.1202
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 75.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 8,257,008 B (7,730 tris) -> WEB 55,528 B (7,730 tris, meshopt) / VR 35,064 B (4,998 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "85a4ee6ea0ab4003cf86cbb5feeee27dcbdc2791be9f1dd6f2511e6820bc1f56",
+  "downloaded_at": "2026-12-25T20:38:59Z",
+  "verified_at": "2026-12-25T20:38:59Z",
+  "tags": [
+    "cc-by",
+    "생활용품",
+    "photogrammetry",
+    "실측",
+    "google-scanned-objects",
+    "scan"
+  ],
+  "preview_image": "assets/prop/gso_food_beverage_set/preview.png",
+  "turntable_image": "assets/prop/gso_food_beverage_set/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 8824,
+      "vertices": 222,
+      "triangles": 400,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "4ba1b49b8879c7ef0e9e0cc5831cfecdaa910db7afc8f091c5f2833813c0e819"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 195044,
+      "vertices": 4214,
+      "triangles": 7730,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "6c81d1920e01fb6bc7fc938f994eed6c49d32c6deb43cdf50a8ddb3d6ec8efc7"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 195044,
+      "vertices": 4214,
+      "triangles": 7730,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "6c81d1920e01fb6bc7fc938f994eed6c49d32c6deb43cdf50a8ddb3d6ec8efc7"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 8257008,
+      "vertices": 4214,
+      "triangles": 7730,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "85a4ee6ea0ab4003cf86cbb5feeee27dcbdc2791be9f1dd6f2511e6820bc1f56"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 35064,
+      "vertices": 2539,
+      "triangles": 4998,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "2ad216347da99b67d1c6da690ba0442aee0d7c8caa2a7518b041023af5d14b52",
+      "repo_file": "assets/prop/gso_food_beverage_set/gso_food_beverage_set_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_food_beverage_set/gso_food_beverage_set_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 55528,
+      "vertices": 4214,
+      "triangles": 7730,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "e3c4ffde74413b33d2e045d8509b938f1c0ae854fdbfc5a2748a23228d12f1c7",
+      "repo_file": "assets/prop/gso_food_beverage_set/gso_food_beverage_set_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_food_beverage_set/gso_food_beverage_set_web.glb"
+    }
+  }
+}

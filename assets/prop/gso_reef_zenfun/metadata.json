@@ -1,0 +1,147 @@
+{
+  "asset_id": "gso_reef_zenfun",
+  "name": "REEF ZENFUN",
+  "name_ko": "REEF ZENFUN (Google 실측 스캔)",
+  "description": "REEF ZENFUN\nGirl's Sporty sandal. Synthetic upper featuring mesh detailing. Zen garden inspired molded PU foam footbed with anatomical arch support. Durable rubber outsole",
+  "description_ko": "Google Research 고해상도 포토그래메트리 실측 3D 스캔 (REEF_ZENFUN).",
+  "category": "prop",
+  "subcategory": "photogrammetry_prop",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "",
+  "provider": "Google Research (Google Scanned Objects)",
+  "author": "Google Research",
+  "source_url": "https://app.gazebosim.org/GoogleResearch/fuel/models/REEF_ZENFUN",
+  "original_download_url": "https://fuel.gazebosim.org/1.0/GoogleResearch/models/REEF_ZENFUN/tip/REEF_ZENFUN.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'REEF ZENFUN' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/REEF_ZENFUN) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'REEF ZENFUN' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/REEF_ZENFUN) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "OBJ",
+    "vertices": 13455,
+    "triangles": 26068,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0537,
+        0,
+        -0.03
+      ],
+      "max": [
+        0.0537,
+        0.25,
+        0.03
+      ],
+      "size": [
+        0.1074,
+        0.25,
+        0.06
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 75.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 4,609,665 B (26,068 tris) -> WEB 97,048 B (15,000 tris, meshopt) / VR 34,420 B (5,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "7f3c3d1f2469d822176f57ed4912c7f04e9d6792055b0438de5f6e33e8c5023f",
+  "downloaded_at": "2026-12-25T20:04:20Z",
+  "verified_at": "2026-12-25T20:04:20Z",
+  "tags": [
+    "cc-by",
+    "생활용품",
+    "photogrammetry",
+    "실측",
+    "google-scanned-objects",
+    "scan"
+  ],
+  "preview_image": "assets/prop/gso_reef_zenfun/preview.png",
+  "turntable_image": "assets/prop/gso_reef_zenfun/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10636,
+      "vertices": 267,
+      "triangles": 520,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "d352b98c2ee83e571fbf8a8f7011698d83bcf8c0ad3c13d967555cbb394d91ea"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 636892,
+      "vertices": 13455,
+      "triangles": 26068,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b36ff20f15aee54b6573d86dc6f2d1b58e8cb7c65d96ca9337c21c0590434e8f"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 636892,
+      "vertices": 13455,
+      "triangles": 26068,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b36ff20f15aee54b6573d86dc6f2d1b58e8cb7c65d96ca9337c21c0590434e8f"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 4609665,
+      "vertices": 13455,
+      "triangles": 26068,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "7f3c3d1f2469d822176f57ed4912c7f04e9d6792055b0438de5f6e33e8c5023f"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 34420,
+      "vertices": 2515,
+      "triangles": 5000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "089ed6855a8dedf3f8f83558e84407bd0902bb1d8436f5a79814d967c52e4b08",
+      "repo_file": "assets/prop/gso_reef_zenfun/gso_reef_zenfun_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_reef_zenfun/gso_reef_zenfun_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 97048,
+      "vertices": 7525,
+      "triangles": 15000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "e299dbeed43d6da922521616ede5324d7f98e9f92ee7f6cf2dc81adb6af7ef7a",
+      "repo_file": "assets/prop/gso_reef_zenfun/gso_reef_zenfun_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_reef_zenfun/gso_reef_zenfun_web.glb"
+    }
+  }
+}

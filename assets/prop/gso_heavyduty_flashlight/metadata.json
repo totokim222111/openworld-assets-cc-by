@@ -1,0 +1,147 @@
+{
+  "asset_id": "gso_heavyduty_flashlight",
+  "name": "HeavyDuty Flashlight",
+  "name_ko": "HeavyDuty Flashlight (Google 실측 스캔)",
+  "description": "Heavy-Duty Flashlight",
+  "description_ko": "Google Research 고해상도 포토그래메트리 실측 3D 스캔 (HeavyDuty_Flashlight).",
+  "category": "prop",
+  "subcategory": "photogrammetry_prop",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "",
+  "provider": "Google Research (Google Scanned Objects)",
+  "author": "Google Research",
+  "source_url": "https://app.gazebosim.org/GoogleResearch/fuel/models/HeavyDuty_Flashlight",
+  "original_download_url": "https://fuel.gazebosim.org/1.0/GoogleResearch/models/HeavyDuty_Flashlight/tip/HeavyDuty_Flashlight.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'HeavyDuty Flashlight' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/HeavyDuty_Flashlight) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'HeavyDuty Flashlight' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/HeavyDuty_Flashlight) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "OBJ",
+    "vertices": 10097,
+    "triangles": 17748,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0388,
+        0,
+        -0.1146
+      ],
+      "max": [
+        0.0388,
+        0.0779,
+        0.1146
+      ],
+      "size": [
+        0.0776,
+        0.0779,
+        0.2292
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 75.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 4,386,214 B (17,748 tris) -> WEB 101,416 B (15,000 tris, meshopt) / VR 37,268 B (5,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "19b04c537b196003fdc35c8e62df8e4754fd2214affbfc5a3dd69c7a172e78f6",
+  "downloaded_at": "2026-12-25T20:31:08Z",
+  "verified_at": "2026-12-25T20:31:08Z",
+  "tags": [
+    "cc-by",
+    "생활용품",
+    "photogrammetry",
+    "실측",
+    "google-scanned-objects",
+    "scan"
+  ],
+  "preview_image": "assets/prop/gso_heavyduty_flashlight/preview.png",
+  "turntable_image": "assets/prop/gso_heavyduty_flashlight/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 11636,
+      "vertices": 339,
+      "triangles": 400,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "ea9953933dca2769204e1a44d53eda39aab68c86ee31c74d0e6087432566d771"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 456456,
+      "vertices": 10097,
+      "triangles": 17748,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "581a114d2ede98cae886ddfdc0aa52436aee5ea233c8dc07f1b9443de9840794"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 456456,
+      "vertices": 10097,
+      "triangles": 17748,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "581a114d2ede98cae886ddfdc0aa52436aee5ea233c8dc07f1b9443de9840794"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 4386214,
+      "vertices": 10097,
+      "triangles": 17748,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "19b04c537b196003fdc35c8e62df8e4754fd2214affbfc5a3dd69c7a172e78f6"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 37268,
+      "vertices": 2697,
+      "triangles": 5000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "ebd8cc7b108bd4497b380ade636b4a668e2c6a9837351e5bb3265dd2b17f2f41",
+      "repo_file": "assets/prop/gso_heavyduty_flashlight/gso_heavyduty_flashlight_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_heavyduty_flashlight/gso_heavyduty_flashlight_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 101416,
+      "vertices": 7803,
+      "triangles": 15000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "ba6a551b27c1764ccb9dc48521c4871bdfbb7cffd480191382b8db369b164491",
+      "repo_file": "assets/prop/gso_heavyduty_flashlight/gso_heavyduty_flashlight_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_heavyduty_flashlight/gso_heavyduty_flashlight_web.glb"
+    }
+  }
+}

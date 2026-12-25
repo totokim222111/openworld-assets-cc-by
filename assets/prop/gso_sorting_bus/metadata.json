@@ -1,0 +1,147 @@
+{
+  "asset_id": "gso_sorting_bus",
+  "name": "SORTING BUS",
+  "name_ko": "SORTING BUS (Google 실측 스캔)",
+  "description": "SORTING BUS\nThe shape sorting bus contains shapes that when sorted correctly will fit into the bus.  Pull the sign on the bus and all the pieces will slide out.",
+  "description_ko": "Google Research 고해상도 포토그래메트리 실측 3D 스캔 (SORTING_BUS).",
+  "category": "prop",
+  "subcategory": "photogrammetry_prop",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "",
+  "provider": "Google Research (Google Scanned Objects)",
+  "author": "Google Research",
+  "source_url": "https://app.gazebosim.org/GoogleResearch/fuel/models/SORTING_BUS",
+  "original_download_url": "https://fuel.gazebosim.org/1.0/GoogleResearch/models/SORTING_BUS/tip/SORTING_BUS.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'SORTING BUS' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/SORTING_BUS) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'SORTING BUS' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/SORTING_BUS) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "OBJ",
+    "vertices": 11010,
+    "triangles": 16932,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.144,
+        0,
+        -0.0677
+      ],
+      "max": [
+        0.144,
+        0.2903,
+        0.0677
+      ],
+      "size": [
+        0.2881,
+        0.2903,
+        0.1355
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 75.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 7,836,836 B (16,932 tris) -> WEB 108,524 B (15,000 tris, meshopt) / VR 40,324 B (4,998 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "a840d80be7f447dd8b206b10b350f3f7ac8c939c05f51685aeec3a063deb21e5",
+  "downloaded_at": "2026-12-25T19:37:17Z",
+  "verified_at": "2026-12-25T19:37:17Z",
+  "tags": [
+    "photogrammetry",
+    "google-scanned-objects",
+    "실측",
+    "생활용품",
+    "cc-by",
+    "scan"
+  ],
+  "preview_image": "assets/prop/gso_sorting_bus/preview.png",
+  "turntable_image": "assets/prop/gso_sorting_bus/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 25776,
+      "vertices": 789,
+      "triangles": 956,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "feb1d41913a8207bc0c22623b944cd60d9da0f39469997d5cf18a33e7a85dd1c"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 468572,
+      "vertices": 11010,
+      "triangles": 16932,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "3badc1a9b23921ed5235790863fe6de28da8c8001e5fbbdc2acedcbab408fe35"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 468572,
+      "vertices": 11010,
+      "triangles": 16932,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "3badc1a9b23921ed5235790863fe6de28da8c8001e5fbbdc2acedcbab408fe35"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 7836836,
+      "vertices": 11010,
+      "triangles": 16932,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "a840d80be7f447dd8b206b10b350f3f7ac8c939c05f51685aeec3a063deb21e5"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 40324,
+      "vertices": 2913,
+      "triangles": 4998,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "7def0cf7e3dab80a58d9ffa50b2ece62e620ad046fba603a616098bb8633e204",
+      "repo_file": "assets/prop/gso_sorting_bus/gso_sorting_bus_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_sorting_bus/gso_sorting_bus_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 108524,
+      "vertices": 8235,
+      "triangles": 15000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "612b3d429216ca027842e6ea83bb120d2580bc84300190baa75e4c50c95eb964",
+      "repo_file": "assets/prop/gso_sorting_bus/gso_sorting_bus_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_sorting_bus/gso_sorting_bus_web.glb"
+    }
+  }
+}
