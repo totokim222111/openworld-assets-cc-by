@@ -1,7 +1,7 @@
 # License & Provenance Record
 
 - **Asset ID**: `jp_plateau_tokyo_533945`
-- **Asset Name**: Tokyo PLATEAU 3D City Tile — Shinjuku / Shibuya / Chiyoda Center (533945) (일본 국토교통성 PLATEAU 3D 도시 타일 — 도쿄 신주쿠·시부야·지요다 도심 (533945))
+- **Asset Name**: Tokyo Shinjuku & Shibuya 3D City Tile (MLIT PLATEAU LoD2) (도쿄 신주쿠·시부야 실사 3D 도시 (일본 국토교통성 PLATEAU))
 - **Original Author / Creator**: Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU)
 - **Provider / Institution**: Japan MLIT Project PLATEAU (国土交通省)
 - **Original Source URL**: https://www.geospatial.jp/ckan/dataset/plateau-tokyo23ku-obj4-2020
