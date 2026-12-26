@@ -1,0 +1,149 @@
+{
+  "asset_id": "gso_reebok_breakpoint_mid",
+  "name": "Reebok BREAKPOINT MID",
+  "name_ko": "Reebok BREAKPOINT MID (Google 실측 스캔)",
+  "description": "Reebok BREAKPOINT MID",
+  "description_ko": "Google Research 고해상도 포토그래메트리 실측 3D 스캔 (Reebok_BREAKPOINT_MID).",
+  "category": "prop",
+  "subcategory": "photogrammetry_prop",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "",
+  "provider": "Google Research (Google Scanned Objects)",
+  "author": "Google Research",
+  "source_url": "https://app.gazebosim.org/GoogleResearch/fuel/models/Reebok_BREAKPOINT_MID",
+  "original_download_url": "https://fuel.gazebosim.org/1.0/GoogleResearch/models/Reebok_BREAKPOINT_MID/tip/Reebok_BREAKPOINT_MID.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Reebok BREAKPOINT MID' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/Reebok_BREAKPOINT_MID) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Reebok BREAKPOINT MID' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/Reebok_BREAKPOINT_MID) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "OBJ",
+    "vertices": 13919,
+    "triangles": 25834,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.047,
+        0,
+        -0.0708
+      ],
+      "max": [
+        0.047,
+        0.2476,
+        0.0708
+      ],
+      "size": [
+        0.094,
+        0.2476,
+        0.1415
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 75.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 6,436,087 B (25,834 tris) -> WEB 101,888 B (15,000 tris, meshopt) / VR 36,368 B (5,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "5fc5aacf300d050598feb93267791b08eca302fea10bd008dc6fe5722028df44",
+  "downloaded_at": "2026-12-26T08:11:02Z",
+  "verified_at": "2026-12-26T08:11:02Z",
+  "tags": [
+    "cc-by",
+    "google-scanned-objects",
+    "생활용품",
+    "실측",
+    "photogrammetry",
+    "scan"
+  ],
+  "preview_image": "assets/prop/gso_reebok_breakpoint_mid/preview.png",
+  "turntable_image": "assets/prop/gso_reebok_breakpoint_mid/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 11520,
+      "vertices": 305,
+      "triangles": 516,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "a391ab32a8fe7c08881f9def2e0f2f66d0dd7eb9c0d0c5e76a68b1c11545c81a",
+      "repo_file": "assets/prop/gso_reebok_breakpoint_mid/gso_reebok_breakpoint_mid_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_reebok_breakpoint_mid/gso_reebok_breakpoint_mid_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 645216,
+      "vertices": 13919,
+      "triangles": 25834,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "5b5d2004bbd89861c457064b98efb2eb34cbac972198f92f7625831a67afcc2e"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 645216,
+      "vertices": 13919,
+      "triangles": 25834,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "5b5d2004bbd89861c457064b98efb2eb34cbac972198f92f7625831a67afcc2e"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 6436087,
+      "vertices": 13919,
+      "triangles": 25834,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "5fc5aacf300d050598feb93267791b08eca302fea10bd008dc6fe5722028df44"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 36368,
+      "vertices": 2577,
+      "triangles": 5000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "0284e3a4afc13daf3c3568201fdccaabb98529ead30e17b23e59b73c78a58015",
+      "repo_file": "assets/prop/gso_reebok_breakpoint_mid/gso_reebok_breakpoint_mid_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_reebok_breakpoint_mid/gso_reebok_breakpoint_mid_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 101888,
+      "vertices": 7641,
+      "triangles": 15000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "4d6364e40e6787807330f3315c446f3b8a204a66b184a62455a0f80845b4a875",
+      "repo_file": "assets/prop/gso_reebok_breakpoint_mid/gso_reebok_breakpoint_mid_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_reebok_breakpoint_mid/gso_reebok_breakpoint_mid_web.glb"
+    }
+  }
+}

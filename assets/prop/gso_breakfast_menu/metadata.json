@@ -1,0 +1,149 @@
+{
+  "asset_id": "gso_breakfast_menu",
+  "name": "BREAKFAST MENU",
+  "name_ko": "BREAKFAST MENU (Google 실측 스캔)",
+  "description": "BREAKFAST MENU\nThe set includes 2 slices of bread, a bun, sausage, bacon, cheese, fried egg, boiled egg, salt and pepper that are served on a tray.",
+  "description_ko": "Google Research 고해상도 포토그래메트리 실측 3D 스캔 (BREAKFAST_MENU).",
+  "category": "prop",
+  "subcategory": "photogrammetry_prop",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "",
+  "provider": "Google Research (Google Scanned Objects)",
+  "author": "Google Research",
+  "source_url": "https://app.gazebosim.org/GoogleResearch/fuel/models/BREAKFAST_MENU",
+  "original_download_url": "https://fuel.gazebosim.org/1.0/GoogleResearch/models/BREAKFAST_MENU/tip/BREAKFAST_MENU.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'BREAKFAST MENU' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/BREAKFAST_MENU) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'BREAKFAST MENU' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/BREAKFAST_MENU) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "OBJ",
+    "vertices": 6934,
+    "triangles": 11676,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.1266,
+        0,
+        -0.0382
+      ],
+      "max": [
+        0.1266,
+        0.1816,
+        0.0382
+      ],
+      "size": [
+        0.2531,
+        0.1816,
+        0.0765
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 75.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 8,862,756 B (11,676 tris) -> WEB 89,124 B (11,676 tris, meshopt) / VR 36,996 B (5,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "9e1b2222d481d3cdbac78abc008cf52887f0fcfacd7331c825e50296e00f9dfd",
+  "downloaded_at": "2026-12-26T06:56:14Z",
+  "verified_at": "2026-12-26T06:56:14Z",
+  "tags": [
+    "cc-by",
+    "google-scanned-objects",
+    "생활용품",
+    "실측",
+    "photogrammetry",
+    "scan"
+  ],
+  "preview_image": "assets/prop/gso_breakfast_menu/preview.png",
+  "turntable_image": "assets/prop/gso_breakfast_menu/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10248,
+      "vertices": 281,
+      "triangles": 400,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "80715d0d27ee07655f00ca67ed6671f2ddaa79f29550e6b7362a5704f9e94a9f",
+      "repo_file": "assets/prop/gso_breakfast_menu/gso_breakfast_menu_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_breakfast_menu/gso_breakfast_menu_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 307684,
+      "vertices": 6934,
+      "triangles": 11676,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "4689b5deb01e269be1d80efca7c9ab3be03bc9e8e3c961db178d15f92337301a"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 307684,
+      "vertices": 6934,
+      "triangles": 11676,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "4689b5deb01e269be1d80efca7c9ab3be03bc9e8e3c961db178d15f92337301a"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 8862756,
+      "vertices": 6934,
+      "triangles": 11676,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "9e1b2222d481d3cdbac78abc008cf52887f0fcfacd7331c825e50296e00f9dfd"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 36996,
+      "vertices": 2660,
+      "triangles": 5000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "269e87bb37057ef78be6e40111c3238aa526902141b8f2a6ce210c7d806f9613",
+      "repo_file": "assets/prop/gso_breakfast_menu/gso_breakfast_menu_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_breakfast_menu/gso_breakfast_menu_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 89124,
+      "vertices": 6934,
+      "triangles": 11676,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "7dbbd8900389e019f91e56485aa8b452c25d1abc2579f0f9980a9a0a028bb628",
+      "repo_file": "assets/prop/gso_breakfast_menu/gso_breakfast_menu_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_breakfast_menu/gso_breakfast_menu_web.glb"
+    }
+  }
+}

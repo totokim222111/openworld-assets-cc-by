@@ -1,0 +1,149 @@
+{
+  "asset_id": "gso_phosphomega",
+  "name": "PhosphOmega",
+  "name_ko": "PhosphOmega (Google 실측 스캔)",
+  "description": "PhosphOmega",
+  "description_ko": "Google Research 고해상도 포토그래메트리 실측 3D 스캔 (PhosphOmega).",
+  "category": "prop",
+  "subcategory": "photogrammetry_prop",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "",
+  "provider": "Google Research (Google Scanned Objects)",
+  "author": "Google Research",
+  "source_url": "https://app.gazebosim.org/GoogleResearch/fuel/models/PhosphOmega",
+  "original_download_url": "https://fuel.gazebosim.org/1.0/GoogleResearch/models/PhosphOmega/tip/PhosphOmega.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'PhosphOmega' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/PhosphOmega) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'PhosphOmega' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/PhosphOmega) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "OBJ",
+    "vertices": 5002,
+    "triangles": 9488,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0303,
+        0,
+        -0.0562
+      ],
+      "max": [
+        0.0303,
+        0.061,
+        0.0562
+      ],
+      "size": [
+        0.0607,
+        0.061,
+        0.1124
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 75.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 7,320,851 B (9,488 tris) -> WEB 64,388 B (9,488 tris, meshopt) / VR 35,212 B (5,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "34e5196b820240ad14f3132bde8ea4fbc3b41fdf01b3a026f213b7adeac5f643",
+  "downloaded_at": "2026-12-26T08:30:10Z",
+  "verified_at": "2026-12-26T08:30:10Z",
+  "tags": [
+    "cc-by",
+    "google-scanned-objects",
+    "생활용품",
+    "실측",
+    "photogrammetry",
+    "scan"
+  ],
+  "preview_image": "assets/prop/gso_phosphomega/preview.png",
+  "turntable_image": "assets/prop/gso_phosphomega/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 9004,
+      "vertices": 229,
+      "triangles": 400,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "ccd6a5c480555a2484b15effe9bddccd2a403fa4e53facf3c9be73e12a30b9e6",
+      "repo_file": "assets/prop/gso_phosphomega/gso_phosphomega_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_phosphomega/gso_phosphomega_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 235060,
+      "vertices": 5002,
+      "triangles": 9488,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "ddbe366176debd541d283705e55b08a9b0ed3176ac30a96fd9942b35b63cdfbf"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 235060,
+      "vertices": 5002,
+      "triangles": 9488,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "ddbe366176debd541d283705e55b08a9b0ed3176ac30a96fd9942b35b63cdfbf"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 7320851,
+      "vertices": 5002,
+      "triangles": 9488,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "34e5196b820240ad14f3132bde8ea4fbc3b41fdf01b3a026f213b7adeac5f643"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 35212,
+      "vertices": 2564,
+      "triangles": 5000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "7391f41d45742a607bb0152c14d6ebe862c6a5ac1c6825ad5b0ad922a1490af3",
+      "repo_file": "assets/prop/gso_phosphomega/gso_phosphomega_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_phosphomega/gso_phosphomega_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 64388,
+      "vertices": 5002,
+      "triangles": 9488,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "78afdf04a0d357daf2ecf792a935aa32103d6ddf6a3b32eff0f5249c10da0146",
+      "repo_file": "assets/prop/gso_phosphomega/gso_phosphomega_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_phosphomega/gso_phosphomega_web.glb"
+    }
+  }
+}

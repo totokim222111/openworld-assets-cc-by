@@ -1,0 +1,154 @@
+{
+  "asset_id": "nl_3dbag_delft_tucampus",
+  "name": "TU Delft Campus Architecture 3DBAG LoD2.2 Tile",
+  "name_ko": "네덜란드 델프트 공대 캠퍼스 3DBAG 실측 타일",
+  "description": "Real-world LoD 2.2 3D city building tile from Netherlands 3DBAG OGC Features API (Delft, Netherlands, CC BY 4.0).",
+  "description_ko": "네덜란드 3DBAG 공식 API에서 수집한 실측 LoD2.2 3D 도시 건축 타일 (Delft, Netherlands, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "european_city",
+  "asset_tier": "S",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Delft, Netherlands",
+  "provider": "3DBAG (TU Delft / 3D Geoinformation)",
+  "author": "3D Geoinformation Research Group, TU Delft (3DBAG)",
+  "source_url": "https://3dbag.nl/en/download",
+  "original_download_url": "https://api.3dbag.nl/collections/pand/items?bbox=85100,445900,85600,446400&limit=45",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'TU Delft Campus Architecture 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'TU Delft Campus Architecture 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "CityJSON/GLB",
+    "vertices": 14204,
+    "triangles": 24774,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -339.6895,
+        0,
+        -311.0375
+      ],
+      "max": [
+        339.6895,
+        107.576,
+        311.0375
+      ],
+      "size": [
+        679.379,
+        107.576,
+        622.075
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,435,201 B (24,774 tris) -> WEB 435,004 B (24,774 tris, meshopt) / VR 459,932 B (24,774 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "4a65ffa0d3035d558d5790909d4256fdd6863df796ef4c163c6288b88535f0a0",
+  "downloaded_at": "2026-12-26T06:55:41Z",
+  "verified_at": "2026-12-26T06:55:41Z",
+  "tags": [
+    "3dbag",
+    "netherlands",
+    "city",
+    "digital-twin",
+    "cityjson",
+    "lod2",
+    "europe",
+    "cc-by",
+    "도시",
+    "건축",
+    "유럽"
+  ],
+  "preview_image": "assets/city_tile/nl_3dbag_delft_tucampus/preview.png",
+  "turntable_image": "assets/city_tile/nl_3dbag_delft_tucampus/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 28324,
+      "vertices": 1277,
+      "triangles": 2000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "2dba0690f78da5c911992ea5729fd55c5244ad28af4e51a27fa6cddb7fbbfafe",
+      "repo_file": "assets/city_tile/nl_3dbag_delft_tucampus/nl_3dbag_delft_tucampus_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_delft_tucampus/nl_3dbag_delft_tucampus_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1784784,
+      "vertices": 74322,
+      "triangles": 24774,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "69634ea9411ffe33c20d02f92ceb9aa523dfd65b2bdfc42bc430cb6c33a5164f"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1784784,
+      "vertices": 74322,
+      "triangles": 24774,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "69634ea9411ffe33c20d02f92ceb9aa523dfd65b2bdfc42bc430cb6c33a5164f"
+    },
+    "SOURCE": {
+      "format": "JSON",
+      "file_size": 1435201,
+      "vertices": 14204,
+      "triangles": 24774,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "4a65ffa0d3035d558d5790909d4256fdd6863df796ef4c163c6288b88535f0a0"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 459932,
+      "vertices": 74322,
+      "triangles": 24774,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "27315212043992e7afd59096b9a2d86c3818cde44392692a539504f3fda856eb",
+      "repo_file": "assets/city_tile/nl_3dbag_delft_tucampus/nl_3dbag_delft_tucampus_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_delft_tucampus/nl_3dbag_delft_tucampus_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 435004,
+      "vertices": 74322,
+      "triangles": 24774,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "f9398506c98ed3417c758338e1f3f3b833b1bd55624a16713e13486689ebc6d8",
+      "repo_file": "assets/city_tile/nl_3dbag_delft_tucampus/nl_3dbag_delft_tucampus_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_delft_tucampus/nl_3dbag_delft_tucampus_web.glb"
+    }
+  }
+}

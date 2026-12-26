@@ -1,0 +1,149 @@
+{
+  "asset_id": "gso_adizero_slide_2_sc",
+  "name": "adiZero Slide 2 SC",
+  "name_ko": "adiZero Slide 2 SC (Google 실측 스캔)",
+  "description": "adiZero Slide 2 SC\nFW-SLIDES",
+  "description_ko": "Google Research 고해상도 포토그래메트리 실측 3D 스캔 (adiZero_Slide_2_SC).",
+  "category": "prop",
+  "subcategory": "photogrammetry_prop",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "",
+  "provider": "Google Research (Google Scanned Objects)",
+  "author": "Google Research",
+  "source_url": "https://app.gazebosim.org/GoogleResearch/fuel/models/adiZero_Slide_2_SC",
+  "original_download_url": "https://fuel.gazebosim.org/1.0/GoogleResearch/models/adiZero_Slide_2_SC/tip/adiZero_Slide_2_SC.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'adiZero Slide 2 SC' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/adiZero_Slide_2_SC) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'adiZero Slide 2 SC' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/adiZero_Slide_2_SC) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "OBJ",
+    "vertices": 7063,
+    "triangles": 13138,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0765,
+        0,
+        -0.0431
+      ],
+      "max": [
+        0.0765,
+        0.2912,
+        0.0431
+      ],
+      "size": [
+        0.153,
+        0.2912,
+        0.0862
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 75.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 5,123,314 B (13,138 tris) -> WEB 91,644 B (13,138 tris, meshopt) / VR 35,728 B (5,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "1652ed07955ac86516b9e41a649bd7b43aa101dbac91ea522e09b5e785cc4809",
+  "downloaded_at": "2026-12-26T07:07:34Z",
+  "verified_at": "2026-12-26T07:07:34Z",
+  "tags": [
+    "cc-by",
+    "google-scanned-objects",
+    "생활용품",
+    "실측",
+    "photogrammetry",
+    "scan"
+  ],
+  "preview_image": "assets/prop/gso_adizero_slide_2_sc/preview.png",
+  "turntable_image": "assets/prop/gso_adizero_slide_2_sc/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 8588,
+      "vertices": 212,
+      "triangles": 400,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "bbe71c15d0c2318d6307248bd4fc22ec0538573136cbff4da99d19f51579bada",
+      "repo_file": "assets/prop/gso_adizero_slide_2_sc/gso_adizero_slide_2_sc_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_adizero_slide_2_sc/gso_adizero_slide_2_sc_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 328316,
+      "vertices": 7063,
+      "triangles": 13138,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "ee979c09eb87fb45120a58c8abe031a08d380cf638a0f2d2fea40b9054df1928"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 328316,
+      "vertices": 7063,
+      "triangles": 13138,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "ee979c09eb87fb45120a58c8abe031a08d380cf638a0f2d2fea40b9054df1928"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 5123314,
+      "vertices": 7063,
+      "triangles": 13138,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "1652ed07955ac86516b9e41a649bd7b43aa101dbac91ea522e09b5e785cc4809"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 35728,
+      "vertices": 2546,
+      "triangles": 5000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "57610fca358380b0500a1eb443b4bf33c17301f76eaf9db7847a2c48dd2dd6d7",
+      "repo_file": "assets/prop/gso_adizero_slide_2_sc/gso_adizero_slide_2_sc_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_adizero_slide_2_sc/gso_adizero_slide_2_sc_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 91644,
+      "vertices": 7063,
+      "triangles": 13138,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "39b6e83b59237b389dd4cbb50c7cd16ab786423fd7170c9ed77474da8af669d1",
+      "repo_file": "assets/prop/gso_adizero_slide_2_sc/gso_adizero_slide_2_sc_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_adizero_slide_2_sc/gso_adizero_slide_2_sc_web.glb"
+    }
+  }
+}

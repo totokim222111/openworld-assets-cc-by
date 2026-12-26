@@ -1,0 +1,149 @@
+{
+  "asset_id": "gso_3d_dollhouse_swing",
+  "name": "3D Dollhouse Swing",
+  "name_ko": "3D Dollhouse Swing (Google 실측 스캔)",
+  "description": "3D Dollhouse Swing",
+  "description_ko": "Google Research 고해상도 포토그래메트리 실측 3D 스캔 (3D_Dollhouse_Swing).",
+  "category": "prop",
+  "subcategory": "photogrammetry_prop",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "",
+  "provider": "Google Research (Google Scanned Objects)",
+  "author": "Google Research",
+  "source_url": "https://app.gazebosim.org/GoogleResearch/fuel/models/3D_Dollhouse_Swing",
+  "original_download_url": "https://fuel.gazebosim.org/1.0/GoogleResearch/models/3D_Dollhouse_Swing/tip/3D_Dollhouse_Swing.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'3D Dollhouse Swing' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/3D_Dollhouse_Swing) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'3D Dollhouse Swing' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/3D_Dollhouse_Swing) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "OBJ",
+    "vertices": 4781,
+    "triangles": 8876,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0524,
+        0,
+        -0.0461
+      ],
+      "max": [
+        0.0524,
+        0.0953,
+        0.0461
+      ],
+      "size": [
+        0.1048,
+        0.0953,
+        0.0921
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 75.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 6,845,483 B (8,876 tris) -> WEB 63,148 B (8,876 tris, meshopt) / VR 35,144 B (5,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "1ecd8f427944baa711ca70cd19ca6553d7ac103dbc071c080c588cb3fd945791",
+  "downloaded_at": "2026-12-26T07:03:18Z",
+  "verified_at": "2026-12-26T07:03:18Z",
+  "tags": [
+    "cc-by",
+    "google-scanned-objects",
+    "생활용품",
+    "실측",
+    "photogrammetry",
+    "scan"
+  ],
+  "preview_image": "assets/prop/gso_3d_dollhouse_swing/preview.png",
+  "turntable_image": "assets/prop/gso_3d_dollhouse_swing/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 8424,
+      "vertices": 205,
+      "triangles": 400,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "4a9c1d7bea96dd4830d1af856aa6fe44346e06770c4c757dbb4c9bf4516fca9b",
+      "repo_file": "assets/prop/gso_3d_dollhouse_swing/gso_3d_dollhouse_swing_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_3d_dollhouse_swing/gso_3d_dollhouse_swing_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 222408,
+      "vertices": 4781,
+      "triangles": 8876,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "a2ae67e5cabf1063b397f0889c45d70c3d19ad8784d090258cc82910ddfec2de"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 222408,
+      "vertices": 4781,
+      "triangles": 8876,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "a2ae67e5cabf1063b397f0889c45d70c3d19ad8784d090258cc82910ddfec2de"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 6845483,
+      "vertices": 4781,
+      "triangles": 8876,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "1ecd8f427944baa711ca70cd19ca6553d7ac103dbc071c080c588cb3fd945791"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 35144,
+      "vertices": 2511,
+      "triangles": 5000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "118f835db8b206c0a896afcf0e6a407a5c5bbaa81f1b73bd6dd234e25a87a27a",
+      "repo_file": "assets/prop/gso_3d_dollhouse_swing/gso_3d_dollhouse_swing_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_3d_dollhouse_swing/gso_3d_dollhouse_swing_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 63148,
+      "vertices": 4781,
+      "triangles": 8876,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "7faec8ee0599150cd2f866175eb46fee2df5051bcbb603aac6aba34c22c0624b",
+      "repo_file": "assets/prop/gso_3d_dollhouse_swing/gso_3d_dollhouse_swing_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_3d_dollhouse_swing/gso_3d_dollhouse_swing_web.glb"
+    }
+  }
+}

@@ -1,0 +1,149 @@
+{
+  "asset_id": "gso_qabsorb_coq10",
+  "name": "QAbsorb CoQ10",
+  "name_ko": "QAbsorb CoQ10 (Google 실측 스캔)",
+  "description": "Q-Absorb Co-Q10",
+  "description_ko": "Google Research 고해상도 포토그래메트리 실측 3D 스캔 (QAbsorb_CoQ10).",
+  "category": "prop",
+  "subcategory": "photogrammetry_prop",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "",
+  "provider": "Google Research (Google Scanned Objects)",
+  "author": "Google Research",
+  "source_url": "https://app.gazebosim.org/GoogleResearch/fuel/models/QAbsorb_CoQ10",
+  "original_download_url": "https://fuel.gazebosim.org/1.0/GoogleResearch/models/QAbsorb_CoQ10/tip/QAbsorb_CoQ10.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'QAbsorb CoQ10' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/QAbsorb_CoQ10) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'QAbsorb CoQ10' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/QAbsorb_CoQ10) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "OBJ",
+    "vertices": 4410,
+    "triangles": 8558,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0287,
+        0,
+        -0.0497
+      ],
+      "max": [
+        0.0287,
+        0.0569,
+        0.0497
+      ],
+      "size": [
+        0.0574,
+        0.0569,
+        0.0993
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 75.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 6,261,966 B (8,558 tris) -> WEB 57,100 B (8,558 tris, meshopt) / VR 34,472 B (4,998 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "a563c5ee73a01bf5a6708ae4302f2d81c10281f71b30937eb1f8000e739a7648",
+  "downloaded_at": "2026-12-26T08:19:41Z",
+  "verified_at": "2026-12-26T08:19:41Z",
+  "tags": [
+    "cc-by",
+    "google-scanned-objects",
+    "생활용품",
+    "실측",
+    "photogrammetry",
+    "scan"
+  ],
+  "preview_image": "assets/prop/gso_qabsorb_coq10/preview.png",
+  "turntable_image": "assets/prop/gso_qabsorb_coq10/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 8380,
+      "vertices": 203,
+      "triangles": 400,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b2feb8b750b729c8ad81d677d6107ac1f26dd5fb1414835be2f92f9ee3aed3d3",
+      "repo_file": "assets/prop/gso_qabsorb_coq10/gso_qabsorb_coq10_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_qabsorb_coq10/gso_qabsorb_coq10_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 209688,
+      "vertices": 4410,
+      "triangles": 8558,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "479774df50ef5fbcb0019e5107217076d299bb20178626ab4cdcdb16cacaf41f"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 209688,
+      "vertices": 4410,
+      "triangles": 8558,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "479774df50ef5fbcb0019e5107217076d299bb20178626ab4cdcdb16cacaf41f"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 6261966,
+      "vertices": 4410,
+      "triangles": 8558,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "a563c5ee73a01bf5a6708ae4302f2d81c10281f71b30937eb1f8000e739a7648"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 34472,
+      "vertices": 2503,
+      "triangles": 4998,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "c0e87ff7aa39c62fe62c39eca791ecb578f2058ef39f7717b96a7df7ff336957",
+      "repo_file": "assets/prop/gso_qabsorb_coq10/gso_qabsorb_coq10_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_qabsorb_coq10/gso_qabsorb_coq10_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 57100,
+      "vertices": 4410,
+      "triangles": 8558,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "009a97a785e7e7dbd242f2272b35642acf2ba5adecae2334d1a23607c1b368d3",
+      "repo_file": "assets/prop/gso_qabsorb_coq10/gso_qabsorb_coq10_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_qabsorb_coq10/gso_qabsorb_coq10_web.glb"
+    }
+  }
+}

@@ -1,0 +1,149 @@
+{
+  "asset_id": "gso_theanine",
+  "name": "Theanine",
+  "name_ko": "Theanine (Google 실측 스캔)",
+  "description": "Theanine",
+  "description_ko": "Google Research 고해상도 포토그래메트리 실측 3D 스캔 (Theanine).",
+  "category": "prop",
+  "subcategory": "photogrammetry_prop",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "",
+  "provider": "Google Research (Google Scanned Objects)",
+  "author": "Google Research",
+  "source_url": "https://app.gazebosim.org/GoogleResearch/fuel/models/Theanine",
+  "original_download_url": "https://fuel.gazebosim.org/1.0/GoogleResearch/models/Theanine/tip/Theanine.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Theanine' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/Theanine) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Theanine' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/Theanine) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "OBJ",
+    "vertices": 4813,
+    "triangles": 9372,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.027,
+        0,
+        -0.0487
+      ],
+      "max": [
+        0.027,
+        0.0537,
+        0.0487
+      ],
+      "size": [
+        0.054,
+        0.0537,
+        0.0974
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 75.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 7,750,468 B (9,372 tris) -> WEB 62,288 B (9,372 tris, meshopt) / VR 34,724 B (5,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "6e4a543fc52bcf228ee6b83b5f0b723353f092570ada5630c6e3d80a7e3b9a11",
+  "downloaded_at": "2026-12-26T07:40:20Z",
+  "verified_at": "2026-12-26T07:40:20Z",
+  "tags": [
+    "cc-by",
+    "google-scanned-objects",
+    "생활용품",
+    "실측",
+    "photogrammetry",
+    "scan"
+  ],
+  "preview_image": "assets/prop/gso_theanine/preview.png",
+  "turntable_image": "assets/prop/gso_theanine/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 8356,
+      "vertices": 202,
+      "triangles": 400,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "318f2e5baf7b164bbddf7c951b3f7d6be90327e53788d3ae2e551f8c673706b3",
+      "repo_file": "assets/prop/gso_theanine/gso_theanine_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_theanine/gso_theanine_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 229132,
+      "vertices": 4813,
+      "triangles": 9372,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "2a30d04a422a04ac7390831d7990e1fc430b8c550417055d3af1c8d54864292b"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 229132,
+      "vertices": 4813,
+      "triangles": 9372,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "2a30d04a422a04ac7390831d7990e1fc430b8c550417055d3af1c8d54864292b"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 7750468,
+      "vertices": 4813,
+      "triangles": 9372,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "6e4a543fc52bcf228ee6b83b5f0b723353f092570ada5630c6e3d80a7e3b9a11"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 34724,
+      "vertices": 2502,
+      "triangles": 5000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "ef37b6eea690c8a7b37517da0113f16f35920f1ba3bd18f9c20b0a5ec607bc8e",
+      "repo_file": "assets/prop/gso_theanine/gso_theanine_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_theanine/gso_theanine_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 62288,
+      "vertices": 4813,
+      "triangles": 9372,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "135b7d8a7f2ec9e136b522b53d39e0e5063989320bb954d3e4d69806b9387f4b",
+      "repo_file": "assets/prop/gso_theanine/gso_theanine_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_theanine/gso_theanine_web.glb"
+    }
+  }
+}

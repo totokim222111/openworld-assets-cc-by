@@ -1,0 +1,149 @@
+{
+  "asset_id": "gso_reebok_allylynn",
+  "name": "Reebok ALLYLYNN",
+  "name_ko": "Reebok ALLYLYNN (Google 실측 스캔)",
+  "description": "Reebok ALLYLYNN",
+  "description_ko": "Google Research 고해상도 포토그래메트리 실측 3D 스캔 (Reebok_ALLYLYNN).",
+  "category": "prop",
+  "subcategory": "photogrammetry_prop",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "",
+  "provider": "Google Research (Google Scanned Objects)",
+  "author": "Google Research",
+  "source_url": "https://app.gazebosim.org/GoogleResearch/fuel/models/Reebok_ALLYLYNN",
+  "original_download_url": "https://fuel.gazebosim.org/1.0/GoogleResearch/models/Reebok_ALLYLYNN/tip/Reebok_ALLYLYNN.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Reebok ALLYLYNN' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/Reebok_ALLYLYNN) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Reebok ALLYLYNN' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/Reebok_ALLYLYNN) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "OBJ",
+    "vertices": 17061,
+    "triangles": 30270,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0434,
+        0,
+        -0.0713
+      ],
+      "max": [
+        0.0434,
+        0.2183,
+        0.0713
+      ],
+      "size": [
+        0.0868,
+        0.2183,
+        0.1425
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 75.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 8,270,363 B (30,270 tris) -> WEB 105,368 B (15,000 tris, meshopt) / VR 39,024 B (4,998 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "eda42f98cec0732d746c6cef1044b2b5f6b1e2ab6552c903dec2942f25d514fc",
+  "downloaded_at": "2026-12-26T08:11:53Z",
+  "verified_at": "2026-12-26T08:11:53Z",
+  "tags": [
+    "cc-by",
+    "google-scanned-objects",
+    "생활용품",
+    "실측",
+    "photogrammetry",
+    "scan"
+  ],
+  "preview_image": "assets/prop/gso_reebok_allylynn/preview.png",
+  "turntable_image": "assets/prop/gso_reebok_allylynn/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 19776,
+      "vertices": 605,
+      "triangles": 692,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "e184faa55a25e511f2268b1336140b3bab4aa110b14d1e1e3b0221045c6e2e62",
+      "repo_file": "assets/prop/gso_reebok_allylynn/gso_reebok_allylynn_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_reebok_allylynn/gso_reebok_allylynn_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 773860,
+      "vertices": 17061,
+      "triangles": 30270,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "41be529123891412f23dd3ab32e8462f6084f24f9e98224ab02c34da28a480fe"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 773860,
+      "vertices": 17061,
+      "triangles": 30270,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "41be529123891412f23dd3ab32e8462f6084f24f9e98224ab02c34da28a480fe"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 8270363,
+      "vertices": 17061,
+      "triangles": 30270,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "eda42f98cec0732d746c6cef1044b2b5f6b1e2ab6552c903dec2942f25d514fc"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 39024,
+      "vertices": 2822,
+      "triangles": 4998,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "ba97770cbca5083e5f3a2943747c43e52c4aa6e6f49016e43ab0b8b3c8fc1a90",
+      "repo_file": "assets/prop/gso_reebok_allylynn/gso_reebok_allylynn_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_reebok_allylynn/gso_reebok_allylynn_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 105368,
+      "vertices": 8006,
+      "triangles": 15000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "5936d61c3e9ab045d1ee41921d7bfc59c69b940d31bd2155c8a29fd2f0c0135c",
+      "repo_file": "assets/prop/gso_reebok_allylynn/gso_reebok_allylynn_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_reebok_allylynn/gso_reebok_allylynn_web.glb"
+    }
+  }
+}

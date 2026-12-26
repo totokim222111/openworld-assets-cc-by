@@ -1,0 +1,149 @@
+{
+  "asset_id": "gso_slack_cruiser",
+  "name": "SLACK CRUISER",
+  "name_ko": "SLACK CRUISER (Google 실측 스캔)",
+  "description": "SLACK CRUISER\nFW-SHOES",
+  "description_ko": "Google Research 고해상도 포토그래메트리 실측 3D 스캔 (SLACK_CRUISER).",
+  "category": "prop",
+  "subcategory": "photogrammetry_prop",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "",
+  "provider": "Google Research (Google Scanned Objects)",
+  "author": "Google Research",
+  "source_url": "https://app.gazebosim.org/GoogleResearch/fuel/models/SLACK_CRUISER",
+  "original_download_url": "https://fuel.gazebosim.org/1.0/GoogleResearch/models/SLACK_CRUISER/tip/SLACK_CRUISER.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'SLACK CRUISER' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/SLACK_CRUISER) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'SLACK CRUISER' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/SLACK_CRUISER) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "OBJ",
+    "vertices": 14624,
+    "triangles": 24796,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0554,
+        0,
+        -0.064
+      ],
+      "max": [
+        0.0554,
+        0.309,
+        0.064
+      ],
+      "size": [
+        0.1108,
+        0.309,
+        0.1279
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 75.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 6,105,569 B (24,796 tris) -> WEB 103,112 B (15,000 tris, meshopt) / VR 37,276 B (5,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "aa2b1fc7c37bf5af8648b70f0819a302781b93a08362a96a3259b3fc927b602b",
+  "downloaded_at": "2026-12-26T07:55:23Z",
+  "verified_at": "2026-12-26T07:55:23Z",
+  "tags": [
+    "cc-by",
+    "google-scanned-objects",
+    "생활용품",
+    "실측",
+    "photogrammetry",
+    "scan"
+  ],
+  "preview_image": "assets/prop/gso_slack_cruiser/preview.png",
+  "turntable_image": "assets/prop/gso_slack_cruiser/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 12384,
+      "vertices": 337,
+      "triangles": 532,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "c8b30f4516b229f4cddcb7e3209a06d579e0819a559b1e4e5e915eb3a74074e1",
+      "repo_file": "assets/prop/gso_slack_cruiser/gso_slack_cruiser_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_slack_cruiser/gso_slack_cruiser_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 649680,
+      "vertices": 14624,
+      "triangles": 24796,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "dd6845fdf84021779ab2ea24ad2430f935b21b958c20aa03a7c67d87ddef3a1a"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 649680,
+      "vertices": 14624,
+      "triangles": 24796,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "dd6845fdf84021779ab2ea24ad2430f935b21b958c20aa03a7c67d87ddef3a1a"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 6105569,
+      "vertices": 14624,
+      "triangles": 24796,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "aa2b1fc7c37bf5af8648b70f0819a302781b93a08362a96a3259b3fc927b602b"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 37276,
+      "vertices": 2641,
+      "triangles": 5000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "184fdaf9c124d05d93cce96ecc4d2c4c97cc4c8a9dedf1d3f4bbe32c61d0d57a",
+      "repo_file": "assets/prop/gso_slack_cruiser/gso_slack_cruiser_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_slack_cruiser/gso_slack_cruiser_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 103112,
+      "vertices": 7782,
+      "triangles": 15000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "9a621bee1d06b7cc2302044bdac26fcb470ba7fb5579482a286f22e8ffd15426",
+      "repo_file": "assets/prop/gso_slack_cruiser/gso_slack_cruiser_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_slack_cruiser/gso_slack_cruiser_web.glb"
+    }
+  }
+}

@@ -1,0 +1,154 @@
+{
+  "asset_id": "nl_3dbag_zaandam_zaanseschans",
+  "name": "Zaanse Schans Windmill Village 3DBAG LoD2.2 Tile",
+  "name_ko": "네덜란드 잔세스칸스 풍차마을 3DBAG 실측 타일",
+  "description": "Real-world LoD 2.2 3D city building tile from Netherlands 3DBAG OGC Features API (Zaandam, Netherlands, CC BY 4.0).",
+  "description_ko": "네덜란드 3DBAG 공식 API에서 수집한 실측 LoD2.2 3D 도시 건축 타일 (Zaandam, Netherlands, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "european_city",
+  "asset_tier": "S",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Zaandam, Netherlands",
+  "provider": "3DBAG (TU Delft / 3D Geoinformation)",
+  "author": "3D Geoinformation Research Group, TU Delft (3DBAG)",
+  "source_url": "https://3dbag.nl/en/download",
+  "original_download_url": "https://api.3dbag.nl/collections/pand/items?bbox=116100,498200,116600,498700&limit=45",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Zaanse Schans Windmill Village 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Zaanse Schans Windmill Village 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "CityJSON/GLB",
+    "vertices": 3414,
+    "triangles": 5892,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -281.685,
+        0,
+        -277.889
+      ],
+      "max": [
+        281.685,
+        22.72,
+        277.889
+      ],
+      "size": [
+        563.37,
+        22.72,
+        555.778
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 456,988 B (5,892 tris) -> WEB 104,924 B (5,892 tris, meshopt) / VR 110,972 B (5,892 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "c0d27da423d807da5be566ddbe4d434533fa652d4cb31a6eca970759e1730472",
+  "downloaded_at": "2026-12-26T06:56:05Z",
+  "verified_at": "2026-12-26T06:56:05Z",
+  "tags": [
+    "3dbag",
+    "netherlands",
+    "city",
+    "digital-twin",
+    "cityjson",
+    "lod2",
+    "europe",
+    "cc-by",
+    "도시",
+    "건축",
+    "유럽"
+  ],
+  "preview_image": "assets/city_tile/nl_3dbag_zaandam_zaanseschans/preview.png",
+  "turntable_image": "assets/city_tile/nl_3dbag_zaandam_zaanseschans/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 28884,
+      "vertices": 1325,
+      "triangles": 1997,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "bc9ca40dfe4f0a0345c681e66e37f6e481b046b244c82130fe07b206f80c787a",
+      "repo_file": "assets/city_tile/nl_3dbag_zaandam_zaanseschans/nl_3dbag_zaandam_zaanseschans_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_zaandam_zaanseschans/nl_3dbag_zaandam_zaanseschans_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 425280,
+      "vertices": 17676,
+      "triangles": 5892,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "5a2ea97360a1a21d3a92329cfc6f9fadfaa450694d9fc7765dc47e36304c08f3"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 425280,
+      "vertices": 17676,
+      "triangles": 5892,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "5a2ea97360a1a21d3a92329cfc6f9fadfaa450694d9fc7765dc47e36304c08f3"
+    },
+    "SOURCE": {
+      "format": "JSON",
+      "file_size": 456988,
+      "vertices": 3414,
+      "triangles": 5892,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "c0d27da423d807da5be566ddbe4d434533fa652d4cb31a6eca970759e1730472"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 110972,
+      "vertices": 17676,
+      "triangles": 5892,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "d002ce402262a4935c2fb5018b5846ad23149213fd832646c1d3d06065e988e8",
+      "repo_file": "assets/city_tile/nl_3dbag_zaandam_zaanseschans/nl_3dbag_zaandam_zaanseschans_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_zaandam_zaanseschans/nl_3dbag_zaandam_zaanseschans_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 104924,
+      "vertices": 17676,
+      "triangles": 5892,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "5faa66538ac52c0dd56d0a2cccaab5bcd1f47a60bfa41421df0bfac3f01903ea",
+      "repo_file": "assets/city_tile/nl_3dbag_zaandam_zaanseschans/nl_3dbag_zaandam_zaanseschans_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_zaandam_zaanseschans/nl_3dbag_zaandam_zaanseschans_web.glb"
+    }
+  }
+}

@@ -1,0 +1,149 @@
+{
+  "asset_id": "gso_tower_tumbling",
+  "name": "TOWER TUMBLING",
+  "name_ko": "TOWER TUMBLING (Google 실측 스캔)",
+  "description": "TOWER TUMBLING\nStack the rods and discs according to color or make various patterns to create a tower without falling.",
+  "description_ko": "Google Research 고해상도 포토그래메트리 실측 3D 스캔 (TOWER_TUMBLING).",
+  "category": "prop",
+  "subcategory": "photogrammetry_prop",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "",
+  "provider": "Google Research (Google Scanned Objects)",
+  "author": "Google Research",
+  "source_url": "https://app.gazebosim.org/GoogleResearch/fuel/models/TOWER_TUMBLING",
+  "original_download_url": "https://fuel.gazebosim.org/1.0/GoogleResearch/models/TOWER_TUMBLING/tip/TOWER_TUMBLING.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'TOWER TUMBLING' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/TOWER_TUMBLING) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'TOWER TUMBLING' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/TOWER_TUMBLING) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "OBJ",
+    "vertices": 7420,
+    "triangles": 12690,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0945,
+        0,
+        -0.1133
+      ],
+      "max": [
+        0.0945,
+        0.0823,
+        0.1133
+      ],
+      "size": [
+        0.1889,
+        0.0823,
+        0.2267
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 75.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 5,831,804 B (12,690 tris) -> WEB 95,560 B (12,690 tris, meshopt) / VR 36,340 B (5,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "a16507a01a70d72e39ffafa48c808554f4a1277d273ea15cb420b27653880138",
+  "downloaded_at": "2026-12-26T07:42:04Z",
+  "verified_at": "2026-12-26T07:42:04Z",
+  "tags": [
+    "cc-by",
+    "google-scanned-objects",
+    "생활용품",
+    "실측",
+    "photogrammetry",
+    "scan"
+  ],
+  "preview_image": "assets/prop/gso_tower_tumbling/preview.png",
+  "turntable_image": "assets/prop/gso_tower_tumbling/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 8672,
+      "vertices": 216,
+      "triangles": 398,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "d395acac8fba94911f1513f8719eb84f53ec8282932c684cd07f8ef14d2278e5",
+      "repo_file": "assets/prop/gso_tower_tumbling/gso_tower_tumbling_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_tower_tumbling/gso_tower_tumbling_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 331512,
+      "vertices": 7420,
+      "triangles": 12690,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "6d3ddb4adf4bcef25cf7be0b24ebf098e590dc753161323d5596541d6a15ef76"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 331512,
+      "vertices": 7420,
+      "triangles": 12690,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "6d3ddb4adf4bcef25cf7be0b24ebf098e590dc753161323d5596541d6a15ef76"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 5831804,
+      "vertices": 7420,
+      "triangles": 12690,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "a16507a01a70d72e39ffafa48c808554f4a1277d273ea15cb420b27653880138"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 36340,
+      "vertices": 2577,
+      "triangles": 5000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "96b0308510ae9c79ac2961448fc593365a3f3cf1be053268308b12368ee172d4",
+      "repo_file": "assets/prop/gso_tower_tumbling/gso_tower_tumbling_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_tower_tumbling/gso_tower_tumbling_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 95560,
+      "vertices": 7420,
+      "triangles": 12690,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "47f75852f7e691ef55ddbf4dab80c193425899eba854fb32f028ab1230134f4d",
+      "repo_file": "assets/prop/gso_tower_tumbling/gso_tower_tumbling_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_tower_tumbling/gso_tower_tumbling_web.glb"
+    }
+  }
+}

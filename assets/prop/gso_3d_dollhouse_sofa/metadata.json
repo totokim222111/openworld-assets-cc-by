@@ -1,0 +1,149 @@
+{
+  "asset_id": "gso_3d_dollhouse_sofa",
+  "name": "3D Dollhouse Sofa",
+  "name_ko": "3D Dollhouse Sofa (Google 실측 스캔)",
+  "description": "3D Dollhouse Sofa",
+  "description_ko": "Google Research 고해상도 포토그래메트리 실측 3D 스캔 (3D_Dollhouse_Sofa).",
+  "category": "prop",
+  "subcategory": "photogrammetry_prop",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "",
+  "provider": "Google Research (Google Scanned Objects)",
+  "author": "Google Research",
+  "source_url": "https://app.gazebosim.org/GoogleResearch/fuel/models/3D_Dollhouse_Sofa",
+  "original_download_url": "https://fuel.gazebosim.org/1.0/GoogleResearch/models/3D_Dollhouse_Sofa/tip/3D_Dollhouse_Sofa.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'3D Dollhouse Sofa' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/3D_Dollhouse_Sofa) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'3D Dollhouse Sofa' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/3D_Dollhouse_Sofa) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "OBJ",
+    "vertices": 7850,
+    "triangles": 15052,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.1048,
+        0,
+        -0.0511
+      ],
+      "max": [
+        0.1048,
+        0.0868,
+        0.0511
+      ],
+      "size": [
+        0.2096,
+        0.0868,
+        0.1023
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 75.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 11,709,964 B (15,052 tris) -> WEB 90,812 B (14,298 tris, meshopt) / VR 34,256 B (5,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "6acca58e1bfedd96ae5b425ec82ac958034717cb66a7571cd894774394f98270",
+  "downloaded_at": "2026-12-26T07:04:52Z",
+  "verified_at": "2026-12-26T07:04:52Z",
+  "tags": [
+    "cc-by",
+    "google-scanned-objects",
+    "생활용품",
+    "실측",
+    "photogrammetry",
+    "scan"
+  ],
+  "preview_image": "assets/prop/gso_3d_dollhouse_sofa/preview.png",
+  "turntable_image": "assets/prop/gso_3d_dollhouse_sofa/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 8472,
+      "vertices": 207,
+      "triangles": 400,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "af710f49306977641389552237ae202863285f6e6fac05bd3d7c4dd91f1d9fd7",
+      "repo_file": "assets/prop/gso_3d_dollhouse_sofa/gso_3d_dollhouse_sofa_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_3d_dollhouse_sofa/gso_3d_dollhouse_sofa_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 370156,
+      "vertices": 7850,
+      "triangles": 15052,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "cc860af022a1048990d6108e9bc08d79ab411ca3ec4d94900f7b29ce35b3be85"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 370156,
+      "vertices": 7850,
+      "triangles": 15052,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "cc860af022a1048990d6108e9bc08d79ab411ca3ec4d94900f7b29ce35b3be85"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 11709964,
+      "vertices": 7850,
+      "triangles": 15052,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "6acca58e1bfedd96ae5b425ec82ac958034717cb66a7571cd894774394f98270"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 34256,
+      "vertices": 2523,
+      "triangles": 5000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "e6bb3622bf4301c513784ef6c9030e02003a8ea42cae5aa3e9f24846ffda130c",
+      "repo_file": "assets/prop/gso_3d_dollhouse_sofa/gso_3d_dollhouse_sofa_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_3d_dollhouse_sofa/gso_3d_dollhouse_sofa_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 90812,
+      "vertices": 7195,
+      "triangles": 14298,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "0ff9be86dc099ccc0a678ceb5fe53bb419438211a3d7339e5362ddd4adcdab9e",
+      "repo_file": "assets/prop/gso_3d_dollhouse_sofa/gso_3d_dollhouse_sofa_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_3d_dollhouse_sofa/gso_3d_dollhouse_sofa_web.glb"
+    }
+  }
+}

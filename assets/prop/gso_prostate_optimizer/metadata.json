@@ -1,0 +1,149 @@
+{
+  "asset_id": "gso_prostate_optimizer",
+  "name": "Prostate Optimizer",
+  "name_ko": "Prostate Optimizer (Google 실측 스캔)",
+  "description": "Prostate Optimizer",
+  "description_ko": "Google Research 고해상도 포토그래메트리 실측 3D 스캔 (Prostate_Optimizer).",
+  "category": "prop",
+  "subcategory": "photogrammetry_prop",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "",
+  "provider": "Google Research (Google Scanned Objects)",
+  "author": "Google Research",
+  "source_url": "https://app.gazebosim.org/GoogleResearch/fuel/models/Prostate_Optimizer",
+  "original_download_url": "https://fuel.gazebosim.org/1.0/GoogleResearch/models/Prostate_Optimizer/tip/Prostate_Optimizer.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Prostate Optimizer' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/Prostate_Optimizer) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Prostate Optimizer' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/Prostate_Optimizer) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "OBJ",
+    "vertices": 9667,
+    "triangles": 18954,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0308,
+        0,
+        -0.0552
+      ],
+      "max": [
+        0.0308,
+        0.0611,
+        0.0552
+      ],
+      "size": [
+        0.0617,
+        0.0611,
+        0.1103
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 75.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 9,596,789 B (18,954 tris) -> WEB 96,360 B (15,000 tris, meshopt) / VR 34,668 B (5,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "dc58f6d3d98b4897b4917c2528132e6aebf32b959dae5fe5fba000e08e8d0a97",
+  "downloaded_at": "2026-12-26T08:23:29Z",
+  "verified_at": "2026-12-26T08:23:29Z",
+  "tags": [
+    "cc-by",
+    "google-scanned-objects",
+    "생활용품",
+    "실측",
+    "photogrammetry",
+    "scan"
+  ],
+  "preview_image": "assets/prop/gso_prostate_optimizer/preview.png",
+  "turntable_image": "assets/prop/gso_prostate_optimizer/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 8476,
+      "vertices": 207,
+      "triangles": 400,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "83dca207dce956095e28d2d322190dd8f270b69f53ee2c87d26f8c9dcbf87587",
+      "repo_file": "assets/prop/gso_prostate_optimizer/gso_prostate_optimizer_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_prostate_optimizer/gso_prostate_optimizer_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 460612,
+      "vertices": 9667,
+      "triangles": 18954,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "565079a9a11fb693a6bd2ae25c848c09ae306ce43bb138758bfc48ca6560e06c"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 460612,
+      "vertices": 9667,
+      "triangles": 18954,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "565079a9a11fb693a6bd2ae25c848c09ae306ce43bb138758bfc48ca6560e06c"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 9596789,
+      "vertices": 9667,
+      "triangles": 18954,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "dc58f6d3d98b4897b4917c2528132e6aebf32b959dae5fe5fba000e08e8d0a97"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 34668,
+      "vertices": 2507,
+      "triangles": 5000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "fb3b97d8c04be037ec7e7eb9f8b1ece69d4dfab079c859f709a5e50c72b87343",
+      "repo_file": "assets/prop/gso_prostate_optimizer/gso_prostate_optimizer_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_prostate_optimizer/gso_prostate_optimizer_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 96360,
+      "vertices": 7511,
+      "triangles": 15000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "e05c704e78793fde4fee29c5a634b58ae4834d0751f433bc73a8441889cb4509",
+      "repo_file": "assets/prop/gso_prostate_optimizer/gso_prostate_optimizer_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_prostate_optimizer/gso_prostate_optimizer_web.glb"
+    }
+  }
+}

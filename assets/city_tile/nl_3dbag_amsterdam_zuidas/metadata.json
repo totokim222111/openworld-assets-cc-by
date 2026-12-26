@@ -1,0 +1,154 @@
+{
+  "asset_id": "nl_3dbag_amsterdam_zuidas",
+  "name": "Amsterdam Zuidas Financial District 3DBAG LoD2.2 Tile",
+  "name_ko": "네덜란드 암스테르담 자위다스 고층지구 3DBAG 실측 타일",
+  "description": "Real-world LoD 2.2 3D city building tile from Netherlands 3DBAG OGC Features API (Amsterdam, Netherlands, CC BY 4.0).",
+  "description_ko": "네덜란드 3DBAG 공식 API에서 수집한 실측 LoD2.2 3D 도시 건축 타일 (Amsterdam, Netherlands, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "european_city",
+  "asset_tier": "S",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Amsterdam, Netherlands",
+  "provider": "3DBAG (TU Delft / 3D Geoinformation)",
+  "author": "3D Geoinformation Research Group, TU Delft (3DBAG)",
+  "source_url": "https://3dbag.nl/en/download",
+  "original_download_url": "https://api.3dbag.nl/collections/pand/items?bbox=119900,483100,120400,483600&limit=45",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Amsterdam Zuidas Financial District 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Amsterdam Zuidas Financial District 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "CityJSON/GLB",
+    "vertices": 21673,
+    "triangles": 40766,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -317.163,
+        0,
+        -282.928
+      ],
+      "max": [
+        317.163,
+        111.048,
+        282.928
+      ],
+      "size": [
+        634.326,
+        111.048,
+        565.856
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 2,544,139 B (40,766 tris) -> WEB 696,668 B (40,766 tris, meshopt) / VR 608,024 B (39,991 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "c649a0220f456a5d70a3ba2da80d6165bdef6314b152f8f4f39882f654933d47",
+  "downloaded_at": "2026-12-26T06:55:18Z",
+  "verified_at": "2026-12-26T06:55:18Z",
+  "tags": [
+    "3dbag",
+    "netherlands",
+    "city",
+    "digital-twin",
+    "cityjson",
+    "lod2",
+    "europe",
+    "cc-by",
+    "도시",
+    "건축",
+    "유럽"
+  ],
+  "preview_image": "assets/city_tile/nl_3dbag_amsterdam_zuidas/preview.png",
+  "turntable_image": "assets/city_tile/nl_3dbag_amsterdam_zuidas/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 26356,
+      "vertices": 1117,
+      "triangles": 1993,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "93ab03725d3928dbf80e783250d960c69720d8c903efe383c353a8e5a77e5a14",
+      "repo_file": "assets/city_tile/nl_3dbag_amsterdam_zuidas/nl_3dbag_amsterdam_zuidas_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_amsterdam_zuidas/nl_3dbag_amsterdam_zuidas_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 2936204,
+      "vertices": 122298,
+      "triangles": 40766,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "3253c20bdad2820b93642f1d99237b3ae5798ba1a8812e17d1f2a1eb0570b69d"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 2936204,
+      "vertices": 122298,
+      "triangles": 40766,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "3253c20bdad2820b93642f1d99237b3ae5798ba1a8812e17d1f2a1eb0570b69d"
+    },
+    "SOURCE": {
+      "format": "JSON",
+      "file_size": 2544139,
+      "vertices": 21673,
+      "triangles": 40766,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "c649a0220f456a5d70a3ba2da80d6165bdef6314b152f8f4f39882f654933d47"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 608024,
+      "vertices": 98148,
+      "triangles": 39991,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "915a9c48ba28887d21275a851f64d2fdf319097dd285cba946eeec145e93a927",
+      "repo_file": "assets/city_tile/nl_3dbag_amsterdam_zuidas/nl_3dbag_amsterdam_zuidas_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_amsterdam_zuidas/nl_3dbag_amsterdam_zuidas_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 696668,
+      "vertices": 122298,
+      "triangles": 40766,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "7e410b90798e4b88cb81f36821dd13345e2d6a8f21f0285a65bb8c819b33d947",
+      "repo_file": "assets/city_tile/nl_3dbag_amsterdam_zuidas/nl_3dbag_amsterdam_zuidas_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_amsterdam_zuidas/nl_3dbag_amsterdam_zuidas_web.glb"
+    }
+  }
+}

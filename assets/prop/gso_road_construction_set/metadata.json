@@ -1,0 +1,149 @@
+{
+  "asset_id": "gso_road_construction_set",
+  "name": "ROAD CONSTRUCTION SET",
+  "name_ko": "ROAD CONSTRUCTION SET (Google 실측 스캔)",
+  "description": "ROAD CONSTRUCTION SET",
+  "description_ko": "Google Research 고해상도 포토그래메트리 실측 3D 스캔 (ROAD_CONSTRUCTION_SET).",
+  "category": "prop",
+  "subcategory": "photogrammetry_prop",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "",
+  "provider": "Google Research (Google Scanned Objects)",
+  "author": "Google Research",
+  "source_url": "https://app.gazebosim.org/GoogleResearch/fuel/models/ROAD_CONSTRUCTION_SET",
+  "original_download_url": "https://fuel.gazebosim.org/1.0/GoogleResearch/models/ROAD_CONSTRUCTION_SET/tip/ROAD_CONSTRUCTION_SET.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'ROAD CONSTRUCTION SET' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/ROAD_CONSTRUCTION_SET) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'ROAD CONSTRUCTION SET' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/ROAD_CONSTRUCTION_SET) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "OBJ",
+    "vertices": 13329,
+    "triangles": 22310,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0694,
+        0,
+        -0.0281
+      ],
+      "max": [
+        0.0694,
+        0.1593,
+        0.0281
+      ],
+      "size": [
+        0.1387,
+        0.1593,
+        0.0561
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 75.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 7,728,150 B (22,310 tris) -> WEB 102,048 B (15,000 tris, meshopt) / VR 36,568 B (5,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "d7968b4a71b8181ee70d16b2a8f0bfa44367c80d0d05d921461cd3e981babf81",
+  "downloaded_at": "2026-12-26T08:15:40Z",
+  "verified_at": "2026-12-26T08:15:40Z",
+  "tags": [
+    "cc-by",
+    "google-scanned-objects",
+    "생활용품",
+    "실측",
+    "photogrammetry",
+    "scan"
+  ],
+  "preview_image": "assets/prop/gso_road_construction_set/preview.png",
+  "turntable_image": "assets/prop/gso_road_construction_set/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10092,
+      "vertices": 265,
+      "triangles": 438,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "f398b007db2648c53ba8ec49a151a57c74abab784762d12c35a6a5ed5387e72d",
+      "repo_file": "assets/prop/gso_road_construction_set/gso_road_construction_set_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_road_construction_set/gso_road_construction_set_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 588764,
+      "vertices": 13329,
+      "triangles": 22310,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "cc0c221048f5a3207820cdec11c33ca93529f77fb0e15d0b474f10dce9dfd55c"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 588764,
+      "vertices": 13329,
+      "triangles": 22310,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "cc0c221048f5a3207820cdec11c33ca93529f77fb0e15d0b474f10dce9dfd55c"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 7728150,
+      "vertices": 13329,
+      "triangles": 22310,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "d7968b4a71b8181ee70d16b2a8f0bfa44367c80d0d05d921461cd3e981babf81"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 36568,
+      "vertices": 2588,
+      "triangles": 5000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "baf35d20209b05c41902e41c2d4b0141e59af3414b5fa019d3a85d46b9d4da84",
+      "repo_file": "assets/prop/gso_road_construction_set/gso_road_construction_set_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_road_construction_set/gso_road_construction_set_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 102048,
+      "vertices": 7672,
+      "triangles": 15000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "d04dfab088a4712cd6bd08fbf2ead2a14ed78afb97afdd0ee3c68ff80b2db51f",
+      "repo_file": "assets/prop/gso_road_construction_set/gso_road_construction_set_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_road_construction_set/gso_road_construction_set_web.glb"
+    }
+  }
+}

@@ -1,0 +1,149 @@
+{
+  "asset_id": "gso_sony_downloadable_loops",
+  "name": "Sony Downloadable Loops",
+  "name_ko": "Sony Downloadable Loops (Google 실측 스캔)",
+  "description": "Sony Downloadable Loops",
+  "description_ko": "Google Research 고해상도 포토그래메트리 실측 3D 스캔 (Sony_Downloadable_Loops).",
+  "category": "prop",
+  "subcategory": "photogrammetry_prop",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "",
+  "provider": "Google Research (Google Scanned Objects)",
+  "author": "Google Research",
+  "source_url": "https://app.gazebosim.org/GoogleResearch/fuel/models/Sony_Downloadable_Loops",
+  "original_download_url": "https://fuel.gazebosim.org/1.0/GoogleResearch/models/Sony_Downloadable_Loops/tip/Sony_Downloadable_Loops.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Sony Downloadable Loops' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/Sony_Downloadable_Loops) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Sony Downloadable Loops' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/Sony_Downloadable_Loops) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "OBJ",
+    "vertices": 3906,
+    "triangles": 7502,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0698,
+        0,
+        -0.0976
+      ],
+      "max": [
+        0.0698,
+        0.0352,
+        0.0976
+      ],
+      "size": [
+        0.1395,
+        0.0352,
+        0.1952
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 75.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 12,602,094 B (7,502 tris) -> WEB 46,132 B (7,502 tris, meshopt) / VR 31,244 B (5,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "fc791ac9dd7a91d297d5e2766920735835d227e9b89c34da59bafaea0574b73a",
+  "downloaded_at": "2026-12-26T07:48:13Z",
+  "verified_at": "2026-12-26T07:48:13Z",
+  "tags": [
+    "cc-by",
+    "google-scanned-objects",
+    "생활용품",
+    "실측",
+    "photogrammetry",
+    "scan"
+  ],
+  "preview_image": "assets/prop/gso_sony_downloadable_loops/preview.png",
+  "turntable_image": "assets/prop/gso_sony_downloadable_loops/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 8352,
+      "vertices": 202,
+      "triangles": 400,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "3fb92438e4a9f1b07414c31b7412fcfa7f61173a303a52727b99ab07b1601ae5",
+      "repo_file": "assets/prop/gso_sony_downloadable_loops/gso_sony_downloadable_loops_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_sony_downloadable_loops/gso_sony_downloadable_loops_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 184916,
+      "vertices": 3906,
+      "triangles": 7502,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "fa62710653dc50eb7cb80730ea0c7ac8224f8ffc7a5a435f50af6358b7f80b71"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 184916,
+      "vertices": 3906,
+      "triangles": 7502,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "fa62710653dc50eb7cb80730ea0c7ac8224f8ffc7a5a435f50af6358b7f80b71"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 12602094,
+      "vertices": 3906,
+      "triangles": 7502,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "fc791ac9dd7a91d297d5e2766920735835d227e9b89c34da59bafaea0574b73a"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 31244,
+      "vertices": 2506,
+      "triangles": 5000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "902d801d8c9be092074804ba3207bcc0cd0170b55a64c1d21cc97a4d58831f2d",
+      "repo_file": "assets/prop/gso_sony_downloadable_loops/gso_sony_downloadable_loops_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_sony_downloadable_loops/gso_sony_downloadable_loops_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 46132,
+      "vertices": 3906,
+      "triangles": 7502,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "35d2f1b2fbc2928144603a1c64ec2d2ded96ea9df7baffcfcc2122148a442c85",
+      "repo_file": "assets/prop/gso_sony_downloadable_loops/gso_sony_downloadable_loops_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_sony_downloadable_loops/gso_sony_downloadable_loops_web.glb"
+    }
+  }
+}

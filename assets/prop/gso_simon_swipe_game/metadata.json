@@ -1,0 +1,149 @@
+{
+  "asset_id": "gso_simon_swipe_game",
+  "name": "Simon Swipe Game",
+  "name_ko": "Simon Swipe Game (Google 실측 스캔)",
+  "description": "Simon Swipe Game",
+  "description_ko": "Google Research 고해상도 포토그래메트리 실측 3D 스캔 (Simon_Swipe_Game).",
+  "category": "prop",
+  "subcategory": "photogrammetry_prop",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "",
+  "provider": "Google Research (Google Scanned Objects)",
+  "author": "Google Research",
+  "source_url": "https://app.gazebosim.org/GoogleResearch/fuel/models/Simon_Swipe_Game",
+  "original_download_url": "https://fuel.gazebosim.org/1.0/GoogleResearch/models/Simon_Swipe_Game/tip/Simon_Swipe_Game.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Simon Swipe Game' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/Simon_Swipe_Game) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Simon Swipe Game' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/Simon_Swipe_Game) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "OBJ",
+    "vertices": 11127,
+    "triangles": 20590,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.1146,
+        0,
+        -0.0238
+      ],
+      "max": [
+        0.1146,
+        0.2289,
+        0.0238
+      ],
+      "size": [
+        0.2291,
+        0.2289,
+        0.0477
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 75.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 4,503,742 B (20,590 tris) -> WEB 99,740 B (15,000 tris, meshopt) / VR 36,352 B (4,998 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "48c1c6ad4e4c5a37ad971618d2695ef5e7dc5430df61d52a3c485592e3c17fde",
+  "downloaded_at": "2026-12-26T07:49:32Z",
+  "verified_at": "2026-12-26T07:49:32Z",
+  "tags": [
+    "cc-by",
+    "google-scanned-objects",
+    "생활용품",
+    "실측",
+    "photogrammetry",
+    "scan"
+  ],
+  "preview_image": "assets/prop/gso_simon_swipe_game/preview.png",
+  "turntable_image": "assets/prop/gso_simon_swipe_game/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 9188,
+      "vertices": 235,
+      "triangles": 408,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "3ef4cf11cc0feeada16e22c10b37581e32361f7b8e8a7d68416d0c1743be16cc",
+      "repo_file": "assets/prop/gso_simon_swipe_game/gso_simon_swipe_game_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_simon_swipe_game/gso_simon_swipe_game_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 515284,
+      "vertices": 11127,
+      "triangles": 20590,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "1e5d8499beac73d0dcb8e40ee33a4f6960c01314274fca9c620502613f235edc"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 515284,
+      "vertices": 11127,
+      "triangles": 20590,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "1e5d8499beac73d0dcb8e40ee33a4f6960c01314274fca9c620502613f235edc"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 4503742,
+      "vertices": 11127,
+      "triangles": 20590,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "48c1c6ad4e4c5a37ad971618d2695ef5e7dc5430df61d52a3c485592e3c17fde"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 36352,
+      "vertices": 2578,
+      "triangles": 4998,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "136dab18bebbd103e18ca85333f123d87e40b685b8c059dc2b468c775e9e220b",
+      "repo_file": "assets/prop/gso_simon_swipe_game/gso_simon_swipe_game_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_simon_swipe_game/gso_simon_swipe_game_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 99740,
+      "vertices": 7653,
+      "triangles": 15000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "599cc2d26ec9e1e2e0e27e43067ae1c62e82501b4331b1345f3a98097fbb3dfe",
+      "repo_file": "assets/prop/gso_simon_swipe_game/gso_simon_swipe_game_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_simon_swipe_game/gso_simon_swipe_game_web.glb"
+    }
+  }
+}

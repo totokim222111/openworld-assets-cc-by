@@ -1,0 +1,154 @@
+{
+  "asset_id": "nl_3dbag_roermond_munster",
+  "name": "Roermond Munster Square 3DBAG LoD2.2 Tile",
+  "name_ko": "네덜란드 루르몬트 구도심 3DBAG 실측 타일",
+  "description": "Real-world LoD 2.2 3D city building tile from Netherlands 3DBAG OGC Features API (Roermond, Netherlands, CC BY 4.0).",
+  "description_ko": "네덜란드 3DBAG 공식 API에서 수집한 실측 LoD2.2 3D 도시 건축 타일 (Roermond, Netherlands, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "european_city",
+  "asset_tier": "S",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Roermond, Netherlands",
+  "provider": "3DBAG (TU Delft / 3D Geoinformation)",
+  "author": "3D Geoinformation Research Group, TU Delft (3DBAG)",
+  "source_url": "https://3dbag.nl/en/download",
+  "original_download_url": "https://api.3dbag.nl/collections/pand/items?bbox=196800,355900,197200,356300&limit=45",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Roermond Munster Square 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Roermond Munster Square 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "CityJSON/GLB",
+    "vertices": 2672,
+    "triangles": 4697,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -197.2565,
+        0,
+        -63.389
+      ],
+      "max": [
+        197.2565,
+        42.92,
+        63.389
+      ],
+      "size": [
+        394.513,
+        42.92,
+        126.778
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 405,188 B (4,697 tris) -> WEB 85,460 B (4,697 tris, meshopt) / VR 90,308 B (4,697 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "6de33c692b6d2483a6aeb98a0b94b24d2990b2bbc62a1d7c7b212b9a7173d4b2",
+  "downloaded_at": "2026-12-26T06:56:18Z",
+  "verified_at": "2026-12-26T06:56:18Z",
+  "tags": [
+    "3dbag",
+    "netherlands",
+    "city",
+    "digital-twin",
+    "cityjson",
+    "lod2",
+    "europe",
+    "cc-by",
+    "도시",
+    "건축",
+    "유럽"
+  ],
+  "preview_image": "assets/city_tile/nl_3dbag_roermond_munster/preview.png",
+  "turntable_image": "assets/city_tile/nl_3dbag_roermond_munster/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 27580,
+      "vertices": 1215,
+      "triangles": 2000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "d555ddb1fc47ec3bc75d83085d4ed8919310a8df8947e9d1649ae9595c39b28b",
+      "repo_file": "assets/city_tile/nl_3dbag_roermond_munster/nl_3dbag_roermond_munster_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_roermond_munster/nl_3dbag_roermond_munster_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 339244,
+      "vertices": 14091,
+      "triangles": 4697,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "768723098c21a8653cc030b2ef9e9bd1bdf5c2a015415b8ac5a15123b1bfd6f6"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 339244,
+      "vertices": 14091,
+      "triangles": 4697,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "768723098c21a8653cc030b2ef9e9bd1bdf5c2a015415b8ac5a15123b1bfd6f6"
+    },
+    "SOURCE": {
+      "format": "JSON",
+      "file_size": 405188,
+      "vertices": 2672,
+      "triangles": 4697,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "6de33c692b6d2483a6aeb98a0b94b24d2990b2bbc62a1d7c7b212b9a7173d4b2"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 90308,
+      "vertices": 14091,
+      "triangles": 4697,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "c49a2ebcd012868c5c757dcfee888b94e4858eeddcf08a1ad8834949a2dfbf69",
+      "repo_file": "assets/city_tile/nl_3dbag_roermond_munster/nl_3dbag_roermond_munster_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_roermond_munster/nl_3dbag_roermond_munster_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 85460,
+      "vertices": 14091,
+      "triangles": 4697,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "cd230d75f5a29b9ffceb21dfac8f7d082984da82a836f431bdc26c9c7da025aa",
+      "repo_file": "assets/city_tile/nl_3dbag_roermond_munster/nl_3dbag_roermond_munster_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_roermond_munster/nl_3dbag_roermond_munster_web.glb"
+    }
+  }
+}

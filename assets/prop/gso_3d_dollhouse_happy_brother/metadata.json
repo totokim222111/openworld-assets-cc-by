@@ -1,0 +1,149 @@
+{
+  "asset_id": "gso_3d_dollhouse_happy_brother",
+  "name": "3D Dollhouse Happy Brother",
+  "name_ko": "3D Dollhouse Happy Brother (Google 실측 스캔)",
+  "description": "3D Dollhouse Happy Brother",
+  "description_ko": "Google Research 고해상도 포토그래메트리 실측 3D 스캔 (3D_Dollhouse_Happy_Brother).",
+  "category": "prop",
+  "subcategory": "photogrammetry_prop",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "",
+  "provider": "Google Research (Google Scanned Objects)",
+  "author": "Google Research",
+  "source_url": "https://app.gazebosim.org/GoogleResearch/fuel/models/3D_Dollhouse_Happy_Brother",
+  "original_download_url": "https://fuel.gazebosim.org/1.0/GoogleResearch/models/3D_Dollhouse_Happy_Brother/tip/3D_Dollhouse_Happy_Brother.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'3D Dollhouse Happy Brother' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/3D_Dollhouse_Happy_Brother) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'3D Dollhouse Happy Brother' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/3D_Dollhouse_Happy_Brother) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "OBJ",
+    "vertices": 7514,
+    "triangles": 14142,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0297,
+        0,
+        -0.0478
+      ],
+      "max": [
+        0.0297,
+        0.0308,
+        0.0478
+      ],
+      "size": [
+        0.0594,
+        0.0308,
+        0.0955
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 75.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 6,189,525 B (14,142 tris) -> WEB 98,040 B (14,142 tris, meshopt) / VR 35,260 B (5,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "342f6e7276e7debf19d557b35cebef1ecf5763fd9b79ed88e70c5e4c7ab8e2d2",
+  "downloaded_at": "2026-12-26T07:05:46Z",
+  "verified_at": "2026-12-26T07:05:46Z",
+  "tags": [
+    "cc-by",
+    "google-scanned-objects",
+    "생활용품",
+    "실측",
+    "photogrammetry",
+    "scan"
+  ],
+  "preview_image": "assets/prop/gso_3d_dollhouse_happy_brother/preview.png",
+  "turntable_image": "assets/prop/gso_3d_dollhouse_happy_brother/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 8376,
+      "vertices": 203,
+      "triangles": 400,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "8974cb82e981a37fde7d8efbaaff93bdf970721adfd766e49d1a11c3468c62f1",
+      "repo_file": "assets/prop/gso_3d_dollhouse_happy_brother/gso_3d_dollhouse_happy_brother_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_3d_dollhouse_happy_brother/gso_3d_dollhouse_happy_brother_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 351196,
+      "vertices": 7514,
+      "triangles": 14142,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "f3d13d30cbe28a7672de2349c8226e0074777f002c80f177e77f78361f9c2bcd"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 351196,
+      "vertices": 7514,
+      "triangles": 14142,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "f3d13d30cbe28a7672de2349c8226e0074777f002c80f177e77f78361f9c2bcd"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 6189525,
+      "vertices": 7514,
+      "triangles": 14142,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "342f6e7276e7debf19d557b35cebef1ecf5763fd9b79ed88e70c5e4c7ab8e2d2"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 35260,
+      "vertices": 2507,
+      "triangles": 5000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "e08eb68386a0028c6331b4f53c9a6df53350b515933bb1ed9947f3ed126d23d8",
+      "repo_file": "assets/prop/gso_3d_dollhouse_happy_brother/gso_3d_dollhouse_happy_brother_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_3d_dollhouse_happy_brother/gso_3d_dollhouse_happy_brother_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 98040,
+      "vertices": 7514,
+      "triangles": 14142,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "7acc537d017e4992379af435f8d2d93af47080dfc7e4860dc305be4c97b8bd15",
+      "repo_file": "assets/prop/gso_3d_dollhouse_happy_brother/gso_3d_dollhouse_happy_brother_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_3d_dollhouse_happy_brother/gso_3d_dollhouse_happy_brother_web.glb"
+    }
+  }
+}

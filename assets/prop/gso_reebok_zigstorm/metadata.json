@@ -1,0 +1,149 @@
+{
+  "asset_id": "gso_reebok_zigstorm",
+  "name": "Reebok ZIGSTORM",
+  "name_ko": "Reebok ZIGSTORM (Google 실측 스캔)",
+  "description": "Reebok ZIGSTORM",
+  "description_ko": "Google Research 고해상도 포토그래메트리 실측 3D 스캔 (Reebok_ZIGSTORM).",
+  "category": "prop",
+  "subcategory": "photogrammetry_prop",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "",
+  "provider": "Google Research (Google Scanned Objects)",
+  "author": "Google Research",
+  "source_url": "https://app.gazebosim.org/GoogleResearch/fuel/models/Reebok_ZIGSTORM",
+  "original_download_url": "https://fuel.gazebosim.org/1.0/GoogleResearch/models/Reebok_ZIGSTORM/tip/Reebok_ZIGSTORM.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Reebok ZIGSTORM' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/Reebok_ZIGSTORM) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Reebok ZIGSTORM' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/Reebok_ZIGSTORM) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "OBJ",
+    "vertices": 13586,
+    "triangles": 23022,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.1305,
+        0,
+        -0.0568
+      ],
+      "max": [
+        0.1305,
+        0.1037,
+        0.0568
+      ],
+      "size": [
+        0.2609,
+        0.1037,
+        0.1136
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 75.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 4,237,530 B (23,022 tris) -> WEB 101,596 B (15,000 tris, meshopt) / VR 36,176 B (5,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "8aa946bd369dc8a3d09bac633407e4b7d966b65e7d5589a037c4ef441ab81be9",
+  "downloaded_at": "2026-12-26T07:59:20Z",
+  "verified_at": "2026-12-26T07:59:20Z",
+  "tags": [
+    "cc-by",
+    "google-scanned-objects",
+    "생활용품",
+    "실측",
+    "photogrammetry",
+    "scan"
+  ],
+  "preview_image": "assets/prop/gso_reebok_zigstorm/preview.png",
+  "turntable_image": "assets/prop/gso_reebok_zigstorm/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 9612,
+      "vertices": 240,
+      "triangles": 458,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "c54a4ef06aa248ee6e10357151e69a7132c40b80eac49c6ffac73403dc88822e",
+      "repo_file": "assets/prop/gso_reebok_zigstorm/gso_reebok_zigstorm_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_reebok_zigstorm/gso_reebok_zigstorm_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 603480,
+      "vertices": 13586,
+      "triangles": 23022,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "46479b3d61767351c39757a07c560fb75c861f879f86cc94a2a73906ab6c53ff"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 603480,
+      "vertices": 13586,
+      "triangles": 23022,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "46479b3d61767351c39757a07c560fb75c861f879f86cc94a2a73906ab6c53ff"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 4237530,
+      "vertices": 13586,
+      "triangles": 23022,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "8aa946bd369dc8a3d09bac633407e4b7d966b65e7d5589a037c4ef441ab81be9"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 36176,
+      "vertices": 2539,
+      "triangles": 5000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "df2e5e9ac6a8dba8fe0314083136e11db8b429b4a9e1edf34597e87fa95fc981",
+      "repo_file": "assets/prop/gso_reebok_zigstorm/gso_reebok_zigstorm_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_reebok_zigstorm/gso_reebok_zigstorm_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 101596,
+      "vertices": 7588,
+      "triangles": 15000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "14d7a36b16d7f003d6d7011ef19f18ed6b1ecc86cdcea5e08c161113a647cf5f",
+      "repo_file": "assets/prop/gso_reebok_zigstorm/gso_reebok_zigstorm_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_reebok_zigstorm/gso_reebok_zigstorm_web.glb"
+    }
+  }
+}

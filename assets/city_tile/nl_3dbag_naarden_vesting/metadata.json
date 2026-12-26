@@ -1,0 +1,154 @@
+{
+  "asset_id": "nl_3dbag_naarden_vesting",
+  "name": "Naarden Star Fortress 3DBAG LoD2.2 Tile",
+  "name_ko": "네덜란드 나르던 성곽도시(별요새) 3DBAG 실측 타일",
+  "description": "Real-world LoD 2.2 3D city building tile from Netherlands 3DBAG OGC Features API (Naarden, Netherlands, CC BY 4.0).",
+  "description_ko": "네덜란드 3DBAG 공식 API에서 수집한 실측 LoD2.2 3D 도시 건축 타일 (Naarden, Netherlands, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "european_city",
+  "asset_tier": "S",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Naarden, Netherlands",
+  "provider": "3DBAG (TU Delft / 3D Geoinformation)",
+  "author": "3D Geoinformation Research Group, TU Delft (3DBAG)",
+  "source_url": "https://3dbag.nl/en/download",
+  "original_download_url": "https://api.3dbag.nl/collections/pand/items?bbox=139600,478400,140100,478900&limit=45",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Naarden Star Fortress 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Naarden Star Fortress 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "CityJSON/GLB",
+    "vertices": 1411,
+    "triangles": 2318,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -182.226,
+        0,
+        -223.3635
+      ],
+      "max": [
+        182.226,
+        14.096,
+        223.3635
+      ],
+      "size": [
+        364.452,
+        14.096,
+        446.727
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 277,417 B (2,318 tris) -> WEB 43,760 B (2,318 tris, meshopt) / VR 46,224 B (2,318 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "259c90c7387ee30461c197c0d57a7f2be4fe2cb793b90521dfd9bc72100aeb83",
+  "downloaded_at": "2026-12-26T06:54:55Z",
+  "verified_at": "2026-12-26T06:54:55Z",
+  "tags": [
+    "3dbag",
+    "netherlands",
+    "city",
+    "digital-twin",
+    "cityjson",
+    "lod2",
+    "europe",
+    "cc-by",
+    "도시",
+    "건축",
+    "유럽"
+  ],
+  "preview_image": "assets/city_tile/nl_3dbag_naarden_vesting/preview.png",
+  "turntable_image": "assets/city_tile/nl_3dbag_naarden_vesting/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 27944,
+      "vertices": 1246,
+      "triangles": 1999,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "671d32ca4a4557c66e6c290e3c33993b525670ffae7de41bede2321b454f0703",
+      "repo_file": "assets/city_tile/nl_3dbag_naarden_vesting/nl_3dbag_naarden_vesting_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_naarden_vesting/nl_3dbag_naarden_vesting_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 167948,
+      "vertices": 6954,
+      "triangles": 2318,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "ccade279a18d7fdd0093e750f73341cbe87f0be5fdfe33d26a1ad1f10eabf1bd"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 167948,
+      "vertices": 6954,
+      "triangles": 2318,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "ccade279a18d7fdd0093e750f73341cbe87f0be5fdfe33d26a1ad1f10eabf1bd"
+    },
+    "SOURCE": {
+      "format": "JSON",
+      "file_size": 277417,
+      "vertices": 1411,
+      "triangles": 2318,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "259c90c7387ee30461c197c0d57a7f2be4fe2cb793b90521dfd9bc72100aeb83"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 46224,
+      "vertices": 6954,
+      "triangles": 2318,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "46f008e17d6b23a8976dac263989b757015d5b0bc4714f038feb0e1d3ff53ec4",
+      "repo_file": "assets/city_tile/nl_3dbag_naarden_vesting/nl_3dbag_naarden_vesting_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_naarden_vesting/nl_3dbag_naarden_vesting_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 43760,
+      "vertices": 6954,
+      "triangles": 2318,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "4b2822dd740d6caaf0f709f0ac88b2abf99610ecdf77bc2c074cf593e7c8ef3e",
+      "repo_file": "assets/city_tile/nl_3dbag_naarden_vesting/nl_3dbag_naarden_vesting_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_naarden_vesting/nl_3dbag_naarden_vesting_web.glb"
+    }
+  }
+}

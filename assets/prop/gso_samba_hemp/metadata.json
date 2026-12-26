@@ -1,0 +1,149 @@
+{
+  "asset_id": "gso_samba_hemp",
+  "name": "SAMBA HEMP",
+  "name_ko": "SAMBA HEMP (Google 실측 스캔)",
+  "description": "SAMBA HEMP",
+  "description_ko": "Google Research 고해상도 포토그래메트리 실측 3D 스캔 (SAMBA_HEMP).",
+  "category": "prop",
+  "subcategory": "photogrammetry_prop",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "",
+  "provider": "Google Research (Google Scanned Objects)",
+  "author": "Google Research",
+  "source_url": "https://app.gazebosim.org/GoogleResearch/fuel/models/SAMBA_HEMP",
+  "original_download_url": "https://fuel.gazebosim.org/1.0/GoogleResearch/models/SAMBA_HEMP/tip/SAMBA_HEMP.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'SAMBA HEMP' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/SAMBA_HEMP) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'SAMBA HEMP' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/SAMBA_HEMP) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "OBJ",
+    "vertices": 16167,
+    "triangles": 28556,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0511,
+        0,
+        -0.0548
+      ],
+      "max": [
+        0.0511,
+        0.29,
+        0.0548
+      ],
+      "size": [
+        0.1022,
+        0.29,
+        0.1095
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 75.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 6,464,017 B (28,556 tris) -> WEB 103,068 B (15,000 tris, meshopt) / VR 37,236 B (5,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "3bad5cfbb78cb422035ce6ac861ba1777db5823d583d3998f72e7b7108519334",
+  "downloaded_at": "2026-12-26T07:57:48Z",
+  "verified_at": "2026-12-26T07:57:48Z",
+  "tags": [
+    "cc-by",
+    "google-scanned-objects",
+    "생활용품",
+    "실측",
+    "photogrammetry",
+    "scan"
+  ],
+  "preview_image": "assets/prop/gso_samba_hemp/preview.png",
+  "turntable_image": "assets/prop/gso_samba_hemp/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 14412,
+      "vertices": 412,
+      "triangles": 570,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "f0137feb3b70d37eb708dab57c6abd4e3637badfe50ba3c68ea0e525fad9fed4",
+      "repo_file": "assets/prop/gso_samba_hemp/gso_samba_hemp_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_samba_hemp/gso_samba_hemp_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 731832,
+      "vertices": 16167,
+      "triangles": 28556,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "c4d04fa8587ea355bab2f84bbc658ff673625f5a07deadc0256e00b6277ccf44"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 731832,
+      "vertices": 16167,
+      "triangles": 28556,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "c4d04fa8587ea355bab2f84bbc658ff673625f5a07deadc0256e00b6277ccf44"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 6464017,
+      "vertices": 16167,
+      "triangles": 28556,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "3bad5cfbb78cb422035ce6ac861ba1777db5823d583d3998f72e7b7108519334"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 37236,
+      "vertices": 2677,
+      "triangles": 5000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "29f802fdc6ded8711851b1e16e89ba571cb0d5c52879e2f2941fb265c58d2d89",
+      "repo_file": "assets/prop/gso_samba_hemp/gso_samba_hemp_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_samba_hemp/gso_samba_hemp_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 103068,
+      "vertices": 7808,
+      "triangles": 15000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "6c6feec8a913315a4232668cf965852ae5d212ea6188f86faabdc7adc4e63f7a",
+      "repo_file": "assets/prop/gso_samba_hemp/gso_samba_hemp_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_samba_hemp/gso_samba_hemp_web.glb"
+    }
+  }
+}

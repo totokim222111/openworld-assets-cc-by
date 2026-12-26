@@ -1,0 +1,154 @@
+{
+  "asset_id": "nl_3dbag_brielle_vesting",
+  "name": "Brielle Historic Star Fortress 3DBAG LoD2.2 Tile",
+  "name_ko": "네덜란드 브릴러 요새도시 3DBAG 실측 타일",
+  "description": "Real-world LoD 2.2 3D city building tile from Netherlands 3DBAG OGC Features API (Brielle, Netherlands, CC BY 4.0).",
+  "description_ko": "네덜란드 3DBAG 공식 API에서 수집한 실측 LoD2.2 3D 도시 건축 타일 (Brielle, Netherlands, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "european_city",
+  "asset_tier": "S",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Brielle, Netherlands",
+  "provider": "3DBAG (TU Delft / 3D Geoinformation)",
+  "author": "3D Geoinformation Research Group, TU Delft (3DBAG)",
+  "source_url": "https://3dbag.nl/en/download",
+  "original_download_url": "https://api.3dbag.nl/collections/pand/items?bbox=70400,435200,70900,435700&limit=45",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Brielle Historic Star Fortress 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Brielle Historic Star Fortress 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "CityJSON/GLB",
+    "vertices": 5715,
+    "triangles": 10562,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -268.6875,
+        0,
+        -255.8745
+      ],
+      "max": [
+        268.6875,
+        63.337,
+        255.8745
+      ],
+      "size": [
+        537.375,
+        63.337,
+        511.749
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 696,487 B (10,562 tris) -> WEB 192,052 B (10,562 tris, meshopt) / VR 202,768 B (10,562 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "b9468524d18b2f0cdaf79bf5d58acfaeaa712aa099545d9c43a142e1123197ab",
+  "downloaded_at": "2026-12-26T06:55:00Z",
+  "verified_at": "2026-12-26T06:55:00Z",
+  "tags": [
+    "3dbag",
+    "netherlands",
+    "city",
+    "digital-twin",
+    "cityjson",
+    "lod2",
+    "europe",
+    "cc-by",
+    "도시",
+    "건축",
+    "유럽"
+  ],
+  "preview_image": "assets/city_tile/nl_3dbag_brielle_vesting/preview.png",
+  "turntable_image": "assets/city_tile/nl_3dbag_brielle_vesting/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 28244,
+      "vertices": 1271,
+      "triangles": 1999,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "3cabc6607551e1af07370a9f21c464ea8a24994ee4a581239271773881cb7b18",
+      "repo_file": "assets/city_tile/nl_3dbag_brielle_vesting/nl_3dbag_brielle_vesting_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_brielle_vesting/nl_3dbag_brielle_vesting_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 761520,
+      "vertices": 31686,
+      "triangles": 10562,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "e2aab81ae54c535fa574dd7999eb10bcb5727278cad07becc171042277ddb5d7"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 761520,
+      "vertices": 31686,
+      "triangles": 10562,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "e2aab81ae54c535fa574dd7999eb10bcb5727278cad07becc171042277ddb5d7"
+    },
+    "SOURCE": {
+      "format": "JSON",
+      "file_size": 696487,
+      "vertices": 5715,
+      "triangles": 10562,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "b9468524d18b2f0cdaf79bf5d58acfaeaa712aa099545d9c43a142e1123197ab"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 202768,
+      "vertices": 31686,
+      "triangles": 10562,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "a9b4258bf5984cce5d803ad943d382d3d7a37774bb9b6b8bfea9319cbab28e74",
+      "repo_file": "assets/city_tile/nl_3dbag_brielle_vesting/nl_3dbag_brielle_vesting_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_brielle_vesting/nl_3dbag_brielle_vesting_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 192052,
+      "vertices": 31686,
+      "triangles": 10562,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "f88f2dc73965c781f99f32aa55f3fc667d38c173ccf16792fafd8fdbcc2bdb90",
+      "repo_file": "assets/city_tile/nl_3dbag_brielle_vesting/nl_3dbag_brielle_vesting_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_brielle_vesting/nl_3dbag_brielle_vesting_web.glb"
+    }
+  }
+}

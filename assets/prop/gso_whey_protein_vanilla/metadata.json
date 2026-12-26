@@ -1,0 +1,149 @@
+{
+  "asset_id": "gso_whey_protein_vanilla",
+  "name": "Whey Protein Vanilla",
+  "name_ko": "Whey Protein Vanilla (Google 실측 스캔)",
+  "description": "Whey Protein, Vanilla",
+  "description_ko": "Google Research 고해상도 포토그래메트리 실측 3D 스캔 (Whey_Protein_Vanilla).",
+  "category": "prop",
+  "subcategory": "photogrammetry_prop",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "",
+  "provider": "Google Research (Google Scanned Objects)",
+  "author": "Google Research",
+  "source_url": "https://app.gazebosim.org/GoogleResearch/fuel/models/Whey_Protein_Vanilla",
+  "original_download_url": "https://fuel.gazebosim.org/1.0/GoogleResearch/models/Whey_Protein_Vanilla/tip/Whey_Protein_Vanilla.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Whey Protein Vanilla' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/Whey_Protein_Vanilla) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Whey Protein Vanilla' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/Whey_Protein_Vanilla) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "OBJ",
+    "vertices": 6292,
+    "triangles": 10702,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0611,
+        0,
+        -0.0845
+      ],
+      "max": [
+        0.0611,
+        0.122,
+        0.0845
+      ],
+      "size": [
+        0.1223,
+        0.122,
+        0.169
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 75.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 6,372,460 B (10,702 tris) -> WEB 80,324 B (10,702 tris, meshopt) / VR 38,288 B (5,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "b3567eb44d260859bba2aec281ef83eaa0f35f7d1b8a0f96bf908905d506acec",
+  "downloaded_at": "2026-12-26T07:29:25Z",
+  "verified_at": "2026-12-26T07:29:25Z",
+  "tags": [
+    "cc-by",
+    "google-scanned-objects",
+    "생활용품",
+    "실측",
+    "photogrammetry",
+    "scan"
+  ],
+  "preview_image": "assets/prop/gso_whey_protein_vanilla/preview.png",
+  "turntable_image": "assets/prop/gso_whey_protein_vanilla/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 12484,
+      "vertices": 358,
+      "triangles": 464,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "fbb28ae78d5a94ceeaa063a9585d50d29aae2c27558d0f1107e24014cebb6cf1",
+      "repo_file": "assets/prop/gso_whey_protein_vanilla/gso_whey_protein_vanilla_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_whey_protein_vanilla/gso_whey_protein_vanilla_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 280588,
+      "vertices": 6292,
+      "triangles": 10702,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "aa4ab10c7aee43a59db4e21e128b63bf2e49af5a64c56c97162279cb9e8ee34e"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 280588,
+      "vertices": 6292,
+      "triangles": 10702,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "aa4ab10c7aee43a59db4e21e128b63bf2e49af5a64c56c97162279cb9e8ee34e"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 6372460,
+      "vertices": 6292,
+      "triangles": 10702,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "b3567eb44d260859bba2aec281ef83eaa0f35f7d1b8a0f96bf908905d506acec"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 38288,
+      "vertices": 2779,
+      "triangles": 5000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "87aeb6f56e864c31fc36f1fd91d2e2bd94150157a9247e8d00bbcb836a6e13f8",
+      "repo_file": "assets/prop/gso_whey_protein_vanilla/gso_whey_protein_vanilla_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_whey_protein_vanilla/gso_whey_protein_vanilla_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 80324,
+      "vertices": 6292,
+      "triangles": 10702,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "028ad730b081e30efc09e746747515482fbb20deb8a41852b308b97e84164e5c",
+      "repo_file": "assets/prop/gso_whey_protein_vanilla/gso_whey_protein_vanilla_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_whey_protein_vanilla/gso_whey_protein_vanilla_web.glb"
+    }
+  }
+}

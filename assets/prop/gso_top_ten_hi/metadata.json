@@ -1,0 +1,149 @@
+{
+  "asset_id": "gso_top_ten_hi",
+  "name": "TOP TEN HI",
+  "name_ko": "TOP TEN HI (Google 실측 스캔)",
+  "description": "TOP TEN HI\nFW-HIGH TOP",
+  "description_ko": "Google Research 고해상도 포토그래메트리 실측 3D 스캔 (TOP_TEN_HI).",
+  "category": "prop",
+  "subcategory": "photogrammetry_prop",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "",
+  "provider": "Google Research (Google Scanned Objects)",
+  "author": "Google Research",
+  "source_url": "https://app.gazebosim.org/GoogleResearch/fuel/models/TOP_TEN_HI",
+  "original_download_url": "https://fuel.gazebosim.org/1.0/GoogleResearch/models/TOP_TEN_HI/tip/TOP_TEN_HI.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'TOP TEN HI' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/TOP_TEN_HI) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'TOP TEN HI' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/TOP_TEN_HI) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "OBJ",
+    "vertices": 21270,
+    "triangles": 36802,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0536,
+        0,
+        -0.0847
+      ],
+      "max": [
+        0.0536,
+        0.3012,
+        0.0847
+      ],
+      "size": [
+        0.1073,
+        0.3012,
+        0.1694
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 75.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 6,211,631 B (36,802 tris) -> WEB 107,144 B (15,000 tris, meshopt) / VR 39,856 B (4,998 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "8a1160d78dc59e92c866e409879359a2dacdab9ebd2ff21a6e24afb179edd1a1",
+  "downloaded_at": "2026-12-26T07:42:43Z",
+  "verified_at": "2026-12-26T07:42:43Z",
+  "tags": [
+    "cc-by",
+    "google-scanned-objects",
+    "생활용품",
+    "실측",
+    "photogrammetry",
+    "scan"
+  ],
+  "preview_image": "assets/prop/gso_top_ten_hi/preview.png",
+  "turntable_image": "assets/prop/gso_top_ten_hi/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 28488,
+      "vertices": 842,
+      "triangles": 1196,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "66fcefc66d06d15cb631cb1c1afc9fb2e794dd7a33c250d6662f5e3473a7e61a",
+      "repo_file": "assets/prop/gso_top_ten_hi/gso_top_ten_hi_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_top_ten_hi/gso_top_ten_hi_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 953260,
+      "vertices": 21270,
+      "triangles": 36802,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "561b1c3ec5bd63ac8276142b6b6b1822151945b98f8db99e0f17a35417b59e7c"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 953260,
+      "vertices": 21270,
+      "triangles": 36802,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "561b1c3ec5bd63ac8276142b6b6b1822151945b98f8db99e0f17a35417b59e7c"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 6211631,
+      "vertices": 21270,
+      "triangles": 36802,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "8a1160d78dc59e92c866e409879359a2dacdab9ebd2ff21a6e24afb179edd1a1"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 39856,
+      "vertices": 2826,
+      "triangles": 4998,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "371001ad344067c5fe730fc013134e09fd3040fce8d7932c95ff8f8adf1d3f8d",
+      "repo_file": "assets/prop/gso_top_ten_hi/gso_top_ten_hi_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_top_ten_hi/gso_top_ten_hi_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 107144,
+      "vertices": 8035,
+      "triangles": 15000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "942c88ddc120e590c8b902585c1a97e394ba18805ee21470898af00bdeb87a5d",
+      "repo_file": "assets/prop/gso_top_ten_hi/gso_top_ten_hi_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_top_ten_hi/gso_top_ten_hi_web.glb"
+    }
+  }
+}

@@ -1,0 +1,149 @@
+{
+  "asset_id": "gso_reebok_himara_ltr",
+  "name": "Reebok HIMARA LTR",
+  "name_ko": "Reebok HIMARA LTR (Google 실측 스캔)",
+  "description": "Reebok HIMARA LTR",
+  "description_ko": "Google Research 고해상도 포토그래메트리 실측 3D 스캔 (Reebok_HIMARA_LTR).",
+  "category": "prop",
+  "subcategory": "photogrammetry_prop",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "",
+  "provider": "Google Research (Google Scanned Objects)",
+  "author": "Google Research",
+  "source_url": "https://app.gazebosim.org/GoogleResearch/fuel/models/Reebok_HIMARA_LTR",
+  "original_download_url": "https://fuel.gazebosim.org/1.0/GoogleResearch/models/Reebok_HIMARA_LTR/tip/Reebok_HIMARA_LTR.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Reebok HIMARA LTR' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/Reebok_HIMARA_LTR) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Reebok HIMARA LTR' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/Reebok_HIMARA_LTR) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "OBJ",
+    "vertices": 15856,
+    "triangles": 28674,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.056,
+        0,
+        -0.068
+      ],
+      "max": [
+        0.056,
+        0.2958,
+        0.068
+      ],
+      "size": [
+        0.112,
+        0.2958,
+        0.1361
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 75.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 7,991,997 B (28,674 tris) -> WEB 102,144 B (15,000 tris, meshopt) / VR 36,824 B (5,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "f51079d7bc27377bf4ecec283713df80f6a88c0aff2337bca13d255e417c6294",
+  "downloaded_at": "2026-12-26T08:02:38Z",
+  "verified_at": "2026-12-26T08:02:38Z",
+  "tags": [
+    "cc-by",
+    "google-scanned-objects",
+    "생활용품",
+    "실측",
+    "photogrammetry",
+    "scan"
+  ],
+  "preview_image": "assets/prop/gso_reebok_himara_ltr/preview.png",
+  "turntable_image": "assets/prop/gso_reebok_himara_ltr/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 13080,
+      "vertices": 356,
+      "triangles": 572,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "35a9b9e9bfdda1c463dd3f14289c267f2bd0d3cdc9cbff0c08875e4f2269332f",
+      "repo_file": "assets/prop/gso_reebok_himara_ltr/gso_reebok_himara_ltr_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_reebok_himara_ltr/gso_reebok_himara_ltr_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 725788,
+      "vertices": 15856,
+      "triangles": 28674,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "50664eed4f6f858b716362988c0ed8eac6abe5a0e0613459434922c834e350d7"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 725788,
+      "vertices": 15856,
+      "triangles": 28674,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "50664eed4f6f858b716362988c0ed8eac6abe5a0e0613459434922c834e350d7"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 7991997,
+      "vertices": 15856,
+      "triangles": 28674,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "f51079d7bc27377bf4ecec283713df80f6a88c0aff2337bca13d255e417c6294"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 36824,
+      "vertices": 2615,
+      "triangles": 5000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "f90e331022c0165a6d7d93851776f56ad2842b86cfc499386a48f076eb5d87bb",
+      "repo_file": "assets/prop/gso_reebok_himara_ltr/gso_reebok_himara_ltr_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_reebok_himara_ltr/gso_reebok_himara_ltr_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 102144,
+      "vertices": 7719,
+      "triangles": 15000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "db5f8f8ca7ebec7af423a17d62a77516adf3b3539c5a539df88a1ad6c19f17d6",
+      "repo_file": "assets/prop/gso_reebok_himara_ltr/gso_reebok_himara_ltr_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_reebok_himara_ltr/gso_reebok_himara_ltr_web.glb"
+    }
+  }
+}

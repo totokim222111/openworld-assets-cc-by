@@ -1,0 +1,149 @@
+{
+  "asset_id": "gso_cone_sorting",
+  "name": "CONE SORTING",
+  "name_ko": "CONE SORTING (Google 실측 스캔)",
+  "description": "CONE SORTING\nLearn about height, depth, size, patterns and ?the sequence of sorting and stacking with this ?nine-piece set.",
+  "description_ko": "Google Research 고해상도 포토그래메트리 실측 3D 스캔 (CONE_SORTING).",
+  "category": "prop",
+  "subcategory": "photogrammetry_prop",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "",
+  "provider": "Google Research (Google Scanned Objects)",
+  "author": "Google Research",
+  "source_url": "https://app.gazebosim.org/GoogleResearch/fuel/models/CONE_SORTING",
+  "original_download_url": "https://fuel.gazebosim.org/1.0/GoogleResearch/models/CONE_SORTING/tip/CONE_SORTING.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'CONE SORTING' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/CONE_SORTING) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'CONE SORTING' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/CONE_SORTING) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "OBJ",
+    "vertices": 16169,
+    "triangles": 21962,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.1348,
+        0,
+        -0.0553
+      ],
+      "max": [
+        0.1348,
+        0.162,
+        0.0553
+      ],
+      "size": [
+        0.2697,
+        0.162,
+        0.1107
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 75.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 9,827,538 B (21,962 tris) -> WEB 121,412 B (15,000 tris, meshopt) / VR 48,900 B (5,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "740bff5361acf355589c9ae62c57569ab64b5f84fd7da6401cb34c2d22d68284",
+  "downloaded_at": "2026-12-26T06:52:09Z",
+  "verified_at": "2026-12-26T06:52:09Z",
+  "tags": [
+    "cc-by",
+    "google-scanned-objects",
+    "생활용품",
+    "실측",
+    "photogrammetry",
+    "scan"
+  ],
+  "preview_image": "assets/prop/gso_cone_sorting/preview.png",
+  "turntable_image": "assets/prop/gso_cone_sorting/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 77652,
+      "vertices": 2536,
+      "triangles": 2614,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "59dd21f1625ded51d903046d8e6a23332f431a55c4a0c85db98a19dae3df0196",
+      "repo_file": "assets/prop/gso_cone_sorting/gso_cone_sorting_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_cone_sorting/gso_cone_sorting_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 652752,
+      "vertices": 16169,
+      "triangles": 21962,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "6bdd4a0ae408d2ee3d1f7ff0fdf9b70560565bf1e343d98fa43d415fbc3b0680"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 652752,
+      "vertices": 16169,
+      "triangles": 21962,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "6bdd4a0ae408d2ee3d1f7ff0fdf9b70560565bf1e343d98fa43d415fbc3b0680"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 9827538,
+      "vertices": 16169,
+      "triangles": 21962,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "740bff5361acf355589c9ae62c57569ab64b5f84fd7da6401cb34c2d22d68284"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 48900,
+      "vertices": 3781,
+      "triangles": 5000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "f06381664c3331a859ff67419db1f4058a649646458dde82e7df7a585949ce8f",
+      "repo_file": "assets/prop/gso_cone_sorting/gso_cone_sorting_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_cone_sorting/gso_cone_sorting_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 121412,
+      "vertices": 9562,
+      "triangles": 15000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "dfed562db71b4f678f5740eeee65334b8f837bb135f9354d0332888f02be095e",
+      "repo_file": "assets/prop/gso_cone_sorting/gso_cone_sorting_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_cone_sorting/gso_cone_sorting_web.glb"
+    }
+  }
+}

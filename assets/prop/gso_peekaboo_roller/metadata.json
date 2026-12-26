@@ -1,0 +1,149 @@
+{
+  "asset_id": "gso_peekaboo_roller",
+  "name": "PEEKABOO ROLLER",
+  "name_ko": "PEEKABOO ROLLER (Google 실측 스캔)",
+  "description": "PEEK-A-BOO ROLLER\nWatch the colored pieces peek in and out when rolled.",
+  "description_ko": "Google Research 고해상도 포토그래메트리 실측 3D 스캔 (PEEKABOO_ROLLER).",
+  "category": "prop",
+  "subcategory": "photogrammetry_prop",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "",
+  "provider": "Google Research (Google Scanned Objects)",
+  "author": "Google Research",
+  "source_url": "https://app.gazebosim.org/GoogleResearch/fuel/models/PEEKABOO_ROLLER",
+  "original_download_url": "https://fuel.gazebosim.org/1.0/GoogleResearch/models/PEEKABOO_ROLLER/tip/PEEKABOO_ROLLER.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'PEEKABOO ROLLER' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/PEEKABOO_ROLLER) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'PEEKABOO ROLLER' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/PEEKABOO_ROLLER) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "OBJ",
+    "vertices": 6047,
+    "triangles": 11438,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0223,
+        0,
+        -0.0291
+      ],
+      "max": [
+        0.0223,
+        0.0639,
+        0.0291
+      ],
+      "size": [
+        0.0447,
+        0.0639,
+        0.0583
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 75.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 6,146,952 B (11,438 tris) -> WEB 79,388 B (11,438 tris, meshopt) / VR 36,204 B (5,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "49d3fe17975fa0434a5e2a719d7139a27e52d98c0037885a62c027bc2205aa44",
+  "downloaded_at": "2026-12-26T08:34:40Z",
+  "verified_at": "2026-12-26T08:34:40Z",
+  "tags": [
+    "cc-by",
+    "google-scanned-objects",
+    "생활용품",
+    "실측",
+    "photogrammetry",
+    "scan"
+  ],
+  "preview_image": "assets/prop/gso_peekaboo_roller/preview.png",
+  "turntable_image": "assets/prop/gso_peekaboo_roller/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 8740,
+      "vertices": 218,
+      "triangles": 400,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "6768be8f8d1a40776fcd3ea5080c7033c75ed4e2a3a6ae48434d53882522ba8b",
+      "repo_file": "assets/prop/gso_peekaboo_roller/gso_peekaboo_roller_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_peekaboo_roller/gso_peekaboo_roller_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 283540,
+      "vertices": 6047,
+      "triangles": 11438,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "89e1298d185b2a2e0989e9e115fcccc0e0e3d9bde836e0dfc90080f36c3be241"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 283540,
+      "vertices": 6047,
+      "triangles": 11438,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "89e1298d185b2a2e0989e9e115fcccc0e0e3d9bde836e0dfc90080f36c3be241"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 6146952,
+      "vertices": 6047,
+      "triangles": 11438,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "49d3fe17975fa0434a5e2a719d7139a27e52d98c0037885a62c027bc2205aa44"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 36204,
+      "vertices": 2557,
+      "triangles": 5000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "8a918b62e72d337c043390c9ae6b7d21c5258d41d16350ce6e65ed6a41639e54",
+      "repo_file": "assets/prop/gso_peekaboo_roller/gso_peekaboo_roller_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_peekaboo_roller/gso_peekaboo_roller_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 79388,
+      "vertices": 6047,
+      "triangles": 11438,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "a88041945bdc07bb1822d76cefd1f3f783ba652fa52850fcfd8c8f7934d92f62",
+      "repo_file": "assets/prop/gso_peekaboo_roller/gso_peekaboo_roller_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_peekaboo_roller/gso_peekaboo_roller_web.glb"
+    }
+  }
+}

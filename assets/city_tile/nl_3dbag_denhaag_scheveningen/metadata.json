@@ -1,0 +1,154 @@
+{
+  "asset_id": "nl_3dbag_denhaag_scheveningen",
+  "name": "The Hague Scheveningen Pier District 3DBAG LoD2.2 Tile",
+  "name_ko": "네덜란드 헤이그 스헤베닝언 해변지구 3DBAG 실측 타일",
+  "description": "Real-world LoD 2.2 3D city building tile from Netherlands 3DBAG OGC Features API (The Hague, Netherlands, CC BY 4.0).",
+  "description_ko": "네덜란드 3DBAG 공식 API에서 수집한 실측 LoD2.2 3D 도시 건축 타일 (The Hague, Netherlands, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "european_city",
+  "asset_tier": "S",
+  "country": "NL",
+  "region": "Europe",
+  "location": "The Hague, Netherlands",
+  "provider": "3DBAG (TU Delft / 3D Geoinformation)",
+  "author": "3D Geoinformation Research Group, TU Delft (3DBAG)",
+  "source_url": "https://3dbag.nl/en/download",
+  "original_download_url": "https://api.3dbag.nl/collections/pand/items?bbox=78700,458700,79100,459100&limit=45",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'The Hague Scheveningen Pier District 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'The Hague Scheveningen Pier District 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "CityJSON/GLB",
+    "vertices": 1916,
+    "triangles": 3600,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -83.4025,
+        0,
+        -88.3095
+      ],
+      "max": [
+        83.4025,
+        46.621,
+        88.3095
+      ],
+      "size": [
+        166.805,
+        46.621,
+        176.619
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 195,711 B (3,600 tris) -> WEB 70,716 B (3,600 tris, meshopt) / VR 74,476 B (3,600 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "a415eeeef9b600d1c176a0c73ff4b54f64cd383f23c1681cbec59b86d537b3ea",
+  "downloaded_at": "2026-12-26T06:55:31Z",
+  "verified_at": "2026-12-26T06:55:31Z",
+  "tags": [
+    "3dbag",
+    "netherlands",
+    "city",
+    "digital-twin",
+    "cityjson",
+    "lod2",
+    "europe",
+    "cc-by",
+    "도시",
+    "건축",
+    "유럽"
+  ],
+  "preview_image": "assets/city_tile/nl_3dbag_denhaag_scheveningen/preview.png",
+  "turntable_image": "assets/city_tile/nl_3dbag_denhaag_scheveningen/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 25996,
+      "vertices": 1083,
+      "triangles": 2000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "bb73c70f2e05298fafbbed45fe82540cc1ba282df7b1efcf53af4ce5f91f380e",
+      "repo_file": "assets/city_tile/nl_3dbag_denhaag_scheveningen/nl_3dbag_denhaag_scheveningen_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_denhaag_scheveningen/nl_3dbag_denhaag_scheveningen_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 260256,
+      "vertices": 10800,
+      "triangles": 3600,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "408f68542cf7c1904f3bb92f7c050d3ef8306bc7026643dd0299e52d15e27e84"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 260256,
+      "vertices": 10800,
+      "triangles": 3600,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "408f68542cf7c1904f3bb92f7c050d3ef8306bc7026643dd0299e52d15e27e84"
+    },
+    "SOURCE": {
+      "format": "JSON",
+      "file_size": 195711,
+      "vertices": 1916,
+      "triangles": 3600,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "a415eeeef9b600d1c176a0c73ff4b54f64cd383f23c1681cbec59b86d537b3ea"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 74476,
+      "vertices": 10800,
+      "triangles": 3600,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "217a091a5e0082903ada32466fe7cbf8b39b9a6214bfda130d0db2583ca9695c",
+      "repo_file": "assets/city_tile/nl_3dbag_denhaag_scheveningen/nl_3dbag_denhaag_scheveningen_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_denhaag_scheveningen/nl_3dbag_denhaag_scheveningen_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 70716,
+      "vertices": 10800,
+      "triangles": 3600,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "4e992a8d8faf80d1b4fdff681223d6aac89e15e686736663a87994e161f9dd1f",
+      "repo_file": "assets/city_tile/nl_3dbag_denhaag_scheveningen/nl_3dbag_denhaag_scheveningen_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_denhaag_scheveningen/nl_3dbag_denhaag_scheveningen_web.glb"
+    }
+  }
+}

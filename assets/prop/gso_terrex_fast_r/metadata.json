@@ -1,0 +1,149 @@
+{
+  "asset_id": "gso_terrex_fast_r",
+  "name": "TERREX FAST R",
+  "name_ko": "TERREX FAST R (Google 실측 스캔)",
+  "description": "TERREX FAST R\nFW-SHOES",
+  "description_ko": "Google Research 고해상도 포토그래메트리 실측 3D 스캔 (TERREX_FAST_R).",
+  "category": "prop",
+  "subcategory": "photogrammetry_prop",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "",
+  "provider": "Google Research (Google Scanned Objects)",
+  "author": "Google Research",
+  "source_url": "https://app.gazebosim.org/GoogleResearch/fuel/models/TERREX_FAST_R",
+  "original_download_url": "https://fuel.gazebosim.org/1.0/GoogleResearch/models/TERREX_FAST_R/tip/TERREX_FAST_R.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'TERREX FAST R' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/TERREX_FAST_R) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'TERREX FAST R' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/TERREX_FAST_R) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "OBJ",
+    "vertices": 24038,
+    "triangles": 39346,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0564,
+        0,
+        -0.0657
+      ],
+      "max": [
+        0.0564,
+        0.3031,
+        0.0657
+      ],
+      "size": [
+        0.1128,
+        0.3031,
+        0.1314
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 75.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 4,972,981 B (39,346 tris) -> WEB 109,800 B (15,000 tris, meshopt) / VR 40,916 B (4,996 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "bb076951d16945b2c2d9322ba86733f7228bbac1624447230a37207ce6d578f6",
+  "downloaded_at": "2026-12-26T07:43:09Z",
+  "verified_at": "2026-12-26T07:43:09Z",
+  "tags": [
+    "cc-by",
+    "google-scanned-objects",
+    "생활용품",
+    "실측",
+    "photogrammetry",
+    "scan"
+  ],
+  "preview_image": "assets/prop/gso_terrex_fast_r/preview.png",
+  "turntable_image": "assets/prop/gso_terrex_fast_r/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 37336,
+      "vertices": 1132,
+      "triangles": 1510,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "d8202269684de2d68af0fc5c212906a685808bdbb73840560c24ab670c838f51",
+      "repo_file": "assets/prop/gso_terrex_fast_r/gso_terrex_fast_r_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_terrex_fast_r/gso_terrex_fast_r_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1050220,
+      "vertices": 24038,
+      "triangles": 39346,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "d64f14bdb15926ba7bca22e3ce68df5ec46c65921bb28bfd7841072614e14579"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1050220,
+      "vertices": 24038,
+      "triangles": 39346,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "d64f14bdb15926ba7bca22e3ce68df5ec46c65921bb28bfd7841072614e14579"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 4972981,
+      "vertices": 24038,
+      "triangles": 39346,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "bb076951d16945b2c2d9322ba86733f7228bbac1624447230a37207ce6d578f6"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 40916,
+      "vertices": 2946,
+      "triangles": 4996,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "ffef6fb9f1e1f2a5cc03d23e23178d1052751c5b69ca1a02209b0c46de0a213c",
+      "repo_file": "assets/prop/gso_terrex_fast_r/gso_terrex_fast_r_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_terrex_fast_r/gso_terrex_fast_r_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 109800,
+      "vertices": 8294,
+      "triangles": 15000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "a38603f204d1c21522253d574b6e5b819810ea607c063db6d58405d07bf8f2a1",
+      "repo_file": "assets/prop/gso_terrex_fast_r/gso_terrex_fast_r_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_terrex_fast_r/gso_terrex_fast_r_web.glb"
+    }
+  }
+}

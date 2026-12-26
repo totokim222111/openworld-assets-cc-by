@@ -1,0 +1,149 @@
+{
+  "asset_id": "gso_adistar_boost_m",
+  "name": "adistar boost m",
+  "name_ko": "adistar boost m (Google 실측 스캔)",
+  "description": "adistar boost m\nFW-SHOES",
+  "description_ko": "Google Research 고해상도 포토그래메트리 실측 3D 스캔 (adistar_boost_m).",
+  "category": "prop",
+  "subcategory": "photogrammetry_prop",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "",
+  "provider": "Google Research (Google Scanned Objects)",
+  "author": "Google Research",
+  "source_url": "https://app.gazebosim.org/GoogleResearch/fuel/models/adistar_boost_m",
+  "original_download_url": "https://fuel.gazebosim.org/1.0/GoogleResearch/models/adistar_boost_m/tip/adistar_boost_m.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'adistar boost m' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/adistar_boost_m) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'adistar boost m' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/adistar_boost_m) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "OBJ",
+    "vertices": 19342,
+    "triangles": 32918,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0563,
+        0,
+        -0.0617
+      ],
+      "max": [
+        0.0563,
+        0.3047,
+        0.0617
+      ],
+      "size": [
+        0.1126,
+        0.3047,
+        0.1233
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 75.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 6,900,951 B (32,918 tris) -> WEB 108,160 B (15,000 tris, meshopt) / VR 41,120 B (4,998 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "f198497c00df977a8c12c343a421ac7d8fa4d59af5dc098c4d91b83bf6f475cc",
+  "downloaded_at": "2026-12-26T07:07:27Z",
+  "verified_at": "2026-12-26T07:07:27Z",
+  "tags": [
+    "cc-by",
+    "google-scanned-objects",
+    "생활용품",
+    "실측",
+    "photogrammetry",
+    "scan"
+  ],
+  "preview_image": "assets/prop/gso_adistar_boost_m/preview.png",
+  "turntable_image": "assets/prop/gso_adistar_boost_m/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 32104,
+      "vertices": 1001,
+      "triangles": 1162,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "3dacaf62585f8aee86658cadf57791be186c1e1ed5823a439eecd7fe486ea042",
+      "repo_file": "assets/prop/gso_adistar_boost_m/gso_adistar_boost_m_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_adistar_boost_m/gso_adistar_boost_m_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 860380,
+      "vertices": 19342,
+      "triangles": 32918,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "6b5271f0a0e922cceddf63b46f6190459e80fb9aed1f55a6404013a4c268dda2"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 860380,
+      "vertices": 19342,
+      "triangles": 32918,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "6b5271f0a0e922cceddf63b46f6190459e80fb9aed1f55a6404013a4c268dda2"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 6900951,
+      "vertices": 19342,
+      "triangles": 32918,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "f198497c00df977a8c12c343a421ac7d8fa4d59af5dc098c4d91b83bf6f475cc"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 41120,
+      "vertices": 3011,
+      "triangles": 4998,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "fe9fbf90961cb84ac64ee38be56847ee3f775108e574e9229bb594f58a760616",
+      "repo_file": "assets/prop/gso_adistar_boost_m/gso_adistar_boost_m_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_adistar_boost_m/gso_adistar_boost_m_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 108160,
+      "vertices": 8242,
+      "triangles": 15000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "9e1edb8def8bc2f4dac1ccfe961d733556faa5378cc232694d89a7a2569dcadd",
+      "repo_file": "assets/prop/gso_adistar_boost_m/gso_adistar_boost_m_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_adistar_boost_m/gso_adistar_boost_m_web.glb"
+    }
+  }
+}

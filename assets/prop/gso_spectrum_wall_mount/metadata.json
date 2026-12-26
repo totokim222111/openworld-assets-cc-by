@@ -1,0 +1,149 @@
+{
+  "asset_id": "gso_spectrum_wall_mount",
+  "name": "Spectrum Wall Mount",
+  "name_ko": "Spectrum Wall Mount (Google 실측 스캔)",
+  "description": "Spectrum Wall Mount",
+  "description_ko": "Google Research 고해상도 포토그래메트리 실측 3D 스캔 (Spectrum_Wall_Mount).",
+  "category": "prop",
+  "subcategory": "photogrammetry_prop",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "",
+  "provider": "Google Research (Google Scanned Objects)",
+  "author": "Google Research",
+  "source_url": "https://app.gazebosim.org/GoogleResearch/fuel/models/Spectrum_Wall_Mount",
+  "original_download_url": "https://fuel.gazebosim.org/1.0/GoogleResearch/models/Spectrum_Wall_Mount/tip/Spectrum_Wall_Mount.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Spectrum Wall Mount' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/Spectrum_Wall_Mount) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Spectrum Wall Mount' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/Spectrum_Wall_Mount) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "OBJ",
+    "vertices": 3666,
+    "triangles": 6602,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0803,
+        0,
+        -0.0299
+      ],
+      "max": [
+        0.0803,
+        0.1395,
+        0.0299
+      ],
+      "size": [
+        0.1605,
+        0.1395,
+        0.0599
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 75.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 3,326,942 B (6,602 tris) -> WEB 48,700 B (6,602 tris, meshopt) / VR 34,664 B (5,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "f4a95a9cf7438b5436154b027883f83afd256b595065a7cd8c6649d260c6a848",
+  "downloaded_at": "2026-12-26T07:47:20Z",
+  "verified_at": "2026-12-26T07:47:20Z",
+  "tags": [
+    "cc-by",
+    "google-scanned-objects",
+    "생활용품",
+    "실측",
+    "photogrammetry",
+    "scan"
+  ],
+  "preview_image": "assets/prop/gso_spectrum_wall_mount/preview.png",
+  "turntable_image": "assets/prop/gso_spectrum_wall_mount/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 8204,
+      "vertices": 196,
+      "triangles": 400,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "bce31f9adf582d4fdae5814c937ef8bd17bf758113cbe0c7b3ac73ff773d5280",
+      "repo_file": "assets/prop/gso_spectrum_wall_mount/gso_spectrum_wall_mount_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_spectrum_wall_mount/gso_spectrum_wall_mount_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 168356,
+      "vertices": 3666,
+      "triangles": 6602,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "f264408d5f210bb5663fd864f68648364484deaf97eb5f54d48ee8d44c35886c"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 168356,
+      "vertices": 3666,
+      "triangles": 6602,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "f264408d5f210bb5663fd864f68648364484deaf97eb5f54d48ee8d44c35886c"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 3326942,
+      "vertices": 3666,
+      "triangles": 6602,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "f4a95a9cf7438b5436154b027883f83afd256b595065a7cd8c6649d260c6a848"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 34664,
+      "vertices": 2504,
+      "triangles": 5000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "d1128d12f00a4b48691e5a7ed6140f74fd6363c636aa1cf4475b3f6e8544596c",
+      "repo_file": "assets/prop/gso_spectrum_wall_mount/gso_spectrum_wall_mount_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_spectrum_wall_mount/gso_spectrum_wall_mount_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 48700,
+      "vertices": 3666,
+      "triangles": 6602,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "5679988e4a6576bd5a647b3d6ddd624624feeb0dcafdf594ed49149f133061b6",
+      "repo_file": "assets/prop/gso_spectrum_wall_mount/gso_spectrum_wall_mount_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_spectrum_wall_mount/gso_spectrum_wall_mount_web.glb"
+    }
+  }
+}

@@ -1,0 +1,149 @@
+{
+  "asset_id": "gso_reebok_realflex_select",
+  "name": "Reebok REALFLEX SELECT",
+  "name_ko": "Reebok REALFLEX SELECT (Google 실측 스캔)",
+  "description": "Reebok REALFLEX SELECT",
+  "description_ko": "Google Research 고해상도 포토그래메트리 실측 3D 스캔 (Reebok_REALFLEX_SELECT).",
+  "category": "prop",
+  "subcategory": "photogrammetry_prop",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "",
+  "provider": "Google Research (Google Scanned Objects)",
+  "author": "Google Research",
+  "source_url": "https://app.gazebosim.org/GoogleResearch/fuel/models/Reebok_REALFLEX_SELECT",
+  "original_download_url": "https://fuel.gazebosim.org/1.0/GoogleResearch/models/Reebok_REALFLEX_SELECT/tip/Reebok_REALFLEX_SELECT.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Reebok REALFLEX SELECT' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/Reebok_REALFLEX_SELECT) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Reebok REALFLEX SELECT' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/Reebok_REALFLEX_SELECT) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "OBJ",
+    "vertices": 15676,
+    "triangles": 26914,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0562,
+        0,
+        -0.065
+      ],
+      "max": [
+        0.0562,
+        0.3001,
+        0.065
+      ],
+      "size": [
+        0.1125,
+        0.3001,
+        0.13
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 75.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 8,160,923 B (26,914 tris) -> WEB 103,912 B (15,000 tris, meshopt) / VR 37,620 B (5,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "dbd0fe66655b11c50df852d2b68e98a76b4ba23a3d7cafb12a5819868ccc5456",
+  "downloaded_at": "2026-12-26T08:01:57Z",
+  "verified_at": "2026-12-26T08:01:57Z",
+  "tags": [
+    "cc-by",
+    "google-scanned-objects",
+    "생활용품",
+    "실측",
+    "photogrammetry",
+    "scan"
+  ],
+  "preview_image": "assets/prop/gso_reebok_realflex_select/preview.png",
+  "turntable_image": "assets/prop/gso_reebok_realflex_select/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 14040,
+      "vertices": 400,
+      "triangles": 556,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "61594b334856a03a67a825838c5f1ee695a17f9fbdeda00f1f9ba3a9d36d5b0e",
+      "repo_file": "assets/prop/gso_reebok_realflex_select/gso_reebok_realflex_select_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_reebok_realflex_select/gso_reebok_realflex_select_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 700344,
+      "vertices": 15676,
+      "triangles": 26914,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "2a9836216bb5bc4c7fde621fb851e3618c0ad1a3710a5b5de166e871c3a81381"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 700344,
+      "vertices": 15676,
+      "triangles": 26914,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "2a9836216bb5bc4c7fde621fb851e3618c0ad1a3710a5b5de166e871c3a81381"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 8160923,
+      "vertices": 15676,
+      "triangles": 26914,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "dbd0fe66655b11c50df852d2b68e98a76b4ba23a3d7cafb12a5819868ccc5456"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 37620,
+      "vertices": 2678,
+      "triangles": 5000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "2c7b2db7c0d1bd879f4a05f4e679da6f2e441d9ac5b35bc210473a5a50afe149",
+      "repo_file": "assets/prop/gso_reebok_realflex_select/gso_reebok_realflex_select_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_reebok_realflex_select/gso_reebok_realflex_select_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 103912,
+      "vertices": 7805,
+      "triangles": 15000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "56b95bac76ac43154e50fe3a7ce7fc265178c8b815f725b0c745bab2df540185",
+      "repo_file": "assets/prop/gso_reebok_realflex_select/gso_reebok_realflex_select_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_reebok_realflex_select/gso_reebok_realflex_select_web.glb"
+    }
+  }
+}

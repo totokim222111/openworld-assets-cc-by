@@ -1,0 +1,149 @@
+{
+  "asset_id": "gso_samoa",
+  "name": "SAMOA",
+  "name_ko": "SAMOA (Google 실측 스캔)",
+  "description": "SAMOA",
+  "description_ko": "Google Research 고해상도 포토그래메트리 실측 3D 스캔 (SAMOA).",
+  "category": "prop",
+  "subcategory": "photogrammetry_prop",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "",
+  "provider": "Google Research (Google Scanned Objects)",
+  "author": "Google Research",
+  "source_url": "https://app.gazebosim.org/GoogleResearch/fuel/models/SAMOA",
+  "original_download_url": "https://fuel.gazebosim.org/1.0/GoogleResearch/models/SAMOA/tip/SAMOA.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'SAMOA' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/SAMOA) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'SAMOA' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/SAMOA) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "OBJ",
+    "vertices": 15774,
+    "triangles": 25698,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0524,
+        0,
+        -0.0658
+      ],
+      "max": [
+        0.0524,
+        0.2928,
+        0.0658
+      ],
+      "size": [
+        0.1048,
+        0.2928,
+        0.1315
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 75.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 5,977,965 B (25,698 tris) -> WEB 104,696 B (15,000 tris, meshopt) / VR 37,896 B (5,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "0b6abdc5552d0421c9db4c246e508eef575dddc507eb0f7d00cab812bce462a8",
+  "downloaded_at": "2026-12-26T07:57:31Z",
+  "verified_at": "2026-12-26T07:57:31Z",
+  "tags": [
+    "cc-by",
+    "google-scanned-objects",
+    "생활용품",
+    "실측",
+    "photogrammetry",
+    "scan"
+  ],
+  "preview_image": "assets/prop/gso_samoa/preview.png",
+  "turntable_image": "assets/prop/gso_samoa/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 18360,
+      "vertices": 523,
+      "triangles": 784,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "a13242de8af233d172d36620646065a899697c93330fe8c57e38cbd539bf22d3",
+      "repo_file": "assets/prop/gso_samoa/gso_samoa_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_samoa/gso_samoa_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 688104,
+      "vertices": 15774,
+      "triangles": 25698,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "93044defcdc58f973fdc94c8cd39fef291130326e504d83098f2af71cf07ea88"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 688104,
+      "vertices": 15774,
+      "triangles": 25698,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "93044defcdc58f973fdc94c8cd39fef291130326e504d83098f2af71cf07ea88"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 5977965,
+      "vertices": 15774,
+      "triangles": 25698,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "0b6abdc5552d0421c9db4c246e508eef575dddc507eb0f7d00cab812bce462a8"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 37896,
+      "vertices": 2722,
+      "triangles": 5000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "b40a549b0d8a82f295d930135406e693f234d4550c284504785e624304737927",
+      "repo_file": "assets/prop/gso_samoa/gso_samoa_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_samoa/gso_samoa_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 104696,
+      "vertices": 7919,
+      "triangles": 15000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "316a07d3112918d567d20430bc6319679f5adb7565e53d859046007215fbca7a",
+      "repo_file": "assets/prop/gso_samoa/gso_samoa_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_samoa/gso_samoa_web.glb"
+    }
+  }
+}

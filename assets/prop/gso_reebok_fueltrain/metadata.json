@@ -1,0 +1,149 @@
+{
+  "asset_id": "gso_reebok_fueltrain",
+  "name": "Reebok FUELTRAIN",
+  "name_ko": "Reebok FUELTRAIN (Google 실측 스캔)",
+  "description": "Reebok FUELTRAIN",
+  "description_ko": "Google Research 고해상도 포토그래메트리 실측 3D 스캔 (Reebok_FUELTRAIN).",
+  "category": "prop",
+  "subcategory": "photogrammetry_prop",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "",
+  "provider": "Google Research (Google Scanned Objects)",
+  "author": "Google Research",
+  "source_url": "https://app.gazebosim.org/GoogleResearch/fuel/models/Reebok_FUELTRAIN",
+  "original_download_url": "https://fuel.gazebosim.org/1.0/GoogleResearch/models/Reebok_FUELTRAIN/tip/Reebok_FUELTRAIN.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Reebok FUELTRAIN' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/Reebok_FUELTRAIN) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Reebok FUELTRAIN' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/Reebok_FUELTRAIN) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "OBJ",
+    "vertices": 15544,
+    "triangles": 27552,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0524,
+        0,
+        -0.0591
+      ],
+      "max": [
+        0.0524,
+        0.2723,
+        0.0591
+      ],
+      "size": [
+        0.1049,
+        0.2723,
+        0.1182
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 75.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 6,480,426 B (27,552 tris) -> WEB 103,164 B (15,000 tris, meshopt) / VR 37,872 B (5,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "20cc7a348e6f2c81b7621bf4f600d4cb9389723d4cf2ef64481a95f0d7302c56",
+  "downloaded_at": "2026-12-26T08:03:10Z",
+  "verified_at": "2026-12-26T08:03:10Z",
+  "tags": [
+    "cc-by",
+    "google-scanned-objects",
+    "생활용품",
+    "실측",
+    "photogrammetry",
+    "scan"
+  ],
+  "preview_image": "assets/prop/gso_reebok_fueltrain/preview.png",
+  "turntable_image": "assets/prop/gso_reebok_fueltrain/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 14724,
+      "vertices": 430,
+      "triangles": 550,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "00aabc438d263f521c668d5b2b5581f996927c7e7f04e2794dba487813e2678b",
+      "repo_file": "assets/prop/gso_reebok_fueltrain/gso_reebok_fueltrain_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_reebok_fueltrain/gso_reebok_fueltrain_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 704832,
+      "vertices": 15544,
+      "triangles": 27552,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "2913407178c4a9a247715a9e212178bf04365dc9a47de60a6df2b766729d69b4"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 704832,
+      "vertices": 15544,
+      "triangles": 27552,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "2913407178c4a9a247715a9e212178bf04365dc9a47de60a6df2b766729d69b4"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 6480426,
+      "vertices": 15544,
+      "triangles": 27552,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "20cc7a348e6f2c81b7621bf4f600d4cb9389723d4cf2ef64481a95f0d7302c56"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 37872,
+      "vertices": 2739,
+      "triangles": 5000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "a13b330bf5fccc36a87be9852982d31ba96f6e200ff4211fc1600b5d2828a4b2",
+      "repo_file": "assets/prop/gso_reebok_fueltrain/gso_reebok_fueltrain_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_reebok_fueltrain/gso_reebok_fueltrain_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 103164,
+      "vertices": 7882,
+      "triangles": 15000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "6b67ddcf060f404feb34a45431c4d18005ecd0e00d2266432ede60aafc33be69",
+      "repo_file": "assets/prop/gso_reebok_fueltrain/gso_reebok_fueltrain_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_reebok_fueltrain/gso_reebok_fueltrain_web.glb"
+    }
+  }
+}

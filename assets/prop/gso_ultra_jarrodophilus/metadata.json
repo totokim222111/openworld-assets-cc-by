@@ -1,0 +1,149 @@
+{
+  "asset_id": "gso_ultra_jarrodophilus",
+  "name": "Ultra JarroDophilus",
+  "name_ko": "Ultra JarroDophilus (Google 실측 스캔)",
+  "description": "Ultra Jarro-Dophilus",
+  "description_ko": "Google Research 고해상도 포토그래메트리 실측 3D 스캔 (Ultra_JarroDophilus).",
+  "category": "prop",
+  "subcategory": "photogrammetry_prop",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "",
+  "provider": "Google Research (Google Scanned Objects)",
+  "author": "Google Research",
+  "source_url": "https://app.gazebosim.org/GoogleResearch/fuel/models/Ultra_JarroDophilus",
+  "original_download_url": "https://fuel.gazebosim.org/1.0/GoogleResearch/models/Ultra_JarroDophilus/tip/Ultra_JarroDophilus.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Ultra JarroDophilus' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/Ultra_JarroDophilus) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Ultra JarroDophilus' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/Ultra_JarroDophilus) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "OBJ",
+    "vertices": 3131,
+    "triangles": 5914,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0298,
+        0,
+        -0.0547
+      ],
+      "max": [
+        0.0298,
+        0.0599,
+        0.0547
+      ],
+      "size": [
+        0.0595,
+        0.0599,
+        0.1094
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 75.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 10,332,239 B (5,914 tris) -> WEB 38,708 B (5,914 tris, meshopt) / VR 31,664 B (5,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "69f641179f77a3837bf1854416b92e82a4de54939ba6852b5a88c21c51e79d38",
+  "downloaded_at": "2026-12-26T07:32:16Z",
+  "verified_at": "2026-12-26T07:32:16Z",
+  "tags": [
+    "cc-by",
+    "google-scanned-objects",
+    "생활용품",
+    "실측",
+    "photogrammetry",
+    "scan"
+  ],
+  "preview_image": "assets/prop/gso_ultra_jarrodophilus/preview.png",
+  "turntable_image": "assets/prop/gso_ultra_jarrodophilus/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 8380,
+      "vertices": 203,
+      "triangles": 400,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "1b21fbcb76061ac56dd696a8d0d52dabfe60ae179db8a948c2fc395e322d0441",
+      "repo_file": "assets/prop/gso_ultra_jarrodophilus/gso_ultra_jarrodophilus_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_ultra_jarrodophilus/gso_ultra_jarrodophilus_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 147268,
+      "vertices": 3131,
+      "triangles": 5914,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "81b161ea991a67e4dea5b9d6e85586ccd665e6fc59ad2d852f0911cfbe667b99"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 147268,
+      "vertices": 3131,
+      "triangles": 5914,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "81b161ea991a67e4dea5b9d6e85586ccd665e6fc59ad2d852f0911cfbe667b99"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 10332239,
+      "vertices": 3131,
+      "triangles": 5914,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "69f641179f77a3837bf1854416b92e82a4de54939ba6852b5a88c21c51e79d38"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 31664,
+      "vertices": 2512,
+      "triangles": 5000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "d5bb89925ca5681f97d7b19145ed236a0bc4a2e7651519496c8a7582b7c7bbf0",
+      "repo_file": "assets/prop/gso_ultra_jarrodophilus/gso_ultra_jarrodophilus_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_ultra_jarrodophilus/gso_ultra_jarrodophilus_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 38708,
+      "vertices": 3131,
+      "triangles": 5914,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "e9a88bb44a194a189ee00b9f067ae84ed8aeea6c6f49da4a4a953697c4983efc",
+      "repo_file": "assets/prop/gso_ultra_jarrodophilus/gso_ultra_jarrodophilus_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_ultra_jarrodophilus/gso_ultra_jarrodophilus_web.glb"
+    }
+  }
+}

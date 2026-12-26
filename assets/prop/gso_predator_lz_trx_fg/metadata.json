@@ -1,0 +1,149 @@
+{
+  "asset_id": "gso_predator_lz_trx_fg",
+  "name": "Predator LZ TRX FG",
+  "name_ko": "Predator LZ TRX FG (Google 실측 스캔)",
+  "description": "Predator LZ TRX FG",
+  "description_ko": "Google Research 고해상도 포토그래메트리 실측 3D 스캔 (Predator_LZ_TRX_FG).",
+  "category": "prop",
+  "subcategory": "photogrammetry_prop",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "",
+  "provider": "Google Research (Google Scanned Objects)",
+  "author": "Google Research",
+  "source_url": "https://app.gazebosim.org/GoogleResearch/fuel/models/Predator_LZ_TRX_FG",
+  "original_download_url": "https://fuel.gazebosim.org/1.0/GoogleResearch/models/Predator_LZ_TRX_FG/tip/Predator_LZ_TRX_FG.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Predator LZ TRX FG' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/Predator_LZ_TRX_FG) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Predator LZ TRX FG' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/Predator_LZ_TRX_FG) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "OBJ",
+    "vertices": 13029,
+    "triangles": 22122,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0486,
+        0,
+        -0.0604
+      ],
+      "max": [
+        0.0486,
+        0.2835,
+        0.0604
+      ],
+      "size": [
+        0.0973,
+        0.2835,
+        0.1208
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 75.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 5,283,205 B (22,122 tris) -> WEB 104,036 B (15,000 tris, meshopt) / VR 38,832 B (4,998 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "5209fb5307403e17b64bea6b40e70ef31ad28c5a6a25294d2398f760e2e3ecb9",
+  "downloaded_at": "2026-12-26T08:24:16Z",
+  "verified_at": "2026-12-26T08:24:16Z",
+  "tags": [
+    "cc-by",
+    "google-scanned-objects",
+    "생활용품",
+    "실측",
+    "photogrammetry",
+    "scan"
+  ],
+  "preview_image": "assets/prop/gso_predator_lz_trx_fg/preview.png",
+  "turntable_image": "assets/prop/gso_predator_lz_trx_fg/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 19812,
+      "vertices": 614,
+      "triangles": 662,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "3f5a6fc3c9217fd722c52032300bc76df7de083210099662e1cd1719bfdbd30b",
+      "repo_file": "assets/prop/gso_predator_lz_trx_fg/gso_predator_lz_trx_fg_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_predator_lz_trx_fg/gso_predator_lz_trx_fg_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 579316,
+      "vertices": 13029,
+      "triangles": 22122,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "78ed6774aa218a3dcf6895b008f4bb15a0ae6a1c5d4f477b94164cf6f09991c3"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 579316,
+      "vertices": 13029,
+      "triangles": 22122,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "78ed6774aa218a3dcf6895b008f4bb15a0ae6a1c5d4f477b94164cf6f09991c3"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 5283205,
+      "vertices": 13029,
+      "triangles": 22122,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "5209fb5307403e17b64bea6b40e70ef31ad28c5a6a25294d2398f760e2e3ecb9"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 38832,
+      "vertices": 2840,
+      "triangles": 4998,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "ef47b1f69d6fff9a56f39d98ce0d8976c6eaa4c9a7ee2d5474b3287a1f0d8b8b",
+      "repo_file": "assets/prop/gso_predator_lz_trx_fg/gso_predator_lz_trx_fg_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_predator_lz_trx_fg/gso_predator_lz_trx_fg_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 104036,
+      "vertices": 7988,
+      "triangles": 15000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "33f4ac4afe8f4ca0ae374de257ca0e6f8afb04cd8977ffc69e6299f7bf2f82ee",
+      "repo_file": "assets/prop/gso_predator_lz_trx_fg/gso_predator_lz_trx_fg_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_predator_lz_trx_fg/gso_predator_lz_trx_fg_web.glb"
+    }
+  }
+}

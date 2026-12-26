@@ -1,0 +1,149 @@
+{
+  "asset_id": "gso_womens_multi_13",
+  "name": "Womens Multi 13",
+  "name_ko": "Womens Multi 13 (Google 실측 스캔)",
+  "description": "Women's Multi 1-3",
+  "description_ko": "Google Research 고해상도 포토그래메트리 실측 3D 스캔 (Womens_Multi_13).",
+  "category": "prop",
+  "subcategory": "photogrammetry_prop",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "",
+  "provider": "Google Research (Google Scanned Objects)",
+  "author": "Google Research",
+  "source_url": "https://app.gazebosim.org/GoogleResearch/fuel/models/Womens_Multi_13",
+  "original_download_url": "https://fuel.gazebosim.org/1.0/GoogleResearch/models/Womens_Multi_13/tip/Womens_Multi_13.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Womens Multi 13' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/Womens_Multi_13) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Womens Multi 13' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/Womens_Multi_13) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "OBJ",
+    "vertices": 5407,
+    "triangles": 10530,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0308,
+        0,
+        -0.0566
+      ],
+      "max": [
+        0.0308,
+        0.0616,
+        0.0566
+      ],
+      "size": [
+        0.0616,
+        0.0616,
+        0.1132
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 75.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 8,009,348 B (10,530 tris) -> WEB 68,732 B (10,530 tris, meshopt) / VR 34,432 B (5,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "8b09f27435d11b8d026b6334bc3eec5fdce9fec94df01700b78b109a4bd8b9bf",
+  "downloaded_at": "2026-12-26T07:19:02Z",
+  "verified_at": "2026-12-26T07:19:02Z",
+  "tags": [
+    "cc-by",
+    "google-scanned-objects",
+    "생활용품",
+    "실측",
+    "photogrammetry",
+    "scan"
+  ],
+  "preview_image": "assets/prop/gso_womens_multi_13/preview.png",
+  "turntable_image": "assets/prop/gso_womens_multi_13/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 8352,
+      "vertices": 202,
+      "triangles": 400,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "c3b15444a0c036163d55a3c4bd8a9754662cc9f7562433a43dda9cc3ae0160b4",
+      "repo_file": "assets/prop/gso_womens_multi_13/gso_womens_multi_13_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_womens_multi_13/gso_womens_multi_13_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 257284,
+      "vertices": 5407,
+      "triangles": 10530,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "e779874df78d84170e740124e2abad9aa88ca43e8da23134d5ce2a713ce43ed7"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 257284,
+      "vertices": 5407,
+      "triangles": 10530,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "e779874df78d84170e740124e2abad9aa88ca43e8da23134d5ce2a713ce43ed7"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 8009348,
+      "vertices": 5407,
+      "triangles": 10530,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "8b09f27435d11b8d026b6334bc3eec5fdce9fec94df01700b78b109a4bd8b9bf"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 34432,
+      "vertices": 2502,
+      "triangles": 5000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "a902531b6ff1cacd74a0ba04f283e4a23416cd4ced3a9acc1b21131901977011",
+      "repo_file": "assets/prop/gso_womens_multi_13/gso_womens_multi_13_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_womens_multi_13/gso_womens_multi_13_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 68732,
+      "vertices": 5407,
+      "triangles": 10530,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "2fa9820c2c62933faa02b18ba6ffa062b458a09d3a729275f07a6605289ce2e5",
+      "repo_file": "assets/prop/gso_womens_multi_13/gso_womens_multi_13_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_womens_multi_13/gso_womens_multi_13_web.glb"
+    }
+  }
+}

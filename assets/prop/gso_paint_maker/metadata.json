@@ -1,0 +1,149 @@
+{
+  "asset_id": "gso_paint_maker",
+  "name": "Paint Maker",
+  "name_ko": "Paint Maker (Google 실측 스캔)",
+  "description": "Paint Maker\nCreate your own custom paint colors in minutes! Use the mixing guide to create your color or make up your own. This interactive kit provides everything you need to make 15 unique paint colors. Whether you experiment with colors or keep things simple this kit guides you through every step of the process! Available at Walmart.",
+  "description_ko": "Google Research 고해상도 포토그래메트리 실측 3D 스캔 (Paint_Maker).",
+  "category": "prop",
+  "subcategory": "photogrammetry_prop",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "",
+  "provider": "Google Research (Google Scanned Objects)",
+  "author": "Google Research",
+  "source_url": "https://app.gazebosim.org/GoogleResearch/fuel/models/Paint_Maker",
+  "original_download_url": "https://fuel.gazebosim.org/1.0/GoogleResearch/models/Paint_Maker/tip/Paint_Maker.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Paint Maker' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/Paint_Maker) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Paint Maker' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/Paint_Maker) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "OBJ",
+    "vertices": 1240,
+    "triangles": 2158,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.1199,
+        0,
+        -0.1155
+      ],
+      "max": [
+        0.1199,
+        0.1463,
+        0.1155
+      ],
+      "size": [
+        0.2398,
+        0.1463,
+        0.231
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 75.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 14,146,359 B (2,158 tris) -> WEB 17,388 B (2,158 tris, meshopt) / VR 17,192 B (2,158 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "2719da86f52475686c650714495482b124ab6ee627f014c7eb6b0e16c6440abb",
+  "downloaded_at": "2026-12-26T08:33:05Z",
+  "verified_at": "2026-12-26T08:33:05Z",
+  "tags": [
+    "cc-by",
+    "google-scanned-objects",
+    "생활용품",
+    "실측",
+    "photogrammetry",
+    "scan"
+  ],
+  "preview_image": "assets/prop/gso_paint_maker/preview.png",
+  "turntable_image": "assets/prop/gso_paint_maker/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 8684,
+      "vertices": 216,
+      "triangles": 400,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "11979cbb89d833adf8d3106f4ed3c6cbd4d2591dd10d84e7fbf2d07bb98e2ab7",
+      "repo_file": "assets/prop/gso_paint_maker/gso_paint_maker_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_paint_maker/gso_paint_maker_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 56800,
+      "vertices": 1240,
+      "triangles": 2158,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "52c0ee1ea37d4c5ff03700a42054bf4dbcc2955f2a11c8b7b3ce709dd447e7b9"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 56800,
+      "vertices": 1240,
+      "triangles": 2158,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "52c0ee1ea37d4c5ff03700a42054bf4dbcc2955f2a11c8b7b3ce709dd447e7b9"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 14146359,
+      "vertices": 1240,
+      "triangles": 2158,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "2719da86f52475686c650714495482b124ab6ee627f014c7eb6b0e16c6440abb"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 17192,
+      "vertices": 1240,
+      "triangles": 2158,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "d59220d379bd995ce8940b49d8ed6d532fc8a1e1b2016d33d9c70c6e279df867",
+      "repo_file": "assets/prop/gso_paint_maker/gso_paint_maker_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_paint_maker/gso_paint_maker_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 17388,
+      "vertices": 1240,
+      "triangles": 2158,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "aaf78f088f56b7b06e4969af6df52341b57938056e7208b2f3c6f1536adb8319",
+      "repo_file": "assets/prop/gso_paint_maker/gso_paint_maker_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_paint_maker/gso_paint_maker_web.glb"
+    }
+  }
+}

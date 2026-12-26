@@ -1,0 +1,149 @@
+{
+  "asset_id": "gso_doll_family",
+  "name": "DOLL FAMILY",
+  "name_ko": "DOLL FAMILY (Google 실측 스캔)",
+  "description": "DOLL FAMILY",
+  "description_ko": "Google Research 고해상도 포토그래메트리 실측 3D 스캔 (DOLL_FAMILY).",
+  "category": "prop",
+  "subcategory": "photogrammetry_prop",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "",
+  "provider": "Google Research (Google Scanned Objects)",
+  "author": "Google Research",
+  "source_url": "https://app.gazebosim.org/GoogleResearch/fuel/models/DOLL_FAMILY",
+  "original_download_url": "https://fuel.gazebosim.org/1.0/GoogleResearch/models/DOLL_FAMILY/tip/DOLL_FAMILY.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'DOLL FAMILY' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/DOLL_FAMILY) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'DOLL FAMILY' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/DOLL_FAMILY) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "OBJ",
+    "vertices": 21673,
+    "triangles": 35812,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.1155,
+        0,
+        -0.0668
+      ],
+      "max": [
+        0.1155,
+        0.0906,
+        0.0668
+      ],
+      "size": [
+        0.231,
+        0.0906,
+        0.1335
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 75.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 13,003,539 B (35,812 tris) -> WEB 106,408 B (15,000 tris, meshopt) / VR 39,172 B (5,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "94693b6f2b2eb830ed8e38d31213bd8512f56b851df633c155eab1ce4788b1d7",
+  "downloaded_at": "2026-12-26T06:43:29Z",
+  "verified_at": "2026-12-26T06:43:29Z",
+  "tags": [
+    "cc-by",
+    "google-scanned-objects",
+    "생활용품",
+    "실측",
+    "photogrammetry",
+    "scan"
+  ],
+  "preview_image": "assets/prop/gso_doll_family/preview.png",
+  "turntable_image": "assets/prop/gso_doll_family/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 24548,
+      "vertices": 738,
+      "triangles": 956,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "85cf722611b0e9aef807c70dd310811b80726535ddd018449a0f9f4c09ec9e01",
+      "repo_file": "assets/prop/gso_doll_family/gso_doll_family_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_doll_family/gso_doll_family_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 951048,
+      "vertices": 21673,
+      "triangles": 35812,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "ce22adc5ca0c23506fc856e7a685350517021f0bced81ccc2af323641b29f2a9"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 951048,
+      "vertices": 21673,
+      "triangles": 35812,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "ce22adc5ca0c23506fc856e7a685350517021f0bced81ccc2af323641b29f2a9"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 13003539,
+      "vertices": 21673,
+      "triangles": 35812,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "94693b6f2b2eb830ed8e38d31213bd8512f56b851df633c155eab1ce4788b1d7"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 39172,
+      "vertices": 2830,
+      "triangles": 5000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "48dcb2ebf735a3f51b1c4f251c80b9e8035e208836337113a90a76728b17ab59",
+      "repo_file": "assets/prop/gso_doll_family/gso_doll_family_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_doll_family/gso_doll_family_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 106408,
+      "vertices": 8012,
+      "triangles": 15000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "66309b6dda753e3ca8d66783899aca94200481040935099706d40394554616ac",
+      "repo_file": "assets/prop/gso_doll_family/gso_doll_family_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_doll_family/gso_doll_family_web.glb"
+    }
+  }
+}

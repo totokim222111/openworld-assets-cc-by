@@ -1,0 +1,149 @@
+{
+  "asset_id": "gso_tzx_runner",
+  "name": "TZX Runner",
+  "name_ko": "TZX Runner (Google 실측 스캔)",
+  "description": "T-ZX Runner",
+  "description_ko": "Google Research 고해상도 포토그래메트리 실측 3D 스캔 (TZX_Runner).",
+  "category": "prop",
+  "subcategory": "photogrammetry_prop",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "",
+  "provider": "Google Research (Google Scanned Objects)",
+  "author": "Google Research",
+  "source_url": "https://app.gazebosim.org/GoogleResearch/fuel/models/TZX_Runner",
+  "original_download_url": "https://fuel.gazebosim.org/1.0/GoogleResearch/models/TZX_Runner/tip/TZX_Runner.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'TZX Runner' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/TZX_Runner) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'TZX Runner' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/TZX_Runner) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "OBJ",
+    "vertices": 22683,
+    "triangles": 40238,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0536,
+        0,
+        -0.0728
+      ],
+      "max": [
+        0.0536,
+        0.2926,
+        0.0728
+      ],
+      "size": [
+        0.1073,
+        0.2926,
+        0.1456
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 75.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 3,769,636 B (40,238 tris) -> WEB 106,080 B (15,000 tris, meshopt) / VR 38,932 B (5,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "2ac62a05bb4875a4d29a1b90de6c873115745f904d1cee026afd35d8e4d9c053",
+  "downloaded_at": "2026-12-26T07:41:24Z",
+  "verified_at": "2026-12-26T07:41:24Z",
+  "tags": [
+    "cc-by",
+    "google-scanned-objects",
+    "생활용품",
+    "실측",
+    "photogrammetry",
+    "scan"
+  ],
+  "preview_image": "assets/prop/gso_tzx_runner/preview.png",
+  "turntable_image": "assets/prop/gso_tzx_runner/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 23652,
+      "vertices": 699,
+      "triangles": 962,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b95a09fa3434d1f9ffa3451f6a5d48498012a3ca56b98163c52d83a1be83d9ef",
+      "repo_file": "assets/prop/gso_tzx_runner/gso_tzx_runner_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_tzx_runner/gso_tzx_runner_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 709096,
+      "vertices": 19941,
+      "triangles": 38226,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "3271176171f0e96a57d07e2d8b107526f1436ff58375da350ae8bbac5f19a6fa"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1028404,
+      "vertices": 22683,
+      "triangles": 40238,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "910c6efce5de0c6fc3bab263c033b301dc7406b9ba7c2c5c99a4e1eccff3994f"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 3769636,
+      "vertices": 22683,
+      "triangles": 40238,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "2ac62a05bb4875a4d29a1b90de6c873115745f904d1cee026afd35d8e4d9c053"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 38932,
+      "vertices": 2792,
+      "triangles": 5000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "a385214d77144ed80583b1770cbb3e41ca3038cee6ebb0b6a495e8d94f497f0e",
+      "repo_file": "assets/prop/gso_tzx_runner/gso_tzx_runner_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_tzx_runner/gso_tzx_runner_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 106080,
+      "vertices": 7993,
+      "triangles": 15000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "4e4d0c7ea06fc3bc3ff1d5b78be2c75e8f4e318c7a88e5e80046d9cf93d03a0d",
+      "repo_file": "assets/prop/gso_tzx_runner/gso_tzx_runner_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_tzx_runner/gso_tzx_runner_web.glb"
+    }
+  }
+}

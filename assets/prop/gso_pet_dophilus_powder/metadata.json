@@ -1,0 +1,149 @@
+{
+  "asset_id": "gso_pet_dophilus_powder",
+  "name": "Pet Dophilus powder",
+  "name_ko": "Pet Dophilus powder (Google 실측 스캔)",
+  "description": "Pet Dophilus, powder",
+  "description_ko": "Google Research 고해상도 포토그래메트리 실측 3D 스캔 (Pet_Dophilus_powder).",
+  "category": "prop",
+  "subcategory": "photogrammetry_prop",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "",
+  "provider": "Google Research (Google Scanned Objects)",
+  "author": "Google Research",
+  "source_url": "https://app.gazebosim.org/GoogleResearch/fuel/models/Pet_Dophilus_powder",
+  "original_download_url": "https://fuel.gazebosim.org/1.0/GoogleResearch/models/Pet_Dophilus_powder/tip/Pet_Dophilus_powder.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Pet Dophilus powder' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/Pet_Dophilus_powder) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Pet Dophilus powder' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/Pet_Dophilus_powder) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "OBJ",
+    "vertices": 4692,
+    "triangles": 9120,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0279,
+        0,
+        -0.0511
+      ],
+      "max": [
+        0.0279,
+        0.0556,
+        0.0511
+      ],
+      "size": [
+        0.0558,
+        0.0556,
+        0.1023
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 75.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 6,216,643 B (9,120 tris) -> WEB 60,668 B (9,120 tris, meshopt) / VR 34,616 B (5,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "e85b29c87d0f82180be0ddefd1b213ab7dc8137701bad29d9897681ae06b2de6",
+  "downloaded_at": "2026-12-26T08:31:32Z",
+  "verified_at": "2026-12-26T08:31:32Z",
+  "tags": [
+    "cc-by",
+    "google-scanned-objects",
+    "생활용품",
+    "실측",
+    "photogrammetry",
+    "scan"
+  ],
+  "preview_image": "assets/prop/gso_pet_dophilus_powder/preview.png",
+  "turntable_image": "assets/prop/gso_pet_dophilus_powder/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 8380,
+      "vertices": 203,
+      "triangles": 400,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "300b21271603c013bb60d46bd7936bddd41c15770868ca7c7864c980bdda09f9",
+      "repo_file": "assets/prop/gso_pet_dophilus_powder/gso_pet_dophilus_powder_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_pet_dophilus_powder/gso_pet_dophilus_powder_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 223204,
+      "vertices": 4692,
+      "triangles": 9120,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "28b5af273572dda99f36b2a5ee19b5a852de83108583f5b28b62c99f22b030d3"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 223204,
+      "vertices": 4692,
+      "triangles": 9120,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "28b5af273572dda99f36b2a5ee19b5a852de83108583f5b28b62c99f22b030d3"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 6216643,
+      "vertices": 4692,
+      "triangles": 9120,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "e85b29c87d0f82180be0ddefd1b213ab7dc8137701bad29d9897681ae06b2de6"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 34616,
+      "vertices": 2508,
+      "triangles": 5000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "36071dc2a85a5ff178260459d1ed7d503d098bf89e7d12f4200f4f0f25cdeb28",
+      "repo_file": "assets/prop/gso_pet_dophilus_powder/gso_pet_dophilus_powder_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_pet_dophilus_powder/gso_pet_dophilus_powder_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 60668,
+      "vertices": 4692,
+      "triangles": 9120,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "bb6ce3121f89ed47e738724104980c5d57f5a7495a619212060b7030c8157057",
+      "repo_file": "assets/prop/gso_pet_dophilus_powder/gso_pet_dophilus_powder_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_pet_dophilus_powder/gso_pet_dophilus_powder_web.glb"
+    }
+  }
+}

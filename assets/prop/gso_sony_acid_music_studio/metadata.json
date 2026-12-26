@@ -1,0 +1,149 @@
+{
+  "asset_id": "gso_sony_acid_music_studio",
+  "name": "Sony Acid Music Studio",
+  "name_ko": "Sony Acid Music Studio (Google 실측 스캔)",
+  "description": "Sony Acid Music Studio",
+  "description_ko": "Google Research 고해상도 포토그래메트리 실측 3D 스캔 (Sony_Acid_Music_Studio).",
+  "category": "prop",
+  "subcategory": "photogrammetry_prop",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "",
+  "provider": "Google Research (Google Scanned Objects)",
+  "author": "Google Research",
+  "source_url": "https://app.gazebosim.org/GoogleResearch/fuel/models/Sony_Acid_Music_Studio",
+  "original_download_url": "https://fuel.gazebosim.org/1.0/GoogleResearch/models/Sony_Acid_Music_Studio/tip/Sony_Acid_Music_Studio.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Sony Acid Music Studio' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/Sony_Acid_Music_Studio) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Sony Acid Music Studio' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/Sony_Acid_Music_Studio) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "OBJ",
+    "vertices": 1281,
+    "triangles": 2330,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0708,
+        0,
+        -0.0981
+      ],
+      "max": [
+        0.0708,
+        0.0357,
+        0.0981
+      ],
+      "size": [
+        0.1417,
+        0.0357,
+        0.1963
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 75.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 10,492,060 B (2,330 tris) -> WEB 17,516 B (2,330 tris, meshopt) / VR 17,316 B (2,330 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "e48a8342c08460f50f62d14d5958cad44ac089b6a6650da0570503ad93ac54e5",
+  "downloaded_at": "2026-12-26T07:48:24Z",
+  "verified_at": "2026-12-26T07:48:24Z",
+  "tags": [
+    "cc-by",
+    "google-scanned-objects",
+    "생활용품",
+    "실측",
+    "photogrammetry",
+    "scan"
+  ],
+  "preview_image": "assets/prop/gso_sony_acid_music_studio/preview.png",
+  "turntable_image": "assets/prop/gso_sony_acid_music_studio/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 8592,
+      "vertices": 212,
+      "triangles": 400,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "2be25344de817d1f77d310e9c73cf235afe3d5e143d6e2389663d5eaac9dfba3",
+      "repo_file": "assets/prop/gso_sony_acid_music_studio/gso_sony_acid_music_studio_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_sony_acid_music_studio/gso_sony_acid_music_studio_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 59848,
+      "vertices": 1281,
+      "triangles": 2330,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "1e2fece53c37661fce160201b1321396a16ecd06f3c64045da521dfb3b6f0a73"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 59848,
+      "vertices": 1281,
+      "triangles": 2330,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "1e2fece53c37661fce160201b1321396a16ecd06f3c64045da521dfb3b6f0a73"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 10492060,
+      "vertices": 1281,
+      "triangles": 2330,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "e48a8342c08460f50f62d14d5958cad44ac089b6a6650da0570503ad93ac54e5"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 17316,
+      "vertices": 1281,
+      "triangles": 2330,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "44ea363519f6e200f87c4a38b96c7f18898cb5aef290542e05f6b198a62f76b4",
+      "repo_file": "assets/prop/gso_sony_acid_music_studio/gso_sony_acid_music_studio_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_sony_acid_music_studio/gso_sony_acid_music_studio_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 17516,
+      "vertices": 1281,
+      "triangles": 2330,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "f07e5127f83c58f0ee48e2d11ffdefe8d1cde8e9988290936e659292c1844f30",
+      "repo_file": "assets/prop/gso_sony_acid_music_studio/gso_sony_acid_music_studio_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_sony_acid_music_studio/gso_sony_acid_music_studio_web.glb"
+    }
+  }
+}

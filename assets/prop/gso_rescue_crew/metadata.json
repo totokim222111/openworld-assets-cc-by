@@ -1,0 +1,149 @@
+{
+  "asset_id": "gso_rescue_crew",
+  "name": "RESCUE CREW",
+  "name_ko": "RESCUE CREW (Google 실측 스캔)",
+  "description": "RESCUE CREW\nPlanCity professional figures will help your children understand and learn about different occupations, and develop their social skills.",
+  "description_ko": "Google Research 고해상도 포토그래메트리 실측 3D 스캔 (RESCUE_CREW).",
+  "category": "prop",
+  "subcategory": "photogrammetry_prop",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "",
+  "provider": "Google Research (Google Scanned Objects)",
+  "author": "Google Research",
+  "source_url": "https://app.gazebosim.org/GoogleResearch/fuel/models/RESCUE_CREW",
+  "original_download_url": "https://fuel.gazebosim.org/1.0/GoogleResearch/models/RESCUE_CREW/tip/RESCUE_CREW.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'RESCUE CREW' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/RESCUE_CREW) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'RESCUE CREW' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/RESCUE_CREW) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "OBJ",
+    "vertices": 12210,
+    "triangles": 22066,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.044,
+        0,
+        -0.0311
+      ],
+      "max": [
+        0.044,
+        0.0893,
+        0.0311
+      ],
+      "size": [
+        0.088,
+        0.0893,
+        0.0622
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 75.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 6,458,629 B (22,066 tris) -> WEB 100,980 B (15,000 tris, meshopt) / VR 36,096 B (5,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "6fad2d28ab21cb0ddac98bf875c20181d732764ca326d8e432859b8f164fe7bb",
+  "downloaded_at": "2026-12-26T08:16:33Z",
+  "verified_at": "2026-12-26T08:16:33Z",
+  "tags": [
+    "cc-by",
+    "google-scanned-objects",
+    "생활용품",
+    "실측",
+    "photogrammetry",
+    "scan"
+  ],
+  "preview_image": "assets/prop/gso_rescue_crew/preview.png",
+  "turntable_image": "assets/prop/gso_rescue_crew/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 9380,
+      "vertices": 235,
+      "triangles": 440,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "a32498c6450f71df986893b82b3688267097c407eaf2cab9c433d89adb56d640",
+      "repo_file": "assets/prop/gso_rescue_crew/gso_rescue_crew_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_rescue_crew/gso_rescue_crew_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 558988,
+      "vertices": 12210,
+      "triangles": 22066,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "3e6fe684c8ff1ed12451107154c72a70d88dc60654d994a1e1012e72e79b2059"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 558988,
+      "vertices": 12210,
+      "triangles": 22066,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "3e6fe684c8ff1ed12451107154c72a70d88dc60654d994a1e1012e72e79b2059"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 6458629,
+      "vertices": 12210,
+      "triangles": 22066,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "6fad2d28ab21cb0ddac98bf875c20181d732764ca326d8e432859b8f164fe7bb"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 36096,
+      "vertices": 2527,
+      "triangles": 5000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "c44cab950a555db441824222101788585cfe255772bdb5ce32187670d9f613e3",
+      "repo_file": "assets/prop/gso_rescue_crew/gso_rescue_crew_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_rescue_crew/gso_rescue_crew_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 100980,
+      "vertices": 7545,
+      "triangles": 15000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "23f915bedfc5a1075c794fcd6c8aa24a592c77c080de12389e9d1b24fc8d9520",
+      "repo_file": "assets/prop/gso_rescue_crew/gso_rescue_crew_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_rescue_crew/gso_rescue_crew_web.glb"
+    }
+  }
+}

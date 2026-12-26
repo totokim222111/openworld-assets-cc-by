@@ -1,0 +1,149 @@
+{
+  "asset_id": "gso_qhpomegranate",
+  "name": "QHPomegranate",
+  "name_ko": "QHPomegranate (Google 실측 스캔)",
+  "description": "QH-Pomegranate",
+  "description_ko": "Google Research 고해상도 포토그래메트리 실측 3D 스캔 (QHPomegranate).",
+  "category": "prop",
+  "subcategory": "photogrammetry_prop",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "",
+  "provider": "Google Research (Google Scanned Objects)",
+  "author": "Google Research",
+  "source_url": "https://app.gazebosim.org/GoogleResearch/fuel/models/QHPomegranate",
+  "original_download_url": "https://fuel.gazebosim.org/1.0/GoogleResearch/models/QHPomegranate/tip/QHPomegranate.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'QHPomegranate' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/QHPomegranate) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'QHPomegranate' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/QHPomegranate) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "OBJ",
+    "vertices": 5215,
+    "triangles": 10176,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.027,
+        0,
+        -0.0489
+      ],
+      "max": [
+        0.027,
+        0.0538,
+        0.0489
+      ],
+      "size": [
+        0.0541,
+        0.0538,
+        0.0978
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 75.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 7,498,300 B (10,176 tris) -> WEB 67,212 B (10,176 tris, meshopt) / VR 34,716 B (5,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "c8b356a94cb1ca78413245548690170b839765006058ad77e0008700517d96d5",
+  "downloaded_at": "2026-12-26T08:17:47Z",
+  "verified_at": "2026-12-26T08:17:47Z",
+  "tags": [
+    "cc-by",
+    "google-scanned-objects",
+    "생활용품",
+    "실측",
+    "photogrammetry",
+    "scan"
+  ],
+  "preview_image": "assets/prop/gso_qhpomegranate/preview.png",
+  "turntable_image": "assets/prop/gso_qhpomegranate/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 8352,
+      "vertices": 202,
+      "triangles": 400,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "0ad609fb1d4ca9f43f2fbfab30a377c1deee71049d47a7792398a00f8fae8f74",
+      "repo_file": "assets/prop/gso_qhpomegranate/gso_qhpomegranate_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_qhpomegranate/gso_qhpomegranate_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 248424,
+      "vertices": 5215,
+      "triangles": 10176,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "986d5e266bfac97a9fe0f9bc48a785211261895822899c66442563ea2f6d7c4a"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 248424,
+      "vertices": 5215,
+      "triangles": 10176,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "986d5e266bfac97a9fe0f9bc48a785211261895822899c66442563ea2f6d7c4a"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 7498300,
+      "vertices": 5215,
+      "triangles": 10176,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "c8b356a94cb1ca78413245548690170b839765006058ad77e0008700517d96d5"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 34716,
+      "vertices": 2502,
+      "triangles": 5000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "537560c96c66410e350415b2b941a76d39c2c50fed54f906df461bbb7ab34346",
+      "repo_file": "assets/prop/gso_qhpomegranate/gso_qhpomegranate_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_qhpomegranate/gso_qhpomegranate_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 67212,
+      "vertices": 5215,
+      "triangles": 10176,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "0ab01f2663110bd4982ba3b4500764eecb1f55c7c475536f01357e848f6eb360",
+      "repo_file": "assets/prop/gso_qhpomegranate/gso_qhpomegranate_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_qhpomegranate/gso_qhpomegranate_web.glb"
+    }
+  }
+}

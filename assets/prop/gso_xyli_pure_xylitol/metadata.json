@@ -1,0 +1,149 @@
+{
+  "asset_id": "gso_xyli_pure_xylitol",
+  "name": "Xyli Pure Xylitol",
+  "name_ko": "Xyli Pure Xylitol (Google 실측 스캔)",
+  "description": "Xyli Pure Xylitol",
+  "description_ko": "Google Research 고해상도 포토그래메트리 실측 3D 스캔 (Xyli_Pure_Xylitol).",
+  "category": "prop",
+  "subcategory": "photogrammetry_prop",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "",
+  "provider": "Google Research (Google Scanned Objects)",
+  "author": "Google Research",
+  "source_url": "https://app.gazebosim.org/GoogleResearch/fuel/models/Xyli_Pure_Xylitol",
+  "original_download_url": "https://fuel.gazebosim.org/1.0/GoogleResearch/models/Xyli_Pure_Xylitol/tip/Xyli_Pure_Xylitol.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Xyli Pure Xylitol' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/Xyli_Pure_Xylitol) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Xyli Pure Xylitol' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/Xyli_Pure_Xylitol) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "OBJ",
+    "vertices": 2886,
+    "triangles": 5536,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0485,
+        0,
+        -0.0736
+      ],
+      "max": [
+        0.0485,
+        0.095,
+        0.0736
+      ],
+      "size": [
+        0.097,
+        0.095,
+        0.1471
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 75.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 6,323,034 B (5,536 tris) -> WEB 38,748 B (5,536 tris, meshopt) / VR 34,020 B (5,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "814d31813b8073fe322a882b3e7837f5103a20cfb1e8b436d2236f20c0a07b92",
+  "downloaded_at": "2026-12-26T07:10:53Z",
+  "verified_at": "2026-12-26T07:10:53Z",
+  "tags": [
+    "cc-by",
+    "google-scanned-objects",
+    "생활용품",
+    "실측",
+    "photogrammetry",
+    "scan"
+  ],
+  "preview_image": "assets/prop/gso_xyli_pure_xylitol/preview.png",
+  "turntable_image": "assets/prop/gso_xyli_pure_xylitol/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 8400,
+      "vertices": 204,
+      "triangles": 400,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "c46b614077099416fab155b903e3c52981762d619617a4fb711f78dde82fec3d",
+      "repo_file": "assets/prop/gso_xyli_pure_xylitol/gso_xyli_pure_xylitol_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_xyli_pure_xylitol/gso_xyli_pure_xylitol_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 136848,
+      "vertices": 2886,
+      "triangles": 5536,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "5fcccc29e2b2d8dd01f7ab27d3583043518d7ec6355db37de1b794b340a855d7"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 136848,
+      "vertices": 2886,
+      "triangles": 5536,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "5fcccc29e2b2d8dd01f7ab27d3583043518d7ec6355db37de1b794b340a855d7"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 6323034,
+      "vertices": 2886,
+      "triangles": 5536,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "814d31813b8073fe322a882b3e7837f5103a20cfb1e8b436d2236f20c0a07b92"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 34020,
+      "vertices": 2508,
+      "triangles": 5000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "50e57886885cd06b750d7d87147656768a39c361d11fd7982092d4eddd1d5b55",
+      "repo_file": "assets/prop/gso_xyli_pure_xylitol/gso_xyli_pure_xylitol_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_xyli_pure_xylitol/gso_xyli_pure_xylitol_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 38748,
+      "vertices": 2886,
+      "triangles": 5536,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "5af24c6dd364aeb7e67e82daec8ebe21c9184b36cfba8cfb83e48d4ee8e6c6c8",
+      "repo_file": "assets/prop/gso_xyli_pure_xylitol/gso_xyli_pure_xylitol_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_xyli_pure_xylitol/gso_xyli_pure_xylitol_web.glb"
+    }
+  }
+}

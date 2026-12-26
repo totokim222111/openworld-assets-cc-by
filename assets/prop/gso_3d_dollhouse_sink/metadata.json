@@ -1,0 +1,149 @@
+{
+  "asset_id": "gso_3d_dollhouse_sink",
+  "name": "3D Dollhouse Sink",
+  "name_ko": "3D Dollhouse Sink (Google 실측 스캔)",
+  "description": "3D Dollhouse Sink",
+  "description_ko": "Google Research 고해상도 포토그래메트리 실측 3D 스캔 (3D_Dollhouse_Sink).",
+  "category": "prop",
+  "subcategory": "photogrammetry_prop",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "",
+  "provider": "Google Research (Google Scanned Objects)",
+  "author": "Google Research",
+  "source_url": "https://app.gazebosim.org/GoogleResearch/fuel/models/3D_Dollhouse_Sink",
+  "original_download_url": "https://fuel.gazebosim.org/1.0/GoogleResearch/models/3D_Dollhouse_Sink/tip/3D_Dollhouse_Sink.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'3D Dollhouse Sink' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/3D_Dollhouse_Sink) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'3D Dollhouse Sink' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/3D_Dollhouse_Sink) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "OBJ",
+    "vertices": 4402,
+    "triangles": 7978,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0427,
+        0,
+        -0.0655
+      ],
+      "max": [
+        0.0427,
+        0.0734,
+        0.0655
+      ],
+      "size": [
+        0.0854,
+        0.0734,
+        0.1311
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 75.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 6,359,694 B (7,978 tris) -> WEB 57,856 B (7,978 tris, meshopt) / VR 35,052 B (5,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "2b485702242883b7e66edd989376b53d1290ed457e2ecc58a507dda4b17fc3d4",
+  "downloaded_at": "2026-12-26T07:05:24Z",
+  "verified_at": "2026-12-26T07:05:24Z",
+  "tags": [
+    "cc-by",
+    "google-scanned-objects",
+    "생활용품",
+    "실측",
+    "photogrammetry",
+    "scan"
+  ],
+  "preview_image": "assets/prop/gso_3d_dollhouse_sink/preview.png",
+  "turntable_image": "assets/prop/gso_3d_dollhouse_sink/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 8612,
+      "vertices": 213,
+      "triangles": 400,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "f3b7b679ef6b859b6f657da67c551d47ea95bdccd3a94c2bc5191d55536aab2c",
+      "repo_file": "assets/prop/gso_3d_dollhouse_sink/gso_3d_dollhouse_sink_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_3d_dollhouse_sink/gso_3d_dollhouse_sink_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 202532,
+      "vertices": 4402,
+      "triangles": 7978,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "7e8fdc123ec3007662a5003965445fe4cda259e1e505ada27d27d762baf61f44"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 202532,
+      "vertices": 4402,
+      "triangles": 7978,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "7e8fdc123ec3007662a5003965445fe4cda259e1e505ada27d27d762baf61f44"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 6359694,
+      "vertices": 4402,
+      "triangles": 7978,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "2b485702242883b7e66edd989376b53d1290ed457e2ecc58a507dda4b17fc3d4"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 35052,
+      "vertices": 2529,
+      "triangles": 5000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "1a37fab4d36ececb909499d06750d85ae48b26f56f8e9b79736abdfeaf56f28f",
+      "repo_file": "assets/prop/gso_3d_dollhouse_sink/gso_3d_dollhouse_sink_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_3d_dollhouse_sink/gso_3d_dollhouse_sink_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 57856,
+      "vertices": 4402,
+      "triangles": 7978,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "3c5ba2a081e78250c45aa1bc68f8e2158b19b68cc970dfdbac480f1c4e124a0f",
+      "repo_file": "assets/prop/gso_3d_dollhouse_sink/gso_3d_dollhouse_sink_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_3d_dollhouse_sink/gso_3d_dollhouse_sink_web.glb"
+    }
+  }
+}

@@ -1,0 +1,154 @@
+{
+  "asset_id": "nl_3dbag_edam_oldtown",
+  "name": "Edam Historic Cheese Town 3DBAG LoD2.2 Tile",
+  "name_ko": "네덜란드 에담 전통 구도심 3DBAG 실측 타일",
+  "description": "Real-world LoD 2.2 3D city building tile from Netherlands 3DBAG OGC Features API (Edam, Netherlands, CC BY 4.0).",
+  "description_ko": "네덜란드 3DBAG 공식 API에서 수집한 실측 LoD2.2 3D 도시 건축 타일 (Edam, Netherlands, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "european_city",
+  "asset_tier": "S",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Edam, Netherlands",
+  "provider": "3DBAG (TU Delft / 3D Geoinformation)",
+  "author": "3D Geoinformation Research Group, TU Delft (3DBAG)",
+  "source_url": "https://3dbag.nl/en/download",
+  "original_download_url": "https://api.3dbag.nl/collections/pand/items?bbox=131900,502700,132300,503100&limit=45",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Edam Historic Cheese Town 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Edam Historic Cheese Town 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "CityJSON/GLB",
+    "vertices": 1728,
+    "triangles": 2971,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -202.82,
+        0,
+        -76.685
+      ],
+      "max": [
+        202.82,
+        17.857,
+        76.685
+      ],
+      "size": [
+        405.64,
+        17.857,
+        153.37
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 311,124 B (2,971 tris) -> WEB 55,512 B (2,971 tris, meshopt) / VR 58,632 B (2,971 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "7af982192898fa69b4884feabbab5d05bc7bcfe62c1bf8a0e6585789a38e9713",
+  "downloaded_at": "2026-12-26T06:55:52Z",
+  "verified_at": "2026-12-26T06:55:52Z",
+  "tags": [
+    "3dbag",
+    "netherlands",
+    "city",
+    "digital-twin",
+    "cityjson",
+    "lod2",
+    "europe",
+    "cc-by",
+    "도시",
+    "건축",
+    "유럽"
+  ],
+  "preview_image": "assets/city_tile/nl_3dbag_edam_oldtown/preview.png",
+  "turntable_image": "assets/city_tile/nl_3dbag_edam_oldtown/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 27748,
+      "vertices": 1229,
+      "triangles": 2000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "86fdc89c70f327515540928b9d6922e0648057cb0a8887b0540c5fd992785ffc",
+      "repo_file": "assets/city_tile/nl_3dbag_edam_oldtown/nl_3dbag_edam_oldtown_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_edam_oldtown/nl_3dbag_edam_oldtown_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 214968,
+      "vertices": 8913,
+      "triangles": 2971,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "2afcd24e2f42b86e09caa70895f699ce3687070904cd1aea73d6929e8f4334be"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 214968,
+      "vertices": 8913,
+      "triangles": 2971,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "2afcd24e2f42b86e09caa70895f699ce3687070904cd1aea73d6929e8f4334be"
+    },
+    "SOURCE": {
+      "format": "JSON",
+      "file_size": 311124,
+      "vertices": 1728,
+      "triangles": 2971,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "7af982192898fa69b4884feabbab5d05bc7bcfe62c1bf8a0e6585789a38e9713"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 58632,
+      "vertices": 8913,
+      "triangles": 2971,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "9843e0daa41bfa88f61e79f6e2a0a33c8ff673bfff56577ca508a358cf16a6e1",
+      "repo_file": "assets/city_tile/nl_3dbag_edam_oldtown/nl_3dbag_edam_oldtown_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_edam_oldtown/nl_3dbag_edam_oldtown_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 55512,
+      "vertices": 8913,
+      "triangles": 2971,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "89a1a17decc8bc39709c27b1ec38230a60f83b196ff09d69ff149f5c422733ac",
+      "repo_file": "assets/city_tile/nl_3dbag_edam_oldtown/nl_3dbag_edam_oldtown_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_edam_oldtown/nl_3dbag_edam_oldtown_web.glb"
+    }
+  }
+}
