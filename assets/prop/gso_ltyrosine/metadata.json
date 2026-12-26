@@ -1,0 +1,149 @@
+{
+  "asset_id": "gso_ltyrosine",
+  "name": "LTyrosine",
+  "name_ko": "LTyrosine (Google 실측 스캔)",
+  "description": "L-Tyrosine",
+  "description_ko": "Google Research 고해상도 포토그래메트리 실측 3D 스캔 (LTyrosine).",
+  "category": "prop",
+  "subcategory": "photogrammetry_prop",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "",
+  "provider": "Google Research (Google Scanned Objects)",
+  "author": "Google Research",
+  "source_url": "https://app.gazebosim.org/GoogleResearch/fuel/models/LTyrosine",
+  "original_download_url": "https://fuel.gazebosim.org/1.0/GoogleResearch/models/LTyrosine/tip/LTyrosine.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'LTyrosine' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/LTyrosine) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'LTyrosine' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/LTyrosine) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "OBJ",
+    "vertices": 5325,
+    "triangles": 10370,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.031,
+        0,
+        -0.0553
+      ],
+      "max": [
+        0.031,
+        0.0613,
+        0.0553
+      ],
+      "size": [
+        0.062,
+        0.0613,
+        0.1106
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 75.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 6,432,572 B (10,370 tris) -> WEB 67,948 B (10,370 tris, meshopt) / VR 34,516 B (5,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "e57133a0ddefab8532c9f9ab14b4f6a3e6b9c501850c569c1e0548ca75843d7f",
+  "downloaded_at": "2026-12-26T13:56:22Z",
+  "verified_at": "2026-12-26T13:56:22Z",
+  "tags": [
+    "photogrammetry",
+    "생활용품",
+    "google-scanned-objects",
+    "cc-by",
+    "실측",
+    "scan"
+  ],
+  "preview_image": "assets/prop/gso_ltyrosine/preview.png",
+  "turntable_image": "assets/prop/gso_ltyrosine/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 8352,
+      "vertices": 202,
+      "triangles": 400,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "ef0e14be56b71732d1c32be965b97827c2cd5c26f8a42099981ab1fc8e541e79",
+      "repo_file": "assets/prop/gso_ltyrosine/gso_ltyrosine_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_ltyrosine/gso_ltyrosine_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 253392,
+      "vertices": 5325,
+      "triangles": 10370,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "7a020aab1ac6988b8a2d33b658d4f2f690d09203db2c3851dff0ab93bc5a7fab"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 253392,
+      "vertices": 5325,
+      "triangles": 10370,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "7a020aab1ac6988b8a2d33b658d4f2f690d09203db2c3851dff0ab93bc5a7fab"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 6432572,
+      "vertices": 5325,
+      "triangles": 10370,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "e57133a0ddefab8532c9f9ab14b4f6a3e6b9c501850c569c1e0548ca75843d7f"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 34516,
+      "vertices": 2507,
+      "triangles": 5000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "1b8a2bc939a57925de536e9e106d011213d4d0b0b9cb4b47347fdb5fe95c004d",
+      "repo_file": "assets/prop/gso_ltyrosine/gso_ltyrosine_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_ltyrosine/gso_ltyrosine_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 67948,
+      "vertices": 5325,
+      "triangles": 10370,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "6cc35413c4bfc28c4a66a7e8335916771a7c8f16d580ba7e737d3c16d822593d",
+      "repo_file": "assets/prop/gso_ltyrosine/gso_ltyrosine_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_ltyrosine/gso_ltyrosine_web.glb"
+    }
+  }
+}

@@ -1,0 +1,154 @@
+{
+  "asset_id": "nl_3dbag_wijk_duurstede",
+  "name": "Wijk bij Duurstede Castle Town 3DBAG LoD2.2 Tile",
+  "name_ko": "네덜란드 베이크베이뒤르스테더 성곽도시 3DBAG 실측 타일",
+  "description": "Real-world LoD 2.2 3D city building tile from Netherlands 3DBAG OGC Features API (Wijk bij Duurstede, Netherlands, CC BY 4.0).",
+  "description_ko": "네덜란드 3DBAG 공식 API에서 수집한 실측 LoD2.2 3D 도시 건축 타일 (Wijk bij Duurstede, Netherlands, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "european_city",
+  "asset_tier": "S",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Wijk bij Duurstede, Netherlands",
+  "provider": "3DBAG (TU Delft / 3D Geoinformation)",
+  "author": "3D Geoinformation Research Group, TU Delft (3DBAG)",
+  "source_url": "https://3dbag.nl/en/download",
+  "original_download_url": "https://api.3dbag.nl/collections/pand/items?bbox=151900,442800,152400,443300&limit=45",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Wijk bij Duurstede Castle Town 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Wijk bij Duurstede Castle Town 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "CityJSON/GLB",
+    "vertices": 2023,
+    "triangles": 3374,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -256.82,
+        0,
+        -145.627
+      ],
+      "max": [
+        256.82,
+        16.984,
+        145.627
+      ],
+      "size": [
+        513.64,
+        16.984,
+        291.254
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 333,512 B (3,374 tris) -> WEB 60,532 B (3,374 tris, meshopt) / VR 64,056 B (3,374 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "064ca0aa09ce3f685298a3ee0e534fbd680b837c7aa903d54211faa8800c979c",
+  "downloaded_at": "2026-12-26T13:16:22Z",
+  "verified_at": "2026-12-26T13:16:22Z",
+  "tags": [
+    "3dbag",
+    "netherlands",
+    "city",
+    "digital-twin",
+    "cityjson",
+    "lod2",
+    "europe",
+    "cc-by",
+    "도시",
+    "건축",
+    "유럽"
+  ],
+  "preview_image": "assets/city_tile/nl_3dbag_wijk_duurstede/preview.png",
+  "turntable_image": "assets/city_tile/nl_3dbag_wijk_duurstede/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 28644,
+      "vertices": 1304,
+      "triangles": 2000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "77d8299275645e67aaf6acd43d81dd537aca26e501ca45b7cd557c634bae1aca",
+      "repo_file": "assets/city_tile/nl_3dbag_wijk_duurstede/nl_3dbag_wijk_duurstede_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_wijk_duurstede/nl_3dbag_wijk_duurstede_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 243980,
+      "vertices": 10122,
+      "triangles": 3374,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "38f91fe7c32844ed363e19b03c96329c38236bb7b0f1db5ee39759352c1f86b3"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 243980,
+      "vertices": 10122,
+      "triangles": 3374,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "38f91fe7c32844ed363e19b03c96329c38236bb7b0f1db5ee39759352c1f86b3"
+    },
+    "SOURCE": {
+      "format": "JSON",
+      "file_size": 333512,
+      "vertices": 2023,
+      "triangles": 3374,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "064ca0aa09ce3f685298a3ee0e534fbd680b837c7aa903d54211faa8800c979c"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 64056,
+      "vertices": 10122,
+      "triangles": 3374,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "e8609d9b5a5ad2db43acd7851a02063b6abb4580415e6ea4ae25dc36b445cb6a",
+      "repo_file": "assets/city_tile/nl_3dbag_wijk_duurstede/nl_3dbag_wijk_duurstede_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_wijk_duurstede/nl_3dbag_wijk_duurstede_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 60532,
+      "vertices": 10122,
+      "triangles": 3374,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "06768fae1f7f998fae120aaaeedd0a28d6cd7272ce428ac149db99ed7d32b288",
+      "repo_file": "assets/city_tile/nl_3dbag_wijk_duurstede/nl_3dbag_wijk_duurstede_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_wijk_duurstede/nl_3dbag_wijk_duurstede_web.glb"
+    }
+  }
+}

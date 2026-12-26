@@ -1,0 +1,154 @@
+{
+  "asset_id": "nl_3dbag_sloten_fortress",
+  "name": "Sloten Miniature Star Fortress 3DBAG LoD2.2 Tile",
+  "name_ko": "네덜란드 슬로턴 소형 성곽도시 3DBAG 실측 타일",
+  "description": "Real-world LoD 2.2 3D city building tile from Netherlands 3DBAG OGC Features API (Sloten, Netherlands, CC BY 4.0).",
+  "description_ko": "네덜란드 3DBAG 공식 API에서 수집한 실측 LoD2.2 3D 도시 건축 타일 (Sloten, Netherlands, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "european_city",
+  "asset_tier": "S",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Sloten, Netherlands",
+  "provider": "3DBAG (TU Delft / 3D Geoinformation)",
+  "author": "3D Geoinformation Research Group, TU Delft (3DBAG)",
+  "source_url": "https://3dbag.nl/en/download",
+  "original_download_url": "https://api.3dbag.nl/collections/pand/items?bbox=172100,545000,172600,545500&limit=45",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Sloten Miniature Star Fortress 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Sloten Miniature Star Fortress 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "CityJSON/GLB",
+    "vertices": 2162,
+    "triangles": 3963,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -123.7005,
+        0,
+        -155.841
+      ],
+      "max": [
+        123.7005,
+        13.954,
+        155.841
+      ],
+      "size": [
+        247.401,
+        13.954,
+        311.682
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 340,580 B (3,963 tris) -> WEB 74,736 B (3,963 tris, meshopt) / VR 78,848 B (3,963 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "efbed6b80c6860c58f8590d69ec689424d12cfa9bb4c6311268b3ab8cfea0452",
+  "downloaded_at": "2026-12-26T13:16:19Z",
+  "verified_at": "2026-12-26T13:16:19Z",
+  "tags": [
+    "3dbag",
+    "netherlands",
+    "city",
+    "digital-twin",
+    "cityjson",
+    "lod2",
+    "europe",
+    "cc-by",
+    "도시",
+    "건축",
+    "유럽"
+  ],
+  "preview_image": "assets/city_tile/nl_3dbag_sloten_fortress/preview.png",
+  "turntable_image": "assets/city_tile/nl_3dbag_sloten_fortress/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 28440,
+      "vertices": 1287,
+      "triangles": 1999,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "1e74049f59be26bd231c7a3136b5996033e382106665cdeb7f2a52ed774f2e61",
+      "repo_file": "assets/city_tile/nl_3dbag_sloten_fortress/nl_3dbag_sloten_fortress_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_sloten_fortress/nl_3dbag_sloten_fortress_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 286396,
+      "vertices": 11889,
+      "triangles": 3963,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "690ac7a9a495cccd3f3bbe246b5d5a24c90e9e8cf6cb1daf62825981fad0ea49"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 286396,
+      "vertices": 11889,
+      "triangles": 3963,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "690ac7a9a495cccd3f3bbe246b5d5a24c90e9e8cf6cb1daf62825981fad0ea49"
+    },
+    "SOURCE": {
+      "format": "JSON",
+      "file_size": 340580,
+      "vertices": 2162,
+      "triangles": 3963,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "efbed6b80c6860c58f8590d69ec689424d12cfa9bb4c6311268b3ab8cfea0452"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 78848,
+      "vertices": 11889,
+      "triangles": 3963,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "b5f2c11f03f4f3dc9fb4daa4efe84dfa4f1c35bfda650549054a3108fb9f7927",
+      "repo_file": "assets/city_tile/nl_3dbag_sloten_fortress/nl_3dbag_sloten_fortress_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_sloten_fortress/nl_3dbag_sloten_fortress_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 74736,
+      "vertices": 11889,
+      "triangles": 3963,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "d5d4b578fdd82886b4f2794aad13e7d777be877c364759262dbd7ef534233f9b",
+      "repo_file": "assets/city_tile/nl_3dbag_sloten_fortress/nl_3dbag_sloten_fortress_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_sloten_fortress/nl_3dbag_sloten_fortress_web.glb"
+    }
+  }
+}

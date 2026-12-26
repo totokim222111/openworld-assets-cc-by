@@ -1,0 +1,149 @@
+{
+  "asset_id": "gso_leucippus_adipure",
+  "name": "LEUCIPPUS ADIPURE",
+  "name_ko": "LEUCIPPUS ADIPURE (Google 실측 스캔)",
+  "description": "LEUCIPPUS ADIPURE",
+  "description_ko": "Google Research 고해상도 포토그래메트리 실측 3D 스캔 (LEUCIPPUS_ADIPURE).",
+  "category": "prop",
+  "subcategory": "photogrammetry_prop",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "",
+  "provider": "Google Research (Google Scanned Objects)",
+  "author": "Google Research",
+  "source_url": "https://app.gazebosim.org/GoogleResearch/fuel/models/LEUCIPPUS_ADIPURE",
+  "original_download_url": "https://fuel.gazebosim.org/1.0/GoogleResearch/models/LEUCIPPUS_ADIPURE/tip/LEUCIPPUS_ADIPURE.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'LEUCIPPUS ADIPURE' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/LEUCIPPUS_ADIPURE) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'LEUCIPPUS ADIPURE' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/LEUCIPPUS_ADIPURE) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "OBJ",
+    "vertices": 15230,
+    "triangles": 24908,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0519,
+        0,
+        -0.0551
+      ],
+      "max": [
+        0.0519,
+        0.2692,
+        0.0551
+      ],
+      "size": [
+        0.1037,
+        0.2692,
+        0.1102
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 75.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 6,434,121 B (24,908 tris) -> WEB 105,708 B (15,000 tris, meshopt) / VR 38,924 B (4,998 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "e9acc06dd66981454ec359cf232ad98e63fe340f24fe51322a29447047ea23af",
+  "downloaded_at": "2026-12-26T13:56:40Z",
+  "verified_at": "2026-12-26T13:56:40Z",
+  "tags": [
+    "photogrammetry",
+    "생활용품",
+    "google-scanned-objects",
+    "cc-by",
+    "실측",
+    "scan"
+  ],
+  "preview_image": "assets/prop/gso_leucippus_adipure/preview.png",
+  "turntable_image": "assets/prop/gso_leucippus_adipure/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 21468,
+      "vertices": 639,
+      "triangles": 838,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "6503f6359df8e7d24b47c513a736df2f26f8a7f2ee46469ba867e5da4c16a728",
+      "repo_file": "assets/prop/gso_leucippus_adipure/gso_leucippus_adipure_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_leucippus_adipure/gso_leucippus_adipure_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 665572,
+      "vertices": 15230,
+      "triangles": 24908,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "6eca6230b465ee0e6b5e46f9e29e2b84720aabe2b0375ea6aacc7f37365df75a"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 665572,
+      "vertices": 15230,
+      "triangles": 24908,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "6eca6230b465ee0e6b5e46f9e29e2b84720aabe2b0375ea6aacc7f37365df75a"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 6434121,
+      "vertices": 15230,
+      "triangles": 24908,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "e9acc06dd66981454ec359cf232ad98e63fe340f24fe51322a29447047ea23af"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 38924,
+      "vertices": 2810,
+      "triangles": 4998,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "252eba90604b99a5aff596b62793df3512697272ee9a743c169917067e476935",
+      "repo_file": "assets/prop/gso_leucippus_adipure/gso_leucippus_adipure_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_leucippus_adipure/gso_leucippus_adipure_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 105708,
+      "vertices": 8041,
+      "triangles": 15000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "4ace3ca8721a4b70472718af67dbaf9890c600554b093324d89e0fa8c51a5e8d",
+      "repo_file": "assets/prop/gso_leucippus_adipure/gso_leucippus_adipure_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_leucippus_adipure/gso_leucippus_adipure_web.glb"
+    }
+  }
+}

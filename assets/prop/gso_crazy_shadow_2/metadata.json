@@ -1,0 +1,149 @@
+{
+  "asset_id": "gso_crazy_shadow_2",
+  "name": "Crazy Shadow 2",
+  "name_ko": "Crazy Shadow 2 (Google 실측 스캔)",
+  "description": "Crazy Shadow 2",
+  "description_ko": "Google Research 고해상도 포토그래메트리 실측 3D 스캔 (Crazy_Shadow_2).",
+  "category": "prop",
+  "subcategory": "photogrammetry_prop",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "",
+  "provider": "Google Research (Google Scanned Objects)",
+  "author": "Google Research",
+  "source_url": "https://app.gazebosim.org/GoogleResearch/fuel/models/Crazy_Shadow_2",
+  "original_download_url": "https://fuel.gazebosim.org/1.0/GoogleResearch/models/Crazy_Shadow_2/tip/Crazy_Shadow_2.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Crazy Shadow 2' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/Crazy_Shadow_2) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Crazy Shadow 2' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/Crazy_Shadow_2) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "OBJ",
+    "vertices": 23835,
+    "triangles": 39326,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0591,
+        0,
+        -0.0854
+      ],
+      "max": [
+        0.0591,
+        0.2962,
+        0.0854
+      ],
+      "size": [
+        0.1181,
+        0.2962,
+        0.1709
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 75.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 6,804,303 B (39,326 tris) -> WEB 112,584 B (15,000 tris, meshopt) / VR 44,172 B (5,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "ace5f549891732ec45442df5d6e21918592f30daaf044ef0a9c69f70a69f90a6",
+  "downloaded_at": "2026-12-26T14:18:56Z",
+  "verified_at": "2026-12-26T14:18:56Z",
+  "tags": [
+    "photogrammetry",
+    "생활용품",
+    "google-scanned-objects",
+    "cc-by",
+    "실측",
+    "scan"
+  ],
+  "preview_image": "assets/prop/gso_crazy_shadow_2/preview.png",
+  "turntable_image": "assets/prop/gso_crazy_shadow_2/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 52552,
+      "vertices": 1663,
+      "triangles": 1922,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "4c08a9dd29a345ba112aa4e6de2e361f229a033bffb1c82ce9ac2e7465b91b1d",
+      "repo_file": "assets/prop/gso_crazy_shadow_2/gso_crazy_shadow_2_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_crazy_shadow_2/gso_crazy_shadow_2_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1045108,
+      "vertices": 23835,
+      "triangles": 39326,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "2155b0bbbe5584142ca8397ee136a07ed13f0c6e839900b527b3067badc2cb53"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1045108,
+      "vertices": 23835,
+      "triangles": 39326,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "2155b0bbbe5584142ca8397ee136a07ed13f0c6e839900b527b3067badc2cb53"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 6804303,
+      "vertices": 23835,
+      "triangles": 39326,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "ace5f549891732ec45442df5d6e21918592f30daaf044ef0a9c69f70a69f90a6"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 44172,
+      "vertices": 3269,
+      "triangles": 5000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "ec51402e7dd5329fc0d6339d9f03b4a4c8af10d3b15598c0d79ab98a8afd156a",
+      "repo_file": "assets/prop/gso_crazy_shadow_2/gso_crazy_shadow_2_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_crazy_shadow_2/gso_crazy_shadow_2_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 112584,
+      "vertices": 8591,
+      "triangles": 15000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "ca2f02231d4ba3c807baf252e1bc0f3fc34a8dc32ea6fc7d9215e2fa91fdd266",
+      "repo_file": "assets/prop/gso_crazy_shadow_2/gso_crazy_shadow_2_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_crazy_shadow_2/gso_crazy_shadow_2_web.glb"
+    }
+  }
+}

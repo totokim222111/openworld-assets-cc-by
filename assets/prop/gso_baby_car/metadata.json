@@ -1,0 +1,149 @@
+{
+  "asset_id": "gso_baby_car",
+  "name": "BABY CAR",
+  "name_ko": "BABY CAR (Google 실측 스캔)",
+  "description": "BABY CAR\nThis colorful toy car has a flexible body that reacts to your baby?s touch.",
+  "description_ko": "Google Research 고해상도 포토그래메트리 실측 3D 스캔 (BABY_CAR).",
+  "category": "prop",
+  "subcategory": "photogrammetry_prop",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "",
+  "provider": "Google Research (Google Scanned Objects)",
+  "author": "Google Research",
+  "source_url": "https://app.gazebosim.org/GoogleResearch/fuel/models/BABY_CAR",
+  "original_download_url": "https://fuel.gazebosim.org/1.0/GoogleResearch/models/BABY_CAR/tip/BABY_CAR.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'BABY CAR' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/BABY_CAR) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'BABY CAR' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/BABY_CAR) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "OBJ",
+    "vertices": 9749,
+    "triangles": 17646,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0424,
+        0,
+        -0.0363
+      ],
+      "max": [
+        0.0424,
+        0.0969,
+        0.0363
+      ],
+      "size": [
+        0.0848,
+        0.0969,
+        0.0726
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 75.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 7,249,971 B (17,646 tris) -> WEB 101,068 B (15,000 tris, meshopt) / VR 37,040 B (4,998 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "68935e8c456e08aa23041d6cb9003099990dd78a45a5cc64f605e56cfeb10ec8",
+  "downloaded_at": "2026-12-26T14:28:11Z",
+  "verified_at": "2026-12-26T14:28:11Z",
+  "tags": [
+    "photogrammetry",
+    "생활용품",
+    "google-scanned-objects",
+    "cc-by",
+    "실측",
+    "scan"
+  ],
+  "preview_image": "assets/prop/gso_baby_car/preview.png",
+  "turntable_image": "assets/prop/gso_baby_car/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 8808,
+      "vertices": 221,
+      "triangles": 400,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "17570a22d1e010d9355631e3e99eb2d78400d5e6b56e5349383df425e9106a45",
+      "repo_file": "assets/prop/gso_baby_car/gso_baby_car_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_baby_car/gso_baby_car_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 446884,
+      "vertices": 9749,
+      "triangles": 17646,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "9e3073fe8cefad3d9355be581a04806f4bac34e18a68900d61787336235f9505"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 446884,
+      "vertices": 9749,
+      "triangles": 17646,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "9e3073fe8cefad3d9355be581a04806f4bac34e18a68900d61787336235f9505"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 7249971,
+      "vertices": 9749,
+      "triangles": 17646,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "68935e8c456e08aa23041d6cb9003099990dd78a45a5cc64f605e56cfeb10ec8"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 37040,
+      "vertices": 2548,
+      "triangles": 4998,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "27a4d92e63d96b8add480f71b659cc7f2d55e73d4e97af32a4a8413058813ffc",
+      "repo_file": "assets/prop/gso_baby_car/gso_baby_car_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_baby_car/gso_baby_car_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 101068,
+      "vertices": 7590,
+      "triangles": 15000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "540c5f6a0e6e0fe4ee12f21161ca5ef5ede02e952214efc5f49d34118334f912",
+      "repo_file": "assets/prop/gso_baby_car/gso_baby_car_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_baby_car/gso_baby_car_web.glb"
+    }
+  }
+}

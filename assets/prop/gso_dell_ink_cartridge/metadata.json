@@ -1,0 +1,149 @@
+{
+  "asset_id": "gso_dell_ink_cartridge",
+  "name": "Dell Ink Cartridge",
+  "name_ko": "Dell Ink Cartridge (Google 실측 스캔)",
+  "description": "Dell Ink Cartridge",
+  "description_ko": "Google Research 고해상도 포토그래메트리 실측 3D 스캔 (Dell_Ink_Cartridge).",
+  "category": "prop",
+  "subcategory": "photogrammetry_prop",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "",
+  "provider": "Google Research (Google Scanned Objects)",
+  "author": "Google Research",
+  "source_url": "https://app.gazebosim.org/GoogleResearch/fuel/models/Dell_Ink_Cartridge",
+  "original_download_url": "https://fuel.gazebosim.org/1.0/GoogleResearch/models/Dell_Ink_Cartridge/tip/Dell_Ink_Cartridge.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Dell Ink Cartridge' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/Dell_Ink_Cartridge) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Dell Ink Cartridge' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/Dell_Ink_Cartridge) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "OBJ",
+    "vertices": 3153,
+    "triangles": 5510,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0517,
+        0,
+        -0.07
+      ],
+      "max": [
+        0.0517,
+        0.053,
+        0.07
+      ],
+      "size": [
+        0.1034,
+        0.053,
+        0.1399
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 75.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 6,452,496 B (5,510 tris) -> WEB 40,240 B (5,510 tris, meshopt) / VR 35,076 B (5,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "0ab004e99144f2dd7e4a0395713057dca3117fc72d17a763ee9b5c0174f3beb2",
+  "downloaded_at": "2026-12-26T14:17:54Z",
+  "verified_at": "2026-12-26T14:17:54Z",
+  "tags": [
+    "photogrammetry",
+    "생활용품",
+    "google-scanned-objects",
+    "cc-by",
+    "실측",
+    "scan"
+  ],
+  "preview_image": "assets/prop/gso_dell_ink_cartridge/preview.png",
+  "turntable_image": "assets/prop/gso_dell_ink_cartridge/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 9436,
+      "vertices": 247,
+      "triangles": 400,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "20c9d1ba81c968f3eef78822f2f8e1eb2f4239b9b85b61e4eb8ef31e0c0cbcb7",
+      "repo_file": "assets/prop/gso_dell_ink_cartridge/gso_dell_ink_cartridge_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_dell_ink_cartridge/gso_dell_ink_cartridge_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 142944,
+      "vertices": 3153,
+      "triangles": 5510,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "c06ec542196a938a761e76116e8ecb76166c98454ae2c5736dc700c9137922ec"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 142944,
+      "vertices": 3153,
+      "triangles": 5510,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "c06ec542196a938a761e76116e8ecb76166c98454ae2c5736dc700c9137922ec"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 6452496,
+      "vertices": 3153,
+      "triangles": 5510,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "0ab004e99144f2dd7e4a0395713057dca3117fc72d17a763ee9b5c0174f3beb2"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 35076,
+      "vertices": 2693,
+      "triangles": 5000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "1e061fa181a097af428b0f2cb8f06de933d0626208fa597866c5c4f201ab6bf4",
+      "repo_file": "assets/prop/gso_dell_ink_cartridge/gso_dell_ink_cartridge_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_dell_ink_cartridge/gso_dell_ink_cartridge_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 40240,
+      "vertices": 3153,
+      "triangles": 5510,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "f1401153c375429533658b8b7d3c8216e042d00bd2643ed1e104d0dcdd5520ad",
+      "repo_file": "assets/prop/gso_dell_ink_cartridge/gso_dell_ink_cartridge_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_dell_ink_cartridge/gso_dell_ink_cartridge_web.glb"
+    }
+  }
+}

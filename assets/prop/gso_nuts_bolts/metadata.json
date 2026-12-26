@@ -1,0 +1,149 @@
+{
+  "asset_id": "gso_nuts_bolts",
+  "name": "NUTS BOLTS",
+  "name_ko": "NUTS BOLTS (Google 실측 스캔)",
+  "description": "NUTS & BOLTS\nEncourage children to create forms and imaginary figures. Children will have fun assembling and reassembling the nuts and bolts transforming them into various mixes and matches.",
+  "description_ko": "Google Research 고해상도 포토그래메트리 실측 3D 스캔 (NUTS_BOLTS).",
+  "category": "prop",
+  "subcategory": "photogrammetry_prop",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "",
+  "provider": "Google Research (Google Scanned Objects)",
+  "author": "Google Research",
+  "source_url": "https://app.gazebosim.org/GoogleResearch/fuel/models/NUTS_BOLTS",
+  "original_download_url": "https://fuel.gazebosim.org/1.0/GoogleResearch/models/NUTS_BOLTS/tip/NUTS_BOLTS.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'NUTS BOLTS' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/NUTS_BOLTS) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'NUTS BOLTS' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/NUTS_BOLTS) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "OBJ",
+    "vertices": 10155,
+    "triangles": 18260,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0901,
+        0,
+        -0.0625
+      ],
+      "max": [
+        0.0901,
+        0.1721,
+        0.0625
+      ],
+      "size": [
+        0.1802,
+        0.1721,
+        0.125
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 75.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 9,813,099 B (18,260 tris) -> WEB 102,076 B (15,000 tris, meshopt) / VR 36,636 B (5,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "3ee5247516122fbeb3d6da467030e5710f4d1610b022baeb8ac363d2ece70fa7",
+  "downloaded_at": "2026-12-26T13:41:51Z",
+  "verified_at": "2026-12-26T13:41:51Z",
+  "tags": [
+    "photogrammetry",
+    "생활용품",
+    "google-scanned-objects",
+    "cc-by",
+    "실측",
+    "scan"
+  ],
+  "preview_image": "assets/prop/gso_nuts_bolts/preview.png",
+  "turntable_image": "assets/prop/gso_nuts_bolts/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 9836,
+      "vertices": 264,
+      "triangles": 400,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "9542a6329637618f4ce1e5d08c1f2ef04c49968d979deac5deb20b722263b48c",
+      "repo_file": "assets/prop/gso_nuts_bolts/gso_nuts_bolts_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_nuts_bolts/gso_nuts_bolts_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 463996,
+      "vertices": 10155,
+      "triangles": 18260,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "98609b95f32bc0e66026292dded2b73d290a30dcb0fd2c614bd7f1032b570724"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 463996,
+      "vertices": 10155,
+      "triangles": 18260,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "98609b95f32bc0e66026292dded2b73d290a30dcb0fd2c614bd7f1032b570724"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 9813099,
+      "vertices": 10155,
+      "triangles": 18260,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "3ee5247516122fbeb3d6da467030e5710f4d1610b022baeb8ac363d2ece70fa7"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 36636,
+      "vertices": 2579,
+      "triangles": 5000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "dd8f93eec100afc0feb0c3096837691cf38016c06226de6a5bc65df3aa459ede",
+      "repo_file": "assets/prop/gso_nuts_bolts/gso_nuts_bolts_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_nuts_bolts/gso_nuts_bolts_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 102076,
+      "vertices": 7654,
+      "triangles": 15000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "e518bfe96e7bee372abca771336e3d025137adcc62db79272d63fe9858c0024a",
+      "repo_file": "assets/prop/gso_nuts_bolts/gso_nuts_bolts_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_nuts_bolts/gso_nuts_bolts_web.glb"
+    }
+  }
+}

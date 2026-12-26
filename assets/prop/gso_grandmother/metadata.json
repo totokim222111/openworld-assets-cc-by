@@ -1,0 +1,149 @@
+{
+  "asset_id": "gso_grandmother",
+  "name": "GRANDMOTHER",
+  "name_ko": "GRANDMOTHER (Google 실측 스캔)",
+  "description": "GRANDMOTHER",
+  "description_ko": "Google Research 고해상도 포토그래메트리 실측 3D 스캔 (GRANDMOTHER).",
+  "category": "prop",
+  "subcategory": "photogrammetry_prop",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "",
+  "provider": "Google Research (Google Scanned Objects)",
+  "author": "Google Research",
+  "source_url": "https://app.gazebosim.org/GoogleResearch/fuel/models/GRANDMOTHER",
+  "original_download_url": "https://fuel.gazebosim.org/1.0/GoogleResearch/models/GRANDMOTHER/tip/GRANDMOTHER.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'GRANDMOTHER' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/GRANDMOTHER) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'GRANDMOTHER' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/GRANDMOTHER) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "OBJ",
+    "vertices": 8231,
+    "triangles": 15340,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0385,
+        0,
+        -0.0634
+      ],
+      "max": [
+        0.0385,
+        0.0384,
+        0.0634
+      ],
+      "size": [
+        0.0769,
+        0.0384,
+        0.1268
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 75.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 6,883,958 B (15,340 tris) -> WEB 96,500 B (14,572 tris, meshopt) / VR 35,300 B (5,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "f2d767f45595bdb8fb5e44fe0e3d071c38bffff7f7d9d610481d9064bfa56dc2",
+  "downloaded_at": "2026-12-26T14:10:15Z",
+  "verified_at": "2026-12-26T14:10:15Z",
+  "tags": [
+    "photogrammetry",
+    "생활용품",
+    "google-scanned-objects",
+    "cc-by",
+    "실측",
+    "scan"
+  ],
+  "preview_image": "assets/prop/gso_grandmother/preview.png",
+  "turntable_image": "assets/prop/gso_grandmother/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 8520,
+      "vertices": 209,
+      "triangles": 400,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "2c6d4306108e6428522bb2b154ef14d58b0c570b6516922736ef2dc0273aa155",
+      "repo_file": "assets/prop/gso_grandmother/gso_grandmother_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_grandmother/gso_grandmother_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 382776,
+      "vertices": 8231,
+      "triangles": 15340,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "90a5356076943faea42b345fcd980691ff587c308a9022aa054008b7c96c5fe7"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 382776,
+      "vertices": 8231,
+      "triangles": 15340,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "90a5356076943faea42b345fcd980691ff587c308a9022aa054008b7c96c5fe7"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 6883958,
+      "vertices": 8231,
+      "triangles": 15340,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "f2d767f45595bdb8fb5e44fe0e3d071c38bffff7f7d9d610481d9064bfa56dc2"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 35300,
+      "vertices": 2528,
+      "triangles": 5000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "7337e78da464864643a8e292ee1f1c8693936f9303203c08387e63da4afaaf88",
+      "repo_file": "assets/prop/gso_grandmother/gso_grandmother_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_grandmother/gso_grandmother_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 96500,
+      "vertices": 7338,
+      "triangles": 14572,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "eba83812dafeb2de79b780a978a997c0d94961f3df540cba0ad1c04b5621b8c0",
+      "repo_file": "assets/prop/gso_grandmother/gso_grandmother_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_grandmother/gso_grandmother_web.glb"
+    }
+  }
+}

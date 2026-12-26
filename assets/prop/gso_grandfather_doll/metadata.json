@@ -1,0 +1,149 @@
+{
+  "asset_id": "gso_grandfather_doll",
+  "name": "GRANDFATHER DOLL",
+  "name_ko": "GRANDFATHER DOLL (Google 실측 스캔)",
+  "description": "GRANDFATHER DOLL",
+  "description_ko": "Google Research 고해상도 포토그래메트리 실측 3D 스캔 (GRANDFATHER_DOLL).",
+  "category": "prop",
+  "subcategory": "photogrammetry_prop",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "",
+  "provider": "Google Research (Google Scanned Objects)",
+  "author": "Google Research",
+  "source_url": "https://app.gazebosim.org/GoogleResearch/fuel/models/GRANDFATHER_DOLL",
+  "original_download_url": "https://fuel.gazebosim.org/1.0/GoogleResearch/models/GRANDFATHER_DOLL/tip/GRANDFATHER_DOLL.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'GRANDFATHER DOLL' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/GRANDFATHER_DOLL) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'GRANDFATHER DOLL' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/GRANDFATHER_DOLL) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "OBJ",
+    "vertices": 8700,
+    "triangles": 15920,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.044,
+        0,
+        -0.0645
+      ],
+      "max": [
+        0.044,
+        0.0313,
+        0.0645
+      ],
+      "size": [
+        0.088,
+        0.0313,
+        0.129
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 75.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 6,655,330 B (15,920 tris) -> WEB 98,764 B (14,998 tris, meshopt) / VR 35,868 B (5,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "8211c13636b920cc4be9cb2c34880f4f0529ac9f640b9ee36604836118eb239e",
+  "downloaded_at": "2026-12-26T14:10:22Z",
+  "verified_at": "2026-12-26T14:10:22Z",
+  "tags": [
+    "photogrammetry",
+    "생활용품",
+    "google-scanned-objects",
+    "cc-by",
+    "실측",
+    "scan"
+  ],
+  "preview_image": "assets/prop/gso_grandfather_doll/preview.png",
+  "turntable_image": "assets/prop/gso_grandfather_doll/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 9364,
+      "vertices": 244,
+      "triangles": 400,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "1521eff1271f90281e8f3383f501920ec412d4faa6451aa26a46b875391c904d",
+      "repo_file": "assets/prop/gso_grandfather_doll/gso_grandfather_doll_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_grandfather_doll/gso_grandfather_doll_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 400992,
+      "vertices": 8700,
+      "triangles": 15920,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "37c5aa5262ef62800140d19b8bcc705555330553f69887c359c6ae864bac54d9"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 400992,
+      "vertices": 8700,
+      "triangles": 15920,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "37c5aa5262ef62800140d19b8bcc705555330553f69887c359c6ae864bac54d9"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 6655330,
+      "vertices": 8700,
+      "triangles": 15920,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "8211c13636b920cc4be9cb2c34880f4f0529ac9f640b9ee36604836118eb239e"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 35868,
+      "vertices": 2572,
+      "triangles": 5000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "9ebcc128a2fd53127c2ff693f25a31e3f862dcae498a73f40f76ca85d3036516",
+      "repo_file": "assets/prop/gso_grandfather_doll/gso_grandfather_doll_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_grandfather_doll/gso_grandfather_doll_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 98764,
+      "vertices": 7615,
+      "triangles": 14998,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "d126b61ce8758c1d33569116023a26970f31210d430d6a19a7966806c7cc4eba",
+      "repo_file": "assets/prop/gso_grandfather_doll/gso_grandfather_doll_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_grandfather_doll/gso_grandfather_doll_web.glb"
+    }
+  }
+}

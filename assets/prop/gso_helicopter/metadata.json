@@ -1,0 +1,149 @@
+{
+  "asset_id": "gso_helicopter",
+  "name": "HELICOPTER",
+  "name_ko": "HELICOPTER (Google 실측 스캔)",
+  "description": "HELICOPTER\nThis little car has been designed to make it easy for small baby hands to push and play with. This series comes with Rescue Car, Fire Truck, and Helicopter.",
+  "description_ko": "Google Research 고해상도 포토그래메트리 실측 3D 스캔 (HELICOPTER).",
+  "category": "prop",
+  "subcategory": "photogrammetry_prop",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "",
+  "provider": "Google Research (Google Scanned Objects)",
+  "author": "Google Research",
+  "source_url": "https://app.gazebosim.org/GoogleResearch/fuel/models/HELICOPTER",
+  "original_download_url": "https://fuel.gazebosim.org/1.0/GoogleResearch/models/HELICOPTER/tip/HELICOPTER.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'HELICOPTER' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/HELICOPTER) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'HELICOPTER' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/HELICOPTER) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "OBJ",
+    "vertices": 6578,
+    "triangles": 11472,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0341,
+        0,
+        -0.0573
+      ],
+      "max": [
+        0.0341,
+        0.1732,
+        0.0573
+      ],
+      "size": [
+        0.0683,
+        0.1732,
+        0.1145
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 75.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 8,698,077 B (11,472 tris) -> WEB 85,424 B (11,472 tris, meshopt) / VR 35,836 B (5,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "69924716101cd05dc6488487b5f3a5aa4d9b0935b138f1c17a3f98675118a436",
+  "downloaded_at": "2026-12-26T14:07:41Z",
+  "verified_at": "2026-12-26T14:07:41Z",
+  "tags": [
+    "photogrammetry",
+    "생활용품",
+    "google-scanned-objects",
+    "cc-by",
+    "실측",
+    "scan"
+  ],
+  "preview_image": "assets/prop/gso_helicopter/preview.png",
+  "turntable_image": "assets/prop/gso_helicopter/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 8688,
+      "vertices": 216,
+      "triangles": 400,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "09c104448df8ea689a973a3296639e1f266e53baf39874c3ddcf9fe3172ca1d7",
+      "repo_file": "assets/prop/gso_helicopter/gso_helicopter_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_helicopter/gso_helicopter_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 296688,
+      "vertices": 6578,
+      "triangles": 11472,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "fa7c629bcfe3101355883e5765af4b5ac27af1ac769ff2cd99dd99a5f809aadc"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 296688,
+      "vertices": 6578,
+      "triangles": 11472,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "fa7c629bcfe3101355883e5765af4b5ac27af1ac769ff2cd99dd99a5f809aadc"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 8698077,
+      "vertices": 6578,
+      "triangles": 11472,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "69924716101cd05dc6488487b5f3a5aa4d9b0935b138f1c17a3f98675118a436"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 35836,
+      "vertices": 2545,
+      "triangles": 5000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "5d143d03f5237e027ff21a02b1ffe1c6dc908600f89e6fbda2e2a7840150f6ff",
+      "repo_file": "assets/prop/gso_helicopter/gso_helicopter_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_helicopter/gso_helicopter_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 85424,
+      "vertices": 6578,
+      "triangles": 11472,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "a330c3adc9becb992af320cf5b184de234e9e11416dfd81807893be7d4c90b6b",
+      "repo_file": "assets/prop/gso_helicopter/gso_helicopter_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_helicopter/gso_helicopter_web.glb"
+    }
+  }
+}

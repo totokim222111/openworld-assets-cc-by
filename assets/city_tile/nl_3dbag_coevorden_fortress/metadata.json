@@ -1,0 +1,154 @@
+{
+  "asset_id": "nl_3dbag_coevorden_fortress",
+  "name": "Coevorden Star Fortress City 3DBAG LoD2.2 Tile",
+  "name_ko": "네덜란드 쿠보르던 별요새 도시 3DBAG 실측 타일",
+  "description": "Real-world LoD 2.2 3D city building tile from Netherlands 3DBAG OGC Features API (Coevorden, Netherlands, CC BY 4.0).",
+  "description_ko": "네덜란드 3DBAG 공식 API에서 수집한 실측 LoD2.2 3D 도시 건축 타일 (Coevorden, Netherlands, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "european_city",
+  "asset_tier": "S",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Coevorden, Netherlands",
+  "provider": "3DBAG (TU Delft / 3D Geoinformation)",
+  "author": "3D Geoinformation Research Group, TU Delft (3DBAG)",
+  "source_url": "https://3dbag.nl/en/download",
+  "original_download_url": "https://api.3dbag.nl/collections/pand/items?bbox=246800,520100,247300,520600&limit=45",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Coevorden Star Fortress City 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Coevorden Star Fortress City 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "CityJSON/GLB",
+    "vertices": 3053,
+    "triangles": 5332,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -239.7425,
+        0,
+        -280.0675
+      ],
+      "max": [
+        239.7425,
+        30.536,
+        280.0675
+      ],
+      "size": [
+        479.485,
+        30.536,
+        560.135
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 432,639 B (5,332 tris) -> WEB 94,824 B (5,332 tris, meshopt) / VR 100,308 B (5,332 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "07b2586faa017509f55ada78a88dbce4dc50198038fc86cf0243f84adb22d94d",
+  "downloaded_at": "2026-12-26T13:16:53Z",
+  "verified_at": "2026-12-26T13:16:53Z",
+  "tags": [
+    "3dbag",
+    "netherlands",
+    "city",
+    "digital-twin",
+    "cityjson",
+    "lod2",
+    "europe",
+    "cc-by",
+    "도시",
+    "건축",
+    "유럽"
+  ],
+  "preview_image": "assets/city_tile/nl_3dbag_coevorden_fortress/preview.png",
+  "turntable_image": "assets/city_tile/nl_3dbag_coevorden_fortress/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 28228,
+      "vertices": 1269,
+      "triangles": 2000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "763f538a564e723ab9a0c779c847ed578c51e48eb90f03cba28d31d6793bb986",
+      "repo_file": "assets/city_tile/nl_3dbag_coevorden_fortress/nl_3dbag_coevorden_fortress_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_coevorden_fortress/nl_3dbag_coevorden_fortress_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 384960,
+      "vertices": 15996,
+      "triangles": 5332,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "d6cc67e7070c464aaaa87b9ccb7947ca2f1e1fe23b2604cb672e2a49ebd7b329"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 384960,
+      "vertices": 15996,
+      "triangles": 5332,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "d6cc67e7070c464aaaa87b9ccb7947ca2f1e1fe23b2604cb672e2a49ebd7b329"
+    },
+    "SOURCE": {
+      "format": "JSON",
+      "file_size": 432639,
+      "vertices": 3053,
+      "triangles": 5332,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "07b2586faa017509f55ada78a88dbce4dc50198038fc86cf0243f84adb22d94d"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 100308,
+      "vertices": 15996,
+      "triangles": 5332,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "cdb3caf03e2c49775ad907b0ecded02da8c2fb7b8548538f4acfbf09a4401fb5",
+      "repo_file": "assets/city_tile/nl_3dbag_coevorden_fortress/nl_3dbag_coevorden_fortress_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_coevorden_fortress/nl_3dbag_coevorden_fortress_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 94824,
+      "vertices": 15996,
+      "triangles": 5332,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "659b18df065fe3f25c6e0b7f8616365e2377f5685722b34fa8f918e16ac57b0f",
+      "repo_file": "assets/city_tile/nl_3dbag_coevorden_fortress/nl_3dbag_coevorden_fortress_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_coevorden_fortress/nl_3dbag_coevorden_fortress_web.glb"
+    }
+  }
+}

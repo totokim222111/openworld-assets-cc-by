@@ -1,0 +1,149 @@
+{
+  "asset_id": "gso_amberlight_up_w",
+  "name": "AMBERLIGHT UP W",
+  "name_ko": "AMBERLIGHT UP W (Google 실측 스캔)",
+  "description": "AMBERLIGHT UP W",
+  "description_ko": "Google Research 고해상도 포토그래메트리 실측 3D 스캔 (AMBERLIGHT_UP_W).",
+  "category": "prop",
+  "subcategory": "photogrammetry_prop",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "",
+  "provider": "Google Research (Google Scanned Objects)",
+  "author": "Google Research",
+  "source_url": "https://app.gazebosim.org/GoogleResearch/fuel/models/AMBERLIGHT_UP_W",
+  "original_download_url": "https://fuel.gazebosim.org/1.0/GoogleResearch/models/AMBERLIGHT_UP_W/tip/AMBERLIGHT_UP_W.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'AMBERLIGHT UP W' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/AMBERLIGHT_UP_W) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'AMBERLIGHT UP W' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/AMBERLIGHT_UP_W) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "OBJ",
+    "vertices": 13386,
+    "triangles": 23444,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0517,
+        0,
+        -0.0898
+      ],
+      "max": [
+        0.0517,
+        0.2453,
+        0.0898
+      ],
+      "size": [
+        0.1034,
+        0.2453,
+        0.1796
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 75.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 6,488,845 B (23,444 tris) -> WEB 104,636 B (15,000 tris, meshopt) / VR 38,348 B (4,998 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "92b7cd9f6f15449074f0c3e02fdbcd92c04406cba1b6faff0ca4229d0202ce60",
+  "downloaded_at": "2026-12-26T14:32:08Z",
+  "verified_at": "2026-12-26T14:32:08Z",
+  "tags": [
+    "photogrammetry",
+    "생활용품",
+    "google-scanned-objects",
+    "cc-by",
+    "실측",
+    "scan"
+  ],
+  "preview_image": "assets/prop/gso_amberlight_up_w/preview.png",
+  "turntable_image": "assets/prop/gso_amberlight_up_w/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 16164,
+      "vertices": 477,
+      "triangles": 602,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "fab6e0aba0347876d7e601ffe00082450e751b7e5e28fa9cb165edbb66778ce7",
+      "repo_file": "assets/prop/gso_amberlight_up_w/gso_amberlight_up_w_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_amberlight_up_w/gso_amberlight_up_w_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 603748,
+      "vertices": 13386,
+      "triangles": 23444,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "75abd30400aa06fded1ba78bad40d15ca69fa5f32d26ac170c6bb0a1d659c399"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 603748,
+      "vertices": 13386,
+      "triangles": 23444,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "75abd30400aa06fded1ba78bad40d15ca69fa5f32d26ac170c6bb0a1d659c399"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 6488845,
+      "vertices": 13386,
+      "triangles": 23444,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "92b7cd9f6f15449074f0c3e02fdbcd92c04406cba1b6faff0ca4229d0202ce60"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 38348,
+      "vertices": 2744,
+      "triangles": 4998,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "83559cd1423d55f21187d21c86765cd270bb583fa7ba421aa8d90fc69c07db32",
+      "repo_file": "assets/prop/gso_amberlight_up_w/gso_amberlight_up_w_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_amberlight_up_w/gso_amberlight_up_w_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 104636,
+      "vertices": 7915,
+      "triangles": 15000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "cfb4aaacf1e19052ff29f8dc2408348eda454fcf9fd25bd7d9a02b69dfab8b1f",
+      "repo_file": "assets/prop/gso_amberlight_up_w/gso_amberlight_up_w_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_amberlight_up_w/gso_amberlight_up_w_web.glb"
+    }
+  }
+}

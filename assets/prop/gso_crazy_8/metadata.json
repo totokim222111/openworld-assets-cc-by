@@ -1,0 +1,149 @@
+{
+  "asset_id": "gso_crazy_8",
+  "name": "Crazy 8",
+  "name_ko": "Crazy 8 (Google 실측 스캔)",
+  "description": "Crazy 8\nFW-HIGH TOP",
+  "description_ko": "Google Research 고해상도 포토그래메트리 실측 3D 스캔 (Crazy_8).",
+  "category": "prop",
+  "subcategory": "photogrammetry_prop",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "",
+  "provider": "Google Research (Google Scanned Objects)",
+  "author": "Google Research",
+  "source_url": "https://app.gazebosim.org/GoogleResearch/fuel/models/Crazy_8",
+  "original_download_url": "https://fuel.gazebosim.org/1.0/GoogleResearch/models/Crazy_8/tip/Crazy_8.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Crazy 8' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/Crazy_8) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Crazy 8' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/Crazy_8) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "OBJ",
+    "vertices": 14143,
+    "triangles": 25056,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0594,
+        0,
+        -0.107
+      ],
+      "max": [
+        0.0594,
+        0.3059,
+        0.107
+      ],
+      "size": [
+        0.1189,
+        0.3059,
+        0.2139
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 75.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 7,323,534 B (25,056 tris) -> WEB 104,188 B (15,000 tris, meshopt) / VR 38,444 B (5,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "309c871db72fef8713b4883e51e91c3c24c66d6ba9bd7894ccf954f3bf705d1d",
+  "downloaded_at": "2026-12-26T14:19:03Z",
+  "verified_at": "2026-12-26T14:19:03Z",
+  "tags": [
+    "photogrammetry",
+    "생활용품",
+    "google-scanned-objects",
+    "cc-by",
+    "실측",
+    "scan"
+  ],
+  "preview_image": "assets/prop/gso_crazy_8/preview.png",
+  "turntable_image": "assets/prop/gso_crazy_8/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 15792,
+      "vertices": 458,
+      "triangles": 616,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "fcf23e4fd4e63a1be50a5e52f5eb4886f0c927ae75405be8d7c6ef7d85f7cdc4",
+      "repo_file": "assets/prop/gso_crazy_8/gso_crazy_8_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_crazy_8/gso_crazy_8_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 641256,
+      "vertices": 14143,
+      "triangles": 25056,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "888154ba8a304692e7e7fecad1d0406b39b2d00528892630b985273af400286e"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 641256,
+      "vertices": 14143,
+      "triangles": 25056,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "888154ba8a304692e7e7fecad1d0406b39b2d00528892630b985273af400286e"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 7323534,
+      "vertices": 14143,
+      "triangles": 25056,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "309c871db72fef8713b4883e51e91c3c24c66d6ba9bd7894ccf954f3bf705d1d"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 38444,
+      "vertices": 2730,
+      "triangles": 5000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "6754338edeedc2608f6e6ff6f6946e3a12c80bf2bcd386dcf987485fa3fc7846",
+      "repo_file": "assets/prop/gso_crazy_8/gso_crazy_8_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_crazy_8/gso_crazy_8_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 104188,
+      "vertices": 7889,
+      "triangles": 15000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "b3956375c056722295427dfaaf630b45147976d4522789d17ed86a504310b87b",
+      "repo_file": "assets/prop/gso_crazy_8/gso_crazy_8_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_crazy_8/gso_crazy_8_web.glb"
+    }
+  }
+}

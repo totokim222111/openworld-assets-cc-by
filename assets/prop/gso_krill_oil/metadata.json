@@ -1,0 +1,149 @@
+{
+  "asset_id": "gso_krill_oil",
+  "name": "Krill Oil",
+  "name_ko": "Krill Oil (Google 실측 스캔)",
+  "description": "Krill Oil",
+  "description_ko": "Google Research 고해상도 포토그래메트리 실측 3D 스캔 (Krill_Oil).",
+  "category": "prop",
+  "subcategory": "photogrammetry_prop",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "",
+  "provider": "Google Research (Google Scanned Objects)",
+  "author": "Google Research",
+  "source_url": "https://app.gazebosim.org/GoogleResearch/fuel/models/Krill_Oil",
+  "original_download_url": "https://fuel.gazebosim.org/1.0/GoogleResearch/models/Krill_Oil/tip/Krill_Oil.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Krill Oil' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/Krill_Oil) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Krill Oil' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/Krill_Oil) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "OBJ",
+    "vertices": 4408,
+    "triangles": 8476,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0274,
+        0,
+        -0.0488
+      ],
+      "max": [
+        0.0274,
+        0.0539,
+        0.0488
+      ],
+      "size": [
+        0.0548,
+        0.0539,
+        0.0976
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 75.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 5,819,638 B (8,476 tris) -> WEB 57,352 B (8,476 tris, meshopt) / VR 34,588 B (5,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "2439c534b4ebdf8dce3d70664702843e14178745c51f0c7c4ecb8ba8468d22bb",
+  "downloaded_at": "2026-12-26T13:58:07Z",
+  "verified_at": "2026-12-26T13:58:07Z",
+  "tags": [
+    "photogrammetry",
+    "생활용품",
+    "google-scanned-objects",
+    "cc-by",
+    "실측",
+    "scan"
+  ],
+  "preview_image": "assets/prop/gso_krill_oil/preview.png",
+  "turntable_image": "assets/prop/gso_krill_oil/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 8356,
+      "vertices": 202,
+      "triangles": 400,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "4f92d745745e8ccb0254809a338d62cf8bb17fd009f33dd9911d184a85ac0387",
+      "repo_file": "assets/prop/gso_krill_oil/gso_krill_oil_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_krill_oil/gso_krill_oil_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 208656,
+      "vertices": 4408,
+      "triangles": 8476,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "5ce9853f012cf58986e99c24353a69e54066a87105629e94529a7ace8d541a46"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 208656,
+      "vertices": 4408,
+      "triangles": 8476,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "5ce9853f012cf58986e99c24353a69e54066a87105629e94529a7ace8d541a46"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 5819638,
+      "vertices": 4408,
+      "triangles": 8476,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "2439c534b4ebdf8dce3d70664702843e14178745c51f0c7c4ecb8ba8468d22bb"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 34588,
+      "vertices": 2502,
+      "triangles": 5000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "4713934ec5e6e750ff418975c93db69025a54055c2002c7f9ea7c13c3145bbe4",
+      "repo_file": "assets/prop/gso_krill_oil/gso_krill_oil_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_krill_oil/gso_krill_oil_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 57352,
+      "vertices": 4408,
+      "triangles": 8476,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "5d6f662748a31de6d741090948d43bf8d80fa12d0bd21cb1c040ebfdfe53dc2e",
+      "repo_file": "assets/prop/gso_krill_oil/gso_krill_oil_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_krill_oil/gso_krill_oil_web.glb"
+    }
+  }
+}

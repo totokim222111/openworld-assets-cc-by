@@ -1,0 +1,149 @@
+{
+  "asset_id": "gso_juicer_set",
+  "name": "JUICER SET",
+  "name_ko": "JUICER SET (Google 실측 스캔)",
+  "description": "JUICER SET\nHave fresh fruit juice with friends with this Juicer Set! Includes juicer, cup, orange, lemon, and knife.",
+  "description_ko": "Google Research 고해상도 포토그래메트리 실측 3D 스캔 (JUICER_SET).",
+  "category": "prop",
+  "subcategory": "photogrammetry_prop",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "",
+  "provider": "Google Research (Google Scanned Objects)",
+  "author": "Google Research",
+  "source_url": "https://app.gazebosim.org/GoogleResearch/fuel/models/JUICER_SET",
+  "original_download_url": "https://fuel.gazebosim.org/1.0/GoogleResearch/models/JUICER_SET/tip/JUICER_SET.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'JUICER SET' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/JUICER_SET) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'JUICER SET' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/JUICER_SET) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "OBJ",
+    "vertices": 5781,
+    "triangles": 9760,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.1433,
+        0,
+        -0.039
+      ],
+      "max": [
+        0.1433,
+        0.1823,
+        0.039
+      ],
+      "size": [
+        0.2865,
+        0.1823,
+        0.078
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 75.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 10,630,280 B (9,760 tris) -> WEB 74,576 B (9,760 tris, meshopt) / VR 37,372 B (4,998 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "10faa2c89d349c552ec382ce56cb14f8fdad3f5982b8d0f39f4a0eee5855cf55",
+  "downloaded_at": "2026-12-26T14:04:04Z",
+  "verified_at": "2026-12-26T14:04:04Z",
+  "tags": [
+    "photogrammetry",
+    "생활용품",
+    "google-scanned-objects",
+    "cc-by",
+    "실측",
+    "scan"
+  ],
+  "preview_image": "assets/prop/gso_juicer_set/preview.png",
+  "turntable_image": "assets/prop/gso_juicer_set/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 12016,
+      "vertices": 355,
+      "triangles": 400,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "82213d8076c605cad913d795a8ef85bfe934bf40574443650ca89fa4da954725",
+      "repo_file": "assets/prop/gso_juicer_set/gso_juicer_set_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_juicer_set/gso_juicer_set_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 257012,
+      "vertices": 5781,
+      "triangles": 9760,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "77b8a32a1de310f361c1cc02e5543456b767baa7026b30887824fc22e733128b"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 257012,
+      "vertices": 5781,
+      "triangles": 9760,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "77b8a32a1de310f361c1cc02e5543456b767baa7026b30887824fc22e733128b"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 10630280,
+      "vertices": 5781,
+      "triangles": 9760,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "10faa2c89d349c552ec382ce56cb14f8fdad3f5982b8d0f39f4a0eee5855cf55"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 37372,
+      "vertices": 2735,
+      "triangles": 4998,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "fbd6934739c8c7c1b22343dc4d27a4496445da96f36460991128d1a908001b87",
+      "repo_file": "assets/prop/gso_juicer_set/gso_juicer_set_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_juicer_set/gso_juicer_set_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 74576,
+      "vertices": 5781,
+      "triangles": 9760,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "8a272219f68b8b2de6565f166fe22a0f48bceaa24e3a21647e9ff4455ebdd73c",
+      "repo_file": "assets/prop/gso_juicer_set/gso_juicer_set_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_juicer_set/gso_juicer_set_web.glb"
+    }
+  }
+}

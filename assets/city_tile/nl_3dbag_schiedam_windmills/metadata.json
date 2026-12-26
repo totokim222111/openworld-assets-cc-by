@@ -1,0 +1,154 @@
+{
+  "asset_id": "nl_3dbag_schiedam_windmills",
+  "name": "Schiedam Historic Windmill Canal 3DBAG LoD2.2 Tile",
+  "name_ko": "네덜란드 스히담 풍차 운하지구 3DBAG 실측 타일",
+  "description": "Real-world LoD 2.2 3D city building tile from Netherlands 3DBAG OGC Features API (Schiedam, Netherlands, CC BY 4.0).",
+  "description_ko": "네덜란드 3DBAG 공식 API에서 수집한 실측 LoD2.2 3D 도시 건축 타일 (Schiedam, Netherlands, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "european_city",
+  "asset_tier": "S",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Schiedam, Netherlands",
+  "provider": "3DBAG (TU Delft / 3D Geoinformation)",
+  "author": "3D Geoinformation Research Group, TU Delft (3DBAG)",
+  "source_url": "https://3dbag.nl/en/download",
+  "original_download_url": "https://api.3dbag.nl/collections/pand/items?bbox=86500,436700,87000,437200&limit=45",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Schiedam Historic Windmill Canal 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Schiedam Historic Windmill Canal 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "CityJSON/GLB",
+    "vertices": 2528,
+    "triangles": 4432,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -258.771,
+        0,
+        -263.275
+      ],
+      "max": [
+        258.771,
+        32.348,
+        263.275
+      ],
+      "size": [
+        517.542,
+        32.348,
+        526.55
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 391,326 B (4,432 tris) -> WEB 80,156 B (4,432 tris, meshopt) / VR 84,740 B (4,432 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "e7a6547dfab74577ee6040c8340d3e60feb8ba012a22d1b079d37c38d6ed77aa",
+  "downloaded_at": "2026-12-26T13:16:56Z",
+  "verified_at": "2026-12-26T13:16:56Z",
+  "tags": [
+    "3dbag",
+    "netherlands",
+    "city",
+    "digital-twin",
+    "cityjson",
+    "lod2",
+    "europe",
+    "cc-by",
+    "도시",
+    "건축",
+    "유럽"
+  ],
+  "preview_image": "assets/city_tile/nl_3dbag_schiedam_windmills/preview.png",
+  "turntable_image": "assets/city_tile/nl_3dbag_schiedam_windmills/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 28036,
+      "vertices": 1254,
+      "triangles": 1998,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "6e8523422edd967db65f7bc6dc4837bcc83b3b849cde39419071c73ba1b63f23",
+      "repo_file": "assets/city_tile/nl_3dbag_schiedam_windmills/nl_3dbag_schiedam_windmills_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_schiedam_windmills/nl_3dbag_schiedam_windmills_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 320160,
+      "vertices": 13296,
+      "triangles": 4432,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "6f1b3f3b5b719c2aa8783fad11ac07fa483441aa3e76ec179b21fcf7c940c952"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 320160,
+      "vertices": 13296,
+      "triangles": 4432,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "6f1b3f3b5b719c2aa8783fad11ac07fa483441aa3e76ec179b21fcf7c940c952"
+    },
+    "SOURCE": {
+      "format": "JSON",
+      "file_size": 391326,
+      "vertices": 2528,
+      "triangles": 4432,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "e7a6547dfab74577ee6040c8340d3e60feb8ba012a22d1b079d37c38d6ed77aa"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 84740,
+      "vertices": 13296,
+      "triangles": 4432,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "93218111bef70e7e56be30cec3ce5107aaae838b42437db35cd26a25cc2fd5c7",
+      "repo_file": "assets/city_tile/nl_3dbag_schiedam_windmills/nl_3dbag_schiedam_windmills_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_schiedam_windmills/nl_3dbag_schiedam_windmills_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 80156,
+      "vertices": 13296,
+      "triangles": 4432,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "e85b93f05573cf4f76d26debfa1711e6d4146e1d1ea8e032af7ceacaf77c5fc4",
+      "repo_file": "assets/city_tile/nl_3dbag_schiedam_windmills/nl_3dbag_schiedam_windmills_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_schiedam_windmills/nl_3dbag_schiedam_windmills_web.glb"
+    }
+  }
+}

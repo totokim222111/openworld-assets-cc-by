@@ -1,0 +1,149 @@
+{
+  "asset_id": "gso_geometric_peg_board",
+  "name": "GEOMETRIC PEG BOARD",
+  "name_ko": "GEOMETRIC PEG BOARD (Google 실측 스캔)",
+  "description": "GEOMETRIC PEG BOARD\nThese 16 geometrical pegs (4 different sizes,?shapes and colors) can be sorted, counted, and stacked on a sturdy wooden base.",
+  "description_ko": "Google Research 고해상도 포토그래메트리 실측 3D 스캔 (GEOMETRIC_PEG_BOARD).",
+  "category": "prop",
+  "subcategory": "photogrammetry_prop",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "",
+  "provider": "Google Research (Google Scanned Objects)",
+  "author": "Google Research",
+  "source_url": "https://app.gazebosim.org/GoogleResearch/fuel/models/GEOMETRIC_PEG_BOARD",
+  "original_download_url": "https://fuel.gazebosim.org/1.0/GoogleResearch/models/GEOMETRIC_PEG_BOARD/tip/GEOMETRIC_PEG_BOARD.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'GEOMETRIC PEG BOARD' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/GEOMETRIC_PEG_BOARD) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'GEOMETRIC PEG BOARD' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/GEOMETRIC_PEG_BOARD) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "OBJ",
+    "vertices": 6958,
+    "triangles": 11730,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0875,
+        0,
+        -0.0428
+      ],
+      "max": [
+        0.0875,
+        0.1743,
+        0.0428
+      ],
+      "size": [
+        0.175,
+        0.1743,
+        0.0856
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 75.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 7,210,091 B (11,730 tris) -> WEB 89,052 B (11,730 tris, meshopt) / VR 36,064 B (5,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "c76f356ca8d22a88202be57e33fd9866ac8187852fbdaa836f349b611c14388f",
+  "downloaded_at": "2026-12-26T14:10:29Z",
+  "verified_at": "2026-12-26T14:10:29Z",
+  "tags": [
+    "photogrammetry",
+    "생활용품",
+    "google-scanned-objects",
+    "cc-by",
+    "실측",
+    "scan"
+  ],
+  "preview_image": "assets/prop/gso_geometric_peg_board/preview.png",
+  "turntable_image": "assets/prop/gso_geometric_peg_board/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 8644,
+      "vertices": 214,
+      "triangles": 400,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "c74c19d63ff885675056c991eb8cf6f97a27f6f39b2b2921a30d9360916ea7b2",
+      "repo_file": "assets/prop/gso_geometric_peg_board/gso_geometric_peg_board_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_geometric_peg_board/gso_geometric_peg_board_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 308908,
+      "vertices": 6958,
+      "triangles": 11730,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "e7bc9228c5f597840204b5bf2fea207f1defea09c578ed2ead63f195ce5a351c"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 308908,
+      "vertices": 6958,
+      "triangles": 11730,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "e7bc9228c5f597840204b5bf2fea207f1defea09c578ed2ead63f195ce5a351c"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 7210091,
+      "vertices": 6958,
+      "triangles": 11730,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "c76f356ca8d22a88202be57e33fd9866ac8187852fbdaa836f349b611c14388f"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 36064,
+      "vertices": 2564,
+      "triangles": 5000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "6ca5e93033e9a33bd276380ffb60a35f36d2a6f419b90dfccf2f6e7a320c78a6",
+      "repo_file": "assets/prop/gso_geometric_peg_board/gso_geometric_peg_board_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_geometric_peg_board/gso_geometric_peg_board_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 89052,
+      "vertices": 6958,
+      "triangles": 11730,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "7a291def188dffdba42a0ba26a2bd97a75f9b9d83953b30a23c5b809512644f7",
+      "repo_file": "assets/prop/gso_geometric_peg_board/gso_geometric_peg_board_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_geometric_peg_board/gso_geometric_peg_board_web.glb"
+    }
+  }
+}

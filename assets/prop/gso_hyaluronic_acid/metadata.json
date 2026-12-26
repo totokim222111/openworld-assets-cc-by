@@ -1,0 +1,149 @@
+{
+  "asset_id": "gso_hyaluronic_acid",
+  "name": "Hyaluronic Acid",
+  "name_ko": "Hyaluronic Acid (Google 실측 스캔)",
+  "description": "Hyaluronic Acid",
+  "description_ko": "Google Research 고해상도 포토그래메트리 실측 3D 스캔 (Hyaluronic_Acid).",
+  "category": "prop",
+  "subcategory": "photogrammetry_prop",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "",
+  "provider": "Google Research (Google Scanned Objects)",
+  "author": "Google Research",
+  "source_url": "https://app.gazebosim.org/GoogleResearch/fuel/models/Hyaluronic_Acid",
+  "original_download_url": "https://fuel.gazebosim.org/1.0/GoogleResearch/models/Hyaluronic_Acid/tip/Hyaluronic_Acid.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Hyaluronic Acid' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/Hyaluronic_Acid) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Hyaluronic Acid' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/Hyaluronic_Acid) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "OBJ",
+    "vertices": 4527,
+    "triangles": 8834,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0271,
+        0,
+        -0.049
+      ],
+      "max": [
+        0.0271,
+        0.0542,
+        0.049
+      ],
+      "size": [
+        0.0542,
+        0.0542,
+        0.098
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 75.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 7,365,333 B (8,834 tris) -> WEB 58,880 B (8,834 tris, meshopt) / VR 34,620 B (5,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "9c64256f312b2cf61ad9478de47e1a42f56a31c04e75f4aad9be646dd1aa8851",
+  "downloaded_at": "2026-12-26T14:06:22Z",
+  "verified_at": "2026-12-26T14:06:22Z",
+  "tags": [
+    "photogrammetry",
+    "생활용품",
+    "google-scanned-objects",
+    "cc-by",
+    "실측",
+    "scan"
+  ],
+  "preview_image": "assets/prop/gso_hyaluronic_acid/preview.png",
+  "turntable_image": "assets/prop/gso_hyaluronic_acid/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 8356,
+      "vertices": 202,
+      "triangles": 400,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "555f1f798628d7fd4f8b90cee2858a4c7060fc9da978530a4c6764b52cc6e07e",
+      "repo_file": "assets/prop/gso_hyaluronic_acid/gso_hyaluronic_acid_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_hyaluronic_acid/gso_hyaluronic_acid_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 215812,
+      "vertices": 4527,
+      "triangles": 8834,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "e0d055e5e9eb7ef105b6fd6f2081fb65e56300452dc6dee85773062ef824a00c"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 215812,
+      "vertices": 4527,
+      "triangles": 8834,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "e0d055e5e9eb7ef105b6fd6f2081fb65e56300452dc6dee85773062ef824a00c"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 7365333,
+      "vertices": 4527,
+      "triangles": 8834,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "9c64256f312b2cf61ad9478de47e1a42f56a31c04e75f4aad9be646dd1aa8851"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 34620,
+      "vertices": 2502,
+      "triangles": 5000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "069ebaee702505643ce68cf6c64cd8a254a8e3f694ea342a61a0f654d5d41e3b",
+      "repo_file": "assets/prop/gso_hyaluronic_acid/gso_hyaluronic_acid_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_hyaluronic_acid/gso_hyaluronic_acid_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 58880,
+      "vertices": 4527,
+      "triangles": 8834,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "a193abd255dee8a17d7380e80949f4bfd0c025683645eb452efc9185b94e7262",
+      "repo_file": "assets/prop/gso_hyaluronic_acid/gso_hyaluronic_acid_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_hyaluronic_acid/gso_hyaluronic_acid_web.glb"
+    }
+  }
+}

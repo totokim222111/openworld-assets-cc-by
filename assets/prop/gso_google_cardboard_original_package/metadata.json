@@ -1,0 +1,149 @@
+{
+  "asset_id": "gso_google_cardboard_original_package",
+  "name": "Google Cardboard Original package",
+  "name_ko": "Google Cardboard Original package (Google 실측 스캔)",
+  "description": "Google Cardboard Original (package)",
+  "description_ko": "Google Research 고해상도 포토그래메트리 실측 3D 스캔 (Google_Cardboard_Original_package).",
+  "category": "prop",
+  "subcategory": "photogrammetry_prop",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "",
+  "provider": "Google Research (Google Scanned Objects)",
+  "author": "Google Research",
+  "source_url": "https://app.gazebosim.org/GoogleResearch/fuel/models/Google_Cardboard_Original_package",
+  "original_download_url": "https://fuel.gazebosim.org/1.0/GoogleResearch/models/Google_Cardboard_Original_package/tip/Google_Cardboard_Original_package.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Google Cardboard Original package' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/Google_Cardboard_Original_package) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Google Cardboard Original package' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/Google_Cardboard_Original_package) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "OBJ",
+    "vertices": 2972,
+    "triangles": 5108,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.1072,
+        0,
+        -0.0114
+      ],
+      "max": [
+        0.1072,
+        0.1752,
+        0.0114
+      ],
+      "size": [
+        0.2143,
+        0.1752,
+        0.0228
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 75.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 10,355,023 B (5,108 tris) -> WEB 38,992 B (5,108 tris, meshopt) / VR 34,688 B (4,852 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "a9e6b5b97b93bf180325cc01f5113dd244221172595453614636dbfbdd7a52f5",
+  "downloaded_at": "2026-12-26T14:09:06Z",
+  "verified_at": "2026-12-26T14:09:06Z",
+  "tags": [
+    "photogrammetry",
+    "생활용품",
+    "google-scanned-objects",
+    "cc-by",
+    "실측",
+    "scan"
+  ],
+  "preview_image": "assets/prop/gso_google_cardboard_original_package/preview.png",
+  "turntable_image": "assets/prop/gso_google_cardboard_original_package/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 9840,
+      "vertices": 264,
+      "triangles": 400,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "c1915162c4166246bb9e72e1c8059d62102c517fe7f705a94b61154dced1d05b",
+      "repo_file": "assets/prop/gso_google_cardboard_original_package/gso_google_cardboard_original_package_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_google_cardboard_original_package/gso_google_cardboard_original_package_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 133776,
+      "vertices": 2972,
+      "triangles": 5108,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "881394b1a3ad1002b2281237a7dae42f5e33fd6c0d206ba0be3682858ed2eda9"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 133776,
+      "vertices": 2972,
+      "triangles": 5108,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "881394b1a3ad1002b2281237a7dae42f5e33fd6c0d206ba0be3682858ed2eda9"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 10355023,
+      "vertices": 2972,
+      "triangles": 5108,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "a9e6b5b97b93bf180325cc01f5113dd244221172595453614636dbfbdd7a52f5"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 34688,
+      "vertices": 2608,
+      "triangles": 4852,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "e894f1030c63e4b7382a01e53ebaa971965ed76fd30824358261d990ca35b976",
+      "repo_file": "assets/prop/gso_google_cardboard_original_package/gso_google_cardboard_original_package_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_google_cardboard_original_package/gso_google_cardboard_original_package_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 38992,
+      "vertices": 2972,
+      "triangles": 5108,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "fa4a5b7d6e72c2eb0053fc0c177d56b7ff13f2b36d1cc6bec9a783d1f8dcb490",
+      "repo_file": "assets/prop/gso_google_cardboard_original_package/gso_google_cardboard_original_package_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_google_cardboard_original_package/gso_google_cardboard_original_package_web.glb"
+    }
+  }
+}

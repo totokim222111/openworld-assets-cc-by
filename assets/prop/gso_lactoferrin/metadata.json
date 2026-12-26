@@ -1,0 +1,149 @@
+{
+  "asset_id": "gso_lactoferrin",
+  "name": "Lactoferrin",
+  "name_ko": "Lactoferrin (Google 실측 스캔)",
+  "description": "Lactoferrin",
+  "description_ko": "Google Research 고해상도 포토그래메트리 실측 3D 스캔 (Lactoferrin).",
+  "category": "prop",
+  "subcategory": "photogrammetry_prop",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "",
+  "provider": "Google Research (Google Scanned Objects)",
+  "author": "Google Research",
+  "source_url": "https://app.gazebosim.org/GoogleResearch/fuel/models/Lactoferrin",
+  "original_download_url": "https://fuel.gazebosim.org/1.0/GoogleResearch/models/Lactoferrin/tip/Lactoferrin.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Lactoferrin' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/Lactoferrin) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Lactoferrin' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/Lactoferrin) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "OBJ",
+    "vertices": 3987,
+    "triangles": 7738,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0287,
+        0,
+        -0.0498
+      ],
+      "max": [
+        0.0287,
+        0.0571,
+        0.0498
+      ],
+      "size": [
+        0.0574,
+        0.0571,
+        0.0996
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 75.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 6,509,518 B (7,738 tris) -> WEB 52,292 B (7,738 tris, meshopt) / VR 34,444 B (4,998 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "f9a23697000fc63da50ada7aa8e3fb44609eba869163e8a7b01005f68c8320cb",
+  "downloaded_at": "2026-12-26T13:55:36Z",
+  "verified_at": "2026-12-26T13:55:36Z",
+  "tags": [
+    "photogrammetry",
+    "생활용품",
+    "google-scanned-objects",
+    "cc-by",
+    "실측",
+    "scan"
+  ],
+  "preview_image": "assets/prop/gso_lactoferrin/preview.png",
+  "turntable_image": "assets/prop/gso_lactoferrin/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 8356,
+      "vertices": 202,
+      "triangles": 400,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "78835a64717c87670199ea30ba9005fc8838e924f84999d9f86fcb2fad955e62",
+      "repo_file": "assets/prop/gso_lactoferrin/gso_lactoferrin_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_lactoferrin/gso_lactoferrin_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 189700,
+      "vertices": 3987,
+      "triangles": 7738,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "3c55e6fbef023442227cd8461b0d5f8922bbb50d31c0a04ab230ec1d8ffc5ebc"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 189700,
+      "vertices": 3987,
+      "triangles": 7738,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "3c55e6fbef023442227cd8461b0d5f8922bbb50d31c0a04ab230ec1d8ffc5ebc"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 6509518,
+      "vertices": 3987,
+      "triangles": 7738,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "f9a23697000fc63da50ada7aa8e3fb44609eba869163e8a7b01005f68c8320cb"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 34444,
+      "vertices": 2501,
+      "triangles": 4998,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "286c599dac56a200fd7d3454b02d20ed9db8d561f2561d72fec2ef04e25d3430",
+      "repo_file": "assets/prop/gso_lactoferrin/gso_lactoferrin_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_lactoferrin/gso_lactoferrin_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 52292,
+      "vertices": 3987,
+      "triangles": 7738,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "39b743f1f23585a5846c4d46140e480f43eba66d91f9e2f9046455894bc53259",
+      "repo_file": "assets/prop/gso_lactoferrin/gso_lactoferrin_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_lactoferrin/gso_lactoferrin_web.glb"
+    }
+  }
+}

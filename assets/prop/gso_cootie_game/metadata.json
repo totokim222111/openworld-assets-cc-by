@@ -1,0 +1,149 @@
+{
+  "asset_id": "gso_cootie_game",
+  "name": "Cootie Game",
+  "name_ko": "Cootie Game (Google 실측 스캔)",
+  "description": "Cootie Game",
+  "description_ko": "Google Research 고해상도 포토그래메트리 실측 3D 스캔 (Cootie_Game).",
+  "category": "prop",
+  "subcategory": "photogrammetry_prop",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "",
+  "provider": "Google Research (Google Scanned Objects)",
+  "author": "Google Research",
+  "source_url": "https://app.gazebosim.org/GoogleResearch/fuel/models/Cootie_Game",
+  "original_download_url": "https://fuel.gazebosim.org/1.0/GoogleResearch/models/Cootie_Game/tip/Cootie_Game.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Cootie Game' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/Cootie_Game) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Cootie Game' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/Cootie_Game) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "OBJ",
+    "vertices": 17136,
+    "triangles": 28192,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.1706,
+        0,
+        -0.0439
+      ],
+      "max": [
+        0.1706,
+        0.2646,
+        0.0439
+      ],
+      "size": [
+        0.3412,
+        0.2646,
+        0.0878
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 75.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 6,804,056 B (28,192 tris) -> WEB 101,952 B (15,000 tris, meshopt) / VR 36,176 B (5,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "cb857b6f677c240505b865c56d7fda96cb0e6278a77e1f330ec8f4cc7829cf9b",
+  "downloaded_at": "2026-12-26T14:21:21Z",
+  "verified_at": "2026-12-26T14:21:21Z",
+  "tags": [
+    "photogrammetry",
+    "생활용품",
+    "google-scanned-objects",
+    "cc-by",
+    "실측",
+    "scan"
+  ],
+  "preview_image": "assets/prop/gso_cootie_game/preview.png",
+  "turntable_image": "assets/prop/gso_cootie_game/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 12536,
+      "vertices": 339,
+      "triangles": 550,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "e5fb7a3260e90b4d6192ddd8ce00ebcb5fc48f45c48bd523b76f27f9b258d42e",
+      "repo_file": "assets/prop/gso_cootie_game/gso_cootie_game_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_cootie_game/gso_cootie_game_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 750720,
+      "vertices": 17136,
+      "triangles": 28192,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "d134e3e56933f55e2154b33b925cb416f4206e6dc0fdaa4a3bbf6533ae0430d4"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 750720,
+      "vertices": 17136,
+      "triangles": 28192,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "d134e3e56933f55e2154b33b925cb416f4206e6dc0fdaa4a3bbf6533ae0430d4"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 6804056,
+      "vertices": 17136,
+      "triangles": 28192,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "cb857b6f677c240505b865c56d7fda96cb0e6278a77e1f330ec8f4cc7829cf9b"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 36176,
+      "vertices": 2598,
+      "triangles": 5000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "0b413bad33f0c892d03a562d33859d5c1ce979b5e587f39e6da8ec368b898d41",
+      "repo_file": "assets/prop/gso_cootie_game/gso_cootie_game_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_cootie_game/gso_cootie_game_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 101952,
+      "vertices": 7684,
+      "triangles": 15000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "c06b924fd8463f70c3ef37e1c7c1cd36caa6a7696d041f3cb9c63f067b247ef4",
+      "repo_file": "assets/prop/gso_cootie_game/gso_cootie_game_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_cootie_game/gso_cootie_game_web.glb"
+    }
+  }
+}

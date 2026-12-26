@@ -1,0 +1,149 @@
+{
+  "asset_id": "gso_imaginext_castle_ogre",
+  "name": "Imaginext Castle Ogre",
+  "name_ko": "Imaginext Castle Ogre (Google 실측 스캔)",
+  "description": "Imaginext Castle Ogre",
+  "description_ko": "Google Research 고해상도 포토그래메트리 실측 3D 스캔 (Imaginext_Castle_Ogre).",
+  "category": "prop",
+  "subcategory": "photogrammetry_prop",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "",
+  "provider": "Google Research (Google Scanned Objects)",
+  "author": "Google Research",
+  "source_url": "https://app.gazebosim.org/GoogleResearch/fuel/models/Imaginext_Castle_Ogre",
+  "original_download_url": "https://fuel.gazebosim.org/1.0/GoogleResearch/models/Imaginext_Castle_Ogre/tip/Imaginext_Castle_Ogre.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Imaginext Castle Ogre' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/Imaginext_Castle_Ogre) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Imaginext Castle Ogre' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/Imaginext_Castle_Ogre) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "OBJ",
+    "vertices": 16131,
+    "triangles": 27334,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.1978,
+        0,
+        -0.1186
+      ],
+      "max": [
+        0.1978,
+        0.1941,
+        0.1186
+      ],
+      "size": [
+        0.3957,
+        0.1941,
+        0.2372
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 75.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 9,786,175 B (27,334 tris) -> WEB 105,244 B (15,000 tris, meshopt) / VR 38,408 B (5,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "041fce68dff57c373b44a10d5f5a7278c107bef908db3a65c7c81b91a9bc1a74",
+  "downloaded_at": "2026-12-26T14:05:35Z",
+  "verified_at": "2026-12-26T14:05:35Z",
+  "tags": [
+    "photogrammetry",
+    "생활용품",
+    "google-scanned-objects",
+    "cc-by",
+    "실측",
+    "scan"
+  ],
+  "preview_image": "assets/prop/gso_imaginext_castle_ogre/preview.png",
+  "turntable_image": "assets/prop/gso_imaginext_castle_ogre/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 14236,
+      "vertices": 408,
+      "triangles": 558,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "5ebb1244c16f4333fd134e7e6c6336b8011e318fe7190794382c9fdacad8f557",
+      "repo_file": "assets/prop/gso_imaginext_castle_ogre/gso_imaginext_castle_ogre_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_imaginext_castle_ogre/gso_imaginext_castle_ogre_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 716304,
+      "vertices": 16131,
+      "triangles": 27334,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "ea88dc7b9b1c119ea246468444a86a7b8ab33c2a73482ede96aa55c6a336c822"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 716304,
+      "vertices": 16131,
+      "triangles": 27334,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "ea88dc7b9b1c119ea246468444a86a7b8ab33c2a73482ede96aa55c6a336c822"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 9786175,
+      "vertices": 16131,
+      "triangles": 27334,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "041fce68dff57c373b44a10d5f5a7278c107bef908db3a65c7c81b91a9bc1a74"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 38408,
+      "vertices": 2731,
+      "triangles": 5000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "87ae46178f4fd9d9173a620eb3d48d76c995042110b23235924d84580b2bf3ff",
+      "repo_file": "assets/prop/gso_imaginext_castle_ogre/gso_imaginext_castle_ogre_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_imaginext_castle_ogre/gso_imaginext_castle_ogre_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 105244,
+      "vertices": 7902,
+      "triangles": 15000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "5742ab0e3aa8f85bc343ed4aa830940f55108cbb3482bbecbb295bc27916b231",
+      "repo_file": "assets/prop/gso_imaginext_castle_ogre/gso_imaginext_castle_ogre_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_imaginext_castle_ogre/gso_imaginext_castle_ogre_web.glb"
+    }
+  }
+}

@@ -1,0 +1,149 @@
+{
+  "asset_id": "gso_happy_engine",
+  "name": "HAPPY ENGINE",
+  "name_ko": "HAPPY ENGINE (Google 실측 스캔)",
+  "description": "HAPPY ENGINE\nHappy Engine consists of 3 carriages which can be played together or separately as a pull-toy. Each carrier has a different effect while being pulled.",
+  "description_ko": "Google Research 고해상도 포토그래메트리 실측 3D 스캔 (HAPPY_ENGINE).",
+  "category": "prop",
+  "subcategory": "photogrammetry_prop",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "",
+  "provider": "Google Research (Google Scanned Objects)",
+  "author": "Google Research",
+  "source_url": "https://app.gazebosim.org/GoogleResearch/fuel/models/HAPPY_ENGINE",
+  "original_download_url": "https://fuel.gazebosim.org/1.0/GoogleResearch/models/HAPPY_ENGINE/tip/HAPPY_ENGINE.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'HAPPY ENGINE' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/HAPPY_ENGINE) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'HAPPY ENGINE' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/HAPPY_ENGINE) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "OBJ",
+    "vertices": 9424,
+    "triangles": 15304,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.1013,
+        0,
+        -0.0375
+      ],
+      "max": [
+        0.1013,
+        0.2696,
+        0.0375
+      ],
+      "size": [
+        0.2025,
+        0.2696,
+        0.075
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 75.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 9,335,057 B (15,304 tris) -> WEB 100,660 B (14,538 tris, meshopt) / VR 37,356 B (4,998 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "f637d152c6db13f246f3ac1df92483bbb06db0a8f9ef563354c1662b6f00c3a3",
+  "downloaded_at": "2026-12-26T14:07:52Z",
+  "verified_at": "2026-12-26T14:07:52Z",
+  "tags": [
+    "photogrammetry",
+    "생활용품",
+    "google-scanned-objects",
+    "cc-by",
+    "실측",
+    "scan"
+  ],
+  "preview_image": "assets/prop/gso_happy_engine/preview.png",
+  "turntable_image": "assets/prop/gso_happy_engine/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 11000,
+      "vertices": 307,
+      "triangles": 422,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "7c6fe00ebe354920292f5c2d8113ec2a2202b2eb27bde7c760f1b9fc5a935bd0",
+      "repo_file": "assets/prop/gso_happy_engine/gso_happy_engine_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_happy_engine/gso_happy_engine_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 410972,
+      "vertices": 9424,
+      "triangles": 15304,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "f3b7ba614fe07db97406e11667cc4e78485675d0b7028b96bb9959e974f23676"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 410972,
+      "vertices": 9424,
+      "triangles": 15304,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "f3b7ba614fe07db97406e11667cc4e78485675d0b7028b96bb9959e974f23676"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 9335057,
+      "vertices": 9424,
+      "triangles": 15304,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "f637d152c6db13f246f3ac1df92483bbb06db0a8f9ef563354c1662b6f00c3a3"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 37356,
+      "vertices": 2675,
+      "triangles": 4998,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "71399078d993a5bceb1de93a27a63e932ee356fb9501a3214b8899bde2098a34",
+      "repo_file": "assets/prop/gso_happy_engine/gso_happy_engine_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_happy_engine/gso_happy_engine_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 100660,
+      "vertices": 7619,
+      "triangles": 14538,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "024a24be20005e55c07038953f9dc04a1bbbc417098308b1c59bcf186002e513",
+      "repo_file": "assets/prop/gso_happy_engine/gso_happy_engine_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_happy_engine/gso_happy_engine_web.glb"
+    }
+  }
+}

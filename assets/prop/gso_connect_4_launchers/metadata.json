@@ -1,0 +1,149 @@
+{
+  "asset_id": "gso_connect_4_launchers",
+  "name": "Connect 4 Launchers",
+  "name_ko": "Connect 4 Launchers (Google 실측 스캔)",
+  "description": "Connect 4 Launchers",
+  "description_ko": "Google Research 고해상도 포토그래메트리 실측 3D 스캔 (Connect_4_Launchers).",
+  "category": "prop",
+  "subcategory": "photogrammetry_prop",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "",
+  "provider": "Google Research (Google Scanned Objects)",
+  "author": "Google Research",
+  "source_url": "https://app.gazebosim.org/GoogleResearch/fuel/models/Connect_4_Launchers",
+  "original_download_url": "https://fuel.gazebosim.org/1.0/GoogleResearch/models/Connect_4_Launchers/tip/Connect_4_Launchers.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Connect 4 Launchers' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/Connect_4_Launchers) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Connect 4 Launchers' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/Connect_4_Launchers) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "OBJ",
+    "vertices": 1444,
+    "triangles": 2544,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.1377,
+        0,
+        -0.1348
+      ],
+      "max": [
+        0.1377,
+        0.077,
+        0.1348
+      ],
+      "size": [
+        0.2754,
+        0.077,
+        0.2697
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 75.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 12,333,542 B (2,544 tris) -> WEB 19,152 B (2,544 tris, meshopt) / VR 18,952 B (2,544 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "238f86c509255b284021994917fb6f68d02a1089872e823c55bacae0338ce595",
+  "downloaded_at": "2026-12-26T14:21:32Z",
+  "verified_at": "2026-12-26T14:21:32Z",
+  "tags": [
+    "photogrammetry",
+    "생활용품",
+    "google-scanned-objects",
+    "cc-by",
+    "실측",
+    "scan"
+  ],
+  "preview_image": "assets/prop/gso_connect_4_launchers/preview.png",
+  "turntable_image": "assets/prop/gso_connect_4_launchers/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 8780,
+      "vertices": 220,
+      "triangles": 400,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "99074ce227c8265c2a42969104bca0f269eba69a1321d76f9a74ea777c96124e",
+      "repo_file": "assets/prop/gso_connect_4_launchers/gso_connect_4_launchers_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_connect_4_launchers/gso_connect_4_launchers_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 66308,
+      "vertices": 1444,
+      "triangles": 2544,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "4548cd6eb8c386987f235c67247083e6454c1c3cd28d8ac7e641c16aabc7d964"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 66308,
+      "vertices": 1444,
+      "triangles": 2544,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "4548cd6eb8c386987f235c67247083e6454c1c3cd28d8ac7e641c16aabc7d964"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 12333542,
+      "vertices": 1444,
+      "triangles": 2544,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "238f86c509255b284021994917fb6f68d02a1089872e823c55bacae0338ce595"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 18952,
+      "vertices": 1444,
+      "triangles": 2544,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "61c3b35f3cb3eda23d206a8b07863b35993486e99737b3a0659390a2e3a6cf41",
+      "repo_file": "assets/prop/gso_connect_4_launchers/gso_connect_4_launchers_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_connect_4_launchers/gso_connect_4_launchers_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 19152,
+      "vertices": 1444,
+      "triangles": 2544,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "85bf7a7c48fce4256f04e3371b474e0986689e5f5132880b2b182cf61c0bfc46",
+      "repo_file": "assets/prop/gso_connect_4_launchers/gso_connect_4_launchers_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_connect_4_launchers/gso_connect_4_launchers_web.glb"
+    }
+  }
+}

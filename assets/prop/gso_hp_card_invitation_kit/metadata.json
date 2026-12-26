@@ -1,0 +1,149 @@
+{
+  "asset_id": "gso_hp_card_invitation_kit",
+  "name": "HP Card Invitation Kit",
+  "name_ko": "HP Card Invitation Kit (Google 실측 스캔)",
+  "description": "HP Card & Invitation Kit",
+  "description_ko": "Google Research 고해상도 포토그래메트리 실측 3D 스캔 (HP_Card_Invitation_Kit).",
+  "category": "prop",
+  "subcategory": "photogrammetry_prop",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "",
+  "provider": "Google Research (Google Scanned Objects)",
+  "author": "Google Research",
+  "source_url": "https://app.gazebosim.org/GoogleResearch/fuel/models/HP_Card_Invitation_Kit",
+  "original_download_url": "https://fuel.gazebosim.org/1.0/GoogleResearch/models/HP_Card_Invitation_Kit/tip/HP_Card_Invitation_Kit.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'HP Card Invitation Kit' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/HP_Card_Invitation_Kit) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'HP Card Invitation Kit' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/HP_Card_Invitation_Kit) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "OBJ",
+    "vertices": 1390,
+    "triangles": 2586,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0766,
+        0,
+        -0.0982
+      ],
+      "max": [
+        0.0766,
+        0.0404,
+        0.0982
+      ],
+      "size": [
+        0.1532,
+        0.0404,
+        0.1965
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 75.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 10,591,766 B (2,586 tris) -> WEB 18,876 B (2,586 tris, meshopt) / VR 18,668 B (2,586 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "23b66e1ce6e40d490eccc049ae26670cfc9f35737adb019c04ee54f2ae3fd85d",
+  "downloaded_at": "2026-12-26T14:07:28Z",
+  "verified_at": "2026-12-26T14:07:28Z",
+  "tags": [
+    "photogrammetry",
+    "생활용품",
+    "google-scanned-objects",
+    "cc-by",
+    "실측",
+    "scan"
+  ],
+  "preview_image": "assets/prop/gso_hp_card_invitation_kit/preview.png",
+  "turntable_image": "assets/prop/gso_hp_card_invitation_kit/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 8496,
+      "vertices": 208,
+      "triangles": 400,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "24af18c1fe76bd54ffefdf3a92bf677db9a1e654bb0bfa6c81123eea13c60a73",
+      "repo_file": "assets/prop/gso_hp_card_invitation_kit/gso_hp_card_invitation_kit_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_hp_card_invitation_kit/gso_hp_card_invitation_kit_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 65540,
+      "vertices": 1390,
+      "triangles": 2586,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "c3b8118c2c637afae2993e02455db856c1dd4e44d37fd69508164664e359d507"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 65540,
+      "vertices": 1390,
+      "triangles": 2586,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "c3b8118c2c637afae2993e02455db856c1dd4e44d37fd69508164664e359d507"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 10591766,
+      "vertices": 1390,
+      "triangles": 2586,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "23b66e1ce6e40d490eccc049ae26670cfc9f35737adb019c04ee54f2ae3fd85d"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 18668,
+      "vertices": 1390,
+      "triangles": 2586,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "28db6e07a05269f75eb375d4fc2cf3c51f4334842995f3f9f237a6f6aa502b3e",
+      "repo_file": "assets/prop/gso_hp_card_invitation_kit/gso_hp_card_invitation_kit_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_hp_card_invitation_kit/gso_hp_card_invitation_kit_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 18876,
+      "vertices": 1390,
+      "triangles": 2586,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "7b45c00cba3f96f2d61c47e7d0e7500c9f888069a6494cec8ab30b470ec3f11e",
+      "repo_file": "assets/prop/gso_hp_card_invitation_kit/gso_hp_card_invitation_kit_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_hp_card_invitation_kit/gso_hp_card_invitation_kit_web.glb"
+    }
+  }
+}

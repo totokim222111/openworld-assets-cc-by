@@ -1,0 +1,149 @@
+{
+  "asset_id": "gso_mini_roller",
+  "name": "MINI ROLLER",
+  "name_ko": "MINI ROLLER (Google 실측 스캔)",
+  "description": "MINI ROLLER\nFlatten out those bumps for a smooth ride! The roller on the front provides easy directional control.",
+  "description_ko": "Google Research 고해상도 포토그래메트리 실측 3D 스캔 (MINI_ROLLER).",
+  "category": "prop",
+  "subcategory": "photogrammetry_prop",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "",
+  "provider": "Google Research (Google Scanned Objects)",
+  "author": "Google Research",
+  "source_url": "https://app.gazebosim.org/GoogleResearch/fuel/models/MINI_ROLLER",
+  "original_download_url": "https://fuel.gazebosim.org/1.0/GoogleResearch/models/MINI_ROLLER/tip/MINI_ROLLER.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'MINI ROLLER' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/MINI_ROLLER) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'MINI ROLLER' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/MINI_ROLLER) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "OBJ",
+    "vertices": 9014,
+    "triangles": 15596,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0441,
+        0,
+        -0.0524
+      ],
+      "max": [
+        0.0441,
+        0.1437,
+        0.0524
+      ],
+      "size": [
+        0.0883,
+        0.1437,
+        0.1049
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 75.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 7,067,807 B (15,596 tris) -> WEB 101,944 B (14,816 tris, meshopt) / VR 38,548 B (5,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "4f938c127d315afe59496de961314fb6e872236b097fee8185a246107f8ddc24",
+  "downloaded_at": "2026-12-26T13:50:17Z",
+  "verified_at": "2026-12-26T13:50:17Z",
+  "tags": [
+    "photogrammetry",
+    "생활용품",
+    "google-scanned-objects",
+    "cc-by",
+    "실측",
+    "scan"
+  ],
+  "preview_image": "assets/prop/gso_mini_roller/preview.png",
+  "turntable_image": "assets/prop/gso_mini_roller/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 13380,
+      "vertices": 395,
+      "triangles": 466,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "3a8dd561402a27aeeaca1445e2e7380b03a6f1955b92bf67878468bfaf33c5d4",
+      "repo_file": "assets/prop/gso_mini_roller/gso_mini_roller_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_mini_roller/gso_mini_roller_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 404636,
+      "vertices": 9014,
+      "triangles": 15596,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b2d332e6869c22e3e09cd5318b987b1c6681df66434ec8bd04364c4ffb69addd"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 404636,
+      "vertices": 9014,
+      "triangles": 15596,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b2d332e6869c22e3e09cd5318b987b1c6681df66434ec8bd04364c4ffb69addd"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 7067807,
+      "vertices": 9014,
+      "triangles": 15596,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "4f938c127d315afe59496de961314fb6e872236b097fee8185a246107f8ddc24"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 38548,
+      "vertices": 2785,
+      "triangles": 5000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "02f8564ba22beaa54a70ed8df2e2ff51c7495e58de3debde2d2dc008d7fca12b",
+      "repo_file": "assets/prop/gso_mini_roller/gso_mini_roller_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_mini_roller/gso_mini_roller_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 101944,
+      "vertices": 7856,
+      "triangles": 14816,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "58b5f6cef558640d36284ac3556d55b6d012d6ff5eb44646ad24bdf5d69e25d5",
+      "repo_file": "assets/prop/gso_mini_roller/gso_mini_roller_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_mini_roller/gso_mini_roller_web.glb"
+    }
+  }
+}

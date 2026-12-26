@@ -1,0 +1,149 @@
+{
+  "asset_id": "gso_fyw_alternation",
+  "name": "FYW ALTERNATION",
+  "name_ko": "FYW ALTERNATION (Google 실측 스캔)",
+  "description": "FYW ALTERNATION\nFW-HIGH TOP",
+  "description_ko": "Google Research 고해상도 포토그래메트리 실측 3D 스캔 (FYW_ALTERNATION).",
+  "category": "prop",
+  "subcategory": "photogrammetry_prop",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "",
+  "provider": "Google Research (Google Scanned Objects)",
+  "author": "Google Research",
+  "source_url": "https://app.gazebosim.org/GoogleResearch/fuel/models/FYW_ALTERNATION",
+  "original_download_url": "https://fuel.gazebosim.org/1.0/GoogleResearch/models/FYW_ALTERNATION/tip/FYW_ALTERNATION.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'FYW ALTERNATION' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/FYW_ALTERNATION) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'FYW ALTERNATION' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/FYW_ALTERNATION) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "OBJ",
+    "vertices": 18309,
+    "triangles": 33206,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0603,
+        0,
+        -0.0881
+      ],
+      "max": [
+        0.0603,
+        0.3065,
+        0.0881
+      ],
+      "size": [
+        0.1205,
+        0.3065,
+        0.1761
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 75.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 8,271,213 B (33,206 tris) -> WEB 104,336 B (15,000 tris, meshopt) / VR 37,412 B (5,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "38fb9f427ca3ce2d269f2492d39ae4ad3b69c70933d778a494065f8c0a0667eb",
+  "downloaded_at": "2026-12-26T14:13:35Z",
+  "verified_at": "2026-12-26T14:13:35Z",
+  "tags": [
+    "photogrammetry",
+    "생활용품",
+    "google-scanned-objects",
+    "cc-by",
+    "실측",
+    "scan"
+  ],
+  "preview_image": "assets/prop/gso_fyw_alternation/preview.png",
+  "turntable_image": "assets/prop/gso_fyw_alternation/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 17412,
+      "vertices": 491,
+      "triangles": 754,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "cb4c7626ecdb7fb86bbea100762d27ecf24e480197081f8c020162875303b227",
+      "repo_file": "assets/prop/gso_fyw_alternation/gso_fyw_alternation_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_fyw_alternation/gso_fyw_alternation_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 839040,
+      "vertices": 18309,
+      "triangles": 33206,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "1a8571b9b89308c20fd1a361310b740cec285f635cd8d32fdfd30d0d28a519b4"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 839040,
+      "vertices": 18309,
+      "triangles": 33206,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "1a8571b9b89308c20fd1a361310b740cec285f635cd8d32fdfd30d0d28a519b4"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 8271213,
+      "vertices": 18309,
+      "triangles": 33206,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "38fb9f427ca3ce2d269f2492d39ae4ad3b69c70933d778a494065f8c0a0667eb"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 37412,
+      "vertices": 2682,
+      "triangles": 5000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "d39f7ad34c3b29ad7b13008ef28b28b2ca6b9dbcc7c43f7d59fd2fb1023680f6",
+      "repo_file": "assets/prop/gso_fyw_alternation/gso_fyw_alternation_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_fyw_alternation/gso_fyw_alternation_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 104336,
+      "vertices": 7852,
+      "triangles": 15000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "00ec5c3bc3d180713ef9030a65af8ddd31dc033f9cc93cfacf901487f3c9a01f",
+      "repo_file": "assets/prop/gso_fyw_alternation/gso_fyw_alternation_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_fyw_alternation/gso_fyw_alternation_web.glb"
+    }
+  }
+}

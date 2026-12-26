@@ -1,0 +1,149 @@
+{
+  "asset_id": "gso_fire_engine",
+  "name": "FIRE ENGINE",
+  "name_ko": "FIRE ENGINE (Google 실측 스캔)",
+  "description": "FIRE ENGINE",
+  "description_ko": "Google Research 고해상도 포토그래메트리 실측 3D 스캔 (FIRE_ENGINE).",
+  "category": "prop",
+  "subcategory": "photogrammetry_prop",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "",
+  "provider": "Google Research (Google Scanned Objects)",
+  "author": "Google Research",
+  "source_url": "https://app.gazebosim.org/GoogleResearch/fuel/models/FIRE_ENGINE",
+  "original_download_url": "https://fuel.gazebosim.org/1.0/GoogleResearch/models/FIRE_ENGINE/tip/FIRE_ENGINE.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'FIRE ENGINE' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/FIRE_ENGINE) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'FIRE ENGINE' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/FIRE_ENGINE) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "OBJ",
+    "vertices": 13189,
+    "triangles": 23904,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0167,
+        0,
+        -0.0483
+      ],
+      "max": [
+        0.0167,
+        0.1371,
+        0.0483
+      ],
+      "size": [
+        0.0334,
+        0.1371,
+        0.0967
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 75.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 6,121,457 B (23,904 tris) -> WEB 98,784 B (15,000 tris, meshopt) / VR 35,560 B (5,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "23b9d7e3ce3d5f7a609aea818b56482ff628d7e4572ddea6bcd7d54bb54b1260",
+  "downloaded_at": "2026-12-26T14:15:06Z",
+  "verified_at": "2026-12-26T14:15:06Z",
+  "tags": [
+    "photogrammetry",
+    "생활용품",
+    "google-scanned-objects",
+    "cc-by",
+    "실측",
+    "scan"
+  ],
+  "preview_image": "assets/prop/gso_fire_engine/preview.png",
+  "turntable_image": "assets/prop/gso_fire_engine/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 9912,
+      "vertices": 248,
+      "triangles": 476,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "f9aee2b77a5ca8fe6b7102e4dbc2b6c498a03ceab3f8d3cb5d4e3aa90f84b0f4",
+      "repo_file": "assets/prop/gso_fire_engine/gso_fire_engine_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_fire_engine/gso_fire_engine_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 604536,
+      "vertices": 13189,
+      "triangles": 23904,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b0493a353ea4d3a9c14531e14491149d3a36f35df23fbb464bcf6d5b64579be3"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 604536,
+      "vertices": 13189,
+      "triangles": 23904,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b0493a353ea4d3a9c14531e14491149d3a36f35df23fbb464bcf6d5b64579be3"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 6121457,
+      "vertices": 13189,
+      "triangles": 23904,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "23b9d7e3ce3d5f7a609aea818b56482ff628d7e4572ddea6bcd7d54bb54b1260"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 35560,
+      "vertices": 2526,
+      "triangles": 5000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "b47389e934f23851a37c1ca8b95d454a07d753fe79ea911f151e55f62df7aa68",
+      "repo_file": "assets/prop/gso_fire_engine/gso_fire_engine_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_fire_engine/gso_fire_engine_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 98784,
+      "vertices": 7558,
+      "triangles": 15000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "ff90780ae5a7ffbc1c7cd967eed3f19449f9b6f19b2af72b0c8cda7829e69330",
+      "repo_file": "assets/prop/gso_fire_engine/gso_fire_engine_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_fire_engine/gso_fire_engine_web.glb"
+    }
+  }
+}

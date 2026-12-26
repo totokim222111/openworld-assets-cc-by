@@ -1,0 +1,154 @@
+{
+  "asset_id": "nl_3dbag_gorinchem_fortress",
+  "name": "Gorinchem Fortified River City 3DBAG LoD2.2 Tile",
+  "name_ko": "네덜란드 호린험 강변 요새도시 3DBAG 실측 타일",
+  "description": "Real-world LoD 2.2 3D city building tile from Netherlands 3DBAG OGC Features API (Gorinchem, Netherlands, CC BY 4.0).",
+  "description_ko": "네덜란드 3DBAG 공식 API에서 수집한 실측 LoD2.2 3D 도시 건축 타일 (Gorinchem, Netherlands, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "european_city",
+  "asset_tier": "S",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Gorinchem, Netherlands",
+  "provider": "3DBAG (TU Delft / 3D Geoinformation)",
+  "author": "3D Geoinformation Research Group, TU Delft (3DBAG)",
+  "source_url": "https://3dbag.nl/en/download",
+  "original_download_url": "https://api.3dbag.nl/collections/pand/items?bbox=126100,426500,126600,427000&limit=45",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Gorinchem Fortified River City 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Gorinchem Fortified River City 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "CityJSON/GLB",
+    "vertices": 1888,
+    "triangles": 3347,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -131.7075,
+        0,
+        -210.226
+      ],
+      "max": [
+        131.7075,
+        16.977,
+        210.226
+      ],
+      "size": [
+        263.415,
+        16.977,
+        420.452
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 329,918 B (3,347 tris) -> WEB 61,248 B (3,347 tris, meshopt) / VR 64,748 B (3,347 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "c7eb66c07dde2298b31dfc31a74e58cb26d9e92b14365808e48b117df63947e2",
+  "downloaded_at": "2026-12-26T13:16:32Z",
+  "verified_at": "2026-12-26T13:16:32Z",
+  "tags": [
+    "3dbag",
+    "netherlands",
+    "city",
+    "digital-twin",
+    "cityjson",
+    "lod2",
+    "europe",
+    "cc-by",
+    "도시",
+    "건축",
+    "유럽"
+  ],
+  "preview_image": "assets/city_tile/nl_3dbag_gorinchem_fortress/preview.png",
+  "turntable_image": "assets/city_tile/nl_3dbag_gorinchem_fortress/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 27300,
+      "vertices": 1193,
+      "triangles": 1998,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "7686efd88d2120439e7d191900564ae20704aa5a65d74507cbed4db7140cb59a",
+      "repo_file": "assets/city_tile/nl_3dbag_gorinchem_fortress/nl_3dbag_gorinchem_fortress_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_gorinchem_fortress/nl_3dbag_gorinchem_fortress_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 242036,
+      "vertices": 10041,
+      "triangles": 3347,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "5a2325f078476b006b6a957ed90d4916564a38251e50daac3bffbe4d7fa7927b"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 242036,
+      "vertices": 10041,
+      "triangles": 3347,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "5a2325f078476b006b6a957ed90d4916564a38251e50daac3bffbe4d7fa7927b"
+    },
+    "SOURCE": {
+      "format": "JSON",
+      "file_size": 329918,
+      "vertices": 1888,
+      "triangles": 3347,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "c7eb66c07dde2298b31dfc31a74e58cb26d9e92b14365808e48b117df63947e2"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 64748,
+      "vertices": 10041,
+      "triangles": 3347,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "6a42c33d0f7d89581c2fbc90683751ff0a71de2bbabc8d4fda5004ae0ee64bee",
+      "repo_file": "assets/city_tile/nl_3dbag_gorinchem_fortress/nl_3dbag_gorinchem_fortress_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_gorinchem_fortress/nl_3dbag_gorinchem_fortress_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 61248,
+      "vertices": 10041,
+      "triangles": 3347,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "5aa0420b1f300a8713dd8ff37fab2476cba85e0007bab49d0a4b1c77165a8b48",
+      "repo_file": "assets/city_tile/nl_3dbag_gorinchem_fortress/nl_3dbag_gorinchem_fortress_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_gorinchem_fortress/nl_3dbag_gorinchem_fortress_web.glb"
+    }
+  }
+}

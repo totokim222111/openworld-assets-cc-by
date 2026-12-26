@@ -1,0 +1,149 @@
+{
+  "asset_id": "gso_meat_set",
+  "name": "MEAT SET",
+  "name_ko": "MEAT SET (Google 실측 스캔)",
+  "description": "MEAT SET\nThis set includes steak, fish, sausage, a chicken drumstick, salami, bologna and a knife.",
+  "description_ko": "Google Research 고해상도 포토그래메트리 실측 3D 스캔 (MEAT_SET).",
+  "category": "prop",
+  "subcategory": "photogrammetry_prop",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "",
+  "provider": "Google Research (Google Scanned Objects)",
+  "author": "Google Research",
+  "source_url": "https://app.gazebosim.org/GoogleResearch/fuel/models/MEAT_SET",
+  "original_download_url": "https://fuel.gazebosim.org/1.0/GoogleResearch/models/MEAT_SET/tip/MEAT_SET.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'MEAT SET' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/MEAT_SET) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'MEAT SET' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/MEAT_SET) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "OBJ",
+    "vertices": 6048,
+    "triangles": 9520,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.1284,
+        0,
+        -0.0202
+      ],
+      "max": [
+        0.1284,
+        0.1632,
+        0.0202
+      ],
+      "size": [
+        0.2568,
+        0.1632,
+        0.0404
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 75.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 7,992,205 B (9,520 tris) -> WEB 76,632 B (9,520 tris, meshopt) / VR 39,552 B (5,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "c86eb945a9c5808a0aa6be2e43bd58ea9dfa7d326a3e04c6f792a8ed71724d60",
+  "downloaded_at": "2026-12-26T13:50:46Z",
+  "verified_at": "2026-12-26T13:50:46Z",
+  "tags": [
+    "photogrammetry",
+    "생활용품",
+    "google-scanned-objects",
+    "cc-by",
+    "실측",
+    "scan"
+  ],
+  "preview_image": "assets/prop/gso_meat_set/preview.png",
+  "turntable_image": "assets/prop/gso_meat_set/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 18024,
+      "vertices": 577,
+      "triangles": 512,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "7e31b803aca497e6041dc35fc6911820c77065634deb5dededc6a328d4b21bb9",
+      "repo_file": "assets/prop/gso_meat_set/gso_meat_set_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_meat_set/gso_meat_set_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 260540,
+      "vertices": 6048,
+      "triangles": 9520,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "5b416f000c2a81bb84bc486f0508e7cc0d4658b1512db3d65868074ae4e0bbe3"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 260540,
+      "vertices": 6048,
+      "triangles": 9520,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "5b416f000c2a81bb84bc486f0508e7cc0d4658b1512db3d65868074ae4e0bbe3"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 7992205,
+      "vertices": 6048,
+      "triangles": 9520,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "c86eb945a9c5808a0aa6be2e43bd58ea9dfa7d326a3e04c6f792a8ed71724d60"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 39552,
+      "vertices": 2953,
+      "triangles": 5000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "ad9063be00435d7de31840517a8cd652f60559d8eae02ee801dcef20666fc064",
+      "repo_file": "assets/prop/gso_meat_set/gso_meat_set_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_meat_set/gso_meat_set_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 76632,
+      "vertices": 6048,
+      "triangles": 9520,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "1c488abc94966c57be5dfa4fb2212a3db4e356814ac4fb4bed1c43bbb95a46be",
+      "repo_file": "assets/prop/gso_meat_set/gso_meat_set_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_meat_set/gso_meat_set_web.glb"
+    }
+  }
+}

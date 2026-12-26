@@ -1,0 +1,149 @@
+{
+  "asset_id": "gso_grand_prix",
+  "name": "Grand Prix",
+  "name_ko": "Grand Prix (Google 실측 스캔)",
+  "description": "Grand Prix",
+  "description_ko": "Google Research 고해상도 포토그래메트리 실측 3D 스캔 (Grand_Prix).",
+  "category": "prop",
+  "subcategory": "photogrammetry_prop",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "",
+  "provider": "Google Research (Google Scanned Objects)",
+  "author": "Google Research",
+  "source_url": "https://app.gazebosim.org/GoogleResearch/fuel/models/Grand_Prix",
+  "original_download_url": "https://fuel.gazebosim.org/1.0/GoogleResearch/models/Grand_Prix/tip/Grand_Prix.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Grand Prix' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/Grand_Prix) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Grand Prix' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/Grand_Prix) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "OBJ",
+    "vertices": 12497,
+    "triangles": 23248,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0534,
+        0,
+        -0.0602
+      ],
+      "max": [
+        0.0534,
+        0.285,
+        0.0602
+      ],
+      "size": [
+        0.1068,
+        0.285,
+        0.1204
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 75.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 7,233,149 B (23,248 tris) -> WEB 101,172 B (15,000 tris, meshopt) / VR 36,528 B (5,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "f1db9748868cf844a933d5586e6a91285b76a9515ca781ebf03e168fc7263ded",
+  "downloaded_at": "2026-12-26T14:08:36Z",
+  "verified_at": "2026-12-26T14:08:36Z",
+  "tags": [
+    "photogrammetry",
+    "생활용품",
+    "google-scanned-objects",
+    "cc-by",
+    "실측",
+    "scan"
+  ],
+  "preview_image": "assets/prop/gso_grand_prix/preview.png",
+  "turntable_image": "assets/prop/gso_grand_prix/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10212,
+      "vertices": 264,
+      "triangles": 462,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "ad722b38d0aae0e1060f9d3235e8462e400a04a18aec235a9a7538310a099b95",
+      "repo_file": "assets/prop/gso_grand_prix/gso_grand_prix_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_grand_prix/gso_grand_prix_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 580060,
+      "vertices": 12497,
+      "triangles": 23248,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "6c7e5cb12aa1aa459e5d578343d1b938b3320d0990322b142dd6c13f1d08accf"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 580060,
+      "vertices": 12497,
+      "triangles": 23248,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "6c7e5cb12aa1aa459e5d578343d1b938b3320d0990322b142dd6c13f1d08accf"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 7233149,
+      "vertices": 12497,
+      "triangles": 23248,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "f1db9748868cf844a933d5586e6a91285b76a9515ca781ebf03e168fc7263ded"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 36528,
+      "vertices": 2567,
+      "triangles": 5000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "7e72bb78d036b04bb490f0ce8f82d748fb6b1511ba54f78a30ceac53221ab38a",
+      "repo_file": "assets/prop/gso_grand_prix/gso_grand_prix_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_grand_prix/gso_grand_prix_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 101172,
+      "vertices": 7632,
+      "triangles": 15000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "03ae3abcc970857a9b8897acfbfe1645d64998fa388b6298f83f3d887b1b41c2",
+      "repo_file": "assets/prop/gso_grand_prix/gso_grand_prix_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_grand_prix/gso_grand_prix_web.glb"
+    }
+  }
+}

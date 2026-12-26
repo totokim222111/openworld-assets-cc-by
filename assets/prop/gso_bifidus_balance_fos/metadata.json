@@ -1,0 +1,149 @@
+{
+  "asset_id": "gso_bifidus_balance_fos",
+  "name": "Bifidus Balance FOS",
+  "name_ko": "Bifidus Balance FOS (Google 실측 스캔)",
+  "description": "Bifidus Balance + FOS",
+  "description_ko": "Google Research 고해상도 포토그래메트리 실측 3D 스캔 (Bifidus_Balance_FOS).",
+  "category": "prop",
+  "subcategory": "photogrammetry_prop",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "",
+  "provider": "Google Research (Google Scanned Objects)",
+  "author": "Google Research",
+  "source_url": "https://app.gazebosim.org/GoogleResearch/fuel/models/Bifidus_Balance_FOS",
+  "original_download_url": "https://fuel.gazebosim.org/1.0/GoogleResearch/models/Bifidus_Balance_FOS/tip/Bifidus_Balance_FOS.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Bifidus Balance FOS' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/Bifidus_Balance_FOS) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Bifidus Balance FOS' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/Bifidus_Balance_FOS) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "OBJ",
+    "vertices": 4821,
+    "triangles": 9344,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.027,
+        0,
+        -0.0482
+      ],
+      "max": [
+        0.027,
+        0.0532,
+        0.0482
+      ],
+      "size": [
+        0.054,
+        0.0532,
+        0.0965
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 75.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 7,690,979 B (9,344 tris) -> WEB 62,468 B (9,344 tris, meshopt) / VR 34,456 B (5,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "4b0e2e5788af6978c4b3d29bef0a1c31a3b37f04f3359d4ae3b7d78927ed0aa3",
+  "downloaded_at": "2026-12-26T14:26:49Z",
+  "verified_at": "2026-12-26T14:26:49Z",
+  "tags": [
+    "photogrammetry",
+    "생활용품",
+    "google-scanned-objects",
+    "cc-by",
+    "실측",
+    "scan"
+  ],
+  "preview_image": "assets/prop/gso_bifidus_balance_fos/preview.png",
+  "turntable_image": "assets/prop/gso_bifidus_balance_fos/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 8356,
+      "vertices": 202,
+      "triangles": 400,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "99ebdcc3ad73877611f2e5490207d3370655aaf5f968a913701d88909006caa8",
+      "repo_file": "assets/prop/gso_bifidus_balance_fos/gso_bifidus_balance_fos_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_bifidus_balance_fos/gso_bifidus_balance_fos_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 228988,
+      "vertices": 4821,
+      "triangles": 9344,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "9c5bc5f0fc923cd1c983f4ad11380989da759659b90315d5f68de6601bc5bcf7"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 228988,
+      "vertices": 4821,
+      "triangles": 9344,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "9c5bc5f0fc923cd1c983f4ad11380989da759659b90315d5f68de6601bc5bcf7"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 7690979,
+      "vertices": 4821,
+      "triangles": 9344,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "4b0e2e5788af6978c4b3d29bef0a1c31a3b37f04f3359d4ae3b7d78927ed0aa3"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 34456,
+      "vertices": 2502,
+      "triangles": 5000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "59ee5919013da8634bba3922ce29c44ab51e9d8e06245e7665f7c03661c54edc",
+      "repo_file": "assets/prop/gso_bifidus_balance_fos/gso_bifidus_balance_fos_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_bifidus_balance_fos/gso_bifidus_balance_fos_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 62468,
+      "vertices": 4821,
+      "triangles": 9344,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "d02b4eb9fef5c4fc11842e2249735f1a91efb6abb3c129284fcda5067c938f40",
+      "repo_file": "assets/prop/gso_bifidus_balance_fos/gso_bifidus_balance_fos_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_bifidus_balance_fos/gso_bifidus_balance_fos_web.glb"
+    }
+  }
+}

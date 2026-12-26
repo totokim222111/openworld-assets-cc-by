@@ -1,0 +1,154 @@
+{
+  "asset_id": "nl_3dbag_bourtange_fortress",
+  "name": "Bourtange Star Fortress 3DBAG LoD2.2 Tile",
+  "name_ko": "네덜란드 부르탕어 별요새 성곽마을 3DBAG 실측 타일",
+  "description": "Real-world LoD 2.2 3D city building tile from Netherlands 3DBAG OGC Features API (Bourtange, Netherlands, CC BY 4.0).",
+  "description_ko": "네덜란드 3DBAG 공식 API에서 수집한 실측 LoD2.2 3D 도시 건축 타일 (Bourtange, Netherlands, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "european_city",
+  "asset_tier": "S",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Bourtange, Netherlands",
+  "provider": "3DBAG (TU Delft / 3D Geoinformation)",
+  "author": "3D Geoinformation Research Group, TU Delft (3DBAG)",
+  "source_url": "https://3dbag.nl/en/download",
+  "original_download_url": "https://api.3dbag.nl/collections/pand/items?bbox=274400,558600,274900,559100&limit=45",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Bourtange Star Fortress 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Bourtange Star Fortress 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "CityJSON/GLB",
+    "vertices": 675,
+    "triangles": 1109,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -237.6725,
+        0,
+        -233.738
+      ],
+      "max": [
+        237.6725,
+        14.731,
+        233.738
+      ],
+      "size": [
+        475.345,
+        14.731,
+        467.476
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 122,926 B (1,109 tris) -> WEB 22,528 B (1,109 tris, meshopt) / VR 23,784 B (1,109 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "a564261220e3dd9453958f4944487f90643120b04c0d9bfab0324c86d819863d",
+  "downloaded_at": "2026-12-26T13:15:40Z",
+  "verified_at": "2026-12-26T13:15:40Z",
+  "tags": [
+    "3dbag",
+    "netherlands",
+    "city",
+    "digital-twin",
+    "cityjson",
+    "lod2",
+    "europe",
+    "cc-by",
+    "도시",
+    "건축",
+    "유럽"
+  ],
+  "preview_image": "assets/city_tile/nl_3dbag_bourtange_fortress/preview.png",
+  "turntable_image": "assets/city_tile/nl_3dbag_bourtange_fortress/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 15748,
+      "vertices": 675,
+      "triangles": 1109,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "8e6ea1c8f9af0c406fd89e85648541607ccbc7e2e75e5116b4d3fb3ae9cdf9d1",
+      "repo_file": "assets/city_tile/nl_3dbag_bourtange_fortress/nl_3dbag_bourtange_fortress_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_bourtange_fortress/nl_3dbag_bourtange_fortress_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 80896,
+      "vertices": 3327,
+      "triangles": 1109,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "024127379043a85cbd998f3e5b5568c8903dd231409063108c8cc1f181b480ba"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 80896,
+      "vertices": 3327,
+      "triangles": 1109,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "024127379043a85cbd998f3e5b5568c8903dd231409063108c8cc1f181b480ba"
+    },
+    "SOURCE": {
+      "format": "JSON",
+      "file_size": 122926,
+      "vertices": 675,
+      "triangles": 1109,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "a564261220e3dd9453958f4944487f90643120b04c0d9bfab0324c86d819863d"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 23784,
+      "vertices": 3327,
+      "triangles": 1109,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "35952cf33c425a35a312c8d167c3ed10c83010a541ac73b55d399570f2d79079",
+      "repo_file": "assets/city_tile/nl_3dbag_bourtange_fortress/nl_3dbag_bourtange_fortress_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_bourtange_fortress/nl_3dbag_bourtange_fortress_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 22528,
+      "vertices": 3327,
+      "triangles": 1109,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "50f02190fb392abd505323bffaad7304900a3e3a0f6d86d75ed1fbd9832bf312",
+      "repo_file": "assets/city_tile/nl_3dbag_bourtange_fortress/nl_3dbag_bourtange_fortress_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_bourtange_fortress/nl_3dbag_bourtange_fortress_web.glb"
+    }
+  }
+}

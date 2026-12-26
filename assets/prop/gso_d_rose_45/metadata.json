@@ -1,0 +1,149 @@
+{
+  "asset_id": "gso_d_rose_45",
+  "name": "D ROSE 45",
+  "name_ko": "D ROSE 45 (Google 실측 스캔)",
+  "description": "D ROSE 4.5\nFW-HIGH TOP",
+  "description_ko": "Google Research 고해상도 포토그래메트리 실측 3D 스캔 (D_ROSE_45).",
+  "category": "prop",
+  "subcategory": "photogrammetry_prop",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "",
+  "provider": "Google Research (Google Scanned Objects)",
+  "author": "Google Research",
+  "source_url": "https://app.gazebosim.org/GoogleResearch/fuel/models/D_ROSE_45",
+  "original_download_url": "https://fuel.gazebosim.org/1.0/GoogleResearch/models/D_ROSE_45/tip/D_ROSE_45.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'D ROSE 45' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/D_ROSE_45) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'D ROSE 45' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/D_ROSE_45) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "OBJ",
+    "vertices": 17495,
+    "triangles": 30974,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0579,
+        0,
+        -0.0837
+      ],
+      "max": [
+        0.0579,
+        0.2987,
+        0.0837
+      ],
+      "size": [
+        0.1159,
+        0.2987,
+        0.1673
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 75.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 9,629,571 B (30,974 tris) -> WEB 104,464 B (15,000 tris, meshopt) / VR 37,948 B (4,998 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "0c7c1fc40eedbfc14accc9c76af1867a102db7275cfdde742da7cf696000a259",
+  "downloaded_at": "2026-12-26T14:18:22Z",
+  "verified_at": "2026-12-26T14:18:22Z",
+  "tags": [
+    "photogrammetry",
+    "생활용품",
+    "google-scanned-objects",
+    "cc-by",
+    "실측",
+    "scan"
+  ],
+  "preview_image": "assets/prop/gso_d_rose_45/preview.png",
+  "turntable_image": "assets/prop/gso_d_rose_45/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 18784,
+      "vertices": 542,
+      "triangles": 778,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "28f6b99bfebca3aef12362a62d8e19745d4c980bf3826c8ffea339edbefc2ae5",
+      "repo_file": "assets/prop/gso_d_rose_45/gso_d_rose_45_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_d_rose_45/gso_d_rose_45_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 792720,
+      "vertices": 17495,
+      "triangles": 30974,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "dcb8e245a7d1484607132532e8ea968af1dcad8a05d870e5d3d9892ede939b9b"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 792720,
+      "vertices": 17495,
+      "triangles": 30974,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "dcb8e245a7d1484607132532e8ea968af1dcad8a05d870e5d3d9892ede939b9b"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 9629571,
+      "vertices": 17495,
+      "triangles": 30974,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "0c7c1fc40eedbfc14accc9c76af1867a102db7275cfdde742da7cf696000a259"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 37948,
+      "vertices": 2703,
+      "triangles": 4998,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "f79a7b1b897d1d0e55aa03a471d492738e2b27442e8d8371b87d344e3a38e415",
+      "repo_file": "assets/prop/gso_d_rose_45/gso_d_rose_45_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_d_rose_45/gso_d_rose_45_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 104464,
+      "vertices": 7866,
+      "triangles": 15000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "e83820215dc9c0fb2645913506d124d273ba1eab937052ef4e1dfb521daca188",
+      "repo_file": "assets/prop/gso_d_rose_45/gso_d_rose_45_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_d_rose_45/gso_d_rose_45_web.glb"
+    }
+  }
+}

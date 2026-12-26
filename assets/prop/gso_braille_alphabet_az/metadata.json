@@ -1,0 +1,149 @@
+{
+  "asset_id": "gso_braille_alphabet_az",
+  "name": "BRAILLE ALPHABET AZ",
+  "name_ko": "BRAILLE ALPHABET AZ (Google 실측 스캔)",
+  "description": "BRAILLE ALPHABET A-Z\nThis 26 piece Braille Alphabet set can be played 2 sided, one upper case, another one lower case. Each piece has a Braille symbol that represents each letter in the alphabet.",
+  "description_ko": "Google Research 고해상도 포토그래메트리 실측 3D 스캔 (BRAILLE_ALPHABET_AZ).",
+  "category": "prop",
+  "subcategory": "photogrammetry_prop",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "",
+  "provider": "Google Research (Google Scanned Objects)",
+  "author": "Google Research",
+  "source_url": "https://app.gazebosim.org/GoogleResearch/fuel/models/BRAILLE_ALPHABET_AZ",
+  "original_download_url": "https://fuel.gazebosim.org/1.0/GoogleResearch/models/BRAILLE_ALPHABET_AZ/tip/BRAILLE_ALPHABET_AZ.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'BRAILLE ALPHABET AZ' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/BRAILLE_ALPHABET_AZ) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'BRAILLE ALPHABET AZ' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/BRAILLE_ALPHABET_AZ) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "OBJ",
+    "vertices": 9513,
+    "triangles": 16190,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.1665,
+        0,
+        -0.0122
+      ],
+      "max": [
+        0.1665,
+        0.3257,
+        0.0122
+      ],
+      "size": [
+        0.333,
+        0.3257,
+        0.0243
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 75.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 12,056,374 B (16,190 tris) -> WEB 103,004 B (15,000 tris, meshopt) / VR 37,400 B (5,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "599eab6cfd7d42215773e793b83652a22612cccbe46647d690b3e8e5c298ef09",
+  "downloaded_at": "2026-12-26T14:27:45Z",
+  "verified_at": "2026-12-26T14:27:45Z",
+  "tags": [
+    "photogrammetry",
+    "생활용품",
+    "google-scanned-objects",
+    "cc-by",
+    "실측",
+    "scan"
+  ],
+  "preview_image": "assets/prop/gso_braille_alphabet_az/preview.png",
+  "turntable_image": "assets/prop/gso_braille_alphabet_az/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10292,
+      "vertices": 283,
+      "triangles": 400,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "a58fbc6e258e53f9c8b4bc80925bb8e75cf1e3a5cfdf25f98a2df99af36dc7f9",
+      "repo_file": "assets/prop/gso_braille_alphabet_az/gso_braille_alphabet_az_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_braille_alphabet_az/gso_braille_alphabet_az_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 423744,
+      "vertices": 9513,
+      "triangles": 16190,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "1ff38ba32c4951b42c43cde1a17fcfefd0e035bb86dea86020da6d26996278bf"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 423744,
+      "vertices": 9513,
+      "triangles": 16190,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "1ff38ba32c4951b42c43cde1a17fcfefd0e035bb86dea86020da6d26996278bf"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 12056374,
+      "vertices": 9513,
+      "triangles": 16190,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "599eab6cfd7d42215773e793b83652a22612cccbe46647d690b3e8e5c298ef09"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 37400,
+      "vertices": 2673,
+      "triangles": 5000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "6d87ae9bd0e78847d595edffb789ef7421fb9c138e478962fbd4c8b6575e1843",
+      "repo_file": "assets/prop/gso_braille_alphabet_az/gso_braille_alphabet_az_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_braille_alphabet_az/gso_braille_alphabet_az_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 103004,
+      "vertices": 7810,
+      "triangles": 15000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "030424f888e938abe4899e572d63459b17b42f1615514d6e0cb80438b032efd8",
+      "repo_file": "assets/prop/gso_braille_alphabet_az/gso_braille_alphabet_az_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_braille_alphabet_az/gso_braille_alphabet_az_web.glb"
+    }
+  }
+}

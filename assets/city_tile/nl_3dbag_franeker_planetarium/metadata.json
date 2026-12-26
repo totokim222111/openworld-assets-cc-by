@@ -1,0 +1,154 @@
+{
+  "asset_id": "nl_3dbag_franeker_planetarium",
+  "name": "Franeker Historic University Town 3DBAG LoD2.2 Tile",
+  "name_ko": "네덜란드 프라네커 역사 대학도시 3DBAG 실측 타일",
+  "description": "Real-world LoD 2.2 3D city building tile from Netherlands 3DBAG OGC Features API (Franeker, Netherlands, CC BY 4.0).",
+  "description_ko": "네덜란드 3DBAG 공식 API에서 수집한 실측 LoD2.2 3D 도시 건축 타일 (Franeker, Netherlands, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "european_city",
+  "asset_tier": "S",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Franeker, Netherlands",
+  "provider": "3DBAG (TU Delft / 3D Geoinformation)",
+  "author": "3D Geoinformation Research Group, TU Delft (3DBAG)",
+  "source_url": "https://3dbag.nl/en/download",
+  "original_download_url": "https://api.3dbag.nl/collections/pand/items?bbox=165300,577400,165800,577900&limit=45",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Franeker Historic University Town 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Franeker Historic University Town 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "CityJSON/GLB",
+    "vertices": 2983,
+    "triangles": 5279,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -222.3605,
+        0,
+        -198.8425
+      ],
+      "max": [
+        222.3605,
+        16.659,
+        198.8425
+      ],
+      "size": [
+        444.721,
+        16.659,
+        397.685
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 429,016 B (5,279 tris) -> WEB 95,064 B (5,279 tris, meshopt) / VR 100,492 B (5,279 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "21a0370b879b18e3ec1822e854a0bbc7691a252ac75d969d2f2c72dc4a78e214",
+  "downloaded_at": "2026-12-26T13:16:06Z",
+  "verified_at": "2026-12-26T13:16:06Z",
+  "tags": [
+    "3dbag",
+    "netherlands",
+    "city",
+    "digital-twin",
+    "cityjson",
+    "lod2",
+    "europe",
+    "cc-by",
+    "도시",
+    "건축",
+    "유럽"
+  ],
+  "preview_image": "assets/city_tile/nl_3dbag_franeker_planetarium/preview.png",
+  "turntable_image": "assets/city_tile/nl_3dbag_franeker_planetarium/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 28340,
+      "vertices": 1280,
+      "triangles": 1999,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "17e628e795ff52d1afbcbd3e7fbfe6726d7ceb332866aedc60850f5b1053aa6a",
+      "repo_file": "assets/city_tile/nl_3dbag_franeker_planetarium/nl_3dbag_franeker_planetarium_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_franeker_planetarium/nl_3dbag_franeker_planetarium_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 381132,
+      "vertices": 15837,
+      "triangles": 5279,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "101884bebdf1b74ac48698840b89b1f13a122b4a6f516c58bb7d0ba14a7c6044"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 381132,
+      "vertices": 15837,
+      "triangles": 5279,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "101884bebdf1b74ac48698840b89b1f13a122b4a6f516c58bb7d0ba14a7c6044"
+    },
+    "SOURCE": {
+      "format": "JSON",
+      "file_size": 429016,
+      "vertices": 2983,
+      "triangles": 5279,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "21a0370b879b18e3ec1822e854a0bbc7691a252ac75d969d2f2c72dc4a78e214"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 100492,
+      "vertices": 15837,
+      "triangles": 5279,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "7bd732aa1e431f4e94c6ac26d22bb56a6f3f91d2182aad95b803f7ef7a67c446",
+      "repo_file": "assets/city_tile/nl_3dbag_franeker_planetarium/nl_3dbag_franeker_planetarium_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_franeker_planetarium/nl_3dbag_franeker_planetarium_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 95064,
+      "vertices": 15837,
+      "triangles": 5279,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "4aa3bd1a0d6ed769a6d2b4e1d1ce8bb7893bc609fe8cfb21e1e6a6fedd810b21",
+      "repo_file": "assets/city_tile/nl_3dbag_franeker_planetarium/nl_3dbag_franeker_planetarium_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_franeker_planetarium/nl_3dbag_franeker_planetarium_web.glb"
+    }
+  }
+}

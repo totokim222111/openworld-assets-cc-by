@@ -1,0 +1,149 @@
+{
+  "asset_id": "gso_mk7",
+  "name": "MK7",
+  "name_ko": "MK7 (Google 실측 스캔)",
+  "description": "MK-7",
+  "description_ko": "Google Research 고해상도 포토그래메트리 실측 3D 스캔 (MK7).",
+  "category": "prop",
+  "subcategory": "photogrammetry_prop",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "",
+  "provider": "Google Research (Google Scanned Objects)",
+  "author": "Google Research",
+  "source_url": "https://app.gazebosim.org/GoogleResearch/fuel/models/MK7",
+  "original_download_url": "https://fuel.gazebosim.org/1.0/GoogleResearch/models/MK7/tip/MK7.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'MK7' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/MK7) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'MK7' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/MK7) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "OBJ",
+    "vertices": 4298,
+    "triangles": 8356,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.024,
+        0,
+        -0.042
+      ],
+      "max": [
+        0.024,
+        0.0472,
+        0.042
+      ],
+      "size": [
+        0.048,
+        0.0472,
+        0.0841
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 75.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 7,439,467 B (8,356 tris) -> WEB 56,180 B (8,356 tris, meshopt) / VR 34,564 B (4,998 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "2924de340a4818f9d43661d05dc4880e45076188c97ba996ef02f9d5aa02f373",
+  "downloaded_at": "2026-12-26T13:49:55Z",
+  "verified_at": "2026-12-26T13:49:55Z",
+  "tags": [
+    "photogrammetry",
+    "생활용품",
+    "google-scanned-objects",
+    "cc-by",
+    "실측",
+    "scan"
+  ],
+  "preview_image": "assets/prop/gso_mk7/preview.png",
+  "turntable_image": "assets/prop/gso_mk7/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 8352,
+      "vertices": 202,
+      "triangles": 400,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "3134ec75a9f2907299d39e1b907d4098685329e573208693d9279a2f00d676e6",
+      "repo_file": "assets/prop/gso_mk7/gso_mk7_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_mk7/gso_mk7_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 204576,
+      "vertices": 4298,
+      "triangles": 8356,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "9b153a273e36ec18c9579f4cfdfb25205e7c4e42b7146ab2865d31ba149e641e"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 204576,
+      "vertices": 4298,
+      "triangles": 8356,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "9b153a273e36ec18c9579f4cfdfb25205e7c4e42b7146ab2865d31ba149e641e"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 7439467,
+      "vertices": 4298,
+      "triangles": 8356,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "2924de340a4818f9d43661d05dc4880e45076188c97ba996ef02f9d5aa02f373"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 34564,
+      "vertices": 2501,
+      "triangles": 4998,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "2a3b65fb700553d78b02e47a293c4131ef740314f19a566bab8d5aab7147c353",
+      "repo_file": "assets/prop/gso_mk7/gso_mk7_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_mk7/gso_mk7_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 56180,
+      "vertices": 4298,
+      "triangles": 8356,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "d47fa9919a4541e0890059440d75eaadfc44aa52f07d88d9430d0ea8834b6579",
+      "repo_file": "assets/prop/gso_mk7/gso_mk7_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_mk7/gso_mk7_web.glb"
+    }
+  }
+}

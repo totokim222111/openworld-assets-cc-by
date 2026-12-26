@@ -1,0 +1,154 @@
+{
+  "asset_id": "nl_3dbag_thorn_white_town",
+  "name": "Thorn Historic White Village 3DBAG LoD2.2 Tile",
+  "name_ko": "네덜란드 토른 역사 백색마을 3DBAG 실측 타일",
+  "description": "Real-world LoD 2.2 3D city building tile from Netherlands 3DBAG OGC Features API (Thorn, Netherlands, CC BY 4.0).",
+  "description_ko": "네덜란드 3DBAG 공식 API에서 수집한 실측 LoD2.2 3D 도시 건축 타일 (Thorn, Netherlands, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "european_city",
+  "asset_tier": "S",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Thorn, Netherlands",
+  "provider": "3DBAG (TU Delft / 3D Geoinformation)",
+  "author": "3D Geoinformation Research Group, TU Delft (3DBAG)",
+  "source_url": "https://3dbag.nl/en/download",
+  "original_download_url": "https://api.3dbag.nl/collections/pand/items?bbox=186200,352300,186700,352800&limit=45",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Thorn Historic White Village 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Thorn Historic White Village 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "CityJSON/GLB",
+    "vertices": 1941,
+    "triangles": 3291,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -107.6835,
+        0,
+        -260.9145
+      ],
+      "max": [
+        107.6835,
+        43.092,
+        260.9145
+      ],
+      "size": [
+        215.367,
+        43.092,
+        521.829
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 338,670 B (3,291 tris) -> WEB 59,916 B (3,291 tris, meshopt) / VR 63,356 B (3,291 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "ac4e5e55f553d58e4e71064cbbd2034e6a2c12e1251b23d49b4b7a69cc47eb2c",
+  "downloaded_at": "2026-12-26T13:16:45Z",
+  "verified_at": "2026-12-26T13:16:45Z",
+  "tags": [
+    "3dbag",
+    "netherlands",
+    "city",
+    "digital-twin",
+    "cityjson",
+    "lod2",
+    "europe",
+    "cc-by",
+    "도시",
+    "건축",
+    "유럽"
+  ],
+  "preview_image": "assets/city_tile/nl_3dbag_thorn_white_town/preview.png",
+  "turntable_image": "assets/city_tile/nl_3dbag_thorn_white_town/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 28028,
+      "vertices": 1253,
+      "triangles": 1999,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "54b9c91e2758b7d32c507311c3b2f08b633d13854a94d18ced9c678f3f2fd970",
+      "repo_file": "assets/city_tile/nl_3dbag_thorn_white_town/nl_3dbag_thorn_white_town_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_thorn_white_town/nl_3dbag_thorn_white_town_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 238004,
+      "vertices": 9873,
+      "triangles": 3291,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "99a6b161d4883ff993a404c847a1d2797ce22c72269420def55e0aa608cc92f6"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 238004,
+      "vertices": 9873,
+      "triangles": 3291,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "99a6b161d4883ff993a404c847a1d2797ce22c72269420def55e0aa608cc92f6"
+    },
+    "SOURCE": {
+      "format": "JSON",
+      "file_size": 338670,
+      "vertices": 1941,
+      "triangles": 3291,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "ac4e5e55f553d58e4e71064cbbd2034e6a2c12e1251b23d49b4b7a69cc47eb2c"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 63356,
+      "vertices": 9873,
+      "triangles": 3291,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "26fc96bf920cf39406dcbfc29f57ba9a6e8b52fe111a73828c0c01ef0f8ead15",
+      "repo_file": "assets/city_tile/nl_3dbag_thorn_white_town/nl_3dbag_thorn_white_town_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_thorn_white_town/nl_3dbag_thorn_white_town_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 59916,
+      "vertices": 9873,
+      "triangles": 3291,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "bbb2a71777c681edbe63a7c474603bfde684a1bbac7017e1fa6234816e4a1320",
+      "repo_file": "assets/city_tile/nl_3dbag_thorn_white_town/nl_3dbag_thorn_white_town_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_thorn_white_town/nl_3dbag_thorn_white_town_web.glb"
+    }
+  }
+}

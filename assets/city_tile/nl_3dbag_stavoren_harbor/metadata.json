@@ -1,0 +1,154 @@
+{
+  "asset_id": "nl_3dbag_stavoren_harbor",
+  "name": "Stavoren Ancient Frisian Harbor 3DBAG LoD2.2 Tile",
+  "name_ko": "네덜란드 스타보런 고대 항구도시 3DBAG 실측 타일",
+  "description": "Real-world LoD 2.2 3D city building tile from Netherlands 3DBAG OGC Features API (Stavoren, Netherlands, CC BY 4.0).",
+  "description_ko": "네덜란드 3DBAG 공식 API에서 수집한 실측 LoD2.2 3D 도시 건축 타일 (Stavoren, Netherlands, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "european_city",
+  "asset_tier": "S",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Stavoren, Netherlands",
+  "provider": "3DBAG (TU Delft / 3D Geoinformation)",
+  "author": "3D Geoinformation Research Group, TU Delft (3DBAG)",
+  "source_url": "https://3dbag.nl/en/download",
+  "original_download_url": "https://api.3dbag.nl/collections/pand/items?bbox=153100,543600,153600,544100&limit=45",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Stavoren Ancient Frisian Harbor 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Stavoren Ancient Frisian Harbor 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "CityJSON/GLB",
+    "vertices": 1873,
+    "triangles": 3121,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -231.2255,
+        0,
+        -235.195
+      ],
+      "max": [
+        231.2255,
+        11.648,
+        235.195
+      ],
+      "size": [
+        462.451,
+        11.648,
+        470.39
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 314,956 B (3,121 tris) -> WEB 57,608 B (3,121 tris, meshopt) / VR 60,884 B (3,121 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "1676d19e4926f50d19ff3809e51a15b7d18ce7a7dee6960a2494ea026633593d",
+  "downloaded_at": "2026-12-26T13:16:14Z",
+  "verified_at": "2026-12-26T13:16:14Z",
+  "tags": [
+    "3dbag",
+    "netherlands",
+    "city",
+    "digital-twin",
+    "cityjson",
+    "lod2",
+    "europe",
+    "cc-by",
+    "도시",
+    "건축",
+    "유럽"
+  ],
+  "preview_image": "assets/city_tile/nl_3dbag_stavoren_harbor/preview.png",
+  "turntable_image": "assets/city_tile/nl_3dbag_stavoren_harbor/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 28576,
+      "vertices": 1298,
+      "triangles": 2000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b1cb0872c6c48a967d7f7ee923d86943b4bc23a6c1252385aebcae02baac944f",
+      "repo_file": "assets/city_tile/nl_3dbag_stavoren_harbor/nl_3dbag_stavoren_harbor_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_stavoren_harbor/nl_3dbag_stavoren_harbor_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 225768,
+      "vertices": 9363,
+      "triangles": 3121,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "c20b5744dd3920837f96043646b8a1db5c051c81abf4928f1eb8eed0ef729972"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 225768,
+      "vertices": 9363,
+      "triangles": 3121,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "c20b5744dd3920837f96043646b8a1db5c051c81abf4928f1eb8eed0ef729972"
+    },
+    "SOURCE": {
+      "format": "JSON",
+      "file_size": 314956,
+      "vertices": 1873,
+      "triangles": 3121,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "1676d19e4926f50d19ff3809e51a15b7d18ce7a7dee6960a2494ea026633593d"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 60884,
+      "vertices": 9363,
+      "triangles": 3121,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "88801f7fdf7def7232709b64428a3fa3d87368345208a2c5a6c341bb7ac34165",
+      "repo_file": "assets/city_tile/nl_3dbag_stavoren_harbor/nl_3dbag_stavoren_harbor_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_stavoren_harbor/nl_3dbag_stavoren_harbor_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 57608,
+      "vertices": 9363,
+      "triangles": 3121,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "1705a36dad5d63259dfa72a0d5a6e8ad928d9f2c1a945984e64b05c4851c8739",
+      "repo_file": "assets/city_tile/nl_3dbag_stavoren_harbor/nl_3dbag_stavoren_harbor_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_stavoren_harbor/nl_3dbag_stavoren_harbor_web.glb"
+    }
+  }
+}

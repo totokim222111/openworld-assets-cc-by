@@ -1,0 +1,154 @@
+{
+  "asset_id": "nl_3dbag_sneek_waterpoort",
+  "name": "Sneek Historic Watergate Center 3DBAG LoD2.2 Tile",
+  "name_ko": "네덜란드 스네이크 수문 구도심 3DBAG 실측 타일",
+  "description": "Real-world LoD 2.2 3D city building tile from Netherlands 3DBAG OGC Features API (Sneek, Netherlands, CC BY 4.0).",
+  "description_ko": "네덜란드 3DBAG 공식 API에서 수집한 실측 LoD2.2 3D 도시 건축 타일 (Sneek, Netherlands, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "european_city",
+  "asset_tier": "S",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Sneek, Netherlands",
+  "provider": "3DBAG (TU Delft / 3D Geoinformation)",
+  "author": "3D Geoinformation Research Group, TU Delft (3DBAG)",
+  "source_url": "https://3dbag.nl/en/download",
+  "original_download_url": "https://api.3dbag.nl/collections/pand/items?bbox=173100,560400,173600,560900&limit=45",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Sneek Historic Watergate Center 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Sneek Historic Watergate Center 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "CityJSON/GLB",
+    "vertices": 4212,
+    "triangles": 7633,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -258.3895,
+        0,
+        -243.22
+      ],
+      "max": [
+        258.3895,
+        22.777,
+        243.22
+      ],
+      "size": [
+        516.779,
+        22.777,
+        486.44
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 540,059 B (7,633 tris) -> WEB 137,728 B (7,633 tris, meshopt) / VR 145,524 B (7,633 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "c7a814daaeef7c093aa8ec61bbbcfae0600576ff9210cf0e29f1b7047fb30e1a",
+  "downloaded_at": "2026-12-26T13:16:04Z",
+  "verified_at": "2026-12-26T13:16:04Z",
+  "tags": [
+    "3dbag",
+    "netherlands",
+    "city",
+    "digital-twin",
+    "cityjson",
+    "lod2",
+    "europe",
+    "cc-by",
+    "도시",
+    "건축",
+    "유럽"
+  ],
+  "preview_image": "assets/city_tile/nl_3dbag_sneek_waterpoort/preview.png",
+  "turntable_image": "assets/city_tile/nl_3dbag_sneek_waterpoort/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 28200,
+      "vertices": 1267,
+      "triangles": 1999,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "7549ef9825b7bffbe9c862d91d5272be2651646db49b60ca3fe1016a9da6daa1",
+      "repo_file": "assets/city_tile/nl_3dbag_sneek_waterpoort/nl_3dbag_sneek_waterpoort_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_sneek_waterpoort/nl_3dbag_sneek_waterpoort_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 550632,
+      "vertices": 22899,
+      "triangles": 7633,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "6bd5af031f77be9c2ca9d2f446066ded3cd81409443badf895f0b63d10120d75"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 550632,
+      "vertices": 22899,
+      "triangles": 7633,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "6bd5af031f77be9c2ca9d2f446066ded3cd81409443badf895f0b63d10120d75"
+    },
+    "SOURCE": {
+      "format": "JSON",
+      "file_size": 540059,
+      "vertices": 4212,
+      "triangles": 7633,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "c7a814daaeef7c093aa8ec61bbbcfae0600576ff9210cf0e29f1b7047fb30e1a"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 145524,
+      "vertices": 22899,
+      "triangles": 7633,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "9d62d11a6c8a11667cbf2fa63f4b7a29539dea1b33753de7ae67eb9fb1fa4a21",
+      "repo_file": "assets/city_tile/nl_3dbag_sneek_waterpoort/nl_3dbag_sneek_waterpoort_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_sneek_waterpoort/nl_3dbag_sneek_waterpoort_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 137728,
+      "vertices": 22899,
+      "triangles": 7633,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "caa75525ea324d0d8739a26b36ccb17deba4a7dfffe0759ea5cc4795d9c5cef9",
+      "repo_file": "assets/city_tile/nl_3dbag_sneek_waterpoort/nl_3dbag_sneek_waterpoort_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_sneek_waterpoort/nl_3dbag_sneek_waterpoort_web.glb"
+    }
+  }
+}

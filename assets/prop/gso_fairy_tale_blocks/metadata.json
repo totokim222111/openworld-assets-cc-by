@@ -1,0 +1,149 @@
+{
+  "asset_id": "gso_fairy_tale_blocks",
+  "name": "FAIRY TALE BLOCKS",
+  "name_ko": "FAIRY TALE BLOCKS (Google 실측 스캔)",
+  "description": "FAIRY TALE BLOCKS\nCreate your own version of happily ever after with this fairly tale block set. Includes a prince",
+  "description_ko": "Google Research 고해상도 포토그래메트리 실측 3D 스캔 (FAIRY_TALE_BLOCKS).",
+  "category": "prop",
+  "subcategory": "photogrammetry_prop",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "",
+  "provider": "Google Research (Google Scanned Objects)",
+  "author": "Google Research",
+  "source_url": "https://app.gazebosim.org/GoogleResearch/fuel/models/FAIRY_TALE_BLOCKS",
+  "original_download_url": "https://fuel.gazebosim.org/1.0/GoogleResearch/models/FAIRY_TALE_BLOCKS/tip/FAIRY_TALE_BLOCKS.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'FAIRY TALE BLOCKS' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/FAIRY_TALE_BLOCKS) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'FAIRY TALE BLOCKS' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/FAIRY_TALE_BLOCKS) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "OBJ",
+    "vertices": 14826,
+    "triangles": 23734,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.1238,
+        0,
+        -0.1116
+      ],
+      "max": [
+        0.1238,
+        0.265,
+        0.1116
+      ],
+      "size": [
+        0.2477,
+        0.265,
+        0.2231
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 75.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 12,397,635 B (23,734 tris) -> WEB 106,572 B (14,998 tris, meshopt) / VR 39,204 B (5,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "8624a9a5815db2fd9aad9ac138c9ed6aa68622ff68075a5e18ca6edd803aeb21",
+  "downloaded_at": "2026-12-26T14:15:43Z",
+  "verified_at": "2026-12-26T14:15:43Z",
+  "tags": [
+    "photogrammetry",
+    "생활용품",
+    "google-scanned-objects",
+    "cc-by",
+    "실측",
+    "scan"
+  ],
+  "preview_image": "assets/prop/gso_fairy_tale_blocks/preview.png",
+  "turntable_image": "assets/prop/gso_fairy_tale_blocks/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 20460,
+      "vertices": 606,
+      "triangles": 802,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "4bfeb5aa9e887af5a4cbdf12c437d2111f3fa222b2dd90ba4981f6c857220823",
+      "repo_file": "assets/prop/gso_fairy_tale_blocks/gso_fairy_tale_blocks_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_fairy_tale_blocks/gso_fairy_tale_blocks_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 641784,
+      "vertices": 14826,
+      "triangles": 23734,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "5a05d54bf310edf45abbbc78395343581456e04790b9a0806ebacf2d5094707a"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 641784,
+      "vertices": 14826,
+      "triangles": 23734,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "5a05d54bf310edf45abbbc78395343581456e04790b9a0806ebacf2d5094707a"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 12397635,
+      "vertices": 14826,
+      "triangles": 23734,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "8624a9a5815db2fd9aad9ac138c9ed6aa68622ff68075a5e18ca6edd803aeb21"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 39204,
+      "vertices": 2780,
+      "triangles": 5000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "4fe749e446b5a6dbfab1a7157bc30603e0c625d83ff0416676f11ba961013703",
+      "repo_file": "assets/prop/gso_fairy_tale_blocks/gso_fairy_tale_blocks_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_fairy_tale_blocks/gso_fairy_tale_blocks_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 106572,
+      "vertices": 8002,
+      "triangles": 14998,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "622bb781cb6dd4070654eaff444be3fff462700a59610d06eb89f80829afacc2",
+      "repo_file": "assets/prop/gso_fairy_tale_blocks/gso_fairy_tale_blocks_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_fairy_tale_blocks/gso_fairy_tale_blocks_web.glb"
+    }
+  }
+}

@@ -1,0 +1,149 @@
+{
+  "asset_id": "gso_enfr_mid_enforcer",
+  "name": "ENFR MID ENFORCER",
+  "name_ko": "ENFR MID ENFORCER (Google 실측 스캔)",
+  "description": "ENFR MID (ENFORCER)",
+  "description_ko": "Google Research 고해상도 포토그래메트리 실측 3D 스캔 (ENFR_MID_ENFORCER).",
+  "category": "prop",
+  "subcategory": "photogrammetry_prop",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "",
+  "provider": "Google Research (Google Scanned Objects)",
+  "author": "Google Research",
+  "source_url": "https://app.gazebosim.org/GoogleResearch/fuel/models/ENFR_MID_ENFORCER",
+  "original_download_url": "https://fuel.gazebosim.org/1.0/GoogleResearch/models/ENFR_MID_ENFORCER/tip/ENFR_MID_ENFORCER.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'ENFR MID ENFORCER' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/ENFR_MID_ENFORCER) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'ENFR MID ENFORCER' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/ENFR_MID_ENFORCER) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "OBJ",
+    "vertices": 19836,
+    "triangles": 35714,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.062,
+        0,
+        -0.0815
+      ],
+      "max": [
+        0.062,
+        0.2931,
+        0.0815
+      ],
+      "size": [
+        0.1239,
+        0.2931,
+        0.163
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 75.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 6,160,056 B (35,714 tris) -> WEB 105,468 B (15,000 tris, meshopt) / VR 38,380 B (4,994 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "75c29630a53cab05a7036403904602839c51723525144979ae9d6356ded96cbe",
+  "downloaded_at": "2026-12-26T14:17:31Z",
+  "verified_at": "2026-12-26T14:17:31Z",
+  "tags": [
+    "photogrammetry",
+    "생활용품",
+    "google-scanned-objects",
+    "cc-by",
+    "실측",
+    "scan"
+  ],
+  "preview_image": "assets/prop/gso_enfr_mid_enforcer/preview.png",
+  "turntable_image": "assets/prop/gso_enfr_mid_enforcer/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 17196,
+      "vertices": 492,
+      "triangles": 714,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "a7a15094477f63d48077065fa2f9bbc5555bde1db3f86940bc91dcff89a6f304",
+      "repo_file": "assets/prop/gso_enfr_mid_enforcer/gso_enfr_mid_enforcer_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_enfr_mid_enforcer/gso_enfr_mid_enforcer_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 905788,
+      "vertices": 19836,
+      "triangles": 35714,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "475de074bf99cf24f110c918bba3ebc64334b15afbb0ecfad82754d4eddedc72"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 905788,
+      "vertices": 19836,
+      "triangles": 35714,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "475de074bf99cf24f110c918bba3ebc64334b15afbb0ecfad82754d4eddedc72"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 6160056,
+      "vertices": 19836,
+      "triangles": 35714,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "75c29630a53cab05a7036403904602839c51723525144979ae9d6356ded96cbe"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 38380,
+      "vertices": 2713,
+      "triangles": 4994,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "e1803ea25336d2c79b7867c1f7c6f5b0418387353207bf4c8a1323dde0d259ae",
+      "repo_file": "assets/prop/gso_enfr_mid_enforcer/gso_enfr_mid_enforcer_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_enfr_mid_enforcer/gso_enfr_mid_enforcer_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 105468,
+      "vertices": 7906,
+      "triangles": 15000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "45d5b9b1a42fb1ee93edccfb4461f010d943aadeed5f47feb73d9d0fdc8c246d",
+      "repo_file": "assets/prop/gso_enfr_mid_enforcer/gso_enfr_mid_enforcer_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_enfr_mid_enforcer/gso_enfr_mid_enforcer_web.glb"
+    }
+  }
+}

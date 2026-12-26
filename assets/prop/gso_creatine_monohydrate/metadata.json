@@ -1,0 +1,149 @@
+{
+  "asset_id": "gso_creatine_monohydrate",
+  "name": "Creatine Monohydrate",
+  "name_ko": "Creatine Monohydrate (Google 실측 스캔)",
+  "description": "Creatine Monohydrate",
+  "description_ko": "Google Research 고해상도 포토그래메트리 실측 3D 스캔 (Creatine_Monohydrate).",
+  "category": "prop",
+  "subcategory": "photogrammetry_prop",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "",
+  "provider": "Google Research (Google Scanned Objects)",
+  "author": "Google Research",
+  "source_url": "https://app.gazebosim.org/GoogleResearch/fuel/models/Creatine_Monohydrate",
+  "original_download_url": "https://fuel.gazebosim.org/1.0/GoogleResearch/models/Creatine_Monohydrate/tip/Creatine_Monohydrate.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Creatine Monohydrate' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/Creatine_Monohydrate) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Creatine Monohydrate' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/Creatine_Monohydrate) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "OBJ",
+    "vertices": 5147,
+    "triangles": 9888,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0644,
+        0,
+        -0.0919
+      ],
+      "max": [
+        0.0644,
+        0.1287,
+        0.0919
+      ],
+      "size": [
+        0.1287,
+        0.1287,
+        0.1838
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 75.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 8,490,208 B (9,888 tris) -> WEB 66,824 B (9,888 tris, meshopt) / VR 35,536 B (4,998 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "6d141da1f327b8192a1400ea073807a24bb7b275fc8c63cb35a86a2418114543",
+  "downloaded_at": "2026-12-26T14:18:39Z",
+  "verified_at": "2026-12-26T14:18:39Z",
+  "tags": [
+    "photogrammetry",
+    "생활용품",
+    "google-scanned-objects",
+    "cc-by",
+    "실측",
+    "scan"
+  ],
+  "preview_image": "assets/prop/gso_creatine_monohydrate/preview.png",
+  "turntable_image": "assets/prop/gso_creatine_monohydrate/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 8616,
+      "vertices": 213,
+      "triangles": 400,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "452fdd462ce92d3da262f7624b6a1d9fd9b5b392527f99ce6b577a153d489fa7",
+      "repo_file": "assets/prop/gso_creatine_monohydrate/gso_creatine_monohydrate_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_creatine_monohydrate/gso_creatine_monohydrate_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 243332,
+      "vertices": 5147,
+      "triangles": 9888,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "163909f00807ce9d27ae1e3b114fdec2e837505271057fae29043251339e1a2d"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 243332,
+      "vertices": 5147,
+      "triangles": 9888,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "163909f00807ce9d27ae1e3b114fdec2e837505271057fae29043251339e1a2d"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 8490208,
+      "vertices": 5147,
+      "triangles": 9888,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "6d141da1f327b8192a1400ea073807a24bb7b275fc8c63cb35a86a2418114543"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 35536,
+      "vertices": 2558,
+      "triangles": 4998,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "caef5dd9cd79a74e207608a6d6337ca3ad9b6aa76795cf420fe5d9e31e4417f7",
+      "repo_file": "assets/prop/gso_creatine_monohydrate/gso_creatine_monohydrate_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_creatine_monohydrate/gso_creatine_monohydrate_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 66824,
+      "vertices": 5147,
+      "triangles": 9888,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "7970a54e1e6a9e1dcf954ad2ff2c43fc98b49a80fb45aa7f87b7a66e5fa50b9b",
+      "repo_file": "assets/prop/gso_creatine_monohydrate/gso_creatine_monohydrate_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_creatine_monohydrate/gso_creatine_monohydrate_web.glb"
+    }
+  }
+}

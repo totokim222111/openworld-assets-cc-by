@@ -1,0 +1,149 @@
+{
+  "asset_id": "gso_mosaic",
+  "name": "MOSAIC",
+  "name_ko": "MOSAIC (Google 실측 스캔)",
+  "description": "MOSAIC\nSay it with a mosaic! The set includes 50 two-toned blocks and a two-sided guide that features animal patterns and other various patterns that children can replicate.",
+  "description_ko": "Google Research 고해상도 포토그래메트리 실측 3D 스캔 (MOSAIC).",
+  "category": "prop",
+  "subcategory": "photogrammetry_prop",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "",
+  "provider": "Google Research (Google Scanned Objects)",
+  "author": "Google Research",
+  "source_url": "https://app.gazebosim.org/GoogleResearch/fuel/models/MOSAIC",
+  "original_download_url": "https://fuel.gazebosim.org/1.0/GoogleResearch/models/MOSAIC/tip/MOSAIC.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'MOSAIC' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/MOSAIC) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'MOSAIC' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/MOSAIC) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "OBJ",
+    "vertices": 1642,
+    "triangles": 2822,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.1383,
+        0,
+        -0.0097
+      ],
+      "max": [
+        0.1383,
+        0.164,
+        0.0097
+      ],
+      "size": [
+        0.2766,
+        0.164,
+        0.0194
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 75.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 12,476,827 B (2,822 tris) -> WEB 22,392 B (2,822 tris, meshopt) / VR 22,188 B (2,822 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "b537394685f915347fc95ae8d45c6e1595adbf58f46da321fc5d468b68ab9d07",
+  "downloaded_at": "2026-12-26T13:49:39Z",
+  "verified_at": "2026-12-26T13:49:39Z",
+  "tags": [
+    "photogrammetry",
+    "생활용품",
+    "google-scanned-objects",
+    "cc-by",
+    "실측",
+    "scan"
+  ],
+  "preview_image": "assets/prop/gso_mosaic/preview.png",
+  "turntable_image": "assets/prop/gso_mosaic/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 8616,
+      "vertices": 213,
+      "triangles": 400,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "d20bc2442899cb254b6968e96a792ed7912085c4805566b880a203f3faec6c9b",
+      "repo_file": "assets/prop/gso_mosaic/gso_mosaic_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_mosaic/gso_mosaic_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 74420,
+      "vertices": 1642,
+      "triangles": 2822,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "02c66b1342e5f3545d7e2158cdf0e7c565685759e3d593de47d5b0c54123f6ef"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 74420,
+      "vertices": 1642,
+      "triangles": 2822,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "02c66b1342e5f3545d7e2158cdf0e7c565685759e3d593de47d5b0c54123f6ef"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 12476827,
+      "vertices": 1642,
+      "triangles": 2822,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "b537394685f915347fc95ae8d45c6e1595adbf58f46da321fc5d468b68ab9d07"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 22188,
+      "vertices": 1642,
+      "triangles": 2822,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "63815069d8ee3bb66d0ee84c0adb1264318fb4583589d894bf496d3997b9dfee",
+      "repo_file": "assets/prop/gso_mosaic/gso_mosaic_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_mosaic/gso_mosaic_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 22392,
+      "vertices": 1642,
+      "triangles": 2822,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "46cbec04907ab5d09f9f91486b48ed67c0235092da461d41f996dd7ecc207d39",
+      "repo_file": "assets/prop/gso_mosaic/gso_mosaic_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_mosaic/gso_mosaic_web.glb"
+    }
+  }
+}

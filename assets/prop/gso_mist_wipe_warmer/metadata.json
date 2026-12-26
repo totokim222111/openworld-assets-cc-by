@@ -1,0 +1,149 @@
+{
+  "asset_id": "gso_mist_wipe_warmer",
+  "name": "Mist Wipe Warmer",
+  "name_ko": "Mist Wipe Warmer (Google 실측 스캔)",
+  "description": "Mist Wipe Warmer",
+  "description_ko": "Google Research 고해상도 포토그래메트리 실측 3D 스캔 (Mist_Wipe_Warmer).",
+  "category": "prop",
+  "subcategory": "photogrammetry_prop",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "",
+  "provider": "Google Research (Google Scanned Objects)",
+  "author": "Google Research",
+  "source_url": "https://app.gazebosim.org/GoogleResearch/fuel/models/Mist_Wipe_Warmer",
+  "original_download_url": "https://fuel.gazebosim.org/1.0/GoogleResearch/models/Mist_Wipe_Warmer/tip/Mist_Wipe_Warmer.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Mist Wipe Warmer' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/Mist_Wipe_Warmer) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Mist Wipe Warmer' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/Mist_Wipe_Warmer) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "OBJ",
+    "vertices": 2350,
+    "triangles": 3308,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.1321,
+        0,
+        -0.1166
+      ],
+      "max": [
+        0.1321,
+        0.1277,
+        0.1166
+      ],
+      "size": [
+        0.2642,
+        0.1277,
+        0.2331
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 75.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 10,531,961 B (3,308 tris) -> WEB 30,368 B (3,308 tris, meshopt) / VR 30,172 B (3,308 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "aa72e6dec5fc64c1c6d5e8ccf6065d6b6d42cb8fde2e51704763c0083a2b9c37",
+  "downloaded_at": "2026-12-26T13:43:24Z",
+  "verified_at": "2026-12-26T13:43:24Z",
+  "tags": [
+    "photogrammetry",
+    "생활용품",
+    "google-scanned-objects",
+    "cc-by",
+    "실측",
+    "scan"
+  ],
+  "preview_image": "assets/prop/gso_mist_wipe_warmer/preview.png",
+  "turntable_image": "assets/prop/gso_mist_wipe_warmer/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 11756,
+      "vertices": 344,
+      "triangles": 400,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "6af9f5b007f21c97ddd5cf22e897f31fee0e0e9745871635473d4dcd9f35e493",
+      "repo_file": "assets/prop/gso_mist_wipe_warmer/gso_mist_wipe_warmer_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_mist_wipe_warmer/gso_mist_wipe_warmer_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 97240,
+      "vertices": 2350,
+      "triangles": 3308,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "d41b2f09dd312846888042c9550abaccdefc56f9673aafe6a82d14a2a587fc10"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 97240,
+      "vertices": 2350,
+      "triangles": 3308,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "d41b2f09dd312846888042c9550abaccdefc56f9673aafe6a82d14a2a587fc10"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 10531961,
+      "vertices": 2350,
+      "triangles": 3308,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "aa72e6dec5fc64c1c6d5e8ccf6065d6b6d42cb8fde2e51704763c0083a2b9c37"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 30172,
+      "vertices": 2350,
+      "triangles": 3308,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "a13b3305062ed11f5ad5d5d494a775d10f6616ca913ffe1df6cb6488297eb23d",
+      "repo_file": "assets/prop/gso_mist_wipe_warmer/gso_mist_wipe_warmer_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_mist_wipe_warmer/gso_mist_wipe_warmer_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 30368,
+      "vertices": 2350,
+      "triangles": 3308,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "10499799d0462aca1a850e56a7d214d2594d2aea98739c37b31fd5b51876b171",
+      "repo_file": "assets/prop/gso_mist_wipe_warmer/gso_mist_wipe_warmer_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_mist_wipe_warmer/gso_mist_wipe_warmer_web.glb"
+    }
+  }
+}

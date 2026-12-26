@@ -1,0 +1,154 @@
+{
+  "asset_id": "nl_3dbag_valkenburg_castle",
+  "name": "Valkenburg Castle Ruin Town 3DBAG LoD2.2 Tile",
+  "name_ko": "네덜란드 팔컨뷔르흐 고성마을 3DBAG 실측 타일",
+  "description": "Real-world LoD 2.2 3D city building tile from Netherlands 3DBAG OGC Features API (Valkenburg, Netherlands, CC BY 4.0).",
+  "description_ko": "네덜란드 3DBAG 공식 API에서 수집한 실측 LoD2.2 3D 도시 건축 타일 (Valkenburg, Netherlands, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "european_city",
+  "asset_tier": "S",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Valkenburg, Netherlands",
+  "provider": "3DBAG (TU Delft / 3D Geoinformation)",
+  "author": "3D Geoinformation Research Group, TU Delft (3DBAG)",
+  "source_url": "https://3dbag.nl/en/download",
+  "original_download_url": "https://api.3dbag.nl/collections/pand/items?bbox=185700,319200,186200,319700&limit=45",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Valkenburg Castle Ruin Town 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Valkenburg Castle Ruin Town 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "CityJSON/GLB",
+    "vertices": 3054,
+    "triangles": 5381,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -104.1485,
+        0,
+        -230.7885
+      ],
+      "max": [
+        104.1485,
+        88.362,
+        230.7885
+      ],
+      "size": [
+        208.297,
+        88.362,
+        461.577
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 442,462 B (5,381 tris) -> WEB 95,488 B (5,381 tris, meshopt) / VR 101,024 B (5,381 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "24ff5a7b999f597e43d6cb726692c4607515ee62d7758693b36f5f4f10c79b05",
+  "downloaded_at": "2026-12-26T13:16:48Z",
+  "verified_at": "2026-12-26T13:16:48Z",
+  "tags": [
+    "3dbag",
+    "netherlands",
+    "city",
+    "digital-twin",
+    "cityjson",
+    "lod2",
+    "europe",
+    "cc-by",
+    "도시",
+    "건축",
+    "유럽"
+  ],
+  "preview_image": "assets/city_tile/nl_3dbag_valkenburg_castle/preview.png",
+  "turntable_image": "assets/city_tile/nl_3dbag_valkenburg_castle/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 27848,
+      "vertices": 1238,
+      "triangles": 1999,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "e88ca8d0a0a13b0a9a0ed9e3c0524c493f7e5e22d32a7a8e46ba1e77b334b14b",
+      "repo_file": "assets/city_tile/nl_3dbag_valkenburg_castle/nl_3dbag_valkenburg_castle_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_valkenburg_castle/nl_3dbag_valkenburg_castle_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 388488,
+      "vertices": 16143,
+      "triangles": 5381,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "83b44d4b7a6267652ac74e5546ec257aaa175cee2d19511c1eea14fc8100736e"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 388488,
+      "vertices": 16143,
+      "triangles": 5381,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "83b44d4b7a6267652ac74e5546ec257aaa175cee2d19511c1eea14fc8100736e"
+    },
+    "SOURCE": {
+      "format": "JSON",
+      "file_size": 442462,
+      "vertices": 3054,
+      "triangles": 5381,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "24ff5a7b999f597e43d6cb726692c4607515ee62d7758693b36f5f4f10c79b05"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 101024,
+      "vertices": 16143,
+      "triangles": 5381,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "ca40441de1881944f4cd0b45b14483c09c1dfe3668e3f32c8df745c0f6b0d999",
+      "repo_file": "assets/city_tile/nl_3dbag_valkenburg_castle/nl_3dbag_valkenburg_castle_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_valkenburg_castle/nl_3dbag_valkenburg_castle_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 95488,
+      "vertices": 16143,
+      "triangles": 5381,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "21e48aae2a0c318fbf0484b492cce7284fbf8a38f240a907e2e5beacc0eb1fb9",
+      "repo_file": "assets/city_tile/nl_3dbag_valkenburg_castle/nl_3dbag_valkenburg_castle_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_valkenburg_castle/nl_3dbag_valkenburg_castle_web.glb"
+    }
+  }
+}

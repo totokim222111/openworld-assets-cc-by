@@ -1,0 +1,149 @@
+{
+  "asset_id": "gso_lutein",
+  "name": "Lutein",
+  "name_ko": "Lutein (Google 실측 스캔)",
+  "description": "Lutein",
+  "description_ko": "Google Research 고해상도 포토그래메트리 실측 3D 스캔 (Lutein).",
+  "category": "prop",
+  "subcategory": "photogrammetry_prop",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "",
+  "provider": "Google Research (Google Scanned Objects)",
+  "author": "Google Research",
+  "source_url": "https://app.gazebosim.org/GoogleResearch/fuel/models/Lutein",
+  "original_download_url": "https://fuel.gazebosim.org/1.0/GoogleResearch/models/Lutein/tip/Lutein.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Lutein' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/Lutein) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Lutein' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/Lutein) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "OBJ",
+    "vertices": 4196,
+    "triangles": 8132,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.027,
+        0,
+        -0.0486
+      ],
+      "max": [
+        0.027,
+        0.0539,
+        0.0486
+      ],
+      "size": [
+        0.0539,
+        0.0539,
+        0.0972
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 75.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 5,641,887 B (8,132 tris) -> WEB 54,692 B (8,132 tris, meshopt) / VR 34,556 B (4,998 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "448b3a2c61a324b0574f56254c055710e29d9043c4adfc42325259d7ede15dcb",
+  "downloaded_at": "2026-12-26T13:50:53Z",
+  "verified_at": "2026-12-26T13:50:53Z",
+  "tags": [
+    "photogrammetry",
+    "생활용품",
+    "google-scanned-objects",
+    "cc-by",
+    "실측",
+    "scan"
+  ],
+  "preview_image": "assets/prop/gso_lutein/preview.png",
+  "turntable_image": "assets/prop/gso_lutein/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 8380,
+      "vertices": 203,
+      "triangles": 400,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "98987d5ece5d11ff419ffa015a3f138a64ec445849d5f06181012715c1e612a5",
+      "repo_file": "assets/prop/gso_lutein/gso_lutein_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_lutein/gso_lutein_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 199444,
+      "vertices": 4196,
+      "triangles": 8132,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "faba6d71248fa819c4e0c741d81868bdacfa921b672f80394a4f892fd52ae742"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 199444,
+      "vertices": 4196,
+      "triangles": 8132,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "faba6d71248fa819c4e0c741d81868bdacfa921b672f80394a4f892fd52ae742"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 5641887,
+      "vertices": 4196,
+      "triangles": 8132,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "448b3a2c61a324b0574f56254c055710e29d9043c4adfc42325259d7ede15dcb"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 34556,
+      "vertices": 2502,
+      "triangles": 4998,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "1c31917f0f69a23cbdacbf7bab6b90c4df717e90709c083f714782c9270929b3",
+      "repo_file": "assets/prop/gso_lutein/gso_lutein_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_lutein/gso_lutein_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 54692,
+      "vertices": 4196,
+      "triangles": 8132,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "605e96b7c991c2ffdc2b3b843e63697b64dc80d8f8ffc72889c969c44ea71312",
+      "repo_file": "assets/prop/gso_lutein/gso_lutein_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_lutein/gso_lutein_web.glb"
+    }
+  }
+}

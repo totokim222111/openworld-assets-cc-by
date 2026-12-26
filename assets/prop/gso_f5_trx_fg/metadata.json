@@ -1,0 +1,149 @@
+{
+  "asset_id": "gso_f5_trx_fg",
+  "name": "F5 TRX FG",
+  "name_ko": "F5 TRX FG (Google 실측 스캔)",
+  "description": "F5 TRX FG",
+  "description_ko": "Google Research 고해상도 포토그래메트리 실측 3D 스캔 (F5_TRX_FG).",
+  "category": "prop",
+  "subcategory": "photogrammetry_prop",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "",
+  "provider": "Google Research (Google Scanned Objects)",
+  "author": "Google Research",
+  "source_url": "https://app.gazebosim.org/GoogleResearch/fuel/models/F5_TRX_FG",
+  "original_download_url": "https://fuel.gazebosim.org/1.0/GoogleResearch/models/F5_TRX_FG/tip/F5_TRX_FG.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'F5 TRX FG' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/F5_TRX_FG) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'F5 TRX FG' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/F5_TRX_FG) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "OBJ",
+    "vertices": 7910,
+    "triangles": 14248,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0508,
+        0,
+        -0.0592
+      ],
+      "max": [
+        0.0508,
+        0.283,
+        0.0592
+      ],
+      "size": [
+        0.1016,
+        0.283,
+        0.1185
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 75.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 5,102,735 B (14,248 tris) -> WEB 101,708 B (14,248 tris, meshopt) / VR 35,976 B (5,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "85559904431816dcb2b020f3bd77a56a2df1740bd8cbceb0b3a465a77e9acd7a",
+  "downloaded_at": "2026-12-26T14:15:47Z",
+  "verified_at": "2026-12-26T14:15:47Z",
+  "tags": [
+    "photogrammetry",
+    "생활용품",
+    "google-scanned-objects",
+    "cc-by",
+    "실측",
+    "scan"
+  ],
+  "preview_image": "assets/prop/gso_f5_trx_fg/preview.png",
+  "turntable_image": "assets/prop/gso_f5_trx_fg/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 8832,
+      "vertices": 222,
+      "triangles": 400,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "0f61bcaa789d984da1fe8111cfdb3e7510616733f13110d9e2e48dde4d9dfbc2",
+      "repo_file": "assets/prop/gso_f5_trx_fg/gso_f5_trx_fg_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_f5_trx_fg/gso_f5_trx_fg_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 361968,
+      "vertices": 7910,
+      "triangles": 14248,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "d4c73bddecc5b695bb51fa00bf6de0b691f936e11b36c411ef7aa273f30b9643"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 361968,
+      "vertices": 7910,
+      "triangles": 14248,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "d4c73bddecc5b695bb51fa00bf6de0b691f936e11b36c411ef7aa273f30b9643"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 5102735,
+      "vertices": 7910,
+      "triangles": 14248,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "85559904431816dcb2b020f3bd77a56a2df1740bd8cbceb0b3a465a77e9acd7a"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 35976,
+      "vertices": 2562,
+      "triangles": 5000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "6882e3aae8ade1e10f16050448a5a67ec89b8ba52645c164559840e2e5f28588",
+      "repo_file": "assets/prop/gso_f5_trx_fg/gso_f5_trx_fg_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_f5_trx_fg/gso_f5_trx_fg_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 101708,
+      "vertices": 7910,
+      "triangles": 14248,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "b79c65a5e14ef240d3fe20519bf8c7fcda1b16459551e5fde16ee61b2aa405f1",
+      "repo_file": "assets/prop/gso_f5_trx_fg/gso_f5_trx_fg_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_f5_trx_fg/gso_f5_trx_fg_web.glb"
+    }
+  }
+}

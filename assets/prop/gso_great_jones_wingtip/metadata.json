@@ -1,0 +1,149 @@
+{
+  "asset_id": "gso_great_jones_wingtip",
+  "name": "Great Jones Wingtip",
+  "name_ko": "Great Jones Wingtip (Google 실측 스캔)",
+  "description": "Great Jones Wingtip",
+  "description_ko": "Google Research 고해상도 포토그래메트리 실측 3D 스캔 (Great_Jones_Wingtip).",
+  "category": "prop",
+  "subcategory": "photogrammetry_prop",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "",
+  "provider": "Google Research (Google Scanned Objects)",
+  "author": "Google Research",
+  "source_url": "https://app.gazebosim.org/GoogleResearch/fuel/models/Great_Jones_Wingtip",
+  "original_download_url": "https://fuel.gazebosim.org/1.0/GoogleResearch/models/Great_Jones_Wingtip/tip/Great_Jones_Wingtip.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Great Jones Wingtip' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/Great_Jones_Wingtip) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Great Jones Wingtip' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/Great_Jones_Wingtip) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "OBJ",
+    "vertices": 10243,
+    "triangles": 18656,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0555,
+        0,
+        -0.0566
+      ],
+      "max": [
+        0.0555,
+        0.3121,
+        0.0566
+      ],
+      "size": [
+        0.1111,
+        0.3121,
+        0.1132
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 75.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 5,849,790 B (18,656 tris) -> WEB 101,672 B (15,000 tris, meshopt) / VR 37,064 B (4,996 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "0f45f547c00e3f257387d770f9413feafab74d9e240b1387119474e205cce5b1",
+  "downloaded_at": "2026-12-26T14:08:31Z",
+  "verified_at": "2026-12-26T14:08:31Z",
+  "tags": [
+    "photogrammetry",
+    "생활용품",
+    "google-scanned-objects",
+    "cc-by",
+    "실측",
+    "scan"
+  ],
+  "preview_image": "assets/prop/gso_great_jones_wingtip/preview.png",
+  "turntable_image": "assets/prop/gso_great_jones_wingtip/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10320,
+      "vertices": 284,
+      "triangles": 400,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "afc6e6417f53b466ac35b2fd98d201bea3601fa9a5c6c880eaa80cf103795e92",
+      "repo_file": "assets/prop/gso_great_jones_wingtip/gso_great_jones_wingtip_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_great_jones_wingtip/gso_great_jones_wingtip_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 470856,
+      "vertices": 10243,
+      "triangles": 18656,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "5a707da16cf55c4d7001197f71d0fe315b598084bb5399170971cf440309460c"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 470856,
+      "vertices": 10243,
+      "triangles": 18656,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "5a707da16cf55c4d7001197f71d0fe315b598084bb5399170971cf440309460c"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 5849790,
+      "vertices": 10243,
+      "triangles": 18656,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "0f45f547c00e3f257387d770f9413feafab74d9e240b1387119474e205cce5b1"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 37064,
+      "vertices": 2645,
+      "triangles": 4996,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "88d03e3ad788168c5b9090f5f606f2eb4c5dcfa17e0009e5e08d8cd8ece1b8bd",
+      "repo_file": "assets/prop/gso_great_jones_wingtip/gso_great_jones_wingtip_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_great_jones_wingtip/gso_great_jones_wingtip_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 101672,
+      "vertices": 7757,
+      "triangles": 15000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "daa3a4a825ac096181ac45d1e8383de701da6c5ddcf9515ce9a770a332ad12ae",
+      "repo_file": "assets/prop/gso_great_jones_wingtip/gso_great_jones_wingtip_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_great_jones_wingtip/gso_great_jones_wingtip_web.glb"
+    }
+  }
+}

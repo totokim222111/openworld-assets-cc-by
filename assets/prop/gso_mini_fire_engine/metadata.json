@@ -1,0 +1,149 @@
+{
+  "asset_id": "gso_mini_fire_engine",
+  "name": "MINI FIRE ENGINE",
+  "name_ko": "MINI FIRE ENGINE (Google 실측 스캔)",
+  "description": "MINI FIRE ENGINE\nThis fiery vehicle features a movable ladder and rotatable cab.",
+  "description_ko": "Google Research 고해상도 포토그래메트리 실측 3D 스캔 (MINI_FIRE_ENGINE).",
+  "category": "prop",
+  "subcategory": "photogrammetry_prop",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "",
+  "provider": "Google Research (Google Scanned Objects)",
+  "author": "Google Research",
+  "source_url": "https://app.gazebosim.org/GoogleResearch/fuel/models/MINI_FIRE_ENGINE",
+  "original_download_url": "https://fuel.gazebosim.org/1.0/GoogleResearch/models/MINI_FIRE_ENGINE/tip/MINI_FIRE_ENGINE.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'MINI FIRE ENGINE' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/MINI_FIRE_ENGINE) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'MINI FIRE ENGINE' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/MINI_FIRE_ENGINE) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "OBJ",
+    "vertices": 17060,
+    "triangles": 25254,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0569,
+        0,
+        -0.0884
+      ],
+      "max": [
+        0.0569,
+        0.1556,
+        0.0884
+      ],
+      "size": [
+        0.1137,
+        0.1556,
+        0.1767
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 75.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 8,003,074 B (25,254 tris) -> WEB 117,560 B (15,000 tris, meshopt) / VR 46,888 B (4,998 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "760c17825b5255cfffe3c8f757fc4c3676e35abeb8b6dedc90ecc281dcfa43c5",
+  "downloaded_at": "2026-12-26T13:50:27Z",
+  "verified_at": "2026-12-26T13:50:27Z",
+  "tags": [
+    "photogrammetry",
+    "생활용품",
+    "google-scanned-objects",
+    "cc-by",
+    "실측",
+    "scan"
+  ],
+  "preview_image": "assets/prop/gso_mini_fire_engine/preview.png",
+  "turntable_image": "assets/prop/gso_mini_fire_engine/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 59440,
+      "vertices": 1948,
+      "triangles": 1930,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "8cb4bfc2034b4846d7e481e3fb7f9023266ecc8ebb3e186ac78dd7c9472637c4",
+      "repo_file": "assets/prop/gso_mini_fire_engine/gso_mini_fire_engine_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_mini_fire_engine/gso_mini_fire_engine_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 713640,
+      "vertices": 17060,
+      "triangles": 25254,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "4910b4fb5a851da3b041401be7d8e1cb60fa388485c1711492e7341d2794d3f2"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 713640,
+      "vertices": 17060,
+      "triangles": 25254,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "4910b4fb5a851da3b041401be7d8e1cb60fa388485c1711492e7341d2794d3f2"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 8003074,
+      "vertices": 17060,
+      "triangles": 25254,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "760c17825b5255cfffe3c8f757fc4c3676e35abeb8b6dedc90ecc281dcfa43c5"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 46888,
+      "vertices": 3582,
+      "triangles": 4998,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "4ca91eb9f1ba746aa7f8621d21094266eaca31ec2f30873fbe86732a77bd4cbc",
+      "repo_file": "assets/prop/gso_mini_fire_engine/gso_mini_fire_engine_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_mini_fire_engine/gso_mini_fire_engine_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 117560,
+      "vertices": 9167,
+      "triangles": 15000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "c6336b16ea593326c157e3bc48549ad9ba5f1796b2395ad850df18c207360137",
+      "repo_file": "assets/prop/gso_mini_fire_engine/gso_mini_fire_engine_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_mini_fire_engine/gso_mini_fire_engine_web.glb"
+    }
+  }
+}

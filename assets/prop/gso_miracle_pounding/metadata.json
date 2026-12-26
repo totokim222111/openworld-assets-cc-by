@@ -1,0 +1,149 @@
+{
+  "asset_id": "gso_miracle_pounding",
+  "name": "MIRACLE POUNDING",
+  "name_ko": "MIRACLE POUNDING (Google 실측 스캔)",
+  "description": "MIRACLE POUNDING\nAs the ball is pounded with the wooden mallet, a new ball comes up to replace it. Great for developing hand-eye coordination.",
+  "description_ko": "Google Research 고해상도 포토그래메트리 실측 3D 스캔 (MIRACLE_POUNDING).",
+  "category": "prop",
+  "subcategory": "photogrammetry_prop",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "",
+  "provider": "Google Research (Google Scanned Objects)",
+  "author": "Google Research",
+  "source_url": "https://app.gazebosim.org/GoogleResearch/fuel/models/MIRACLE_POUNDING",
+  "original_download_url": "https://fuel.gazebosim.org/1.0/GoogleResearch/models/MIRACLE_POUNDING/tip/MIRACLE_POUNDING.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'MIRACLE POUNDING' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/MIRACLE_POUNDING) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'MIRACLE POUNDING' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/MIRACLE_POUNDING) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "OBJ",
+    "vertices": 15211,
+    "triangles": 18824,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.1466,
+        0,
+        -0.0839
+      ],
+      "max": [
+        0.1466,
+        0.1682,
+        0.0839
+      ],
+      "size": [
+        0.2933,
+        0.1682,
+        0.1677
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 75.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 9,339,794 B (18,824 tris) -> WEB 125,360 B (14,998 tris, meshopt) / VR 52,376 B (4,998 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "6e638635a6772ca4c406e464d531480e0030105478ad79653603088667eec169",
+  "downloaded_at": "2026-12-26T13:50:10Z",
+  "verified_at": "2026-12-26T13:50:10Z",
+  "tags": [
+    "photogrammetry",
+    "생활용품",
+    "google-scanned-objects",
+    "cc-by",
+    "실측",
+    "scan"
+  ],
+  "preview_image": "assets/prop/gso_miracle_pounding/preview.png",
+  "turntable_image": "assets/prop/gso_miracle_pounding/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 83568,
+      "vertices": 2803,
+      "triangles": 2532,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "1d983477db6bea501011230ce63b0a772edfbf56253366d730e2657ea8c24b12",
+      "repo_file": "assets/prop/gso_miracle_pounding/gso_miracle_pounding_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_miracle_pounding/gso_miracle_pounding_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 592104,
+      "vertices": 15211,
+      "triangles": 18824,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "49ce5af9aa6dbcb63976c82f97a6c98749fd44c510e61a10892675e1f9ddb4ea"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 592104,
+      "vertices": 15211,
+      "triangles": 18824,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "49ce5af9aa6dbcb63976c82f97a6c98749fd44c510e61a10892675e1f9ddb4ea"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 9339794,
+      "vertices": 15211,
+      "triangles": 18824,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "6e638635a6772ca4c406e464d531480e0030105478ad79653603088667eec169"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 52376,
+      "vertices": 4161,
+      "triangles": 4998,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "0e8ecff19a045081f1b2f73e941d54f7557bef527bbec465cbb828f135963aa7",
+      "repo_file": "assets/prop/gso_miracle_pounding/gso_miracle_pounding_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_miracle_pounding/gso_miracle_pounding_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 125360,
+      "vertices": 10027,
+      "triangles": 14998,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "9b79c424e524c14c504dd2fbd9e89baa3196ad2f63cf04332253f57a9331fdc6",
+      "repo_file": "assets/prop/gso_miracle_pounding/gso_miracle_pounding_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_miracle_pounding/gso_miracle_pounding_web.glb"
+    }
+  }
+}

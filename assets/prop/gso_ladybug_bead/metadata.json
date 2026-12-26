@@ -1,0 +1,149 @@
+{
+  "asset_id": "gso_ladybug_bead",
+  "name": "LADYBUG BEAD",
+  "name_ko": "LADYBUG BEAD (Google 실측 스캔)",
+  "description": "LADYBUG BEAD\nThis cute grasping toy features rainbow-colored beads which spin and rattle.",
+  "description_ko": "Google Research 고해상도 포토그래메트리 실측 3D 스캔 (LADYBUG_BEAD).",
+  "category": "prop",
+  "subcategory": "photogrammetry_prop",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "",
+  "provider": "Google Research (Google Scanned Objects)",
+  "author": "Google Research",
+  "source_url": "https://app.gazebosim.org/GoogleResearch/fuel/models/LADYBUG_BEAD",
+  "original_download_url": "https://fuel.gazebosim.org/1.0/GoogleResearch/models/LADYBUG_BEAD/tip/LADYBUG_BEAD.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'LADYBUG BEAD' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/LADYBUG_BEAD) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'LADYBUG BEAD' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/LADYBUG_BEAD) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "OBJ",
+    "vertices": 5819,
+    "triangles": 10888,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0286,
+        0,
+        -0.0151
+      ],
+      "max": [
+        0.0286,
+        0.0842,
+        0.0151
+      ],
+      "size": [
+        0.0572,
+        0.0842,
+        0.0303
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 75.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 6,588,730 B (10,888 tris) -> WEB 74,984 B (10,888 tris, meshopt) / VR 35,892 B (5,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "04618982c7ae0d5dadbdcfda31c0175c778a6eb2427c99c809dfaf435c2ad271",
+  "downloaded_at": "2026-12-26T13:57:01Z",
+  "verified_at": "2026-12-26T13:57:01Z",
+  "tags": [
+    "photogrammetry",
+    "생활용품",
+    "google-scanned-objects",
+    "cc-by",
+    "실측",
+    "scan"
+  ],
+  "preview_image": "assets/prop/gso_ladybug_bead/preview.png",
+  "turntable_image": "assets/prop/gso_ladybug_bead/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 9052,
+      "vertices": 231,
+      "triangles": 400,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "a3e2ecb2ca08e8aefe6beede237d972704a5fb22138b56e00165cc957e8d9451",
+      "repo_file": "assets/prop/gso_ladybug_bead/gso_ladybug_bead_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_ladybug_bead/gso_ladybug_bead_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 271468,
+      "vertices": 5819,
+      "triangles": 10888,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "df3dbafa3d9c782e40b63262a9af119a4bd356d1ddc2e53e971f5d361b86a013"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 271468,
+      "vertices": 5819,
+      "triangles": 10888,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "df3dbafa3d9c782e40b63262a9af119a4bd356d1ddc2e53e971f5d361b86a013"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 6588730,
+      "vertices": 5819,
+      "triangles": 10888,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "04618982c7ae0d5dadbdcfda31c0175c778a6eb2427c99c809dfaf435c2ad271"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 35892,
+      "vertices": 2580,
+      "triangles": 5000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "6484fe4bcd7d4f8a67b2b2d9db398e0b586cba178117dc0d3cb7b048778e6c60",
+      "repo_file": "assets/prop/gso_ladybug_bead/gso_ladybug_bead_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_ladybug_bead/gso_ladybug_bead_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 74984,
+      "vertices": 5819,
+      "triangles": 10888,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "b21ef8a5e4e5790e6c4d2c7e9dd32cc68144bae574076c75a6b98427c230f96a",
+      "repo_file": "assets/prop/gso_ladybug_bead/gso_ladybug_bead_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_ladybug_bead/gso_ladybug_bead_web.glb"
+    }
+  }
+}

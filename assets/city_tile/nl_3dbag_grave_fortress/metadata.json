@@ -1,0 +1,154 @@
+{
+  "asset_id": "nl_3dbag_grave_fortress",
+  "name": "Grave Historic Fortified Town 3DBAG LoD2.2 Tile",
+  "name_ko": "네덜란드 흐라버 역사 요새도시 3DBAG 실측 타일",
+  "description": "Real-world LoD 2.2 3D city building tile from Netherlands 3DBAG OGC Features API (Grave, Netherlands, CC BY 4.0).",
+  "description_ko": "네덜란드 3DBAG 공식 API에서 수집한 실측 LoD2.2 3D 도시 건축 타일 (Grave, Netherlands, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "european_city",
+  "asset_tier": "S",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Grave, Netherlands",
+  "provider": "3DBAG (TU Delft / 3D Geoinformation)",
+  "author": "3D Geoinformation Research Group, TU Delft (3DBAG)",
+  "source_url": "https://3dbag.nl/en/download",
+  "original_download_url": "https://api.3dbag.nl/collections/pand/items?bbox=179100,418900,179600,419400&limit=45",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Grave Historic Fortified Town 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Grave Historic Fortified Town 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "CityJSON/GLB",
+    "vertices": 2181,
+    "triangles": 3963,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -81.925,
+        0,
+        -158.5075
+      ],
+      "max": [
+        81.925,
+        25.615,
+        158.5075
+      ],
+      "size": [
+        163.85,
+        25.615,
+        317.015
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 366,405 B (3,963 tris) -> WEB 75,344 B (3,963 tris, meshopt) / VR 79,460 B (3,963 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "31f5fc8f53abf2e7fda266c0a3be1e3b5cd9fafb057e1d1043db5d72f6431d8c",
+  "downloaded_at": "2026-12-26T13:16:43Z",
+  "verified_at": "2026-12-26T13:16:43Z",
+  "tags": [
+    "3dbag",
+    "netherlands",
+    "city",
+    "digital-twin",
+    "cityjson",
+    "lod2",
+    "europe",
+    "cc-by",
+    "도시",
+    "건축",
+    "유럽"
+  ],
+  "preview_image": "assets/city_tile/nl_3dbag_grave_fortress/preview.png",
+  "turntable_image": "assets/city_tile/nl_3dbag_grave_fortress/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 27180,
+      "vertices": 1182,
+      "triangles": 2000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b991452b5137d7f7d620c800bbd7b9a05d1156d741b999a0803566ee6472237f",
+      "repo_file": "assets/city_tile/nl_3dbag_grave_fortress/nl_3dbag_grave_fortress_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_grave_fortress/nl_3dbag_grave_fortress_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 286392,
+      "vertices": 11889,
+      "triangles": 3963,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "a4feb14b1fc9fee2b46ccda84a526730547f9f17de4c9112f82250f5edb0d48f"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 286392,
+      "vertices": 11889,
+      "triangles": 3963,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "a4feb14b1fc9fee2b46ccda84a526730547f9f17de4c9112f82250f5edb0d48f"
+    },
+    "SOURCE": {
+      "format": "JSON",
+      "file_size": 366405,
+      "vertices": 2181,
+      "triangles": 3963,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "31f5fc8f53abf2e7fda266c0a3be1e3b5cd9fafb057e1d1043db5d72f6431d8c"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 79460,
+      "vertices": 11889,
+      "triangles": 3963,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "6037209642704b33f3b77d4bd50af9258e8d948be9cbc11326c1d7083479d503",
+      "repo_file": "assets/city_tile/nl_3dbag_grave_fortress/nl_3dbag_grave_fortress_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_grave_fortress/nl_3dbag_grave_fortress_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 75344,
+      "vertices": 11889,
+      "triangles": 3963,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "a089d9dace77136feae78a40516ccc9b0346befee093503600cb7aa177c0194d",
+      "repo_file": "assets/city_tile/nl_3dbag_grave_fortress/nl_3dbag_grave_fortress_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_grave_fortress/nl_3dbag_grave_fortress_web.glb"
+    }
+  }
+}

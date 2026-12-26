@@ -1,0 +1,149 @@
+{
+  "asset_id": "gso_fishing_game",
+  "name": "FISHING GAME",
+  "name_ko": "FISHING GAME (Google 실측 스캔)",
+  "description": "FISHING GAME\nGone fishin'! The set includes 6 colorful fish, pond-blue fabric, and 2 fishing rods. Rods can be adjusted from beginner to advanced level.",
+  "description_ko": "Google Research 고해상도 포토그래메트리 실측 3D 스캔 (FISHING_GAME).",
+  "category": "prop",
+  "subcategory": "photogrammetry_prop",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "",
+  "provider": "Google Research (Google Scanned Objects)",
+  "author": "Google Research",
+  "source_url": "https://app.gazebosim.org/GoogleResearch/fuel/models/FISHING_GAME",
+  "original_download_url": "https://fuel.gazebosim.org/1.0/GoogleResearch/models/FISHING_GAME/tip/FISHING_GAME.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'FISHING GAME' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/FISHING_GAME) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'FISHING GAME' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/FISHING_GAME) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "OBJ",
+    "vertices": 12432,
+    "triangles": 18240,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.1967,
+        0,
+        -0.0306
+      ],
+      "max": [
+        0.1967,
+        0.2818,
+        0.0306
+      ],
+      "size": [
+        0.3935,
+        0.2818,
+        0.0612
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 75.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 8,337,358 B (18,240 tris) -> WEB 109,772 B (14,998 tris, meshopt) / VR 42,288 B (5,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "a4f859ab778bbf83272a79baa577731b06b1148c557cac9913229c080467d9bc",
+  "downloaded_at": "2026-12-26T14:14:25Z",
+  "verified_at": "2026-12-26T14:14:25Z",
+  "tags": [
+    "photogrammetry",
+    "생활용품",
+    "google-scanned-objects",
+    "cc-by",
+    "실측",
+    "scan"
+  ],
+  "preview_image": "assets/prop/gso_fishing_game/preview.png",
+  "turntable_image": "assets/prop/gso_fishing_game/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 36696,
+      "vertices": 1200,
+      "triangles": 1132,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "42260f88a1fe18ca18d5defed89c5ee4fc4c332d665976ee9f00fbab957af884",
+      "repo_file": "assets/prop/gso_fishing_game/gso_fishing_game_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_fishing_game/gso_fishing_game_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 518400,
+      "vertices": 12432,
+      "triangles": 18240,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "66892fea6dbecdbc3d367a14363fc6f4707ea0cf1a74668bf8f482205c4735e5"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 518400,
+      "vertices": 12432,
+      "triangles": 18240,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "66892fea6dbecdbc3d367a14363fc6f4707ea0cf1a74668bf8f482205c4735e5"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 8337358,
+      "vertices": 12432,
+      "triangles": 18240,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "a4f859ab778bbf83272a79baa577731b06b1148c557cac9913229c080467d9bc"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 42288,
+      "vertices": 3209,
+      "triangles": 5000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "7f1c2d3e978fd1e5765a535fa66f35a7878b4f0fe68f1d57581e96d016eace76",
+      "repo_file": "assets/prop/gso_fishing_game/gso_fishing_game_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_fishing_game/gso_fishing_game_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 109772,
+      "vertices": 8606,
+      "triangles": 14998,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "62202f5cad8c395e1ef1308d1974f1bc5f3b09b036bf11139e30ef434ef58ac6",
+      "repo_file": "assets/prop/gso_fishing_game/gso_fishing_game_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_fishing_game/gso_fishing_game_web.glb"
+    }
+  }
+}

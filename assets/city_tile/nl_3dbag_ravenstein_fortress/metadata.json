@@ -1,0 +1,154 @@
+{
+  "asset_id": "nl_3dbag_ravenstein_fortress",
+  "name": "Ravenstein Fortified Maas Town 3DBAG LoD2.2 Tile",
+  "name_ko": "네덜란드 라번스테인 성곽마을 3DBAG 실측 타일",
+  "description": "Real-world LoD 2.2 3D city building tile from Netherlands 3DBAG OGC Features API (Ravenstein, Netherlands, CC BY 4.0).",
+  "description_ko": "네덜란드 3DBAG 공식 API에서 수집한 실측 LoD2.2 3D 도시 건축 타일 (Ravenstein, Netherlands, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "european_city",
+  "asset_tier": "S",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Ravenstein, Netherlands",
+  "provider": "3DBAG (TU Delft / 3D Geoinformation)",
+  "author": "3D Geoinformation Research Group, TU Delft (3DBAG)",
+  "source_url": "https://3dbag.nl/en/download",
+  "original_download_url": "https://api.3dbag.nl/collections/pand/items?bbox=173600,422900,174100,423400&limit=45",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Ravenstein Fortified Maas Town 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Ravenstein Fortified Maas Town 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "CityJSON/GLB",
+    "vertices": 982,
+    "triangles": 1622,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -185.6705,
+        0,
+        -223.421
+      ],
+      "max": [
+        185.6705,
+        19.648,
+        223.421
+      ],
+      "size": [
+        371.341,
+        19.648,
+        446.842
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 184,518 B (1,622 tris) -> WEB 31,144 B (1,622 tris, meshopt) / VR 32,908 B (1,622 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "d8536ae9ca09f4140105314fbb48e5456ef96153dd23514d3496651eedf1ffe7",
+  "downloaded_at": "2026-12-26T13:16:40Z",
+  "verified_at": "2026-12-26T13:16:40Z",
+  "tags": [
+    "3dbag",
+    "netherlands",
+    "city",
+    "digital-twin",
+    "cityjson",
+    "lod2",
+    "europe",
+    "cc-by",
+    "도시",
+    "건축",
+    "유럽"
+  ],
+  "preview_image": "assets/city_tile/nl_3dbag_ravenstein_fortress/preview.png",
+  "turntable_image": "assets/city_tile/nl_3dbag_ravenstein_fortress/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 22512,
+      "vertices": 982,
+      "triangles": 1622,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "dda38137829c25a4e2490c051efba91feb3a197c3198a68f6403577f931458b3",
+      "repo_file": "assets/city_tile/nl_3dbag_ravenstein_fortress/nl_3dbag_ravenstein_fortress_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_ravenstein_fortress/nl_3dbag_ravenstein_fortress_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 117840,
+      "vertices": 4866,
+      "triangles": 1622,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "98c1d73598aefa6042058db9e800eb17f8ae050fa92391f81d27b5090e50a6de"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 117840,
+      "vertices": 4866,
+      "triangles": 1622,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "98c1d73598aefa6042058db9e800eb17f8ae050fa92391f81d27b5090e50a6de"
+    },
+    "SOURCE": {
+      "format": "JSON",
+      "file_size": 184518,
+      "vertices": 982,
+      "triangles": 1622,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "d8536ae9ca09f4140105314fbb48e5456ef96153dd23514d3496651eedf1ffe7"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 32908,
+      "vertices": 4866,
+      "triangles": 1622,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "dbd28af3dea1212b3312e22e46535de501ac0b8d9a2587965b454d2d28ca7987",
+      "repo_file": "assets/city_tile/nl_3dbag_ravenstein_fortress/nl_3dbag_ravenstein_fortress_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_ravenstein_fortress/nl_3dbag_ravenstein_fortress_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 31144,
+      "vertices": 4866,
+      "triangles": 1622,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "561ca10f1892116b2e301fea0b99a0a9927f65292d0fbd6d5b711afbe7491140",
+      "repo_file": "assets/city_tile/nl_3dbag_ravenstein_fortress/nl_3dbag_ravenstein_fortress_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_ravenstein_fortress/nl_3dbag_ravenstein_fortress_web.glb"
+    }
+  }
+}

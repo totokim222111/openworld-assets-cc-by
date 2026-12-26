@@ -1,0 +1,149 @@
+{
+  "asset_id": "gso_folic_acid",
+  "name": "Folic Acid",
+  "name_ko": "Folic Acid (Google 실측 스캔)",
+  "description": "Folic Acid",
+  "description_ko": "Google Research 고해상도 포토그래메트리 실측 3D 스캔 (Folic_Acid).",
+  "category": "prop",
+  "subcategory": "photogrammetry_prop",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "",
+  "provider": "Google Research (Google Scanned Objects)",
+  "author": "Google Research",
+  "source_url": "https://app.gazebosim.org/GoogleResearch/fuel/models/Folic_Acid",
+  "original_download_url": "https://fuel.gazebosim.org/1.0/GoogleResearch/models/Folic_Acid/tip/Folic_Acid.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Folic Acid' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/Folic_Acid) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Folic Acid' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/Folic_Acid) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "OBJ",
+    "vertices": 5587,
+    "triangles": 10924,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0238,
+        0,
+        -0.0419
+      ],
+      "max": [
+        0.0238,
+        0.0476,
+        0.0419
+      ],
+      "size": [
+        0.0475,
+        0.0476,
+        0.0839
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 75.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 7,292,396 B (10,924 tris) -> WEB 71,668 B (10,924 tris, meshopt) / VR 34,684 B (5,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "7a98447af11752ead16b7125167937499fa9116a346990a0bbfb196c7875d14a",
+  "downloaded_at": "2026-12-26T14:11:17Z",
+  "verified_at": "2026-12-26T14:11:17Z",
+  "tags": [
+    "photogrammetry",
+    "생활용품",
+    "google-scanned-objects",
+    "cc-by",
+    "실측",
+    "scan"
+  ],
+  "preview_image": "assets/prop/gso_folic_acid/preview.png",
+  "turntable_image": "assets/prop/gso_folic_acid/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 8356,
+      "vertices": 202,
+      "triangles": 400,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "9440ebb8a8070be7784bc3f425364d2249c85830e017b5d99ca53cecc3a9542e",
+      "repo_file": "assets/prop/gso_folic_acid/gso_folic_acid_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_folic_acid/gso_folic_acid_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 266332,
+      "vertices": 5587,
+      "triangles": 10924,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "32e6c41c4f05b0e9dd8a0de6fd3d90eb69a7029d7458b63cf8ca8c255ff8ca66"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 266332,
+      "vertices": 5587,
+      "triangles": 10924,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "32e6c41c4f05b0e9dd8a0de6fd3d90eb69a7029d7458b63cf8ca8c255ff8ca66"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 7292396,
+      "vertices": 5587,
+      "triangles": 10924,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "7a98447af11752ead16b7125167937499fa9116a346990a0bbfb196c7875d14a"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 34684,
+      "vertices": 2502,
+      "triangles": 5000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "9d7a96d4fe667fbf59aa0c18c98628ca5c277eb9a9b44059b7c027fe0e919f10",
+      "repo_file": "assets/prop/gso_folic_acid/gso_folic_acid_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_folic_acid/gso_folic_acid_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 71668,
+      "vertices": 5587,
+      "triangles": 10924,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "989f2412efb19f820a37d3a94d87164e6b999eaca2b7062e8a2175bf86cb6ba8",
+      "repo_file": "assets/prop/gso_folic_acid/gso_folic_acid_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_folic_acid/gso_folic_acid_web.glb"
+    }
+  }
+}

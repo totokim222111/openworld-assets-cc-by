@@ -1,0 +1,154 @@
+{
+  "asset_id": "nl_3dbag_veere_harbor",
+  "name": "Veere Historic VOC Harbor 3DBAG LoD2.2 Tile",
+  "name_ko": "네덜란드 베러 역사 항구마을 3DBAG 실측 타일",
+  "description": "Real-world LoD 2.2 3D city building tile from Netherlands 3DBAG OGC Features API (Veere, Netherlands, CC BY 4.0).",
+  "description_ko": "네덜란드 3DBAG 공식 API에서 수집한 실측 LoD2.2 3D 도시 건축 타일 (Veere, Netherlands, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "european_city",
+  "asset_tier": "S",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Veere, Netherlands",
+  "provider": "3DBAG (TU Delft / 3D Geoinformation)",
+  "author": "3D Geoinformation Research Group, TU Delft (3DBAG)",
+  "source_url": "https://3dbag.nl/en/download",
+  "original_download_url": "https://api.3dbag.nl/collections/pand/items?bbox=35500,396600,36000,397100&limit=45",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Veere Historic VOC Harbor 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Veere Historic VOC Harbor 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "CityJSON/GLB",
+    "vertices": 1924,
+    "triangles": 3380,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -212.676,
+        0,
+        -194.5145
+      ],
+      "max": [
+        212.676,
+        16.57,
+        194.5145
+      ],
+      "size": [
+        425.352,
+        16.57,
+        389.029
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 328,083 B (3,380 tris) -> WEB 63,008 B (3,380 tris, meshopt) / VR 66,568 B (3,380 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "15eb34cc749db1b9bd838155169cbba27ba5697a4423318403f08bd4a9b668d5",
+  "downloaded_at": "2026-12-26T13:15:47Z",
+  "verified_at": "2026-12-26T13:15:47Z",
+  "tags": [
+    "3dbag",
+    "netherlands",
+    "city",
+    "digital-twin",
+    "cityjson",
+    "lod2",
+    "europe",
+    "cc-by",
+    "도시",
+    "건축",
+    "유럽"
+  ],
+  "preview_image": "assets/city_tile/nl_3dbag_veere_harbor/preview.png",
+  "turntable_image": "assets/city_tile/nl_3dbag_veere_harbor/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 28252,
+      "vertices": 1273,
+      "triangles": 1998,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b8050ad06e0859bc883f178a2f6da08f06fb3c16f40a605adc3ce3594b45ad17",
+      "repo_file": "assets/city_tile/nl_3dbag_veere_harbor/nl_3dbag_veere_harbor_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_veere_harbor/nl_3dbag_veere_harbor_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 244404,
+      "vertices": 10140,
+      "triangles": 3380,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "1d22f31786abf360558555fcdc61c275885012f2dc0fa1ce483ee030e50fa70f"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 244404,
+      "vertices": 10140,
+      "triangles": 3380,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "1d22f31786abf360558555fcdc61c275885012f2dc0fa1ce483ee030e50fa70f"
+    },
+    "SOURCE": {
+      "format": "JSON",
+      "file_size": 328083,
+      "vertices": 1924,
+      "triangles": 3380,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "15eb34cc749db1b9bd838155169cbba27ba5697a4423318403f08bd4a9b668d5"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 66568,
+      "vertices": 10140,
+      "triangles": 3380,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "515825736a39667f71e38b819951db6a20a26e0b7f7fa7c84a4b6f8b4aa85b94",
+      "repo_file": "assets/city_tile/nl_3dbag_veere_harbor/nl_3dbag_veere_harbor_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_veere_harbor/nl_3dbag_veere_harbor_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 63008,
+      "vertices": 10140,
+      "triangles": 3380,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "b44d19d8ac9a03be1ddb4eb2778d246add279a7596e721d0bb53bdf971662b36",
+      "repo_file": "assets/city_tile/nl_3dbag_veere_harbor/nl_3dbag_veere_harbor_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_veere_harbor/nl_3dbag_veere_harbor_web.glb"
+    }
+  }
+}

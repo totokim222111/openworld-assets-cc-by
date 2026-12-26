@@ -1,0 +1,149 @@
+{
+  "asset_id": "gso_balancing_cactus",
+  "name": "BALANCING CACTUS",
+  "name_ko": "BALANCING CACTUS (Google 실측 스캔)",
+  "description": "BALANCING CACTUS\nIt?s all about strategy! The player that can build and balance the cactus without making it fall is the winner. Ideal for 1 - 4 players.",
+  "description_ko": "Google Research 고해상도 포토그래메트리 실측 3D 스캔 (BALANCING_CACTUS).",
+  "category": "prop",
+  "subcategory": "photogrammetry_prop",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "",
+  "provider": "Google Research (Google Scanned Objects)",
+  "author": "Google Research",
+  "source_url": "https://app.gazebosim.org/GoogleResearch/fuel/models/BALANCING_CACTUS",
+  "original_download_url": "https://fuel.gazebosim.org/1.0/GoogleResearch/models/BALANCING_CACTUS/tip/BALANCING_CACTUS.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'BALANCING CACTUS' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/BALANCING_CACTUS) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'BALANCING CACTUS' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/BALANCING_CACTUS) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "OBJ",
+    "vertices": 7037,
+    "triangles": 11788,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.1318,
+        0,
+        -0.1087
+      ],
+      "max": [
+        0.1318,
+        0.1348,
+        0.1087
+      ],
+      "size": [
+        0.2635,
+        0.1348,
+        0.2175
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 75.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 7,325,424 B (11,788 tris) -> WEB 91,492 B (11,788 tris, meshopt) / VR 36,244 B (5,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "ef82b3931ade2c624e0b6a2dc38ee9f08215af5095f637d537fcc6f010db9659",
+  "downloaded_at": "2026-12-26T14:28:05Z",
+  "verified_at": "2026-12-26T14:28:05Z",
+  "tags": [
+    "photogrammetry",
+    "생활용품",
+    "google-scanned-objects",
+    "cc-by",
+    "실측",
+    "scan"
+  ],
+  "preview_image": "assets/prop/gso_balancing_cactus/preview.png",
+  "turntable_image": "assets/prop/gso_balancing_cactus/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 8960,
+      "vertices": 228,
+      "triangles": 398,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "37c722490ce8cdf1229a5ed2735c576701906cec411772bbdbaad09ec3a6554e",
+      "repo_file": "assets/prop/gso_balancing_cactus/gso_balancing_cactus_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_balancing_cactus/gso_balancing_cactus_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 311496,
+      "vertices": 7037,
+      "triangles": 11788,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "67b1ebba5d42dc894a5aca56b51f74c83504750f6593ec228154c0c4ee9a3193"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 311496,
+      "vertices": 7037,
+      "triangles": 11788,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "67b1ebba5d42dc894a5aca56b51f74c83504750f6593ec228154c0c4ee9a3193"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 7325424,
+      "vertices": 7037,
+      "triangles": 11788,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "ef82b3931ade2c624e0b6a2dc38ee9f08215af5095f637d537fcc6f010db9659"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 36244,
+      "vertices": 2597,
+      "triangles": 5000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "580f30eaa85ec646829111fbb6a411cac9b98b1bbc812e89c54eac7a1f5aa1a8",
+      "repo_file": "assets/prop/gso_balancing_cactus/gso_balancing_cactus_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_balancing_cactus/gso_balancing_cactus_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 91492,
+      "vertices": 7037,
+      "triangles": 11788,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "6940ed755941d3ecb814fc027aec2e628e98971538d0be17885fce63214baf1e",
+      "repo_file": "assets/prop/gso_balancing_cactus/gso_balancing_cactus_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_balancing_cactus/gso_balancing_cactus_web.glb"
+    }
+  }
+}

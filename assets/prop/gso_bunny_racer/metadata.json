@@ -1,0 +1,149 @@
+{
+  "asset_id": "gso_bunny_racer",
+  "name": "BUNNY RACER",
+  "name_ko": "BUNNY RACER (Google 실측 스캔)",
+  "description": "BUNNY RACER\nHave great fun with Rabbit cars. They have gently curve design which is easy for children to hold and push",
+  "description_ko": "Google Research 고해상도 포토그래메트리 실측 3D 스캔 (BUNNY_RACER).",
+  "category": "prop",
+  "subcategory": "photogrammetry_prop",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "",
+  "provider": "Google Research (Google Scanned Objects)",
+  "author": "Google Research",
+  "source_url": "https://app.gazebosim.org/GoogleResearch/fuel/models/BUNNY_RACER",
+  "original_download_url": "https://fuel.gazebosim.org/1.0/GoogleResearch/models/BUNNY_RACER/tip/BUNNY_RACER.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'BUNNY RACER' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/BUNNY_RACER) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'BUNNY RACER' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/BUNNY_RACER) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "OBJ",
+    "vertices": 6795,
+    "triangles": 12146,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0458,
+        0,
+        -0.0558
+      ],
+      "max": [
+        0.0458,
+        0.088,
+        0.0558
+      ],
+      "size": [
+        0.0916,
+        0.088,
+        0.1115
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 75.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 9,101,986 B (12,146 tris) -> WEB 88,644 B (12,146 tris, meshopt) / VR 36,504 B (5,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "03e180427562bd4a0e6373e136e6b6dc1ad423f3f02465fe1a80814e21254158",
+  "downloaded_at": "2026-12-26T14:27:24Z",
+  "verified_at": "2026-12-26T14:27:24Z",
+  "tags": [
+    "photogrammetry",
+    "생활용품",
+    "google-scanned-objects",
+    "cc-by",
+    "실측",
+    "scan"
+  ],
+  "preview_image": "assets/prop/gso_bunny_racer/preview.png",
+  "turntable_image": "assets/prop/gso_bunny_racer/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 9048,
+      "vertices": 231,
+      "triangles": 400,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "7ebd6c6a1e3b30a678801b6226770c72eb66b10a5629b184c0794ef8d7343bc7",
+      "repo_file": "assets/prop/gso_bunny_racer/gso_bunny_racer_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_bunny_racer/gso_bunny_racer_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 309984,
+      "vertices": 6795,
+      "triangles": 12146,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "19755eba8ca8a4ea03f1a1e33742d7eec2c4df640eb5e94001ba960645e9e165"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 309984,
+      "vertices": 6795,
+      "triangles": 12146,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "19755eba8ca8a4ea03f1a1e33742d7eec2c4df640eb5e94001ba960645e9e165"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 9101986,
+      "vertices": 6795,
+      "triangles": 12146,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "03e180427562bd4a0e6373e136e6b6dc1ad423f3f02465fe1a80814e21254158"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 36504,
+      "vertices": 2564,
+      "triangles": 5000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "eff1479f20e6f147465e1f0734ee02da4222e0aafdd387a63b607cf559681628",
+      "repo_file": "assets/prop/gso_bunny_racer/gso_bunny_racer_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_bunny_racer/gso_bunny_racer_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 88644,
+      "vertices": 6795,
+      "triangles": 12146,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "a50b91a2493f6477620d3c5d1b6d3783b1ffee2f89741a9c535834094961f2f9",
+      "repo_file": "assets/prop/gso_bunny_racer/gso_bunny_racer_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_bunny_racer/gso_bunny_racer_web.glb"
+    }
+  }
+}

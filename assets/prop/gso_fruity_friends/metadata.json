@@ -1,0 +1,149 @@
+{
+  "asset_id": "gso_fruity_friends",
+  "name": "Fruity Friends",
+  "name_ko": "Fruity Friends (Google 실측 스캔)",
+  "description": "Fruity Friends",
+  "description_ko": "Google Research 고해상도 포토그래메트리 실측 3D 스캔 (Fruity_Friends).",
+  "category": "prop",
+  "subcategory": "photogrammetry_prop",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "",
+  "provider": "Google Research (Google Scanned Objects)",
+  "author": "Google Research",
+  "source_url": "https://app.gazebosim.org/GoogleResearch/fuel/models/Fruity_Friends",
+  "original_download_url": "https://fuel.gazebosim.org/1.0/GoogleResearch/models/Fruity_Friends/tip/Fruity_Friends.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Fruity Friends' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/Fruity_Friends) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Fruity Friends' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/Fruity_Friends) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "OBJ",
+    "vertices": 10263,
+    "triangles": 17626,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.08,
+        0,
+        -0.0863
+      ],
+      "max": [
+        0.08,
+        0.0809,
+        0.0863
+      ],
+      "size": [
+        0.1599,
+        0.0809,
+        0.1727
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 75.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 7,505,330 B (17,626 tris) -> WEB 103,896 B (15,000 tris, meshopt) / VR 37,996 B (5,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "eda86c721339dc341ba790e4d28b0994691fdbcca6569787b6b722547e785ed9",
+  "downloaded_at": "2026-12-26T14:11:03Z",
+  "verified_at": "2026-12-26T14:11:03Z",
+  "tags": [
+    "photogrammetry",
+    "생활용품",
+    "google-scanned-objects",
+    "cc-by",
+    "실측",
+    "scan"
+  ],
+  "preview_image": "assets/prop/gso_fruity_friends/preview.png",
+  "turntable_image": "assets/prop/gso_fruity_friends/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 12712,
+      "vertices": 360,
+      "triangles": 494,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "0dbb18a3dc78408946f5579f3941a7a9e46b7b429e0863eb5ecedd2019834ac3",
+      "repo_file": "assets/prop/gso_fruity_friends/gso_fruity_friends_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_fruity_friends/gso_fruity_friends_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 458980,
+      "vertices": 10263,
+      "triangles": 17626,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "bb46f24a31732d16c350afb9d4e50d888bfa7047a1104a311ea19a6158ef4718"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 458980,
+      "vertices": 10263,
+      "triangles": 17626,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "bb46f24a31732d16c350afb9d4e50d888bfa7047a1104a311ea19a6158ef4718"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 7505330,
+      "vertices": 10263,
+      "triangles": 17626,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "eda86c721339dc341ba790e4d28b0994691fdbcca6569787b6b722547e785ed9"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 37996,
+      "vertices": 2697,
+      "triangles": 5000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "c97a171a25156f818c2ccaf1d75a1a7fdabab847d0cd10f6d91302ba36c08ae5",
+      "repo_file": "assets/prop/gso_fruity_friends/gso_fruity_friends_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_fruity_friends/gso_fruity_friends_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 103896,
+      "vertices": 7905,
+      "triangles": 15000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "5d67e42c3bbdfa28167c7fbe588600842ac7cbd3feb9d6ec9394fc2e9eeebcd1",
+      "repo_file": "assets/prop/gso_fruity_friends/gso_fruity_friends_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_fruity_friends/gso_fruity_friends_web.glb"
+    }
+  }
+}

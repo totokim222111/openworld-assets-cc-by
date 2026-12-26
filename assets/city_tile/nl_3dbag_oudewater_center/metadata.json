@@ -1,0 +1,154 @@
+{
+  "asset_id": "nl_3dbag_oudewater_center",
+  "name": "Oudewater Historic Canal Town 3DBAG LoD2.2 Tile",
+  "name_ko": "네덜란드 아우더바터르 운하 구도심 3DBAG 실측 타일",
+  "description": "Real-world LoD 2.2 3D city building tile from Netherlands 3DBAG OGC Features API (Oudewater, Netherlands, CC BY 4.0).",
+  "description_ko": "네덜란드 3DBAG 공식 API에서 수집한 실측 LoD2.2 3D 도시 건축 타일 (Oudewater, Netherlands, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "european_city",
+  "asset_tier": "S",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Oudewater, Netherlands",
+  "provider": "3DBAG (TU Delft / 3D Geoinformation)",
+  "author": "3D Geoinformation Research Group, TU Delft (3DBAG)",
+  "source_url": "https://3dbag.nl/en/download",
+  "original_download_url": "https://api.3dbag.nl/collections/pand/items?bbox=119100,448100,119600,448600&limit=45",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Oudewater Historic Canal Town 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Oudewater Historic Canal Town 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "CityJSON/GLB",
+    "vertices": 2043,
+    "triangles": 3462,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -228.919,
+        0,
+        -259.242
+      ],
+      "max": [
+        228.919,
+        16.053,
+        259.242
+      ],
+      "size": [
+        457.838,
+        16.053,
+        518.484
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 338,079 B (3,462 tris) -> WEB 62,872 B (3,462 tris, meshopt) / VR 66,488 B (3,462 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "ac3bb08569bc85339148f6983cc1470e5489daf49ffdb584928da8cfafe12d7c",
+  "downloaded_at": "2026-12-26T13:16:30Z",
+  "verified_at": "2026-12-26T13:16:30Z",
+  "tags": [
+    "3dbag",
+    "netherlands",
+    "city",
+    "digital-twin",
+    "cityjson",
+    "lod2",
+    "europe",
+    "cc-by",
+    "도시",
+    "건축",
+    "유럽"
+  ],
+  "preview_image": "assets/city_tile/nl_3dbag_oudewater_center/preview.png",
+  "turntable_image": "assets/city_tile/nl_3dbag_oudewater_center/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 28560,
+      "vertices": 1297,
+      "triangles": 2000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "04f025cc89cefb1d8cd1905d47a43db7258035b0e9fe1e7dd184ca63c022e100",
+      "repo_file": "assets/city_tile/nl_3dbag_oudewater_center/nl_3dbag_oudewater_center_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_oudewater_center/nl_3dbag_oudewater_center_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 250320,
+      "vertices": 10386,
+      "triangles": 3462,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "4865075170f77fec8160c2dc11c47955c800637c9f1795365b2978e71bc2c790"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 250320,
+      "vertices": 10386,
+      "triangles": 3462,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "4865075170f77fec8160c2dc11c47955c800637c9f1795365b2978e71bc2c790"
+    },
+    "SOURCE": {
+      "format": "JSON",
+      "file_size": 338079,
+      "vertices": 2043,
+      "triangles": 3462,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "ac3bb08569bc85339148f6983cc1470e5489daf49ffdb584928da8cfafe12d7c"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 66488,
+      "vertices": 10386,
+      "triangles": 3462,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "8181f6897c51428f210b3ac17e1e91bb81f0226828749ffbb58e4ed288193c50",
+      "repo_file": "assets/city_tile/nl_3dbag_oudewater_center/nl_3dbag_oudewater_center_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_oudewater_center/nl_3dbag_oudewater_center_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 62872,
+      "vertices": 10386,
+      "triangles": 3462,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "ae97672ed6317aa702c638787022b80397d3348b99c812a0bc2b097c63a2bb86",
+      "repo_file": "assets/city_tile/nl_3dbag_oudewater_center/nl_3dbag_oudewater_center_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_oudewater_center/nl_3dbag_oudewater_center_web.glb"
+    }
+  }
+}

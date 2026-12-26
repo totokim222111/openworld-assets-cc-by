@@ -1,0 +1,149 @@
+{
+  "asset_id": "gso_isorich_soy",
+  "name": "IsoRich Soy",
+  "name_ko": "IsoRich Soy (Google 실측 스캔)",
+  "description": "Iso-Rich Soy",
+  "description_ko": "Google Research 고해상도 포토그래메트리 실측 3D 스캔 (IsoRich_Soy).",
+  "category": "prop",
+  "subcategory": "photogrammetry_prop",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "",
+  "provider": "Google Research (Google Scanned Objects)",
+  "author": "Google Research",
+  "source_url": "https://app.gazebosim.org/GoogleResearch/fuel/models/IsoRich_Soy",
+  "original_download_url": "https://fuel.gazebosim.org/1.0/GoogleResearch/models/IsoRich_Soy/tip/IsoRich_Soy.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'IsoRich Soy' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/IsoRich_Soy) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'IsoRich Soy' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/IsoRich_Soy) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "OBJ",
+    "vertices": 4810,
+    "triangles": 9094,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0612,
+        0,
+        -0.0844
+      ],
+      "max": [
+        0.0612,
+        0.122,
+        0.0844
+      ],
+      "size": [
+        0.1224,
+        0.122,
+        0.1688
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 75.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 6,773,173 B (9,094 tris) -> WEB 62,972 B (9,094 tris, meshopt) / VR 35,420 B (4,998 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "480040fc55a4ecde56c8255387a5e28edc9852fed09a43b10118427ffcb0c623",
+  "downloaded_at": "2026-12-26T14:04:58Z",
+  "verified_at": "2026-12-26T14:04:58Z",
+  "tags": [
+    "photogrammetry",
+    "생활용품",
+    "google-scanned-objects",
+    "cc-by",
+    "실측",
+    "scan"
+  ],
+  "preview_image": "assets/prop/gso_isorich_soy/preview.png",
+  "turntable_image": "assets/prop/gso_isorich_soy/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 8760,
+      "vertices": 219,
+      "triangles": 400,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "124a46cac3a15e8b8b52606a2af85cbc4fd3f61623276660e94271017027b61d",
+      "repo_file": "assets/prop/gso_isorich_soy/gso_isorich_soy_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_isorich_soy/gso_isorich_soy_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 225720,
+      "vertices": 4810,
+      "triangles": 9094,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "27244af8347ed1c09f093d1c8d45ef990738310ef36601d57ed688ae1ce3ae44"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 225720,
+      "vertices": 4810,
+      "triangles": 9094,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "27244af8347ed1c09f093d1c8d45ef990738310ef36601d57ed688ae1ce3ae44"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 6773173,
+      "vertices": 4810,
+      "triangles": 9094,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "480040fc55a4ecde56c8255387a5e28edc9852fed09a43b10118427ffcb0c623"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 35420,
+      "vertices": 2545,
+      "triangles": 4998,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "118ca7aab8def213682cc765b9992aa430df8df16323cde7d31360a4d3a47eb1",
+      "repo_file": "assets/prop/gso_isorich_soy/gso_isorich_soy_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_isorich_soy/gso_isorich_soy_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 62972,
+      "vertices": 4810,
+      "triangles": 9094,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "9aef4bc5eeeed459122548d5fbb140b0c1307014592b1757bf7403189f3dc1be",
+      "repo_file": "assets/prop/gso_isorich_soy/gso_isorich_soy_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_isorich_soy/gso_isorich_soy_web.glb"
+    }
+  }
+}

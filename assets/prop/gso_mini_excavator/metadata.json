@@ -1,0 +1,149 @@
+{
+  "asset_id": "gso_mini_excavator",
+  "name": "MINI EXCAVATOR",
+  "name_ko": "MINI EXCAVATOR (Google 실측 스캔)",
+  "description": "MINI EXCAVATOR\nFeatures an adjustable arm and realistic shovel to make tough digging jobs easy.",
+  "description_ko": "Google Research 고해상도 포토그래메트리 실측 3D 스캔 (MINI_EXCAVATOR).",
+  "category": "prop",
+  "subcategory": "photogrammetry_prop",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "",
+  "provider": "Google Research (Google Scanned Objects)",
+  "author": "Google Research",
+  "source_url": "https://app.gazebosim.org/GoogleResearch/fuel/models/MINI_EXCAVATOR",
+  "original_download_url": "https://fuel.gazebosim.org/1.0/GoogleResearch/models/MINI_EXCAVATOR/tip/MINI_EXCAVATOR.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'MINI EXCAVATOR' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/MINI_EXCAVATOR) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'MINI EXCAVATOR' by Google Research (Google Research (Google Scanned Objects), https://app.gazebosim.org/GoogleResearch/fuel/models/MINI_EXCAVATOR) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "OBJ",
+    "vertices": 8332,
+    "triangles": 14226,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0429,
+        0,
+        -0.0858
+      ],
+      "max": [
+        0.0429,
+        0.1669,
+        0.0858
+      ],
+      "size": [
+        0.0857,
+        0.1669,
+        0.1716
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 75.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 7,292,360 B (14,226 tris) -> WEB 106,612 B (14,226 tris, meshopt) / VR 37,732 B (5,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "e4018f590ef3d719e61f3afb21647c6165af4d7e12e0d0b82738020d784a0f4e",
+  "downloaded_at": "2026-12-26T13:50:36Z",
+  "verified_at": "2026-12-26T13:50:36Z",
+  "tags": [
+    "photogrammetry",
+    "생활용품",
+    "google-scanned-objects",
+    "cc-by",
+    "실측",
+    "scan"
+  ],
+  "preview_image": "assets/prop/gso_mini_excavator/preview.png",
+  "turntable_image": "assets/prop/gso_mini_excavator/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10772,
+      "vertices": 303,
+      "triangles": 400,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "9d03616a72f930f60eb1b0cd62d02d42eb7f198e42a82d3bdc28c68d7b696b75",
+      "repo_file": "assets/prop/gso_mini_excavator/gso_mini_excavator_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_mini_excavator/gso_mini_excavator_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 371832,
+      "vertices": 8332,
+      "triangles": 14226,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "ec21950027f1cbf0fa39cd91904dfe4593ad9228ae71ff02cbd7115ebe7d9130"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 371832,
+      "vertices": 8332,
+      "triangles": 14226,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "ec21950027f1cbf0fa39cd91904dfe4593ad9228ae71ff02cbd7115ebe7d9130"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 7292360,
+      "vertices": 8332,
+      "triangles": 14226,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "e4018f590ef3d719e61f3afb21647c6165af4d7e12e0d0b82738020d784a0f4e"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 37732,
+      "vertices": 2710,
+      "triangles": 5000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "185e76d67fa9fad13ad0a20f773494c594a4a39af950a65f6bcbc0f0eae4d77a",
+      "repo_file": "assets/prop/gso_mini_excavator/gso_mini_excavator_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_mini_excavator/gso_mini_excavator_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 106612,
+      "vertices": 8332,
+      "triangles": 14226,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "37be1413f7eacabdcc4115bbf397c7726f0bbe0ec53037d205822e84503712f8",
+      "repo_file": "assets/prop/gso_mini_excavator/gso_mini_excavator_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/prop/gso_mini_excavator/gso_mini_excavator_web.glb"
+    }
+  }
+}
