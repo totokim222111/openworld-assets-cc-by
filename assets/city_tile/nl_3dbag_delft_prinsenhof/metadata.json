@@ -1,0 +1,154 @@
+{
+  "asset_id": "nl_3dbag_delft_prinsenhof",
+  "name": "Delft Prinsenhof Historic Quarter 3DBAG LoD2.2 Tile",
+  "name_ko": "네덜란드 델프트 프린선호프 역사지구 3DBAG 실측 타일",
+  "description": "Real-world LoD 2.2 3D city building tile from Netherlands 3DBAG OGC Features API (Delft, Netherlands, CC BY 4.0).",
+  "description_ko": "네덜란드 3DBAG 공식 API에서 수집한 실측 LoD2.2 3D 도시 건축 타일 (Delft, Netherlands, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "european_city",
+  "asset_tier": "S",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Delft, Netherlands",
+  "provider": "3DBAG (TU Delft / 3D Geoinformation)",
+  "author": "3D Geoinformation Research Group, TU Delft (3DBAG)",
+  "source_url": "https://3dbag.nl/en/download",
+  "original_download_url": "https://api.3dbag.nl/collections/pand/items?bbox=84000,446900,84500,447400&limit=45",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Delft Prinsenhof Historic Quarter 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Delft Prinsenhof Historic Quarter 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "CityJSON/GLB",
+    "vertices": 2361,
+    "triangles": 4125,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -262.903,
+        0,
+        -246.246
+      ],
+      "max": [
+        262.903,
+        17.001,
+        246.246
+      ],
+      "size": [
+        525.806,
+        17.001,
+        492.492
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 373,592 B (4,125 tris) -> WEB 74,936 B (4,125 tris, meshopt) / VR 79,212 B (4,125 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "151fa0be637132eb1b24bd546c3527c1d28de1409d122dbbd19053631ee7d9eb",
+  "downloaded_at": "2026-12-27T05:24:22Z",
+  "verified_at": "2026-12-27T05:24:22Z",
+  "tags": [
+    "3dbag",
+    "netherlands",
+    "city",
+    "digital-twin",
+    "cityjson",
+    "lod2",
+    "europe",
+    "cc-by",
+    "도시",
+    "건축",
+    "유럽"
+  ],
+  "preview_image": "assets/city_tile/nl_3dbag_delft_prinsenhof/preview.png",
+  "turntable_image": "assets/city_tile/nl_3dbag_delft_prinsenhof/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 27736,
+      "vertices": 1228,
+      "triangles": 1999,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "5855416943ea9c8a1088a568674e228c62d642cf8ee402bc5e712e9acdf9b46c",
+      "repo_file": "assets/city_tile/nl_3dbag_delft_prinsenhof/nl_3dbag_delft_prinsenhof_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_delft_prinsenhof/nl_3dbag_delft_prinsenhof_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 298064,
+      "vertices": 12375,
+      "triangles": 4125,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "28348fb1e7a833ed02833e8c338e1c27fdc89e9827a74ae46272a285cdc5fa4e"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 298064,
+      "vertices": 12375,
+      "triangles": 4125,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "28348fb1e7a833ed02833e8c338e1c27fdc89e9827a74ae46272a285cdc5fa4e"
+    },
+    "SOURCE": {
+      "format": "JSON",
+      "file_size": 373592,
+      "vertices": 2361,
+      "triangles": 4125,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "151fa0be637132eb1b24bd546c3527c1d28de1409d122dbbd19053631ee7d9eb"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 79212,
+      "vertices": 12375,
+      "triangles": 4125,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "1f50077c8c709cafbbb37093aa1f5e837ff2ee681d410270e7e8cd6cc734ae89",
+      "repo_file": "assets/city_tile/nl_3dbag_delft_prinsenhof/nl_3dbag_delft_prinsenhof_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_delft_prinsenhof/nl_3dbag_delft_prinsenhof_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 74936,
+      "vertices": 12375,
+      "triangles": 4125,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "be35adce4833ffb4776ec43c0a161d7f7e38697d201999120aa4edeb1dd0ed87",
+      "repo_file": "assets/city_tile/nl_3dbag_delft_prinsenhof/nl_3dbag_delft_prinsenhof_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_delft_prinsenhof/nl_3dbag_delft_prinsenhof_web.glb"
+    }
+  }
+}

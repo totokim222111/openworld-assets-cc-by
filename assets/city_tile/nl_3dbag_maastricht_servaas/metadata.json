@@ -1,0 +1,154 @@
+{
+  "asset_id": "nl_3dbag_maastricht_servaas",
+  "name": "Maastricht Sint Servaas Bridge Quarter 3DBAG LoD2.2 Tile",
+  "name_ko": "네덜란드 마스트리흐트 성세르바스교 지구 3DBAG 실측 타일",
+  "description": "Real-world LoD 2.2 3D city building tile from Netherlands 3DBAG OGC Features API (Maastricht, Netherlands, CC BY 4.0).",
+  "description_ko": "네덜란드 3DBAG 공식 API에서 수집한 실측 LoD2.2 3D 도시 건축 타일 (Maastricht, Netherlands, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "european_city",
+  "asset_tier": "S",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Maastricht, Netherlands",
+  "provider": "3DBAG (TU Delft / 3D Geoinformation)",
+  "author": "3D Geoinformation Research Group, TU Delft (3DBAG)",
+  "source_url": "https://3dbag.nl/en/download",
+  "original_download_url": "https://api.3dbag.nl/collections/pand/items?bbox=176400,317500,176900,318000&limit=45",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Maastricht Sint Servaas Bridge Quarter 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Maastricht Sint Servaas Bridge Quarter 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "CityJSON/GLB",
+    "vertices": 2980,
+    "triangles": 5461,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -31.7485,
+        0,
+        -187.6525
+      ],
+      "max": [
+        31.7485,
+        71.937,
+        187.6525
+      ],
+      "size": [
+        63.497,
+        71.937,
+        375.305
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 450,968 B (5,461 tris) -> WEB 100,632 B (5,461 tris, meshopt) / VR 106,244 B (5,461 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "7a71161d6fead0e6f45afa68d7873b8b4587f748cd0a5e3317bdfabebe4a461c",
+  "downloaded_at": "2026-12-27T05:24:38Z",
+  "verified_at": "2026-12-27T05:24:38Z",
+  "tags": [
+    "3dbag",
+    "netherlands",
+    "city",
+    "digital-twin",
+    "cityjson",
+    "lod2",
+    "europe",
+    "cc-by",
+    "도시",
+    "건축",
+    "유럽"
+  ],
+  "preview_image": "assets/city_tile/nl_3dbag_maastricht_servaas/preview.png",
+  "turntable_image": "assets/city_tile/nl_3dbag_maastricht_servaas/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 26832,
+      "vertices": 1153,
+      "triangles": 1999,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "05ee67b394bfba1eec214c157484972276facf97f8333a59a79cf69a928d84ce",
+      "repo_file": "assets/city_tile/nl_3dbag_maastricht_servaas/nl_3dbag_maastricht_servaas_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_maastricht_servaas/nl_3dbag_maastricht_servaas_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 394248,
+      "vertices": 16383,
+      "triangles": 5461,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "f8dd5c98941394053c53b19887f384a2e31aee465047adbbfc621af92f6fc0b3"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 394248,
+      "vertices": 16383,
+      "triangles": 5461,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "f8dd5c98941394053c53b19887f384a2e31aee465047adbbfc621af92f6fc0b3"
+    },
+    "SOURCE": {
+      "format": "JSON",
+      "file_size": 450968,
+      "vertices": 2980,
+      "triangles": 5461,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "7a71161d6fead0e6f45afa68d7873b8b4587f748cd0a5e3317bdfabebe4a461c"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 106244,
+      "vertices": 16383,
+      "triangles": 5461,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "bfd4950f8f2532cc021e672abff41a5b578be0d4bbabecd8bc5b0cc66e076051",
+      "repo_file": "assets/city_tile/nl_3dbag_maastricht_servaas/nl_3dbag_maastricht_servaas_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_maastricht_servaas/nl_3dbag_maastricht_servaas_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 100632,
+      "vertices": 16383,
+      "triangles": 5461,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "c4d24f67a3dc0b8a250c2cf525f6f2791322266860f54839e739c70d565f050c",
+      "repo_file": "assets/city_tile/nl_3dbag_maastricht_servaas/nl_3dbag_maastricht_servaas_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_maastricht_servaas/nl_3dbag_maastricht_servaas_web.glb"
+    }
+  }
+}

@@ -1,0 +1,154 @@
+{
+  "asset_id": "nl_3dbag_denbosch_sintjan",
+  "name": "s-Hertogenbosch Sint-Jan Cathedral Quarter 3DBAG LoD2.2 Tile",
+  "name_ko": "네덜란드 스헤르토헨보스 성요한 대성당 지구 3DBAG 실측 타일",
+  "description": "Real-world LoD 2.2 3D city building tile from Netherlands 3DBAG OGC Features API ('s-Hertogenbosch, Netherlands, CC BY 4.0).",
+  "description_ko": "네덜란드 3DBAG 공식 API에서 수집한 실측 LoD2.2 3D 도시 건축 타일 ('s-Hertogenbosch, Netherlands, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "european_city",
+  "asset_tier": "S",
+  "country": "NL",
+  "region": "Europe",
+  "location": "'s-Hertogenbosch, Netherlands",
+  "provider": "3DBAG (TU Delft / 3D Geoinformation)",
+  "author": "3D Geoinformation Research Group, TU Delft (3DBAG)",
+  "source_url": "https://3dbag.nl/en/download",
+  "original_download_url": "https://api.3dbag.nl/collections/pand/items?bbox=149400,410800,149900,411300&limit=45",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'s-Hertogenbosch Sint-Jan Cathedral Quarter 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'s-Hertogenbosch Sint-Jan Cathedral Quarter 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "CityJSON/GLB",
+    "vertices": 1813,
+    "triangles": 3016,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -216.1575,
+        0,
+        -254.6155
+      ],
+      "max": [
+        216.1575,
+        22.188,
+        254.6155
+      ],
+      "size": [
+        432.315,
+        22.188,
+        509.231
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 315,757 B (3,016 tris) -> WEB 54,868 B (3,016 tris, meshopt) / VR 58,032 B (3,016 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "99a8a9489941f56c1da3998c267a95702d898bd9a3871c51f5cc6090c7f33f88",
+  "downloaded_at": "2026-12-27T05:25:00Z",
+  "verified_at": "2026-12-27T05:25:00Z",
+  "tags": [
+    "3dbag",
+    "netherlands",
+    "city",
+    "digital-twin",
+    "cityjson",
+    "lod2",
+    "europe",
+    "cc-by",
+    "도시",
+    "건축",
+    "유럽"
+  ],
+  "preview_image": "assets/city_tile/nl_3dbag_denbosch_sintjan/preview.png",
+  "turntable_image": "assets/city_tile/nl_3dbag_denbosch_sintjan/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 28232,
+      "vertices": 1269,
+      "triangles": 2000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "0173fcdeda6991a01d778b955f9cab71332f9ec68447b709ace514d7a90bee31",
+      "repo_file": "assets/city_tile/nl_3dbag_denbosch_sintjan/nl_3dbag_denbosch_sintjan_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_denbosch_sintjan/nl_3dbag_denbosch_sintjan_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 218212,
+      "vertices": 9048,
+      "triangles": 3016,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "105d05572871f0bf0dc5a45cc9ba25b1ebb9e3382a817cb69fca7041862122bb"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 218212,
+      "vertices": 9048,
+      "triangles": 3016,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "105d05572871f0bf0dc5a45cc9ba25b1ebb9e3382a817cb69fca7041862122bb"
+    },
+    "SOURCE": {
+      "format": "JSON",
+      "file_size": 315757,
+      "vertices": 1813,
+      "triangles": 3016,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "99a8a9489941f56c1da3998c267a95702d898bd9a3871c51f5cc6090c7f33f88"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 58032,
+      "vertices": 9048,
+      "triangles": 3016,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "83f82bc1380c837fcfa2577a8c2a82d7447da78c0be85498dc3a600ebaca9a90",
+      "repo_file": "assets/city_tile/nl_3dbag_denbosch_sintjan/nl_3dbag_denbosch_sintjan_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_denbosch_sintjan/nl_3dbag_denbosch_sintjan_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 54868,
+      "vertices": 9048,
+      "triangles": 3016,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "708689d7b99647988d5f4e7c4a84c87d21ff4cff39fc051ed0cd23789b17547c",
+      "repo_file": "assets/city_tile/nl_3dbag_denbosch_sintjan/nl_3dbag_denbosch_sintjan_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_denbosch_sintjan/nl_3dbag_denbosch_sintjan_web.glb"
+    }
+  }
+}

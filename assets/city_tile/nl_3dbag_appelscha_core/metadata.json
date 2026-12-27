@@ -1,0 +1,154 @@
+{
+  "asset_id": "nl_3dbag_appelscha_core",
+  "name": "Delfzijl Historic Fortified Seaport 3DBAG LoD2.2 Tile",
+  "name_ko": "네덜란드 델프제일 성곽항구도시 3DBAG 실측 타일",
+  "description": "Real-world LoD 2.2 3D city building tile from Netherlands 3DBAG OGC Features API (Delfzijl, Netherlands, CC BY 4.0).",
+  "description_ko": "네덜란드 3DBAG 공식 API에서 수집한 실측 LoD2.2 3D 도시 건축 타일 (Delfzijl, Netherlands, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "european_city",
+  "asset_tier": "S",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Delfzijl, Netherlands",
+  "provider": "3DBAG (TU Delft / 3D Geoinformation)",
+  "author": "3D Geoinformation Research Group, TU Delft (3DBAG)",
+  "source_url": "https://3dbag.nl/en/download",
+  "original_download_url": "https://api.3dbag.nl/collections/pand/items?bbox=257200,594200,257700,594700&limit=45",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Delfzijl Historic Fortified Seaport 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Delfzijl Historic Fortified Seaport 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "CityJSON/GLB",
+    "vertices": 1892,
+    "triangles": 3200,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -224.4615,
+        0,
+        -168.149
+      ],
+      "max": [
+        224.4615,
+        13.647,
+        168.149
+      ],
+      "size": [
+        448.923,
+        13.647,
+        336.298
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 319,268 B (3,200 tris) -> WEB 58,700 B (3,200 tris, meshopt) / VR 62,052 B (3,200 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "211fb2f3e791a9992be6f6cbf9b71aa02f53a72c4b58afef701337502f78dc8d",
+  "downloaded_at": "2026-12-27T06:19:00Z",
+  "verified_at": "2026-12-27T06:19:00Z",
+  "tags": [
+    "3dbag",
+    "netherlands",
+    "city",
+    "digital-twin",
+    "cityjson",
+    "lod2",
+    "europe",
+    "cc-by",
+    "도시",
+    "건축",
+    "유럽"
+  ],
+  "preview_image": "assets/city_tile/nl_3dbag_appelscha_core/preview.png",
+  "turntable_image": "assets/city_tile/nl_3dbag_appelscha_core/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 28224,
+      "vertices": 1269,
+      "triangles": 1999,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "f4bca5f612d23851a0160591205a55c85b72c6f0f30baaa859ba1a334b0d053f",
+      "repo_file": "assets/city_tile/nl_3dbag_appelscha_core/nl_3dbag_appelscha_core_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_appelscha_core/nl_3dbag_appelscha_core_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 231456,
+      "vertices": 9600,
+      "triangles": 3200,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "e935196484bc042cf7bd4b35fc05864a2c13ed9faeb56a95045279d0e1a33b18"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 231456,
+      "vertices": 9600,
+      "triangles": 3200,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "e935196484bc042cf7bd4b35fc05864a2c13ed9faeb56a95045279d0e1a33b18"
+    },
+    "SOURCE": {
+      "format": "JSON",
+      "file_size": 319268,
+      "vertices": 1892,
+      "triangles": 3200,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "211fb2f3e791a9992be6f6cbf9b71aa02f53a72c4b58afef701337502f78dc8d"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 62052,
+      "vertices": 9600,
+      "triangles": 3200,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "78d45739fb90bb1f66bee3e5cef6e7a0331e993260342482fc0c8c5c707301f3",
+      "repo_file": "assets/city_tile/nl_3dbag_appelscha_core/nl_3dbag_appelscha_core_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_appelscha_core/nl_3dbag_appelscha_core_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 58700,
+      "vertices": 9600,
+      "triangles": 3200,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "7015d6bf31237550b9a009f5f284971bd57693cbc536aa38a820f0d6f84fc657",
+      "repo_file": "assets/city_tile/nl_3dbag_appelscha_core/nl_3dbag_appelscha_core_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_appelscha_core/nl_3dbag_appelscha_core_web.glb"
+    }
+  }
+}

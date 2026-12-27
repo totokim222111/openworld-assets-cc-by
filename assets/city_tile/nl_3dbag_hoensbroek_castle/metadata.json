@@ -1,0 +1,154 @@
+{
+  "asset_id": "nl_3dbag_hoensbroek_castle",
+  "name": "Hoensbroek Medieval Castle District 3DBAG LoD2.2 Tile",
+  "name_ko": "네덜란드 훈스브룩 중세 고성지구 3DBAG 실측 타일",
+  "description": "Real-world LoD 2.2 3D city building tile from Netherlands 3DBAG OGC Features API (Hoensbroek, Netherlands, CC BY 4.0).",
+  "description_ko": "네덜란드 3DBAG 공식 API에서 수집한 실측 LoD2.2 3D 도시 건축 타일 (Hoensbroek, Netherlands, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "european_city",
+  "asset_tier": "S",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Hoensbroek, Netherlands",
+  "provider": "3DBAG (TU Delft / 3D Geoinformation)",
+  "author": "3D Geoinformation Research Group, TU Delft (3DBAG)",
+  "source_url": "https://3dbag.nl/en/download",
+  "original_download_url": "https://api.3dbag.nl/collections/pand/items?bbox=192800,323900,193300,324400&limit=45",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Hoensbroek Medieval Castle District 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Hoensbroek Medieval Castle District 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "CityJSON/GLB",
+    "vertices": 1576,
+    "triangles": 2629,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -307.0235,
+        0,
+        -142.5235
+      ],
+      "max": [
+        307.0235,
+        100.804,
+        142.5235
+      ],
+      "size": [
+        614.047,
+        100.804,
+        285.047
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 292,565 B (2,629 tris) -> WEB 47,424 B (2,629 tris, meshopt) / VR 50,212 B (2,629 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "1c12138b5e0623013eab9a022a712160e193861fd007520831ed6751c08a4ce2",
+  "downloaded_at": "2026-12-27T05:25:52Z",
+  "verified_at": "2026-12-27T05:25:52Z",
+  "tags": [
+    "3dbag",
+    "netherlands",
+    "city",
+    "digital-twin",
+    "cityjson",
+    "lod2",
+    "europe",
+    "cc-by",
+    "도시",
+    "건축",
+    "유럽"
+  ],
+  "preview_image": "assets/city_tile/nl_3dbag_hoensbroek_castle/preview.png",
+  "turntable_image": "assets/city_tile/nl_3dbag_hoensbroek_castle/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 27656,
+      "vertices": 1222,
+      "triangles": 1999,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "553246980812f0c418b6af2f3c1fe52e33b5b4e446f155f12dd02c604baa1bad",
+      "repo_file": "assets/city_tile/nl_3dbag_hoensbroek_castle/nl_3dbag_hoensbroek_castle_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_hoensbroek_castle/nl_3dbag_hoensbroek_castle_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 190340,
+      "vertices": 7887,
+      "triangles": 2629,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "672c89117403078ff7129dd8f7c116a06ad515511657e59c5494354ba2c71faa"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 190340,
+      "vertices": 7887,
+      "triangles": 2629,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "672c89117403078ff7129dd8f7c116a06ad515511657e59c5494354ba2c71faa"
+    },
+    "SOURCE": {
+      "format": "JSON",
+      "file_size": 292565,
+      "vertices": 1576,
+      "triangles": 2629,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "1c12138b5e0623013eab9a022a712160e193861fd007520831ed6751c08a4ce2"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 50212,
+      "vertices": 7887,
+      "triangles": 2629,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "c94abf070b6444a1fd582df17fac2c68d460f9fd2da641069aaa9d06ed011e25",
+      "repo_file": "assets/city_tile/nl_3dbag_hoensbroek_castle/nl_3dbag_hoensbroek_castle_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_hoensbroek_castle/nl_3dbag_hoensbroek_castle_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 47424,
+      "vertices": 7887,
+      "triangles": 2629,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "04f2d8f19b47bb938639d4fd2f349a477376308ee0f49cfbb3a204480f110f84",
+      "repo_file": "assets/city_tile/nl_3dbag_hoensbroek_castle/nl_3dbag_hoensbroek_castle_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_hoensbroek_castle/nl_3dbag_hoensbroek_castle_web.glb"
+    }
+  }
+}

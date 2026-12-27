@@ -1,0 +1,154 @@
+{
+  "asset_id": "nl_3dbag_ommen_river",
+  "name": "Ommen Historic Vecht River Town 3DBAG LoD2.2 Tile",
+  "name_ko": "네덜란드 오먼 강변 구도심 3DBAG 실측 타일",
+  "description": "Real-world LoD 2.2 3D city building tile from Netherlands 3DBAG OGC Features API (Ommen, Netherlands, CC BY 4.0).",
+  "description_ko": "네덜란드 3DBAG 공식 API에서 수집한 실측 LoD2.2 3D 도시 건축 타일 (Ommen, Netherlands, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "european_city",
+  "asset_tier": "S",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Ommen, Netherlands",
+  "provider": "3DBAG (TU Delft / 3D Geoinformation)",
+  "author": "3D Geoinformation Research Group, TU Delft (3DBAG)",
+  "source_url": "https://3dbag.nl/en/download",
+  "original_download_url": "https://api.3dbag.nl/collections/pand/items?bbox=224700,504100,225200,504600&limit=45",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Ommen Historic Vecht River Town 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Ommen Historic Vecht River Town 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "CityJSON/GLB",
+    "vertices": 1513,
+    "triangles": 2400,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -252.576,
+        0,
+        -186.455
+      ],
+      "max": [
+        252.576,
+        14.664,
+        186.455
+      ],
+      "size": [
+        505.152,
+        14.664,
+        372.91
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 287,541 B (2,400 tris) -> WEB 43,208 B (2,400 tris, meshopt) / VR 45,764 B (2,400 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "38144b8924c24fcc4e2a4f6d105e849bc6357285098df51488630fdc944d0e16",
+  "downloaded_at": "2026-12-27T06:18:51Z",
+  "verified_at": "2026-12-27T06:18:51Z",
+  "tags": [
+    "3dbag",
+    "netherlands",
+    "city",
+    "digital-twin",
+    "cityjson",
+    "lod2",
+    "europe",
+    "cc-by",
+    "도시",
+    "건축",
+    "유럽"
+  ],
+  "preview_image": "assets/city_tile/nl_3dbag_ommen_river/preview.png",
+  "turntable_image": "assets/city_tile/nl_3dbag_ommen_river/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 28596,
+      "vertices": 1300,
+      "triangles": 2000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b3fc3485eab3e543607eb322ff37ab5c188595951363c88571931889f5a8d7db",
+      "repo_file": "assets/city_tile/nl_3dbag_ommen_river/nl_3dbag_ommen_river_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_ommen_river/nl_3dbag_ommen_river_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 173852,
+      "vertices": 7200,
+      "triangles": 2400,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "0c68aa30fd7722c83b5843bd3bfe86cb7fae8529da9754c47642b1b4e895fab6"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 173852,
+      "vertices": 7200,
+      "triangles": 2400,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "0c68aa30fd7722c83b5843bd3bfe86cb7fae8529da9754c47642b1b4e895fab6"
+    },
+    "SOURCE": {
+      "format": "JSON",
+      "file_size": 287541,
+      "vertices": 1513,
+      "triangles": 2400,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "38144b8924c24fcc4e2a4f6d105e849bc6357285098df51488630fdc944d0e16"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 45764,
+      "vertices": 7200,
+      "triangles": 2400,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "dbb541fa5e0f89264552d855d2b86f5a81409aa60a7d5c9834baadf67a1bcaad",
+      "repo_file": "assets/city_tile/nl_3dbag_ommen_river/nl_3dbag_ommen_river_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_ommen_river/nl_3dbag_ommen_river_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 43208,
+      "vertices": 7200,
+      "triangles": 2400,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "b7928ce3f0be782f46994894e75245993a37dbf92fb66f6533aa323b3be02e22",
+      "repo_file": "assets/city_tile/nl_3dbag_ommen_river/nl_3dbag_ommen_river_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_ommen_river/nl_3dbag_ommen_river_web.glb"
+    }
+  }
+}

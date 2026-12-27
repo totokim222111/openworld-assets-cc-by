@@ -1,0 +1,154 @@
+{
+  "asset_id": "nl_3dbag_eindhoven_strijps",
+  "name": "Eindhoven Strijp-S Industrial Campus 3DBAG LoD2.2 Tile",
+  "name_ko": "네덜란드 에인트호번 스트레이프S 산업단지 3DBAG 실측 타일",
+  "description": "Real-world LoD 2.2 3D city building tile from Netherlands 3DBAG OGC Features API (Eindhoven, Netherlands, CC BY 4.0).",
+  "description_ko": "네덜란드 3DBAG 공식 API에서 수집한 실측 LoD2.2 3D 도시 건축 타일 (Eindhoven, Netherlands, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "european_city",
+  "asset_tier": "S",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Eindhoven, Netherlands",
+  "provider": "3DBAG (TU Delft / 3D Geoinformation)",
+  "author": "3D Geoinformation Research Group, TU Delft (3DBAG)",
+  "source_url": "https://3dbag.nl/en/download",
+  "original_download_url": "https://api.3dbag.nl/collections/pand/items?bbox=159600,384200,160100,384700&limit=45",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Eindhoven Strijp-S Industrial Campus 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Eindhoven Strijp-S Industrial Campus 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "CityJSON/GLB",
+    "vertices": 6812,
+    "triangles": 12103,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -303.2535,
+        0,
+        -318.0285
+      ],
+      "max": [
+        303.2535,
+        67.596,
+        318.0285
+      ],
+      "size": [
+        606.507,
+        67.596,
+        636.057
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 769,489 B (12,103 tris) -> WEB 211,200 B (12,103 tris, meshopt) / VR 223,452 B (12,103 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "0f7439134ac9549359282c7c8ed0ec1641c13bf79fb9f7885684f8c41a84e8c7",
+  "downloaded_at": "2026-12-27T05:24:13Z",
+  "verified_at": "2026-12-27T05:24:13Z",
+  "tags": [
+    "3dbag",
+    "netherlands",
+    "city",
+    "digital-twin",
+    "cityjson",
+    "lod2",
+    "europe",
+    "cc-by",
+    "도시",
+    "건축",
+    "유럽"
+  ],
+  "preview_image": "assets/city_tile/nl_3dbag_eindhoven_strijps/preview.png",
+  "turntable_image": "assets/city_tile/nl_3dbag_eindhoven_strijps/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 27828,
+      "vertices": 1236,
+      "triangles": 2000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "748d8debecbf2ea72beb3414c5a3593e6e313f025eefa87f0a63c9ed88e9b56d",
+      "repo_file": "assets/city_tile/nl_3dbag_eindhoven_strijps/nl_3dbag_eindhoven_strijps_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_eindhoven_strijps/nl_3dbag_eindhoven_strijps_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 872472,
+      "vertices": 36309,
+      "triangles": 12103,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "ff8ecf34c253dcf1626eb8576b43be866557bdf0e31eefafc0f63cc9e03e4366"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 872472,
+      "vertices": 36309,
+      "triangles": 12103,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "ff8ecf34c253dcf1626eb8576b43be866557bdf0e31eefafc0f63cc9e03e4366"
+    },
+    "SOURCE": {
+      "format": "JSON",
+      "file_size": 769489,
+      "vertices": 6812,
+      "triangles": 12103,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "0f7439134ac9549359282c7c8ed0ec1641c13bf79fb9f7885684f8c41a84e8c7"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 223452,
+      "vertices": 36309,
+      "triangles": 12103,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "5ac56ba828717e2264e333c591fc98b4dd26783bb2be6d46933f59c515ccc31c",
+      "repo_file": "assets/city_tile/nl_3dbag_eindhoven_strijps/nl_3dbag_eindhoven_strijps_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_eindhoven_strijps/nl_3dbag_eindhoven_strijps_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 211200,
+      "vertices": 36309,
+      "triangles": 12103,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "1e0063c466cbdc8e16b96b9680abaca106b0397cb9171d8cf1c463e89bbd0001",
+      "repo_file": "assets/city_tile/nl_3dbag_eindhoven_strijps/nl_3dbag_eindhoven_strijps_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_eindhoven_strijps/nl_3dbag_eindhoven_strijps_web.glb"
+    }
+  }
+}

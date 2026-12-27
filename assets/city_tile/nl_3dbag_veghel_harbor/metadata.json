@@ -1,0 +1,154 @@
+{
+  "asset_id": "nl_3dbag_veghel_harbor",
+  "name": "Veghel Historic Canal Industrial Harbor 3DBAG LoD2.2 Tile",
+  "name_ko": "네덜란드 베헐 운하 산업항구 3DBAG 실측 타일",
+  "description": "Real-world LoD 2.2 3D city building tile from Netherlands 3DBAG OGC Features API (Veghel, Netherlands, CC BY 4.0).",
+  "description_ko": "네덜란드 3DBAG 공식 API에서 수집한 실측 LoD2.2 3D 도시 건축 타일 (Veghel, Netherlands, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "european_city",
+  "asset_tier": "S",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Veghel, Netherlands",
+  "provider": "3DBAG (TU Delft / 3D Geoinformation)",
+  "author": "3D Geoinformation Research Group, TU Delft (3DBAG)",
+  "source_url": "https://3dbag.nl/en/download",
+  "original_download_url": "https://api.3dbag.nl/collections/pand/items?bbox=166000,402800,166500,403300&limit=45",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Veghel Historic Canal Industrial Harbor 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Veghel Historic Canal Industrial Harbor 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "CityJSON/GLB",
+    "vertices": 2981,
+    "triangles": 5155,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -287.298,
+        0,
+        -77.934
+      ],
+      "max": [
+        287.298,
+        27.388,
+        77.934
+      ],
+      "size": [
+        574.596,
+        27.388,
+        155.868
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 417,166 B (5,155 tris) -> WEB 91,116 B (5,155 tris, meshopt) / VR 96,420 B (5,155 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "eb2b3da68700e5895227275c90e9ee07a1fb576c8024d9faff9c6cd0ab017947",
+  "downloaded_at": "2026-12-27T06:17:03Z",
+  "verified_at": "2026-12-27T06:17:03Z",
+  "tags": [
+    "3dbag",
+    "netherlands",
+    "city",
+    "digital-twin",
+    "cityjson",
+    "lod2",
+    "europe",
+    "cc-by",
+    "도시",
+    "건축",
+    "유럽"
+  ],
+  "preview_image": "assets/city_tile/nl_3dbag_veghel_harbor/preview.png",
+  "turntable_image": "assets/city_tile/nl_3dbag_veghel_harbor/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 28636,
+      "vertices": 1306,
+      "triangles": 1994,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b56d07c68ea73655b2292b9839cb3747c4b4364f7cdf9d998065437947e9c73d",
+      "repo_file": "assets/city_tile/nl_3dbag_veghel_harbor/nl_3dbag_veghel_harbor_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_veghel_harbor/nl_3dbag_veghel_harbor_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 372216,
+      "vertices": 15465,
+      "triangles": 5155,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "1c393719ec3fe02c4cfabe53da2906856127df6ef5adf4883ca91adb079bb1a2"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 372216,
+      "vertices": 15465,
+      "triangles": 5155,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "1c393719ec3fe02c4cfabe53da2906856127df6ef5adf4883ca91adb079bb1a2"
+    },
+    "SOURCE": {
+      "format": "JSON",
+      "file_size": 417166,
+      "vertices": 2981,
+      "triangles": 5155,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "eb2b3da68700e5895227275c90e9ee07a1fb576c8024d9faff9c6cd0ab017947"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 96420,
+      "vertices": 15465,
+      "triangles": 5155,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "6616cd072efe6b5c8483e173f66746c366623089f7995182ad4177bfce63d9c1",
+      "repo_file": "assets/city_tile/nl_3dbag_veghel_harbor/nl_3dbag_veghel_harbor_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_veghel_harbor/nl_3dbag_veghel_harbor_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 91116,
+      "vertices": 15465,
+      "triangles": 5155,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "db2533a22a6373b61cd3a7cf0d0b881bcdad7c089ec3c36edb3f879bdf8a3c85",
+      "repo_file": "assets/city_tile/nl_3dbag_veghel_harbor/nl_3dbag_veghel_harbor_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_veghel_harbor/nl_3dbag_veghel_harbor_web.glb"
+    }
+  }
+}

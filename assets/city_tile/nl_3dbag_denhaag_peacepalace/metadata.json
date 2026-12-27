@@ -1,0 +1,154 @@
+{
+  "asset_id": "nl_3dbag_denhaag_peacepalace",
+  "name": "The Hague Peace Palace Quarter 3DBAG LoD2.2 Tile",
+  "name_ko": "네덜란드 헤이그 평화궁 지구 3DBAG 실측 타일",
+  "description": "Real-world LoD 2.2 3D city building tile from Netherlands 3DBAG OGC Features API (The Hague, Netherlands, CC BY 4.0).",
+  "description_ko": "네덜란드 3DBAG 공식 API에서 수집한 실측 LoD2.2 3D 도시 건축 타일 (The Hague, Netherlands, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "european_city",
+  "asset_tier": "S",
+  "country": "NL",
+  "region": "Europe",
+  "location": "The Hague, Netherlands",
+  "provider": "3DBAG (TU Delft / 3D Geoinformation)",
+  "author": "3D Geoinformation Research Group, TU Delft (3DBAG)",
+  "source_url": "https://3dbag.nl/en/download",
+  "original_download_url": "https://api.3dbag.nl/collections/pand/items?bbox=80300,456000,80800,456500&limit=45",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'The Hague Peace Palace Quarter 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'The Hague Peace Palace Quarter 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "CityJSON/GLB",
+    "vertices": 2491,
+    "triangles": 4415,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -253.8165,
+        0,
+        -252.7255
+      ],
+      "max": [
+        253.8165,
+        19.12,
+        252.7255
+      ],
+      "size": [
+        507.633,
+        19.12,
+        505.451
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 384,261 B (4,415 tris) -> WEB 80,940 B (4,415 tris, meshopt) / VR 85,504 B (4,415 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "5a759c8cde06715532e130d686624f681142a3721fe669197b75161c24261e40",
+  "downloaded_at": "2026-12-27T05:24:16Z",
+  "verified_at": "2026-12-27T05:24:16Z",
+  "tags": [
+    "3dbag",
+    "netherlands",
+    "city",
+    "digital-twin",
+    "cityjson",
+    "lod2",
+    "europe",
+    "cc-by",
+    "도시",
+    "건축",
+    "유럽"
+  ],
+  "preview_image": "assets/city_tile/nl_3dbag_denhaag_peacepalace/preview.png",
+  "turntable_image": "assets/city_tile/nl_3dbag_denhaag_peacepalace/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 27936,
+      "vertices": 1245,
+      "triangles": 1999,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "c4ee46f378a8d3a5a62fd95c6ce8e5622760189f1e133becad06ccfb0f6968c4",
+      "repo_file": "assets/city_tile/nl_3dbag_denhaag_peacepalace/nl_3dbag_denhaag_peacepalace_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_denhaag_peacepalace/nl_3dbag_denhaag_peacepalace_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 318940,
+      "vertices": 13245,
+      "triangles": 4415,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "2946dbcf67438b49f631cbab2ef03754fdc5bdef0f5e41da33911bc800601331"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 318940,
+      "vertices": 13245,
+      "triangles": 4415,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "2946dbcf67438b49f631cbab2ef03754fdc5bdef0f5e41da33911bc800601331"
+    },
+    "SOURCE": {
+      "format": "JSON",
+      "file_size": 384261,
+      "vertices": 2491,
+      "triangles": 4415,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "5a759c8cde06715532e130d686624f681142a3721fe669197b75161c24261e40"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 85504,
+      "vertices": 13245,
+      "triangles": 4415,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "b679ae0ad933e04954c04e5f98185cb66c0eac927823b7c4255a51320ec67ba9",
+      "repo_file": "assets/city_tile/nl_3dbag_denhaag_peacepalace/nl_3dbag_denhaag_peacepalace_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_denhaag_peacepalace/nl_3dbag_denhaag_peacepalace_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 80940,
+      "vertices": 13245,
+      "triangles": 4415,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "25ae30450e088a6f3bca6a6408b3110d0db190ec3faaf37b32e6c1ee3f8633e4",
+      "repo_file": "assets/city_tile/nl_3dbag_denhaag_peacepalace/nl_3dbag_denhaag_peacepalace_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_denhaag_peacepalace/nl_3dbag_denhaag_peacepalace_web.glb"
+    }
+  }
+}

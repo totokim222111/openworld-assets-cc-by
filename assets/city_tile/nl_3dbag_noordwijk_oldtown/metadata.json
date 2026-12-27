@@ -1,0 +1,154 @@
+{
+  "asset_id": "nl_3dbag_noordwijk_oldtown",
+  "name": "Noordwijk-Binnen Historic Village 3DBAG LoD2.2 Tile",
+  "name_ko": "네덜란드 노르트베이크 구도심 3DBAG 실측 타일",
+  "description": "Real-world LoD 2.2 3D city building tile from Netherlands 3DBAG OGC Features API (Noordwijk, Netherlands, CC BY 4.0).",
+  "description_ko": "네덜란드 3DBAG 공식 API에서 수집한 실측 LoD2.2 3D 도시 건축 타일 (Noordwijk, Netherlands, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "european_city",
+  "asset_tier": "S",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Noordwijk, Netherlands",
+  "provider": "3DBAG (TU Delft / 3D Geoinformation)",
+  "author": "3D Geoinformation Research Group, TU Delft (3DBAG)",
+  "source_url": "https://3dbag.nl/en/download",
+  "original_download_url": "https://api.3dbag.nl/collections/pand/items?bbox=90600,471800,91100,472300&limit=45",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Noordwijk-Binnen Historic Village 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Noordwijk-Binnen Historic Village 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "CityJSON/GLB",
+    "vertices": 2336,
+    "triangles": 4015,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -240.5225,
+        0,
+        -264.0095
+      ],
+      "max": [
+        240.5225,
+        13.837,
+        264.0095
+      ],
+      "size": [
+        481.045,
+        13.837,
+        528.019
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 360,528 B (4,015 tris) -> WEB 72,484 B (4,015 tris, meshopt) / VR 76,652 B (4,015 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "1709ef1d78e98bc2ad98959f5be2751b358641bc69addb95fc936e892ff8e181",
+  "downloaded_at": "2026-12-27T06:16:21Z",
+  "verified_at": "2026-12-27T06:16:21Z",
+  "tags": [
+    "3dbag",
+    "netherlands",
+    "city",
+    "digital-twin",
+    "cityjson",
+    "lod2",
+    "europe",
+    "cc-by",
+    "도시",
+    "건축",
+    "유럽"
+  ],
+  "preview_image": "assets/city_tile/nl_3dbag_noordwijk_oldtown/preview.png",
+  "turntable_image": "assets/city_tile/nl_3dbag_noordwijk_oldtown/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 28472,
+      "vertices": 1290,
+      "triangles": 1999,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "55d885625b7acd88352a468f5c3230b65d8ce1835fd71dac21af5ec4e51abb5a",
+      "repo_file": "assets/city_tile/nl_3dbag_noordwijk_oldtown/nl_3dbag_noordwijk_oldtown_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_noordwijk_oldtown/nl_3dbag_noordwijk_oldtown_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 290132,
+      "vertices": 12045,
+      "triangles": 4015,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "3ca3e46986fe5cfb1ab2af838b2e2e027799e592d73713ffb729fd0fc725aecd"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 290132,
+      "vertices": 12045,
+      "triangles": 4015,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "3ca3e46986fe5cfb1ab2af838b2e2e027799e592d73713ffb729fd0fc725aecd"
+    },
+    "SOURCE": {
+      "format": "JSON",
+      "file_size": 360528,
+      "vertices": 2336,
+      "triangles": 4015,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "1709ef1d78e98bc2ad98959f5be2751b358641bc69addb95fc936e892ff8e181"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 76652,
+      "vertices": 12045,
+      "triangles": 4015,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "8d02dc47aba8d3372967fce01ec4c67e6e1237d99d900ac173f2da7f23b73ecf",
+      "repo_file": "assets/city_tile/nl_3dbag_noordwijk_oldtown/nl_3dbag_noordwijk_oldtown_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_noordwijk_oldtown/nl_3dbag_noordwijk_oldtown_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 72484,
+      "vertices": 12045,
+      "triangles": 4015,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "c97e51f8e53415b532f1cf9e9c90ecf4b29f9d5c1f70a858feee3f7b966e8bdc",
+      "repo_file": "assets/city_tile/nl_3dbag_noordwijk_oldtown/nl_3dbag_noordwijk_oldtown_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_noordwijk_oldtown/nl_3dbag_noordwijk_oldtown_web.glb"
+    }
+  }
+}

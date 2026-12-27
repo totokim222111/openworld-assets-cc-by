@@ -1,0 +1,155 @@
+{
+  "asset_id": "jp_plateau_nagoya_523646_bldg_6675",
+  "name": "Nagoya PLATEAU 3D City Tile — 523646_bldg_6675 (LoD2)",
+  "name_ko": "일본 국토교통성 PLATEAU 3D 도시 타일 — 나고야 523646_bldg_6675 (LoD2)",
+  "description": "Official Japan MLIT Project PLATEAU real-world 3D city model (Nagoya, LoD2, mesh 523646_bldg_6675). Licensed under CC BY 4.0.",
+  "description_ko": "일본 국토교통성 Project PLATEAU 공식 실측 3D 도시 모델 타일 (나고야, LoD2, 메쉬 523646_bldg_6675, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "japanese_city",
+  "asset_tier": "S",
+  "country": "JP",
+  "region": "Asia",
+  "location": "Nagoya, Japan",
+  "provider": "Japan MLIT Project PLATEAU (国土交通省)",
+  "author": "Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU)",
+  "source_url": "https://www.geospatial.jp/ckan/dataset/plateau-23100-nagoya-shi-2020",
+  "original_download_url": "https://gsic-opendata.s3.ap-northeast-1.amazonaws.com/national-gov/mlit/city-bureau/3d-city-model/2020/plateau-23100-nagoya-shi-2020/23100_nagoya-shi_2020_obj_2_op.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://www.mlit.go.jp/plateau/site-policy/",
+  "copyright_notice": "'Nagoya PLATEAU 3D City Tile — 523646_bldg_6675 (LoD2)' by Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU) (Japan MLIT Project PLATEAU (国土交通省), https://www.geospatial.jp/ckan/dataset/plateau-23100-nagoya-shi-2020) is licensed under CC BY 4.0 (https://www.mlit.go.jp/plateau/site-policy/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Nagoya PLATEAU 3D City Tile — 523646_bldg_6675 (LoD2)' by Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU) (Japan MLIT Project PLATEAU (国土交通省), https://www.geospatial.jp/ckan/dataset/plateau-23100-nagoya-shi-2020) is licensed under CC BY 4.0 (https://www.mlit.go.jp/plateau/site-policy/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "OBJ/GLB",
+    "vertices": 26761,
+    "triangles": 31448,
+    "materials": 442,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -610.6403,
+        0,
+        -1840.2474
+      ],
+      "max": [
+        610.6403,
+        89.6355,
+        1840.2474
+      ],
+      "size": [
+        1221.2805,
+        89.6355,
+        3680.4949
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 95.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 4,915,664 B (31,448 tris) -> WEB 2,168,176 B (31,448 tris, meshopt) / VR 1,966,444 B (31,448 tris, 442 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "9f44a256f08da410f7bfda68e3b31c17fa4e3f3f1da5cb51d6699b618b7c4158",
+  "downloaded_at": "2026-12-27T06:34:26Z",
+  "verified_at": "2026-12-27T06:34:26Z",
+  "tags": [
+    "japan",
+    "nagoya",
+    "plateau",
+    "mlit",
+    "city",
+    "digital-twin",
+    "urban",
+    "cc-by",
+    "일본",
+    "나고야",
+    "도시",
+    "건축"
+  ],
+  "preview_image": "assets/city_tile/jp_plateau_nagoya_523646_bldg_6675/preview.png",
+  "turntable_image": "assets/city_tile/jp_plateau_nagoya_523646_bldg_6675/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 76884,
+      "vertices": 4489,
+      "triangles": 3681,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "359f9d6d4b74b1294cffcc753db9ead314264f85cb8a34e1941d5cda8cc297bf",
+      "repo_file": "assets/city_tile/jp_plateau_nagoya_523646_bldg_6675/jp_plateau_nagoya_523646_bldg_6675_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_nagoya_523646_bldg_6675/jp_plateau_nagoya_523646_bldg_6675_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 4263324,
+      "vertices": 94344,
+      "triangles": 31448,
+      "draw_calls": 442,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "54640f6748198d63112fc8a8f3a1e1f2cc621fc9f84ab6c2a1de9ef0bf948554"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 5181780,
+      "vertices": 94344,
+      "triangles": 31448,
+      "draw_calls": 442,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "cdb571a39470e5d3c9db3d5d5ad4d415d16bf58cbb533346ecb822d01346e053"
+    },
+    "SOURCE": {
+      "format": "OBJ",
+      "file_size": 4915664,
+      "vertices": 26761,
+      "triangles": 31448,
+      "draw_calls": 442,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "9f44a256f08da410f7bfda68e3b31c17fa4e3f3f1da5cb51d6699b618b7c4158"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 1966444,
+      "vertices": 94344,
+      "triangles": 31448,
+      "draw_calls": 442,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "07fd6109d1b75631835e3245a10fb7418c984cbb46cf123d00c97249f5cccd47",
+      "repo_file": "assets/city_tile/jp_plateau_nagoya_523646_bldg_6675/jp_plateau_nagoya_523646_bldg_6675_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_nagoya_523646_bldg_6675/jp_plateau_nagoya_523646_bldg_6675_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 2168176,
+      "vertices": 94344,
+      "triangles": 31448,
+      "draw_calls": 442,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "7bf64dc9945209cfcaf66e096f9029179f3147fb3964f69e82f2eba082ed26dc",
+      "repo_file": "assets/city_tile/jp_plateau_nagoya_523646_bldg_6675/jp_plateau_nagoya_523646_bldg_6675_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_nagoya_523646_bldg_6675/jp_plateau_nagoya_523646_bldg_6675_web.glb"
+    }
+  }
+}

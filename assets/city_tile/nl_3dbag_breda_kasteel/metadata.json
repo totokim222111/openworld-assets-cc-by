@@ -1,0 +1,154 @@
+{
+  "asset_id": "nl_3dbag_breda_kasteel",
+  "name": "Breda Castle & Begijnhof Quarter 3DBAG LoD2.2 Tile",
+  "name_ko": "네덜란드 브레다 성채·베긴호프 지구 3DBAG 실측 타일",
+  "description": "Real-world LoD 2.2 3D city building tile from Netherlands 3DBAG OGC Features API (Breda, Netherlands, CC BY 4.0).",
+  "description_ko": "네덜란드 3DBAG 공식 API에서 수집한 실측 LoD2.2 3D 도시 건축 타일 (Breda, Netherlands, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "european_city",
+  "asset_tier": "S",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Breda, Netherlands",
+  "provider": "3DBAG (TU Delft / 3D Geoinformation)",
+  "author": "3D Geoinformation Research Group, TU Delft (3DBAG)",
+  "source_url": "https://3dbag.nl/en/download",
+  "original_download_url": "https://api.3dbag.nl/collections/pand/items?bbox=112700,400300,113200,400800&limit=45",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Breda Castle & Begijnhof Quarter 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Breda Castle & Begijnhof Quarter 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "CityJSON/GLB",
+    "vertices": 2017,
+    "triangles": 3467,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -267.6835,
+        0,
+        -256.3715
+      ],
+      "max": [
+        267.6835,
+        29.236,
+        256.3715
+      ],
+      "size": [
+        535.367,
+        29.236,
+        512.743
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 340,287 B (3,467 tris) -> WEB 62,548 B (3,467 tris, meshopt) / VR 66,168 B (3,467 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "0587ddea072da4b5fbc7efd2e46abbd1def7d908e8d358580569162c1d1346aa",
+  "downloaded_at": "2026-12-27T05:24:57Z",
+  "verified_at": "2026-12-27T05:24:57Z",
+  "tags": [
+    "3dbag",
+    "netherlands",
+    "city",
+    "digital-twin",
+    "cityjson",
+    "lod2",
+    "europe",
+    "cc-by",
+    "도시",
+    "건축",
+    "유럽"
+  ],
+  "preview_image": "assets/city_tile/nl_3dbag_breda_kasteel/preview.png",
+  "turntable_image": "assets/city_tile/nl_3dbag_breda_kasteel/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 27492,
+      "vertices": 1208,
+      "triangles": 1999,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "88fbb1542ec4815ccdff4f0b39bfa0e9119ee9dd4f4093c0652578d5e4262bf1",
+      "repo_file": "assets/city_tile/nl_3dbag_breda_kasteel/nl_3dbag_breda_kasteel_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_breda_kasteel/nl_3dbag_breda_kasteel_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 250684,
+      "vertices": 10401,
+      "triangles": 3467,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "8a92f240d677ca7f80666938409342debccf8664dde91b415a9e0540f70ae464"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 250684,
+      "vertices": 10401,
+      "triangles": 3467,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "8a92f240d677ca7f80666938409342debccf8664dde91b415a9e0540f70ae464"
+    },
+    "SOURCE": {
+      "format": "JSON",
+      "file_size": 340287,
+      "vertices": 2017,
+      "triangles": 3467,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "0587ddea072da4b5fbc7efd2e46abbd1def7d908e8d358580569162c1d1346aa"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 66168,
+      "vertices": 10401,
+      "triangles": 3467,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "5228cce5c91dfa6982141a489c47faeb764d9278355f21b63e6bd284141d51f0",
+      "repo_file": "assets/city_tile/nl_3dbag_breda_kasteel/nl_3dbag_breda_kasteel_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_breda_kasteel/nl_3dbag_breda_kasteel_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 62548,
+      "vertices": 10401,
+      "triangles": 3467,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "6d5a14c4ccc26978c7efdffa6b2b867243fcaa0f97dc828f3ddfec9cb41d25bf",
+      "repo_file": "assets/city_tile/nl_3dbag_breda_kasteel/nl_3dbag_breda_kasteel_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_breda_kasteel/nl_3dbag_breda_kasteel_web.glb"
+    }
+  }
+}

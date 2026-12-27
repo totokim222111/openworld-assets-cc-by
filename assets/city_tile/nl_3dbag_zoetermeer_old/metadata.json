@@ -1,0 +1,154 @@
+{
+  "asset_id": "nl_3dbag_zoetermeer_old",
+  "name": "Zoetermeer Historic Dorpsstraat 3DBAG LoD2.2 Tile",
+  "name_ko": "네덜란드 주터르메이르 구도심 3DBAG 실측 타일",
+  "description": "Real-world LoD 2.2 3D city building tile from Netherlands 3DBAG OGC Features API (Zoetermeer, Netherlands, CC BY 4.0).",
+  "description_ko": "네덜란드 3DBAG 공식 API에서 수집한 실측 LoD2.2 3D 도시 건축 타일 (Zoetermeer, Netherlands, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "european_city",
+  "asset_tier": "S",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Zoetermeer, Netherlands",
+  "provider": "3DBAG (TU Delft / 3D Geoinformation)",
+  "author": "3D Geoinformation Research Group, TU Delft (3DBAG)",
+  "source_url": "https://3dbag.nl/en/download",
+  "original_download_url": "https://api.3dbag.nl/collections/pand/items?bbox=93200,452600,93700,453100&limit=45",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Zoetermeer Historic Dorpsstraat 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Zoetermeer Historic Dorpsstraat 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "CityJSON/GLB",
+    "vertices": 4575,
+    "triangles": 8180,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -251.637,
+        0,
+        -215.4055
+      ],
+      "max": [
+        251.637,
+        28.652,
+        215.4055
+      ],
+      "size": [
+        503.274,
+        28.652,
+        430.811
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 563,980 B (8,180 tris) -> WEB 146,484 B (8,180 tris, meshopt) / VR 154,816 B (8,180 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "d0f752e2cd07931a7cbba6a60785cb199e57c9ab58ff09fd89a8ffb0b10da335",
+  "downloaded_at": "2026-12-27T06:16:29Z",
+  "verified_at": "2026-12-27T06:16:29Z",
+  "tags": [
+    "3dbag",
+    "netherlands",
+    "city",
+    "digital-twin",
+    "cityjson",
+    "lod2",
+    "europe",
+    "cc-by",
+    "도시",
+    "건축",
+    "유럽"
+  ],
+  "preview_image": "assets/city_tile/nl_3dbag_zoetermeer_old/preview.png",
+  "turntable_image": "assets/city_tile/nl_3dbag_zoetermeer_old/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 27864,
+      "vertices": 1241,
+      "triangles": 1997,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "d3bd0ff59952c3f58d681ee0b707a1d5a55147f4750608ad5ab0d8641c1a53aa",
+      "repo_file": "assets/city_tile/nl_3dbag_zoetermeer_old/nl_3dbag_zoetermeer_old_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_zoetermeer_old/nl_3dbag_zoetermeer_old_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 590004,
+      "vertices": 24540,
+      "triangles": 8180,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "d7ef87be783040628e9e1c18957239f8a5eb56e033ccc4fd0d1a0571320f7c03"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 590004,
+      "vertices": 24540,
+      "triangles": 8180,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "d7ef87be783040628e9e1c18957239f8a5eb56e033ccc4fd0d1a0571320f7c03"
+    },
+    "SOURCE": {
+      "format": "JSON",
+      "file_size": 563980,
+      "vertices": 4575,
+      "triangles": 8180,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "d0f752e2cd07931a7cbba6a60785cb199e57c9ab58ff09fd89a8ffb0b10da335"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 154816,
+      "vertices": 24540,
+      "triangles": 8180,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "49d97939239dc1ac5ecf310c9004134df1bb5c100c77545ecc5e96ddf3485256",
+      "repo_file": "assets/city_tile/nl_3dbag_zoetermeer_old/nl_3dbag_zoetermeer_old_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_zoetermeer_old/nl_3dbag_zoetermeer_old_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 146484,
+      "vertices": 24540,
+      "triangles": 8180,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "625689d1d8891884949284487ef49119067d16e535a6d3a9f3c3c20e2dfa9546",
+      "repo_file": "assets/city_tile/nl_3dbag_zoetermeer_old/nl_3dbag_zoetermeer_old_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_zoetermeer_old/nl_3dbag_zoetermeer_old_web.glb"
+    }
+  }
+}

@@ -1,0 +1,154 @@
+{
+  "asset_id": "nl_3dbag_rotterdam_kralingen",
+  "name": "Rotterdam Kralingen Quarter 3DBAG LoD2.2 Tile",
+  "name_ko": "네덜란드 로테르담 크랄링언 지구 3DBAG 실측 타일",
+  "description": "Real-world LoD 2.2 3D city building tile from Netherlands 3DBAG OGC Features API (Rotterdam, Netherlands, CC BY 4.0).",
+  "description_ko": "네덜란드 3DBAG 공식 API에서 수집한 실측 LoD2.2 3D 도시 건축 타일 (Rotterdam, Netherlands, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "european_city",
+  "asset_tier": "S",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Rotterdam, Netherlands",
+  "provider": "3DBAG (TU Delft / 3D Geoinformation)",
+  "author": "3D Geoinformation Research Group, TU Delft (3DBAG)",
+  "source_url": "https://3dbag.nl/en/download",
+  "original_download_url": "https://api.3dbag.nl/collections/pand/items?bbox=94800,437600,95300,438100&limit=45",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Rotterdam Kralingen Quarter 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Rotterdam Kralingen Quarter 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "CityJSON/GLB",
+    "vertices": 2394,
+    "triangles": 4109,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -237.343,
+        0,
+        -251.8625
+      ],
+      "max": [
+        237.343,
+        19.819,
+        251.8625
+      ],
+      "size": [
+        474.686,
+        19.819,
+        503.725
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 374,901 B (4,109 tris) -> WEB 73,504 B (4,109 tris, meshopt) / VR 77,764 B (4,109 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "3905b3d17be8d4c2481e7328ef4457e08fd15fb1b185be1f848a513c94bcd9b5",
+  "downloaded_at": "2026-12-27T05:24:10Z",
+  "verified_at": "2026-12-27T05:24:10Z",
+  "tags": [
+    "3dbag",
+    "netherlands",
+    "city",
+    "digital-twin",
+    "cityjson",
+    "lod2",
+    "europe",
+    "cc-by",
+    "도시",
+    "건축",
+    "유럽"
+  ],
+  "preview_image": "assets/city_tile/nl_3dbag_rotterdam_kralingen/preview.png",
+  "turntable_image": "assets/city_tile/nl_3dbag_rotterdam_kralingen/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 28380,
+      "vertices": 1282,
+      "triangles": 1999,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "ff5cfb37f764637b916ca14b2d44ed8306c4b3959ef4a2495ba4d4a0da45de67",
+      "repo_file": "assets/city_tile/nl_3dbag_rotterdam_kralingen/nl_3dbag_rotterdam_kralingen_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_rotterdam_kralingen/nl_3dbag_rotterdam_kralingen_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 296908,
+      "vertices": 12327,
+      "triangles": 4109,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "fdc488112c6654a907f23dff435c629ecfd197227dcd37ebc23b0d0dfe815e38"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 296908,
+      "vertices": 12327,
+      "triangles": 4109,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "fdc488112c6654a907f23dff435c629ecfd197227dcd37ebc23b0d0dfe815e38"
+    },
+    "SOURCE": {
+      "format": "JSON",
+      "file_size": 374901,
+      "vertices": 2394,
+      "triangles": 4109,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "3905b3d17be8d4c2481e7328ef4457e08fd15fb1b185be1f848a513c94bcd9b5"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 77764,
+      "vertices": 12327,
+      "triangles": 4109,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "5081808c0db0ad380bd7abe2c27178c331257a1f9e5db44f9f61e705df7a7445",
+      "repo_file": "assets/city_tile/nl_3dbag_rotterdam_kralingen/nl_3dbag_rotterdam_kralingen_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_rotterdam_kralingen/nl_3dbag_rotterdam_kralingen_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 73504,
+      "vertices": 12327,
+      "triangles": 4109,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "226be03e02711aa171d610fe2aa7b1eabe463d5c7e527842e50212a3a6df20c5",
+      "repo_file": "assets/city_tile/nl_3dbag_rotterdam_kralingen/nl_3dbag_rotterdam_kralingen_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_rotterdam_kralingen/nl_3dbag_rotterdam_kralingen_web.glb"
+    }
+  }
+}

@@ -1,0 +1,154 @@
+{
+  "asset_id": "nl_3dbag_stadskanaal_core",
+  "name": "Stadskanaal Historic Canal Quarter 3DBAG LoD2.2 Tile",
+  "name_ko": "네덜란드 스타츠카날 운하지구 3DBAG 실측 타일",
+  "description": "Real-world LoD 2.2 3D city building tile from Netherlands 3DBAG OGC Features API (Stadskanaal, Netherlands, CC BY 4.0).",
+  "description_ko": "네덜란드 3DBAG 공식 API에서 수집한 실측 LoD2.2 3D 도시 건축 타일 (Stadskanaal, Netherlands, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "european_city",
+  "asset_tier": "S",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Stadskanaal, Netherlands",
+  "provider": "3DBAG (TU Delft / 3D Geoinformation)",
+  "author": "3D Geoinformation Research Group, TU Delft (3DBAG)",
+  "source_url": "https://3dbag.nl/en/download",
+  "original_download_url": "https://api.3dbag.nl/collections/pand/items?bbox=260100,556600,260600,557100&limit=45",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Stadskanaal Historic Canal Quarter 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Stadskanaal Historic Canal Quarter 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "CityJSON/GLB",
+    "vertices": 1562,
+    "triangles": 2659,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -137.7935,
+        0,
+        -179.6305
+      ],
+      "max": [
+        137.7935,
+        22.724,
+        179.6305
+      ],
+      "size": [
+        275.587,
+        22.724,
+        359.261
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 299,880 B (2,659 tris) -> WEB 50,236 B (2,659 tris, meshopt) / VR 53,044 B (2,659 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "887eb5c8b72251b600214fe6abe2d690bc04b5cd79adec54686018fba8a78863",
+  "downloaded_at": "2026-12-27T06:19:12Z",
+  "verified_at": "2026-12-27T06:19:12Z",
+  "tags": [
+    "3dbag",
+    "netherlands",
+    "city",
+    "digital-twin",
+    "cityjson",
+    "lod2",
+    "europe",
+    "cc-by",
+    "도시",
+    "건축",
+    "유럽"
+  ],
+  "preview_image": "assets/city_tile/nl_3dbag_stadskanaal_core/preview.png",
+  "turntable_image": "assets/city_tile/nl_3dbag_stadskanaal_core/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 27484,
+      "vertices": 1207,
+      "triangles": 2000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "4e3de811e7ddcfce193ee70249d3fa75845f3b704ca6a83110ebd2bfd9ce1c61",
+      "repo_file": "assets/city_tile/nl_3dbag_stadskanaal_core/nl_3dbag_stadskanaal_core_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_stadskanaal_core/nl_3dbag_stadskanaal_core_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 192504,
+      "vertices": 7977,
+      "triangles": 2659,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "222dfdbbd8699917c4c10afcae65f1ff54f0b224aeac847d1557d537e832155b"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 192504,
+      "vertices": 7977,
+      "triangles": 2659,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "222dfdbbd8699917c4c10afcae65f1ff54f0b224aeac847d1557d537e832155b"
+    },
+    "SOURCE": {
+      "format": "JSON",
+      "file_size": 299880,
+      "vertices": 1562,
+      "triangles": 2659,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "887eb5c8b72251b600214fe6abe2d690bc04b5cd79adec54686018fba8a78863"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 53044,
+      "vertices": 7977,
+      "triangles": 2659,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "de528e13a854c79fc590a75f07a3bdac593badfb616e674c9d481d916b0e5ef4",
+      "repo_file": "assets/city_tile/nl_3dbag_stadskanaal_core/nl_3dbag_stadskanaal_core_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_stadskanaal_core/nl_3dbag_stadskanaal_core_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 50236,
+      "vertices": 7977,
+      "triangles": 2659,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "34150e6fa3858335a46c25f611889720b9fdec4a1a9779ce0ef42cb34a867a67",
+      "repo_file": "assets/city_tile/nl_3dbag_stadskanaal_core/nl_3dbag_stadskanaal_core_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_stadskanaal_core/nl_3dbag_stadskanaal_core_web.glb"
+    }
+  }
+}

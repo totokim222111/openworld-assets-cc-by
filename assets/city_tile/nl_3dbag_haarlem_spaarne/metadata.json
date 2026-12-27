@@ -1,0 +1,154 @@
+{
+  "asset_id": "nl_3dbag_haarlem_spaarne",
+  "name": "Haarlem Spaarne Riverfront 3DBAG LoD2.2 Tile",
+  "name_ko": "네덜란드 하를럼 스파르너 강변지구 3DBAG 실측 타일",
+  "description": "Real-world LoD 2.2 3D city building tile from Netherlands 3DBAG OGC Features API (Haarlem, Netherlands, CC BY 4.0).",
+  "description_ko": "네덜란드 3DBAG 공식 API에서 수집한 실측 LoD2.2 3D 도시 건축 타일 (Haarlem, Netherlands, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "european_city",
+  "asset_tier": "S",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Haarlem, Netherlands",
+  "provider": "3DBAG (TU Delft / 3D Geoinformation)",
+  "author": "3D Geoinformation Research Group, TU Delft (3DBAG)",
+  "source_url": "https://3dbag.nl/en/download",
+  "original_download_url": "https://api.3dbag.nl/collections/pand/items?bbox=104100,488000,104600,488500&limit=45",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Haarlem Spaarne Riverfront 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Haarlem Spaarne Riverfront 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "CityJSON/GLB",
+    "vertices": 910,
+    "triangles": 1401,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -112.6115,
+        0,
+        -78.995
+      ],
+      "max": [
+        112.6115,
+        9.317,
+        78.995
+      ],
+      "size": [
+        225.223,
+        9.317,
+        157.99
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 236,140 B (1,401 tris) -> WEB 29,196 B (1,401 tris, meshopt) / VR 30,748 B (1,401 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "574bda335c23a2e781093cba86ffc4eddaf54389b8aef627dc4d628963b95281",
+  "downloaded_at": "2026-12-27T05:24:25Z",
+  "verified_at": "2026-12-27T05:24:25Z",
+  "tags": [
+    "3dbag",
+    "netherlands",
+    "city",
+    "digital-twin",
+    "cityjson",
+    "lod2",
+    "europe",
+    "cc-by",
+    "도시",
+    "건축",
+    "유럽"
+  ],
+  "preview_image": "assets/city_tile/nl_3dbag_haarlem_spaarne/preview.png",
+  "turntable_image": "assets/city_tile/nl_3dbag_haarlem_spaarne/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 20324,
+      "vertices": 910,
+      "triangles": 1401,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "e47636c486f499cc5a7c93d0e990dd64ea0a152c6101040eed2aaa767c62b292",
+      "repo_file": "assets/city_tile/nl_3dbag_haarlem_spaarne/nl_3dbag_haarlem_spaarne_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_haarlem_spaarne/nl_3dbag_haarlem_spaarne_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 101928,
+      "vertices": 4203,
+      "triangles": 1401,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "ecc998c35a4dd0da4e38d9cdec21d85ab75ac8d66b4fa84ff50ea266e078e244"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 101928,
+      "vertices": 4203,
+      "triangles": 1401,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "ecc998c35a4dd0da4e38d9cdec21d85ab75ac8d66b4fa84ff50ea266e078e244"
+    },
+    "SOURCE": {
+      "format": "JSON",
+      "file_size": 236140,
+      "vertices": 910,
+      "triangles": 1401,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "574bda335c23a2e781093cba86ffc4eddaf54389b8aef627dc4d628963b95281"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 30748,
+      "vertices": 4203,
+      "triangles": 1401,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "39a6c9098cc435e5a7af3c5849b54c6de11d2c5ba326094257a3875d84fc120a",
+      "repo_file": "assets/city_tile/nl_3dbag_haarlem_spaarne/nl_3dbag_haarlem_spaarne_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_haarlem_spaarne/nl_3dbag_haarlem_spaarne_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 29196,
+      "vertices": 4203,
+      "triangles": 1401,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "af3c23a20cc45b2bdd396d030cb74b9e7dc0a8e35f805ca8fc9118fe5fcce9af",
+      "repo_file": "assets/city_tile/nl_3dbag_haarlem_spaarne/nl_3dbag_haarlem_spaarne_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_haarlem_spaarne/nl_3dbag_haarlem_spaarne_web.glb"
+    }
+  }
+}

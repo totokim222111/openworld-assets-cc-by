@@ -1,0 +1,154 @@
+{
+  "asset_id": "nl_3dbag_buren_fortress",
+  "name": "Buren Historic Orange Fortress Town 3DBAG LoD2.2 Tile",
+  "name_ko": "네덜란드 뷔런 역사 성곽마을 3DBAG 실측 타일",
+  "description": "Real-world LoD 2.2 3D city building tile from Netherlands 3DBAG OGC Features API (Buren, Netherlands, CC BY 4.0).",
+  "description_ko": "네덜란드 3DBAG 공식 API에서 수집한 실측 LoD2.2 3D 도시 건축 타일 (Buren, Netherlands, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "european_city",
+  "asset_tier": "S",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Buren, Netherlands",
+  "provider": "3DBAG (TU Delft / 3D Geoinformation)",
+  "author": "3D Geoinformation Research Group, TU Delft (3DBAG)",
+  "source_url": "https://3dbag.nl/en/download",
+  "original_download_url": "https://api.3dbag.nl/collections/pand/items?bbox=150500,435700,151000,436200&limit=45",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Buren Historic Orange Fortress Town 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Buren Historic Orange Fortress Town 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "CityJSON/GLB",
+    "vertices": 1783,
+    "triangles": 2989,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -183.042,
+        0,
+        -242.8
+      ],
+      "max": [
+        183.042,
+        25.683,
+        242.8
+      ],
+      "size": [
+        366.084,
+        25.683,
+        485.6
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 317,106 B (2,989 tris) -> WEB 54,788 B (2,989 tris, meshopt) / VR 57,932 B (2,989 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "7938dba859db8690e3abda3127bf2b0bd967fc4d0e4dc953ef53fe0b522c4493",
+  "downloaded_at": "2026-12-27T05:25:13Z",
+  "verified_at": "2026-12-27T05:25:13Z",
+  "tags": [
+    "3dbag",
+    "netherlands",
+    "city",
+    "digital-twin",
+    "cityjson",
+    "lod2",
+    "europe",
+    "cc-by",
+    "도시",
+    "건축",
+    "유럽"
+  ],
+  "preview_image": "assets/city_tile/nl_3dbag_buren_fortress/preview.png",
+  "turntable_image": "assets/city_tile/nl_3dbag_buren_fortress/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 28092,
+      "vertices": 1258,
+      "triangles": 2000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "f361286646a96a01771d259fe99a307402a6093b763a4fa83d29b68b704e0e27",
+      "repo_file": "assets/city_tile/nl_3dbag_buren_fortress/nl_3dbag_buren_fortress_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_buren_fortress/nl_3dbag_buren_fortress_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 216260,
+      "vertices": 8967,
+      "triangles": 2989,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "f93d26ce238c225e6df93b7e3aacb1095afa7fa63da304fa81817242293d446b"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 216260,
+      "vertices": 8967,
+      "triangles": 2989,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "f93d26ce238c225e6df93b7e3aacb1095afa7fa63da304fa81817242293d446b"
+    },
+    "SOURCE": {
+      "format": "JSON",
+      "file_size": 317106,
+      "vertices": 1783,
+      "triangles": 2989,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "7938dba859db8690e3abda3127bf2b0bd967fc4d0e4dc953ef53fe0b522c4493"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 57932,
+      "vertices": 8967,
+      "triangles": 2989,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "96dcfc4f0138d6aa55f828f853c73ea5e16ec1ef8c705629193bad2c56d66d07",
+      "repo_file": "assets/city_tile/nl_3dbag_buren_fortress/nl_3dbag_buren_fortress_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_buren_fortress/nl_3dbag_buren_fortress_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 54788,
+      "vertices": 8967,
+      "triangles": 2989,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "ac60547645806693feba0837069778507204ce4c98dbbf29bac85e91688bda80",
+      "repo_file": "assets/city_tile/nl_3dbag_buren_fortress/nl_3dbag_buren_fortress_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_buren_fortress/nl_3dbag_buren_fortress_web.glb"
+    }
+  }
+}

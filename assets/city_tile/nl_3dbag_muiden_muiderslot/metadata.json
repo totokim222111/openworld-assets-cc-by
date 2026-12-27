@@ -1,0 +1,154 @@
+{
+  "asset_id": "nl_3dbag_muiden_muiderslot",
+  "name": "Muiden Muiderslot Castle Town 3DBAG LoD2.2 Tile",
+  "name_ko": "네덜란드 마위던 마위더르슬롯 고성마을 3DBAG 실측 타일",
+  "description": "Real-world LoD 2.2 3D city building tile from Netherlands 3DBAG OGC Features API (Muiden, Netherlands, CC BY 4.0).",
+  "description_ko": "네덜란드 3DBAG 공식 API에서 수집한 실측 LoD2.2 3D 도시 건축 타일 (Muiden, Netherlands, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "european_city",
+  "asset_tier": "S",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Muiden, Netherlands",
+  "provider": "3DBAG (TU Delft / 3D Geoinformation)",
+  "author": "3D Geoinformation Research Group, TU Delft (3DBAG)",
+  "source_url": "https://3dbag.nl/en/download",
+  "original_download_url": "https://api.3dbag.nl/collections/pand/items?bbox=133300,482800,133800,483300&limit=45",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Muiden Muiderslot Castle Town 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Muiden Muiderslot Castle Town 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "CityJSON/GLB",
+    "vertices": 1060,
+    "triangles": 1926,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -103.324,
+        0,
+        -136.275
+      ],
+      "max": [
+        103.324,
+        27.368,
+        136.275
+      ],
+      "size": [
+        206.648,
+        27.368,
+        272.55
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 133,817 B (1,926 tris) -> WEB 37,924 B (1,926 tris, meshopt) / VR 40,004 B (1,926 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "dee32c99aba9ebe212ccae576148cceaf720d9e7632ffa4c1ed2a1392cb79077",
+  "downloaded_at": "2026-12-27T05:25:02Z",
+  "verified_at": "2026-12-27T05:25:02Z",
+  "tags": [
+    "3dbag",
+    "netherlands",
+    "city",
+    "digital-twin",
+    "cityjson",
+    "lod2",
+    "europe",
+    "cc-by",
+    "도시",
+    "건축",
+    "유럽"
+  ],
+  "preview_image": "assets/city_tile/nl_3dbag_muiden_muiderslot/preview.png",
+  "turntable_image": "assets/city_tile/nl_3dbag_muiden_muiderslot/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 25276,
+      "vertices": 1060,
+      "triangles": 1926,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "fcd0cab91de956b6e2fff9fe492621c9b32a70460b5a61b2221aceaa787115fb",
+      "repo_file": "assets/city_tile/nl_3dbag_muiden_muiderslot/nl_3dbag_muiden_muiderslot_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_muiden_muiderslot/nl_3dbag_muiden_muiderslot_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 139728,
+      "vertices": 5778,
+      "triangles": 1926,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "89cfa90d532faf53fa95118704a8470f0ad56ee0288e4d3e7c6729a476f14335"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 139728,
+      "vertices": 5778,
+      "triangles": 1926,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "89cfa90d532faf53fa95118704a8470f0ad56ee0288e4d3e7c6729a476f14335"
+    },
+    "SOURCE": {
+      "format": "JSON",
+      "file_size": 133817,
+      "vertices": 1060,
+      "triangles": 1926,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "dee32c99aba9ebe212ccae576148cceaf720d9e7632ffa4c1ed2a1392cb79077"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 40004,
+      "vertices": 5778,
+      "triangles": 1926,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "c5522491a28b549e2fb4af19955eea3d6db0e28880a23c079642fc8f09f72d45",
+      "repo_file": "assets/city_tile/nl_3dbag_muiden_muiderslot/nl_3dbag_muiden_muiderslot_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_muiden_muiderslot/nl_3dbag_muiden_muiderslot_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 37924,
+      "vertices": 5778,
+      "triangles": 1926,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "982d804deb3a1e8343b783d62a8d97c1e3f399cba3593523c9b7954545bd5647",
+      "repo_file": "assets/city_tile/nl_3dbag_muiden_muiderslot/nl_3dbag_muiden_muiderslot_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_muiden_muiderslot/nl_3dbag_muiden_muiderslot_web.glb"
+    }
+  }
+}

@@ -1,0 +1,154 @@
+{
+  "asset_id": "nl_3dbag_vollehove_oldtown",
+  "name": "Vollenhove Historic Coastal Town 3DBAG LoD2.2 Tile",
+  "name_ko": "네덜란드 폴런호버 역사 해안도시 3DBAG 실측 타일",
+  "description": "Real-world LoD 2.2 3D city building tile from Netherlands 3DBAG OGC Features API (Vollenhove, Netherlands, CC BY 4.0).",
+  "description_ko": "네덜란드 3DBAG 공식 API에서 수집한 실측 LoD2.2 3D 도시 건축 타일 (Vollenhove, Netherlands, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "european_city",
+  "asset_tier": "S",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Vollenhove, Netherlands",
+  "provider": "3DBAG (TU Delft / 3D Geoinformation)",
+  "author": "3D Geoinformation Research Group, TU Delft (3DBAG)",
+  "source_url": "https://3dbag.nl/en/download",
+  "original_download_url": "https://api.3dbag.nl/collections/pand/items?bbox=192700,521400,193200,521900&limit=45",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Vollenhove Historic Coastal Town 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Vollenhove Historic Coastal Town 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "CityJSON/GLB",
+    "vertices": 3355,
+    "triangles": 5855,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -247.686,
+        0,
+        -220.186
+      ],
+      "max": [
+        247.686,
+        32.796,
+        220.186
+      ],
+      "size": [
+        495.372,
+        32.796,
+        440.372
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 457,008 B (5,855 tris) -> WEB 103,320 B (5,855 tris, meshopt) / VR 109,328 B (5,855 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "1741d7e29084f741e3cddc5eb54d8ec1c0860aae1ea84ec8d6e8638a663b11ae",
+  "downloaded_at": "2026-12-27T05:25:42Z",
+  "verified_at": "2026-12-27T05:25:42Z",
+  "tags": [
+    "3dbag",
+    "netherlands",
+    "city",
+    "digital-twin",
+    "cityjson",
+    "lod2",
+    "europe",
+    "cc-by",
+    "도시",
+    "건축",
+    "유럽"
+  ],
+  "preview_image": "assets/city_tile/nl_3dbag_vollehove_oldtown/preview.png",
+  "turntable_image": "assets/city_tile/nl_3dbag_vollehove_oldtown/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 28692,
+      "vertices": 1308,
+      "triangles": 1999,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "6470700fe07cead55d9933a0ef910bd729d39e6c677e2c45b4456d0dfc985c8a",
+      "repo_file": "assets/city_tile/nl_3dbag_vollehove_oldtown/nl_3dbag_vollehove_oldtown_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_vollehove_oldtown/nl_3dbag_vollehove_oldtown_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 422616,
+      "vertices": 17565,
+      "triangles": 5855,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "19e154f9807be8f78b05dfcc1b36c17ce9d2602ee2ecb6e33416187210e499f1"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 422616,
+      "vertices": 17565,
+      "triangles": 5855,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "19e154f9807be8f78b05dfcc1b36c17ce9d2602ee2ecb6e33416187210e499f1"
+    },
+    "SOURCE": {
+      "format": "JSON",
+      "file_size": 457008,
+      "vertices": 3355,
+      "triangles": 5855,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "1741d7e29084f741e3cddc5eb54d8ec1c0860aae1ea84ec8d6e8638a663b11ae"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 109328,
+      "vertices": 17565,
+      "triangles": 5855,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "256c9c4b230be8798f944058a802a4ca319eaaa62bc34a620884cc3216c98fe4",
+      "repo_file": "assets/city_tile/nl_3dbag_vollehove_oldtown/nl_3dbag_vollehove_oldtown_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_vollehove_oldtown/nl_3dbag_vollehove_oldtown_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 103320,
+      "vertices": 17565,
+      "triangles": 5855,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "c5d1b74897e187b3380c0d0d28c7851ff698d26f321b8bd5a2f37447ee452739",
+      "repo_file": "assets/city_tile/nl_3dbag_vollehove_oldtown/nl_3dbag_vollehove_oldtown_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_vollehove_oldtown/nl_3dbag_vollehove_oldtown_web.glb"
+    }
+  }
+}

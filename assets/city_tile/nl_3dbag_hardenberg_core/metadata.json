@@ -1,0 +1,154 @@
+{
+  "asset_id": "nl_3dbag_hardenberg_core",
+  "name": "Hardenberg Historic River Center 3DBAG LoD2.2 Tile",
+  "name_ko": "네덜란드 하르던베르흐 강변도심 3DBAG 실측 타일",
+  "description": "Real-world LoD 2.2 3D city building tile from Netherlands 3DBAG OGC Features API (Hardenberg, Netherlands, CC BY 4.0).",
+  "description_ko": "네덜란드 3DBAG 공식 API에서 수집한 실측 LoD2.2 3D 도시 건축 타일 (Hardenberg, Netherlands, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "european_city",
+  "asset_tier": "S",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Hardenberg, Netherlands",
+  "provider": "3DBAG (TU Delft / 3D Geoinformation)",
+  "author": "3D Geoinformation Research Group, TU Delft (3DBAG)",
+  "source_url": "https://3dbag.nl/en/download",
+  "original_download_url": "https://api.3dbag.nl/collections/pand/items?bbox=238500,510600,239000,511100&limit=45",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Hardenberg Historic River Center 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Hardenberg Historic River Center 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "CityJSON/GLB",
+    "vertices": 1294,
+    "triangles": 2061,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -146.5435,
+        0,
+        -77.087
+      ],
+      "max": [
+        146.5435,
+        20.583,
+        77.087
+      ],
+      "size": [
+        293.087,
+        20.583,
+        154.174
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 275,322 B (2,061 tris) -> WEB 38,812 B (2,061 tris, meshopt) / VR 41,024 B (2,061 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "56b7c717a989b08c99e12a0762270bc23d54da02b6711b955774adf2332b5995",
+  "downloaded_at": "2026-12-27T06:18:54Z",
+  "verified_at": "2026-12-27T06:18:54Z",
+  "tags": [
+    "3dbag",
+    "netherlands",
+    "city",
+    "digital-twin",
+    "cityjson",
+    "lod2",
+    "europe",
+    "cc-by",
+    "도시",
+    "건축",
+    "유럽"
+  ],
+  "preview_image": "assets/city_tile/nl_3dbag_hardenberg_core/preview.png",
+  "turntable_image": "assets/city_tile/nl_3dbag_hardenberg_core/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 27620,
+      "vertices": 1240,
+      "triangles": 1957,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "4dc125f41e759dc8b32f4b9392a381087d7dbe6d32503691b381803959fd175d",
+      "repo_file": "assets/city_tile/nl_3dbag_hardenberg_core/nl_3dbag_hardenberg_core_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_hardenberg_core/nl_3dbag_hardenberg_core_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 149444,
+      "vertices": 6183,
+      "triangles": 2061,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "613c558de0b8cf232fedb60886279f57d71a2538b89e88982144f0e51cb6dc39"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 149444,
+      "vertices": 6183,
+      "triangles": 2061,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "613c558de0b8cf232fedb60886279f57d71a2538b89e88982144f0e51cb6dc39"
+    },
+    "SOURCE": {
+      "format": "JSON",
+      "file_size": 275322,
+      "vertices": 1294,
+      "triangles": 2061,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "56b7c717a989b08c99e12a0762270bc23d54da02b6711b955774adf2332b5995"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 41024,
+      "vertices": 6183,
+      "triangles": 2061,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "f98e06b942aa76618696f6ff272b5ad98ca031a4519c0bb62efaac7fae15bfd4",
+      "repo_file": "assets/city_tile/nl_3dbag_hardenberg_core/nl_3dbag_hardenberg_core_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_hardenberg_core/nl_3dbag_hardenberg_core_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 38812,
+      "vertices": 6183,
+      "triangles": 2061,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "a98ef2fbf54256b603f9dd2cba0019b9ba7871dd0dafe3e9774374112575f304",
+      "repo_file": "assets/city_tile/nl_3dbag_hardenberg_core/nl_3dbag_hardenberg_core_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_hardenberg_core/nl_3dbag_hardenberg_core_web.glb"
+    }
+  }
+}

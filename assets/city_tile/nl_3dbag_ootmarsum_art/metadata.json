@@ -1,0 +1,154 @@
+{
+  "asset_id": "nl_3dbag_ootmarsum_art",
+  "name": "Ootmarsum Medieval Half-Timbered Town 3DBAG LoD2.2 Tile",
+  "name_ko": "네덜란드 오트마르쉼 중세 목조마을 3DBAG 실측 타일",
+  "description": "Real-world LoD 2.2 3D city building tile from Netherlands 3DBAG OGC Features API (Ootmarsum, Netherlands, CC BY 4.0).",
+  "description_ko": "네덜란드 3DBAG 공식 API에서 수집한 실측 LoD2.2 3D 도시 건축 타일 (Ootmarsum, Netherlands, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "european_city",
+  "asset_tier": "S",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Ootmarsum, Netherlands",
+  "provider": "3DBAG (TU Delft / 3D Geoinformation)",
+  "author": "3D Geoinformation Research Group, TU Delft (3DBAG)",
+  "source_url": "https://3dbag.nl/en/download",
+  "original_download_url": "https://api.3dbag.nl/collections/pand/items?bbox=257700,491800,258200,492300&limit=45",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Ootmarsum Medieval Half-Timbered Town 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Ootmarsum Medieval Half-Timbered Town 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "CityJSON/GLB",
+    "vertices": 3093,
+    "triangles": 5439,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -199.843,
+        0,
+        -212.653
+      ],
+      "max": [
+        199.843,
+        73.525,
+        212.653
+      ],
+      "size": [
+        399.686,
+        73.525,
+        425.306
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 430,301 B (5,439 tris) -> WEB 100,476 B (5,439 tris, meshopt) / VR 106,064 B (5,439 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "ab459f678ea2faa44ecb347902586421a13d695abcf34834a46b91fa37d88df5",
+  "downloaded_at": "2026-12-27T06:18:36Z",
+  "verified_at": "2026-12-27T06:18:36Z",
+  "tags": [
+    "3dbag",
+    "netherlands",
+    "city",
+    "digital-twin",
+    "cityjson",
+    "lod2",
+    "europe",
+    "cc-by",
+    "도시",
+    "건축",
+    "유럽"
+  ],
+  "preview_image": "assets/city_tile/nl_3dbag_ootmarsum_art/preview.png",
+  "turntable_image": "assets/city_tile/nl_3dbag_ootmarsum_art/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 28436,
+      "vertices": 1287,
+      "triangles": 1999,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "9cdf4d3721f2d04b4ee22a018fd713eb3919fc0d3281da7c67510e1b71d6e928",
+      "repo_file": "assets/city_tile/nl_3dbag_ootmarsum_art/nl_3dbag_ootmarsum_art_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_ootmarsum_art/nl_3dbag_ootmarsum_art_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 392660,
+      "vertices": 16317,
+      "triangles": 5439,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "de2fa3e7d9afc73cef4979db09141b7fac82c814e8365a84539ea5805287e979"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 392660,
+      "vertices": 16317,
+      "triangles": 5439,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "de2fa3e7d9afc73cef4979db09141b7fac82c814e8365a84539ea5805287e979"
+    },
+    "SOURCE": {
+      "format": "JSON",
+      "file_size": 430301,
+      "vertices": 3093,
+      "triangles": 5439,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "ab459f678ea2faa44ecb347902586421a13d695abcf34834a46b91fa37d88df5"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 106064,
+      "vertices": 16317,
+      "triangles": 5439,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "119bbeea45c1281992291544b2e6280b2db03fa3147cd3e39ef696d618822a00",
+      "repo_file": "assets/city_tile/nl_3dbag_ootmarsum_art/nl_3dbag_ootmarsum_art_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_ootmarsum_art/nl_3dbag_ootmarsum_art_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 100476,
+      "vertices": 16317,
+      "triangles": 5439,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "03bb56383ccd4e980295863300a7e1f5965a999db5ee03d2afc5266d738d5b8a",
+      "repo_file": "assets/city_tile/nl_3dbag_ootmarsum_art/nl_3dbag_ootmarsum_art_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_ootmarsum_art/nl_3dbag_ootmarsum_art_web.glb"
+    }
+  }
+}

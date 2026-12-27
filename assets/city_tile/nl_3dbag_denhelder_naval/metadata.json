@@ -1,0 +1,154 @@
+{
+  "asset_id": "nl_3dbag_denhelder_naval",
+  "name": "Den Helder Willemsoord Naval Dockyard 3DBAG LoD2.2 Tile",
+  "name_ko": "네덜란드 덴헬더르 해군조선소 3DBAG 실측 타일",
+  "description": "Real-world LoD 2.2 3D city building tile from Netherlands 3DBAG OGC Features API (Den Helder, Netherlands, CC BY 4.0).",
+  "description_ko": "네덜란드 3DBAG 공식 API에서 수집한 실측 LoD2.2 3D 도시 건축 타일 (Den Helder, Netherlands, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "european_city",
+  "asset_tier": "S",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Den Helder, Netherlands",
+  "provider": "3DBAG (TU Delft / 3D Geoinformation)",
+  "author": "3D Geoinformation Research Group, TU Delft (3DBAG)",
+  "source_url": "https://3dbag.nl/en/download",
+  "original_download_url": "https://api.3dbag.nl/collections/pand/items?bbox=113500,552600,114000,553100&limit=45",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Den Helder Willemsoord Naval Dockyard 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Den Helder Willemsoord Naval Dockyard 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "CityJSON/GLB",
+    "vertices": 4509,
+    "triangles": 7860,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -268.0835,
+        0,
+        -260.7705
+      ],
+      "max": [
+        268.0835,
+        27.844,
+        260.7705
+      ],
+      "size": [
+        536.167,
+        27.844,
+        521.541
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 539,205 B (7,860 tris) -> WEB 140,804 B (7,860 tris, meshopt) / VR 148,820 B (7,860 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "a869b0e55f9cc1fd8e9979bf239285b32b1b6f1b6ac7fe69b4b1379762514650",
+  "downloaded_at": "2026-12-27T06:15:55Z",
+  "verified_at": "2026-12-27T06:15:55Z",
+  "tags": [
+    "3dbag",
+    "netherlands",
+    "city",
+    "digital-twin",
+    "cityjson",
+    "lod2",
+    "europe",
+    "cc-by",
+    "도시",
+    "건축",
+    "유럽"
+  ],
+  "preview_image": "assets/city_tile/nl_3dbag_denhelder_naval/preview.png",
+  "turntable_image": "assets/city_tile/nl_3dbag_denhelder_naval/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 28392,
+      "vertices": 1284,
+      "triangles": 1997,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "da2601ab8028dafb22e35ad5071245f18bd2fbf753550b0a4101bb60767430ed",
+      "repo_file": "assets/city_tile/nl_3dbag_denhelder_naval/nl_3dbag_denhelder_naval_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_denhelder_naval/nl_3dbag_denhelder_naval_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 566976,
+      "vertices": 23580,
+      "triangles": 7860,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "c0c487d9e0fdd8209fb2e58f74457ddf5f17212fff824c547c075a5944680de9"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 566976,
+      "vertices": 23580,
+      "triangles": 7860,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "c0c487d9e0fdd8209fb2e58f74457ddf5f17212fff824c547c075a5944680de9"
+    },
+    "SOURCE": {
+      "format": "JSON",
+      "file_size": 539205,
+      "vertices": 4509,
+      "triangles": 7860,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "a869b0e55f9cc1fd8e9979bf239285b32b1b6f1b6ac7fe69b4b1379762514650"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 148820,
+      "vertices": 23580,
+      "triangles": 7860,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "c7e0d3b77cef990290d3fcf9c983295c396350e4d3e9a176fbd0d2392b38edc4",
+      "repo_file": "assets/city_tile/nl_3dbag_denhelder_naval/nl_3dbag_denhelder_naval_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_denhelder_naval/nl_3dbag_denhelder_naval_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 140804,
+      "vertices": 23580,
+      "triangles": 7860,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "287056195b87f82ddf6ac498a908b4f7599252885389077c20ac385a88232807",
+      "repo_file": "assets/city_tile/nl_3dbag_denhelder_naval/nl_3dbag_denhelder_naval_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_denhelder_naval/nl_3dbag_denhelder_naval_web.glb"
+    }
+  }
+}

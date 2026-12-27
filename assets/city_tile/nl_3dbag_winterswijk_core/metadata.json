@@ -1,0 +1,154 @@
+{
+  "asset_id": "nl_3dbag_winterswijk_core",
+  "name": "Winterswijk Historic Market Square 3DBAG LoD2.2 Tile",
+  "name_ko": "네덜란드 빈터르스베이크 광장 3DBAG 실측 타일",
+  "description": "Real-world LoD 2.2 3D city building tile from Netherlands 3DBAG OGC Features API (Winterswijk, Netherlands, CC BY 4.0).",
+  "description_ko": "네덜란드 3DBAG 공식 API에서 수집한 실측 LoD2.2 3D 도시 건축 타일 (Winterswijk, Netherlands, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "european_city",
+  "asset_tier": "S",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Winterswijk, Netherlands",
+  "provider": "3DBAG (TU Delft / 3D Geoinformation)",
+  "author": "3D Geoinformation Research Group, TU Delft (3DBAG)",
+  "source_url": "https://3dbag.nl/en/download",
+  "original_download_url": "https://api.3dbag.nl/collections/pand/items?bbox=245800,443100,246300,443600&limit=45",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Winterswijk Historic Market Square 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Winterswijk Historic Market Square 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "CityJSON/GLB",
+    "vertices": 2935,
+    "triangles": 5178,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -278.6,
+        0,
+        -259.1355
+      ],
+      "max": [
+        278.6,
+        50.947,
+        259.1355
+      ],
+      "size": [
+        557.2,
+        50.947,
+        518.271
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 413,402 B (5,178 tris) -> WEB 92,292 B (5,178 tris, meshopt) / VR 97,624 B (5,178 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "b85d3d1483d07cfe1ef03b3958c3cffb43b353a1244681bedaeddd23f880c34a",
+  "downloaded_at": "2026-12-27T06:18:30Z",
+  "verified_at": "2026-12-27T06:18:30Z",
+  "tags": [
+    "3dbag",
+    "netherlands",
+    "city",
+    "digital-twin",
+    "cityjson",
+    "lod2",
+    "europe",
+    "cc-by",
+    "도시",
+    "건축",
+    "유럽"
+  ],
+  "preview_image": "assets/city_tile/nl_3dbag_winterswijk_core/preview.png",
+  "turntable_image": "assets/city_tile/nl_3dbag_winterswijk_core/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 28420,
+      "vertices": 1285,
+      "triangles": 2000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "fecf380d5fe4769ce46723af4d07362c3e6c29629c679ca15b659aaf3a0d5bdd",
+      "repo_file": "assets/city_tile/nl_3dbag_winterswijk_core/nl_3dbag_winterswijk_core_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_winterswijk_core/nl_3dbag_winterswijk_core_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 373872,
+      "vertices": 15534,
+      "triangles": 5178,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "e424950a1bf085e259fb1545b48a90301611c26f61658489bd1a915038445124"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 373872,
+      "vertices": 15534,
+      "triangles": 5178,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "e424950a1bf085e259fb1545b48a90301611c26f61658489bd1a915038445124"
+    },
+    "SOURCE": {
+      "format": "JSON",
+      "file_size": 413402,
+      "vertices": 2935,
+      "triangles": 5178,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "b85d3d1483d07cfe1ef03b3958c3cffb43b353a1244681bedaeddd23f880c34a"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 97624,
+      "vertices": 15534,
+      "triangles": 5178,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "ae2ee21c8c5fb9a92dafcb49b8132d4170ea664abf9accfe46801b0f0d8aeec8",
+      "repo_file": "assets/city_tile/nl_3dbag_winterswijk_core/nl_3dbag_winterswijk_core_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_winterswijk_core/nl_3dbag_winterswijk_core_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 92292,
+      "vertices": 15534,
+      "triangles": 5178,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "6a92157b982c3ce637e39fec04cbac3df605eb39f78d94a4d6b91d683710afef",
+      "repo_file": "assets/city_tile/nl_3dbag_winterswijk_core/nl_3dbag_winterswijk_core_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_winterswijk_core/nl_3dbag_winterswijk_core_web.glb"
+    }
+  }
+}

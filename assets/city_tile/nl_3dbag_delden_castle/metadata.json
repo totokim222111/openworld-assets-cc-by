@@ -1,0 +1,154 @@
+{
+  "asset_id": "nl_3dbag_delden_castle",
+  "name": "Delden Twickel Castle Historic Town 3DBAG LoD2.2 Tile",
+  "name_ko": "네덜란드 델던 트비컬 고성마을 3DBAG 실측 타일",
+  "description": "Real-world LoD 2.2 3D city building tile from Netherlands 3DBAG OGC Features API (Delden, Netherlands, CC BY 4.0).",
+  "description_ko": "네덜란드 3DBAG 공식 API에서 수집한 실측 LoD2.2 3D 도시 건축 타일 (Delden, Netherlands, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "european_city",
+  "asset_tier": "S",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Delden, Netherlands",
+  "provider": "3DBAG (TU Delft / 3D Geoinformation)",
+  "author": "3D Geoinformation Research Group, TU Delft (3DBAG)",
+  "source_url": "https://3dbag.nl/en/download",
+  "original_download_url": "https://api.3dbag.nl/collections/pand/items?bbox=245200,475400,245700,475900&limit=45",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Delden Twickel Castle Historic Town 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Delden Twickel Castle Historic Town 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "CityJSON/GLB",
+    "vertices": 2678,
+    "triangles": 4599,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -263.9715,
+        0,
+        -264.6885
+      ],
+      "max": [
+        263.9715,
+        30.292,
+        264.6885
+      ],
+      "size": [
+        527.943,
+        30.292,
+        529.377
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 390,819 B (4,599 tris) -> WEB 81,244 B (4,599 tris, meshopt) / VR 85,996 B (4,599 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "807c6d0f7f9d83e5aaa186cae31d43a69e4e7e9c1ee98c0573c8f565e8c4fcac",
+  "downloaded_at": "2026-12-27T06:18:40Z",
+  "verified_at": "2026-12-27T06:18:40Z",
+  "tags": [
+    "3dbag",
+    "netherlands",
+    "city",
+    "digital-twin",
+    "cityjson",
+    "lod2",
+    "europe",
+    "cc-by",
+    "도시",
+    "건축",
+    "유럽"
+  ],
+  "preview_image": "assets/city_tile/nl_3dbag_delden_castle/preview.png",
+  "turntable_image": "assets/city_tile/nl_3dbag_delden_castle/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 28812,
+      "vertices": 1318,
+      "triangles": 2000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "f3a02148c0598b868bd9f584d5e46428c8272ee73a680b8b76ea11633aff9951",
+      "repo_file": "assets/city_tile/nl_3dbag_delden_castle/nl_3dbag_delden_castle_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_delden_castle/nl_3dbag_delden_castle_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 332184,
+      "vertices": 13797,
+      "triangles": 4599,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "4eda6a02958829ecfa46532cd9acf40233a3ac3134c62f5bbb02ae73cf91c4a0"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 332184,
+      "vertices": 13797,
+      "triangles": 4599,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "4eda6a02958829ecfa46532cd9acf40233a3ac3134c62f5bbb02ae73cf91c4a0"
+    },
+    "SOURCE": {
+      "format": "JSON",
+      "file_size": 390819,
+      "vertices": 2678,
+      "triangles": 4599,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "807c6d0f7f9d83e5aaa186cae31d43a69e4e7e9c1ee98c0573c8f565e8c4fcac"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 85996,
+      "vertices": 13797,
+      "triangles": 4599,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "6aa4c12a45904c21735812626f071833ea7efd2e35f526ea9b161003898b5b16",
+      "repo_file": "assets/city_tile/nl_3dbag_delden_castle/nl_3dbag_delden_castle_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_delden_castle/nl_3dbag_delden_castle_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 81244,
+      "vertices": 13797,
+      "triangles": 4599,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "175fec1e2cc87e9e4ca0d09bb2433f6ddd7f2e1e5ed0f27eb652d9a113d4186f",
+      "repo_file": "assets/city_tile/nl_3dbag_delden_castle/nl_3dbag_delden_castle_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_delden_castle/nl_3dbag_delden_castle_web.glb"
+    }
+  }
+}

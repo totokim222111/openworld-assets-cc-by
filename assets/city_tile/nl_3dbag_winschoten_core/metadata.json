@@ -1,0 +1,154 @@
+{
+  "asset_id": "nl_3dbag_winschoten_core",
+  "name": "Winschoten Historic Windmill Town 3DBAG LoD2.2 Tile",
+  "name_ko": "네덜란드 빈스호턴 풍차도시 3DBAG 실측 타일",
+  "description": "Real-world LoD 2.2 3D city building tile from Netherlands 3DBAG OGC Features API (Winschoten, Netherlands, CC BY 4.0).",
+  "description_ko": "네덜란드 3DBAG 공식 API에서 수집한 실측 LoD2.2 3D 도시 건축 타일 (Winschoten, Netherlands, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "european_city",
+  "asset_tier": "S",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Winschoten, Netherlands",
+  "provider": "3DBAG (TU Delft / 3D Geoinformation)",
+  "author": "3D Geoinformation Research Group, TU Delft (3DBAG)",
+  "source_url": "https://3dbag.nl/en/download",
+  "original_download_url": "https://api.3dbag.nl/collections/pand/items?bbox=264600,573700,265100,574200&limit=45",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Winschoten Historic Windmill Town 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Winschoten Historic Windmill Town 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "CityJSON/GLB",
+    "vertices": 1906,
+    "triangles": 3178,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -257.161,
+        0,
+        -261.6895
+      ],
+      "max": [
+        257.161,
+        14.153,
+        261.6895
+      ],
+      "size": [
+        514.322,
+        14.153,
+        523.379
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 324,753 B (3,178 tris) -> WEB 56,156 B (3,178 tris, meshopt) / VR 59,480 B (3,178 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "ac69cca6837fdb2279ea611d5fe2666932e705c5f3e2a03674daac2d5598e340",
+  "downloaded_at": "2026-12-27T06:18:57Z",
+  "verified_at": "2026-12-27T06:18:57Z",
+  "tags": [
+    "3dbag",
+    "netherlands",
+    "city",
+    "digital-twin",
+    "cityjson",
+    "lod2",
+    "europe",
+    "cc-by",
+    "도시",
+    "건축",
+    "유럽"
+  ],
+  "preview_image": "assets/city_tile/nl_3dbag_winschoten_core/preview.png",
+  "turntable_image": "assets/city_tile/nl_3dbag_winschoten_core/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 28336,
+      "vertices": 1278,
+      "triangles": 2000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "ded6e53557f7fd2bd47f576c54a90a56b7f73817100929fed1a67e9dca545997",
+      "repo_file": "assets/city_tile/nl_3dbag_winschoten_core/nl_3dbag_winschoten_core_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_winschoten_core/nl_3dbag_winschoten_core_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 229872,
+      "vertices": 9534,
+      "triangles": 3178,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "c0e28441511f406a190c4a9a52e8798f1680d6093577ce8df71aadc75f7adce1"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 229872,
+      "vertices": 9534,
+      "triangles": 3178,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "c0e28441511f406a190c4a9a52e8798f1680d6093577ce8df71aadc75f7adce1"
+    },
+    "SOURCE": {
+      "format": "JSON",
+      "file_size": 324753,
+      "vertices": 1906,
+      "triangles": 3178,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "ac69cca6837fdb2279ea611d5fe2666932e705c5f3e2a03674daac2d5598e340"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 59480,
+      "vertices": 9534,
+      "triangles": 3178,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "beaf33cfc2d7e89412c728147e7755ed489168bb2239b225d5afa2f6476d6cd9",
+      "repo_file": "assets/city_tile/nl_3dbag_winschoten_core/nl_3dbag_winschoten_core_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_winschoten_core/nl_3dbag_winschoten_core_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 56156,
+      "vertices": 9534,
+      "triangles": 3178,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "ebe584538c06c6bbbdfdcc75f602bad9c2c849589b9293f39dc1df04630b85fd",
+      "repo_file": "assets/city_tile/nl_3dbag_winschoten_core/nl_3dbag_winschoten_core_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_winschoten_core/nl_3dbag_winschoten_core_web.glb"
+    }
+  }
+}

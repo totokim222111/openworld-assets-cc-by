@@ -1,0 +1,154 @@
+{
+  "asset_id": "nl_3dbag_hasselt_hanseatic",
+  "name": "Hasselt Hanseatic Canal Town 3DBAG LoD2.2 Tile",
+  "name_ko": "네덜란드 하설트 한자동맹 운하마을 3DBAG 실측 타일",
+  "description": "Real-world LoD 2.2 3D city building tile from Netherlands 3DBAG OGC Features API (Hasselt, Netherlands, CC BY 4.0).",
+  "description_ko": "네덜란드 3DBAG 공식 API에서 수집한 실측 LoD2.2 3D 도시 건축 타일 (Hasselt, Netherlands, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "european_city",
+  "asset_tier": "S",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Hasselt, Netherlands",
+  "provider": "3DBAG (TU Delft / 3D Geoinformation)",
+  "author": "3D Geoinformation Research Group, TU Delft (3DBAG)",
+  "source_url": "https://3dbag.nl/en/download",
+  "original_download_url": "https://api.3dbag.nl/collections/pand/items?bbox=203000,511500,203500,512000&limit=45",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Hasselt Hanseatic Canal Town 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Hasselt Hanseatic Canal Town 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "CityJSON/GLB",
+    "vertices": 1673,
+    "triangles": 2709,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -240.1465,
+        0,
+        -267.824
+      ],
+      "max": [
+        240.1465,
+        9.994,
+        267.824
+      ],
+      "size": [
+        480.293,
+        9.994,
+        535.648
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 294,305 B (2,709 tris) -> WEB 49,692 B (2,709 tris, meshopt) / VR 52,552 B (2,709 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "4d226e3a17a7021ed04ed731d32c8e1077b521f10d536d26938aabc920a089b6",
+  "downloaded_at": "2026-12-27T05:25:34Z",
+  "verified_at": "2026-12-27T05:25:34Z",
+  "tags": [
+    "3dbag",
+    "netherlands",
+    "city",
+    "digital-twin",
+    "cityjson",
+    "lod2",
+    "europe",
+    "cc-by",
+    "도시",
+    "건축",
+    "유럽"
+  ],
+  "preview_image": "assets/city_tile/nl_3dbag_hasselt_hanseatic/preview.png",
+  "turntable_image": "assets/city_tile/nl_3dbag_hasselt_hanseatic/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 28756,
+      "vertices": 1313,
+      "triangles": 2000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "2a50e433a1d03f0966ebf552b11111627680b101ced74b26cf63b28229d2c552",
+      "repo_file": "assets/city_tile/nl_3dbag_hasselt_hanseatic/nl_3dbag_hasselt_hanseatic_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_hasselt_hanseatic/nl_3dbag_hasselt_hanseatic_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 196104,
+      "vertices": 8127,
+      "triangles": 2709,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "66574eeab418992a4825ed6514f0937f79393b0fe5759775c33767d62201f1ae"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 196104,
+      "vertices": 8127,
+      "triangles": 2709,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "66574eeab418992a4825ed6514f0937f79393b0fe5759775c33767d62201f1ae"
+    },
+    "SOURCE": {
+      "format": "JSON",
+      "file_size": 294305,
+      "vertices": 1673,
+      "triangles": 2709,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "4d226e3a17a7021ed04ed731d32c8e1077b521f10d536d26938aabc920a089b6"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 52552,
+      "vertices": 8127,
+      "triangles": 2709,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "166925bf1068e1e44e9b39648ad421e1e02a58cf6bf005574c0c65bd677ab4e8",
+      "repo_file": "assets/city_tile/nl_3dbag_hasselt_hanseatic/nl_3dbag_hasselt_hanseatic_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_hasselt_hanseatic/nl_3dbag_hasselt_hanseatic_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 49692,
+      "vertices": 8127,
+      "triangles": 2709,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "be8d004a5e436d465167381f2564b1b7450405be42ad5c60fcebed379957df37",
+      "repo_file": "assets/city_tile/nl_3dbag_hasselt_hanseatic/nl_3dbag_hasselt_hanseatic_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_hasselt_hanseatic/nl_3dbag_hasselt_hanseatic_web.glb"
+    }
+  }
+}

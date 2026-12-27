@@ -1,0 +1,154 @@
+{
+  "asset_id": "nl_3dbag_boxtel_oldtown",
+  "name": "Boxtel Historic Dommel Center 3DBAG LoD2.2 Tile",
+  "name_ko": "네덜란드 복스텔 역사도심 3DBAG 실측 타일",
+  "description": "Real-world LoD 2.2 3D city building tile from Netherlands 3DBAG OGC Features API (Boxtel, Netherlands, CC BY 4.0).",
+  "description_ko": "네덜란드 3DBAG 공식 API에서 수집한 실측 LoD2.2 3D 도시 건축 타일 (Boxtel, Netherlands, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "european_city",
+  "asset_tier": "S",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Boxtel, Netherlands",
+  "provider": "3DBAG (TU Delft / 3D Geoinformation)",
+  "author": "3D Geoinformation Research Group, TU Delft (3DBAG)",
+  "source_url": "https://3dbag.nl/en/download",
+  "original_download_url": "https://api.3dbag.nl/collections/pand/items?bbox=150500,399900,151000,400400&limit=45",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Boxtel Historic Dommel Center 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Boxtel Historic Dommel Center 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "CityJSON/GLB",
+    "vertices": 2906,
+    "triangles": 5165,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -141.154,
+        0,
+        -110.824
+      ],
+      "max": [
+        141.154,
+        22.255,
+        110.824
+      ],
+      "size": [
+        282.308,
+        22.255,
+        221.648
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 413,766 B (5,165 tris) -> WEB 96,868 B (5,165 tris, meshopt) / VR 102,184 B (5,165 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "9ae175b69ae88928848d008af2e881e56eca09429f869dcb4af8c821aff0bb9f",
+  "downloaded_at": "2026-12-27T06:17:35Z",
+  "verified_at": "2026-12-27T06:17:35Z",
+  "tags": [
+    "3dbag",
+    "netherlands",
+    "city",
+    "digital-twin",
+    "cityjson",
+    "lod2",
+    "europe",
+    "cc-by",
+    "도시",
+    "건축",
+    "유럽"
+  ],
+  "preview_image": "assets/city_tile/nl_3dbag_boxtel_oldtown/preview.png",
+  "turntable_image": "assets/city_tile/nl_3dbag_boxtel_oldtown/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 27840,
+      "vertices": 1238,
+      "triangles": 1998,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "6bfdbb92ba0728d6d1955821fc4450fd5e30868fc4786a680c1788b5c042ee52",
+      "repo_file": "assets/city_tile/nl_3dbag_boxtel_oldtown/nl_3dbag_boxtel_oldtown_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_boxtel_oldtown/nl_3dbag_boxtel_oldtown_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 372936,
+      "vertices": 15495,
+      "triangles": 5165,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "1b5db2dcecefe848b92e165477955db844bccecd4e7f3f530ffef2f35080e74a"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 372936,
+      "vertices": 15495,
+      "triangles": 5165,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "1b5db2dcecefe848b92e165477955db844bccecd4e7f3f530ffef2f35080e74a"
+    },
+    "SOURCE": {
+      "format": "JSON",
+      "file_size": 413766,
+      "vertices": 2906,
+      "triangles": 5165,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "9ae175b69ae88928848d008af2e881e56eca09429f869dcb4af8c821aff0bb9f"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 102184,
+      "vertices": 15495,
+      "triangles": 5165,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "72353a47896456b75228104e89fe137538e505401d56abbe98a404f9a209d2a6",
+      "repo_file": "assets/city_tile/nl_3dbag_boxtel_oldtown/nl_3dbag_boxtel_oldtown_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_boxtel_oldtown/nl_3dbag_boxtel_oldtown_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 96868,
+      "vertices": 15495,
+      "triangles": 5165,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "1ebf0f1637ff11b03794c146ad1f4cd145c156f2632fca7713ebf37a26a7de25",
+      "repo_file": "assets/city_tile/nl_3dbag_boxtel_oldtown/nl_3dbag_boxtel_oldtown_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_boxtel_oldtown/nl_3dbag_boxtel_oldtown_web.glb"
+    }
+  }
+}

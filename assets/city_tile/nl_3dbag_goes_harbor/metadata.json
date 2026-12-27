@@ -1,0 +1,154 @@
+{
+  "asset_id": "nl_3dbag_goes_harbor",
+  "name": "Goes Historic City Harbor 3DBAG LoD2.2 Tile",
+  "name_ko": "네덜란드 후스 역사 도심항구 3DBAG 실측 타일",
+  "description": "Real-world LoD 2.2 3D city building tile from Netherlands 3DBAG OGC Features API (Goes, Netherlands, CC BY 4.0).",
+  "description_ko": "네덜란드 3DBAG 공식 API에서 수집한 실측 LoD2.2 3D 도시 건축 타일 (Goes, Netherlands, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "european_city",
+  "asset_tier": "S",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Goes, Netherlands",
+  "provider": "3DBAG (TU Delft / 3D Geoinformation)",
+  "author": "3D Geoinformation Research Group, TU Delft (3DBAG)",
+  "source_url": "https://3dbag.nl/en/download",
+  "original_download_url": "https://api.3dbag.nl/collections/pand/items?bbox=51100,391500,51600,392000&limit=45",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Goes Historic City Harbor 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Goes Historic City Harbor 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "CityJSON/GLB",
+    "vertices": 1092,
+    "triangles": 1685,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -255.97,
+        0,
+        -250.611
+      ],
+      "max": [
+        255.97,
+        17.649,
+        250.611
+      ],
+      "size": [
+        511.94,
+        17.649,
+        501.222
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 250,097 B (1,685 tris) -> WEB 31,072 B (1,685 tris, meshopt) / VR 32,908 B (1,685 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "2c35ef2b2d6d99702d08369d1667d8cb742fda22488056b2169051907456ae7d",
+  "downloaded_at": "2026-12-27T05:25:57Z",
+  "verified_at": "2026-12-27T05:25:57Z",
+  "tags": [
+    "3dbag",
+    "netherlands",
+    "city",
+    "digital-twin",
+    "cityjson",
+    "lod2",
+    "europe",
+    "cc-by",
+    "도시",
+    "건축",
+    "유럽"
+  ],
+  "preview_image": "assets/city_tile/nl_3dbag_goes_harbor/preview.png",
+  "turntable_image": "assets/city_tile/nl_3dbag_goes_harbor/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 24216,
+      "vertices": 1092,
+      "triangles": 1685,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "4ecdc27df5b140ed82e88f17291e6402709ae353eeff211bfa95e8eebdde1df4",
+      "repo_file": "assets/city_tile/nl_3dbag_goes_harbor/nl_3dbag_goes_harbor_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_goes_harbor/nl_3dbag_goes_harbor_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 122376,
+      "vertices": 5055,
+      "triangles": 1685,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "5d44bf4df5f761175c3b6d944ed9ee84b60a57bd8063d3a5dfa0871688a0bb37"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 122376,
+      "vertices": 5055,
+      "triangles": 1685,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "5d44bf4df5f761175c3b6d944ed9ee84b60a57bd8063d3a5dfa0871688a0bb37"
+    },
+    "SOURCE": {
+      "format": "JSON",
+      "file_size": 250097,
+      "vertices": 1092,
+      "triangles": 1685,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "2c35ef2b2d6d99702d08369d1667d8cb742fda22488056b2169051907456ae7d"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 32908,
+      "vertices": 5055,
+      "triangles": 1685,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "6eceec70e792d2cc3e67adfba9cc1d97182c08ee4c72830ce6917536bf03a974",
+      "repo_file": "assets/city_tile/nl_3dbag_goes_harbor/nl_3dbag_goes_harbor_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_goes_harbor/nl_3dbag_goes_harbor_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 31072,
+      "vertices": 5055,
+      "triangles": 1685,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "52611a4dcc3373832674f83cafc970b325f818623252bb8210fe6caf3856dc10",
+      "repo_file": "assets/city_tile/nl_3dbag_goes_harbor/nl_3dbag_goes_harbor_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_goes_harbor/nl_3dbag_goes_harbor_web.glb"
+    }
+  }
+}

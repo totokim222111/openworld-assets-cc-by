@@ -1,0 +1,154 @@
+{
+  "asset_id": "nl_3dbag_oudbeijerland_core",
+  "name": "Oud-Beijerland Historic Market Quarter 3DBAG LoD2.2 Tile",
+  "name_ko": "네덜란드 아우트베이어를란트 역사지구 3DBAG 실측 타일",
+  "description": "Real-world LoD 2.2 3D city building tile from Netherlands 3DBAG OGC Features API (Oud-Beijerland, Netherlands, CC BY 4.0).",
+  "description_ko": "네덜란드 3DBAG 공식 API에서 수집한 실측 LoD2.2 3D 도시 건축 타일 (Oud-Beijerland, Netherlands, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "european_city",
+  "asset_tier": "S",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Oud-Beijerland, Netherlands",
+  "provider": "3DBAG (TU Delft / 3D Geoinformation)",
+  "author": "3D Geoinformation Research Group, TU Delft (3DBAG)",
+  "source_url": "https://3dbag.nl/en/download",
+  "original_download_url": "https://api.3dbag.nl/collections/pand/items?bbox=87600,426500,88100,427000&limit=45",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Oud-Beijerland Historic Market Quarter 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Oud-Beijerland Historic Market Quarter 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "CityJSON/GLB",
+    "vertices": 5437,
+    "triangles": 9767,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -297.503,
+        0,
+        -289.224
+      ],
+      "max": [
+        297.503,
+        23.406,
+        289.224
+      ],
+      "size": [
+        595.006,
+        23.406,
+        578.448
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 646,696 B (9,767 tris) -> WEB 170,380 B (9,767 tris, meshopt) / VR 180,296 B (9,767 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "96242e63aa83e18a945295648c2b9583791e6b4d7e82db572ddd444de40d0f00",
+  "downloaded_at": "2026-12-27T05:26:05Z",
+  "verified_at": "2026-12-27T05:26:05Z",
+  "tags": [
+    "3dbag",
+    "netherlands",
+    "city",
+    "digital-twin",
+    "cityjson",
+    "lod2",
+    "europe",
+    "cc-by",
+    "도시",
+    "건축",
+    "유럽"
+  ],
+  "preview_image": "assets/city_tile/nl_3dbag_oudbeijerland_core/preview.png",
+  "turntable_image": "assets/city_tile/nl_3dbag_oudbeijerland_core/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 28512,
+      "vertices": 1294,
+      "triangles": 1998,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "a1dc54f4436aeac4a736ef1ead6bff60bcd9790963182a3c2c23e95cae600f79",
+      "repo_file": "assets/city_tile/nl_3dbag_oudbeijerland_core/nl_3dbag_oudbeijerland_core_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_oudbeijerland_core/nl_3dbag_oudbeijerland_core_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 704280,
+      "vertices": 29301,
+      "triangles": 9767,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "e00f571ec8312a5d3974b92b4d68a726e25fc453270c79a9cadc8ff3106f288c"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 704280,
+      "vertices": 29301,
+      "triangles": 9767,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "e00f571ec8312a5d3974b92b4d68a726e25fc453270c79a9cadc8ff3106f288c"
+    },
+    "SOURCE": {
+      "format": "JSON",
+      "file_size": 646696,
+      "vertices": 5437,
+      "triangles": 9767,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "96242e63aa83e18a945295648c2b9583791e6b4d7e82db572ddd444de40d0f00"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 180296,
+      "vertices": 29301,
+      "triangles": 9767,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "b379b39134fc1d2368681f854b1a4e070d9a735455ef9b8bcd4433c5a66c14e8",
+      "repo_file": "assets/city_tile/nl_3dbag_oudbeijerland_core/nl_3dbag_oudbeijerland_core_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_oudbeijerland_core/nl_3dbag_oudbeijerland_core_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 170380,
+      "vertices": 29301,
+      "triangles": 9767,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "074c3ea96d7f5d7fbb9c8025af34490aac290f6b583cca8de1a38cae2fe2079d",
+      "repo_file": "assets/city_tile/nl_3dbag_oudbeijerland_core/nl_3dbag_oudbeijerland_core_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_oudbeijerland_core/nl_3dbag_oudbeijerland_core_web.glb"
+    }
+  }
+}

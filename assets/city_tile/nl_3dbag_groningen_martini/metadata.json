@@ -1,0 +1,154 @@
+{
+  "asset_id": "nl_3dbag_groningen_martini",
+  "name": "Groningen Martinitoren Historic Core 3DBAG LoD2.2 Tile",
+  "name_ko": "네덜란드 흐로닝언 마르티니탑 구도심 3DBAG 실측 타일",
+  "description": "Real-world LoD 2.2 3D city building tile from Netherlands 3DBAG OGC Features API (Groningen, Netherlands, CC BY 4.0).",
+  "description_ko": "네덜란드 3DBAG 공식 API에서 수집한 실측 LoD2.2 3D 도시 건축 타일 (Groningen, Netherlands, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "european_city",
+  "asset_tier": "S",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Groningen, Netherlands",
+  "provider": "3DBAG (TU Delft / 3D Geoinformation)",
+  "author": "3D Geoinformation Research Group, TU Delft (3DBAG)",
+  "source_url": "https://3dbag.nl/en/download",
+  "original_download_url": "https://api.3dbag.nl/collections/pand/items?bbox=233800,582000,234300,582500&limit=45",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Groningen Martinitoren Historic Core 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Groningen Martinitoren Historic Core 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "CityJSON/GLB",
+    "vertices": 2492,
+    "triangles": 4290,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -255.1475,
+        0,
+        -248.4675
+      ],
+      "max": [
+        255.1475,
+        43.015,
+        248.4675
+      ],
+      "size": [
+        510.295,
+        43.015,
+        496.935
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 381,031 B (4,290 tris) -> WEB 77,856 B (4,290 tris, meshopt) / VR 82,300 B (4,290 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "206bf096259c4f2f4e9b0587cffed55e55b6ac8817dd91e5db1154f70e14be03",
+  "downloaded_at": "2026-12-27T05:24:33Z",
+  "verified_at": "2026-12-27T05:24:33Z",
+  "tags": [
+    "3dbag",
+    "netherlands",
+    "city",
+    "digital-twin",
+    "cityjson",
+    "lod2",
+    "europe",
+    "cc-by",
+    "도시",
+    "건축",
+    "유럽"
+  ],
+  "preview_image": "assets/city_tile/nl_3dbag_groningen_martini/preview.png",
+  "turntable_image": "assets/city_tile/nl_3dbag_groningen_martini/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 28332,
+      "vertices": 1278,
+      "triangles": 2000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "46861a117b2a0325ecfe3e97a45d444c74b024755a43b71043207d9493ffe811",
+      "repo_file": "assets/city_tile/nl_3dbag_groningen_martini/nl_3dbag_groningen_martini_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_groningen_martini/nl_3dbag_groningen_martini_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 309932,
+      "vertices": 12870,
+      "triangles": 4290,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "016f97fc27a1dc7282ce89119f510286ba2bea0f6081815bccf4810d609000ee"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 309932,
+      "vertices": 12870,
+      "triangles": 4290,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "016f97fc27a1dc7282ce89119f510286ba2bea0f6081815bccf4810d609000ee"
+    },
+    "SOURCE": {
+      "format": "JSON",
+      "file_size": 381031,
+      "vertices": 2492,
+      "triangles": 4290,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "206bf096259c4f2f4e9b0587cffed55e55b6ac8817dd91e5db1154f70e14be03"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 82300,
+      "vertices": 12870,
+      "triangles": 4290,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "cce15fac1ba0d1d3b5f06ce7a4bc563aa139b24b0c382b9e4d263f2405e0a639",
+      "repo_file": "assets/city_tile/nl_3dbag_groningen_martini/nl_3dbag_groningen_martini_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_groningen_martini/nl_3dbag_groningen_martini_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 77856,
+      "vertices": 12870,
+      "triangles": 4290,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "806c2565b0a56692873b2de3f0e8d48a9244fc5ea16740425c2b0799f8603976",
+      "repo_file": "assets/city_tile/nl_3dbag_groningen_martini/nl_3dbag_groningen_martini_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_groningen_martini/nl_3dbag_groningen_martini_web.glb"
+    }
+  }
+}

@@ -1,0 +1,154 @@
+{
+  "asset_id": "nl_3dbag_hattem_hanseatic",
+  "name": "Hattem Hanseatic Walled Town 3DBAG LoD2.2 Tile",
+  "name_ko": "네덜란드 하텀 한자동맹 성벽마을 3DBAG 실측 타일",
+  "description": "Real-world LoD 2.2 3D city building tile from Netherlands 3DBAG OGC Features API (Hattem, Netherlands, CC BY 4.0).",
+  "description_ko": "네덜란드 3DBAG 공식 API에서 수집한 실측 LoD2.2 3D 도시 건축 타일 (Hattem, Netherlands, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "european_city",
+  "asset_tier": "S",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Hattem, Netherlands",
+  "provider": "3DBAG (TU Delft / 3D Geoinformation)",
+  "author": "3D Geoinformation Research Group, TU Delft (3DBAG)",
+  "source_url": "https://3dbag.nl/en/download",
+  "original_download_url": "https://api.3dbag.nl/collections/pand/items?bbox=200600,498500,201100,499000&limit=45",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Hattem Hanseatic Walled Town 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Hattem Hanseatic Walled Town 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "CityJSON/GLB",
+    "vertices": 1642,
+    "triangles": 2738,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -31.603,
+        0,
+        -249.7385
+      ],
+      "max": [
+        31.603,
+        14.62,
+        249.7385
+      ],
+      "size": [
+        63.206,
+        14.62,
+        499.477
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 304,027 B (2,738 tris) -> WEB 50,116 B (2,738 tris, meshopt) / VR 53,000 B (2,738 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "b78f2714c396848e10d10a8af24c54fdffc656841d3cfe5177207417acbeb435",
+  "downloaded_at": "2026-12-27T05:25:31Z",
+  "verified_at": "2026-12-27T05:25:31Z",
+  "tags": [
+    "3dbag",
+    "netherlands",
+    "city",
+    "digital-twin",
+    "cityjson",
+    "lod2",
+    "europe",
+    "cc-by",
+    "도시",
+    "건축",
+    "유럽"
+  ],
+  "preview_image": "assets/city_tile/nl_3dbag_hattem_hanseatic/preview.png",
+  "turntable_image": "assets/city_tile/nl_3dbag_hattem_hanseatic/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 28180,
+      "vertices": 1265,
+      "triangles": 2000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "6c2542a91602176274b44d5f17240697d267e7cd1a178f1359a6e1b61dbec7bf",
+      "repo_file": "assets/city_tile/nl_3dbag_hattem_hanseatic/nl_3dbag_hattem_hanseatic_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_hattem_hanseatic/nl_3dbag_hattem_hanseatic_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 198192,
+      "vertices": 8214,
+      "triangles": 2738,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "0b95c922beeab16efbed98def0a0afb2d7f75091a916a458419cb17f77b4a764"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 198192,
+      "vertices": 8214,
+      "triangles": 2738,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "0b95c922beeab16efbed98def0a0afb2d7f75091a916a458419cb17f77b4a764"
+    },
+    "SOURCE": {
+      "format": "JSON",
+      "file_size": 304027,
+      "vertices": 1642,
+      "triangles": 2738,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "b78f2714c396848e10d10a8af24c54fdffc656841d3cfe5177207417acbeb435"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 53000,
+      "vertices": 8214,
+      "triangles": 2738,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "0596d6d654a1f0d0bfd27d70f416619b0679186ba58dec563f6d1a332feaf2a4",
+      "repo_file": "assets/city_tile/nl_3dbag_hattem_hanseatic/nl_3dbag_hattem_hanseatic_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_hattem_hanseatic/nl_3dbag_hattem_hanseatic_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 50116,
+      "vertices": 8214,
+      "triangles": 2738,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "89777b5fe2287942258fad21b5aec996aaba1c8d817b330851a53b05f894cf57",
+      "repo_file": "assets/city_tile/nl_3dbag_hattem_hanseatic/nl_3dbag_hattem_hanseatic_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_hattem_hanseatic/nl_3dbag_hattem_hanseatic_web.glb"
+    }
+  }
+}

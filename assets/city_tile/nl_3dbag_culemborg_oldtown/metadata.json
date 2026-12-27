@@ -1,0 +1,154 @@
+{
+  "asset_id": "nl_3dbag_culemborg_oldtown",
+  "name": "Culemborg Historic Market Town 3DBAG LoD2.2 Tile",
+  "name_ko": "네덜란드 퀼럼보르흐 역사 구도심 3DBAG 실측 타일",
+  "description": "Real-world LoD 2.2 3D city building tile from Netherlands 3DBAG OGC Features API (Culemborg, Netherlands, CC BY 4.0).",
+  "description_ko": "네덜란드 3DBAG 공식 API에서 수집한 실측 LoD2.2 3D 도시 건축 타일 (Culemborg, Netherlands, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "european_city",
+  "asset_tier": "S",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Culemborg, Netherlands",
+  "provider": "3DBAG (TU Delft / 3D Geoinformation)",
+  "author": "3D Geoinformation Research Group, TU Delft (3DBAG)",
+  "source_url": "https://3dbag.nl/en/download",
+  "original_download_url": "https://api.3dbag.nl/collections/pand/items?bbox=143600,440700,144100,441200&limit=45",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Culemborg Historic Market Town 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Culemborg Historic Market Town 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "CityJSON/GLB",
+    "vertices": 2924,
+    "triangles": 5091,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -236.1185,
+        0,
+        -263.719
+      ],
+      "max": [
+        236.1185,
+        22.146,
+        263.719
+      ],
+      "size": [
+        472.237,
+        22.146,
+        527.438
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 412,173 B (5,091 tris) -> WEB 92,392 B (5,091 tris, meshopt) / VR 97,636 B (5,091 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "34c11645a3fec54334c4fc8784af31d51a88306db8e98817cd64dc32e058d57f",
+  "downloaded_at": "2026-12-27T05:25:09Z",
+  "verified_at": "2026-12-27T05:25:09Z",
+  "tags": [
+    "3dbag",
+    "netherlands",
+    "city",
+    "digital-twin",
+    "cityjson",
+    "lod2",
+    "europe",
+    "cc-by",
+    "도시",
+    "건축",
+    "유럽"
+  ],
+  "preview_image": "assets/city_tile/nl_3dbag_culemborg_oldtown/preview.png",
+  "turntable_image": "assets/city_tile/nl_3dbag_culemborg_oldtown/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 28564,
+      "vertices": 1297,
+      "triangles": 2000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "f52b704c8a3a71bc549aa02cabef9ba93a22ec674ea3c63bb3a3ee123e7d2a1d",
+      "repo_file": "assets/city_tile/nl_3dbag_culemborg_oldtown/nl_3dbag_culemborg_oldtown_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_culemborg_oldtown/nl_3dbag_culemborg_oldtown_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 367608,
+      "vertices": 15273,
+      "triangles": 5091,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "135c207fe7680a6f9f7100e599ea6de48c849f4c6672ef26282260859cb22498"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 367608,
+      "vertices": 15273,
+      "triangles": 5091,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "135c207fe7680a6f9f7100e599ea6de48c849f4c6672ef26282260859cb22498"
+    },
+    "SOURCE": {
+      "format": "JSON",
+      "file_size": 412173,
+      "vertices": 2924,
+      "triangles": 5091,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "34c11645a3fec54334c4fc8784af31d51a88306db8e98817cd64dc32e058d57f"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 97636,
+      "vertices": 15273,
+      "triangles": 5091,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "fd42291de2b2b645535494f321ff2d86647efc31442d73fb7d515db7c32d67f1",
+      "repo_file": "assets/city_tile/nl_3dbag_culemborg_oldtown/nl_3dbag_culemborg_oldtown_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_culemborg_oldtown/nl_3dbag_culemborg_oldtown_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 92392,
+      "vertices": 15273,
+      "triangles": 5091,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "6bff3c03b0c776be627114a5c0d35117cd3bfb2bda7c69379bd5f16522ebcfea",
+      "repo_file": "assets/city_tile/nl_3dbag_culemborg_oldtown/nl_3dbag_culemborg_oldtown_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_culemborg_oldtown/nl_3dbag_culemborg_oldtown_web.glb"
+    }
+  }
+}

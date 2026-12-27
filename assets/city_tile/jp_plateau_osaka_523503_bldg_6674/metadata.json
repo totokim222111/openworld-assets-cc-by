@@ -1,0 +1,153 @@
+{
+  "asset_id": "jp_plateau_osaka_523503_bldg_6674",
+  "name": "Osaka PLATEAU 3D City Tile — 523503_bldg_6674 (LoD2)",
+  "name_ko": "일본 국토교통성 PLATEAU 3D 도시 타일 — 오사카 523503_bldg_6674 (LoD2)",
+  "description": "Official Japan MLIT Project PLATEAU real-world 3D city model (Osaka, LoD2, mesh 523503_bldg_6674). Licensed under CC BY 4.0.",
+  "description_ko": "일본 국토교통성 Project PLATEAU 공식 실측 3D 도시 모델 타일 (오사카, LoD2, 메쉬 523503_bldg_6674, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "japanese_city",
+  "asset_tier": "S",
+  "country": "JP",
+  "region": "Asia",
+  "location": "Osaka, Japan",
+  "provider": "Japan MLIT Project PLATEAU (国土交通省)",
+  "author": "Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU)",
+  "source_url": "https://www.geospatial.jp/ckan/dataset/plateau-27100-osaka-shi-2020",
+  "original_download_url": "https://gsic-opendata.s3.ap-northeast-1.amazonaws.com/national-gov/mlit/city-bureau/3d-city-model/2020/plateau-27100-osaka-shi-2020/27100_osaka-shi_2020_obj_3_op.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://www.mlit.go.jp/plateau/site-policy/",
+  "copyright_notice": "'Osaka PLATEAU 3D City Tile — 523503_bldg_6674 (LoD2)' by Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU) (Japan MLIT Project PLATEAU (国土交通省), https://www.geospatial.jp/ckan/dataset/plateau-27100-osaka-shi-2020) is licensed under CC BY 4.0 (https://www.mlit.go.jp/plateau/site-policy/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Osaka PLATEAU 3D City Tile — 523503_bldg_6674 (LoD2)' by Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU) (Japan MLIT Project PLATEAU (国土交通省), https://www.geospatial.jp/ckan/dataset/plateau-27100-osaka-shi-2020) is licensed under CC BY 4.0 (https://www.mlit.go.jp/plateau/site-policy/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "OBJ/GLB",
+    "vertices": 215840,
+    "triangles": 296588,
+    "materials": 2743,
+    "texture_resolution": 8192,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -1145.9414,
+        0,
+        -1138.1963
+      ],
+      "max": [
+        1145.9414,
+        101.0287,
+        1138.1963
+      ],
+      "size": [
+        2291.8828,
+        101.0287,
+        2276.3926
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 95.0,
+    "game_ready_score": 60.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 19,636,446 B (296,588 tris) -> WEB 31,752,628 B (296,376 tris, meshopt) / VR 24,216,040 B (296,376 tris, 2743 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "df07645dacacb2a40a468d10537fcd093060d0f718427e25576e9ca2cf952c83",
+  "downloaded_at": "2026-12-27T05:52:08Z",
+  "verified_at": "2026-12-27T05:52:08Z",
+  "tags": [
+    "japan",
+    "osaka",
+    "plateau",
+    "mlit",
+    "city",
+    "digital-twin",
+    "urban",
+    "cc-by",
+    "일본",
+    "오사카",
+    "도시",
+    "건축"
+  ],
+  "preview_image": "assets/city_tile/jp_plateau_osaka_523503_bldg_6674/preview.png",
+  "turntable_image": "assets/city_tile/jp_plateau_osaka_523503_bldg_6674/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 1229828,
+      "vertices": 38123,
+      "triangles": 128568,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "a62b1a6a4d52ea1e77913dd13832e05a7d96790eda75ef46a1401ad7f4e694ab",
+      "repo_file": "assets/city_tile/jp_plateau_osaka_523503_bldg_6674/jp_plateau_osaka_523503_bldg_6674_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_osaka_523503_bldg_6674/jp_plateau_osaka_523503_bldg_6674_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 65583764,
+      "vertices": 889764,
+      "triangles": 296588,
+      "draw_calls": 2743,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "130bfb118ac1a3a1d71be7851dc951aa4793622fda189163f1f7a9cd0bf8b9f2"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 96368452,
+      "vertices": 889764,
+      "triangles": 296588,
+      "draw_calls": 2743,
+      "texture_max_res": 8192,
+      "compression": "none",
+      "checksum": "7b518e7594e5de65896796eccb2fd637bb03310a42d2615aa4687a027de5c867"
+    },
+    "SOURCE": {
+      "format": "OBJ",
+      "file_size": 19636446,
+      "vertices": 215840,
+      "triangles": 296588,
+      "draw_calls": 2743,
+      "texture_max_res": 8192,
+      "compression": "original",
+      "checksum": "df07645dacacb2a40a468d10537fcd093060d0f718427e25576e9ca2cf952c83"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 24216040,
+      "vertices": 316849,
+      "triangles": 296376,
+      "draw_calls": 2743,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "fb4e2e9cd769007f0a2500ceeca600d9ee68eafcd4358ef674d7c84b7723a868",
+      "download_url": "https://github.com/totokim222111/openworld-assets-cc-by/releases/download/assets-cc_by-v1/jp_plateau_osaka_523503_bldg_6674_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 31752628,
+      "vertices": 316849,
+      "triangles": 296376,
+      "draw_calls": 2743,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "3b924dc26fbcd30641ddeb2a884f5fcc92aba71a97577d28efe0d5576a403559",
+      "download_url": "https://github.com/totokim222111/openworld-assets-cc-by/releases/download/assets-cc_by-v1/jp_plateau_osaka_523503_bldg_6674_web.glb"
+    }
+  }
+}

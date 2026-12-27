@@ -1,0 +1,154 @@
+{
+  "asset_id": "nl_3dbag_ijsselstein_oldtown",
+  "name": "IJsselstein Medieval Walled Town 3DBAG LoD2.2 Tile",
+  "name_ko": "네덜란드 에이설스테인 중세 성벽도시 3DBAG 실측 타일",
+  "description": "Real-world LoD 2.2 3D city building tile from Netherlands 3DBAG OGC Features API (IJsselstein, Netherlands, CC BY 4.0).",
+  "description_ko": "네덜란드 3DBAG 공식 API에서 수집한 실측 LoD2.2 3D 도시 건축 타일 (IJsselstein, Netherlands, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "european_city",
+  "asset_tier": "S",
+  "country": "NL",
+  "region": "Europe",
+  "location": "IJsselstein, Netherlands",
+  "provider": "3DBAG (TU Delft / 3D Geoinformation)",
+  "author": "3D Geoinformation Research Group, TU Delft (3DBAG)",
+  "source_url": "https://3dbag.nl/en/download",
+  "original_download_url": "https://api.3dbag.nl/collections/pand/items?bbox=131200,447800,131700,448300&limit=45",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'IJsselstein Medieval Walled Town 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'IJsselstein Medieval Walled Town 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "CityJSON/GLB",
+    "vertices": 1364,
+    "triangles": 2171,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -250.4755,
+        0,
+        -247.7975
+      ],
+      "max": [
+        250.4755,
+        15.749,
+        247.7975
+      ],
+      "size": [
+        500.951,
+        15.749,
+        495.595
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 259,669 B (2,171 tris) -> WEB 40,060 B (2,171 tris, meshopt) / VR 42,376 B (2,171 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "b32479903bcdc94f2fbf1cf0476025cc6addb335033e51d558c4fefe300e3c0e",
+  "downloaded_at": "2026-12-27T05:26:17Z",
+  "verified_at": "2026-12-27T05:26:17Z",
+  "tags": [
+    "3dbag",
+    "netherlands",
+    "city",
+    "digital-twin",
+    "cityjson",
+    "lod2",
+    "europe",
+    "cc-by",
+    "도시",
+    "건축",
+    "유럽"
+  ],
+  "preview_image": "assets/city_tile/nl_3dbag_ijsselstein_oldtown/preview.png",
+  "turntable_image": "assets/city_tile/nl_3dbag_ijsselstein_oldtown/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 28096,
+      "vertices": 1258,
+      "triangles": 2000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "a72f4051340bc5fded1a6c52f72c4aa6bdf10bc5f06c48a15a3f200dcd8de63d",
+      "repo_file": "assets/city_tile/nl_3dbag_ijsselstein_oldtown/nl_3dbag_ijsselstein_oldtown_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_ijsselstein_oldtown/nl_3dbag_ijsselstein_oldtown_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 157368,
+      "vertices": 6513,
+      "triangles": 2171,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "dbc81418f58be84975b39858c045fe0f2b53b4debb2c68069c0ffc5a2f1b798d"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 157368,
+      "vertices": 6513,
+      "triangles": 2171,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "dbc81418f58be84975b39858c045fe0f2b53b4debb2c68069c0ffc5a2f1b798d"
+    },
+    "SOURCE": {
+      "format": "JSON",
+      "file_size": 259669,
+      "vertices": 1364,
+      "triangles": 2171,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "b32479903bcdc94f2fbf1cf0476025cc6addb335033e51d558c4fefe300e3c0e"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 42376,
+      "vertices": 6513,
+      "triangles": 2171,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "b41da8d9b8a87f0b8d0e4ea82dab9dfa57be0dbe1df5bf50a118bec8d62645cb",
+      "repo_file": "assets/city_tile/nl_3dbag_ijsselstein_oldtown/nl_3dbag_ijsselstein_oldtown_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_ijsselstein_oldtown/nl_3dbag_ijsselstein_oldtown_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 40060,
+      "vertices": 6513,
+      "triangles": 2171,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "c5bb17c9d015017fa1029020b7841fefae8da2104181aa2fb29370b0beab7f97",
+      "repo_file": "assets/city_tile/nl_3dbag_ijsselstein_oldtown/nl_3dbag_ijsselstein_oldtown_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_ijsselstein_oldtown/nl_3dbag_ijsselstein_oldtown_web.glb"
+    }
+  }
+}

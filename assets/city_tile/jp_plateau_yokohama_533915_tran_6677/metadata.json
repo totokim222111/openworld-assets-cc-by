@@ -1,0 +1,155 @@
+{
+  "asset_id": "jp_plateau_yokohama_533915_tran_6677",
+  "name": "Yokohama PLATEAU 3D City Tile — 533915_tran_6677 (LoD1)",
+  "name_ko": "일본 국토교통성 PLATEAU 3D 도시 타일 — 요코하마 533915_tran_6677 (LoD1)",
+  "description": "Official Japan MLIT Project PLATEAU real-world 3D city model (Yokohama, LoD1, mesh 533915_tran_6677). Licensed under CC BY 4.0.",
+  "description_ko": "일본 국토교통성 Project PLATEAU 공식 실측 3D 도시 모델 타일 (요코하마, LoD1, 메쉬 533915_tran_6677, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "japanese_city",
+  "asset_tier": "S",
+  "country": "JP",
+  "region": "Asia",
+  "location": "Yokohama, Japan",
+  "provider": "Japan MLIT Project PLATEAU (国土交通省)",
+  "author": "Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU)",
+  "source_url": "https://www.geospatial.jp/ckan/dataset/plateau-14100-yokohama-city-2020",
+  "original_download_url": "https://gsic-opendata.s3.ap-northeast-1.amazonaws.com/national-gov/mlit/city-bureau/3d-city-model/2020/plateau-14100-yokohama-city-2020/14100_yokohama-shi_2020_obj_3_op.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://www.mlit.go.jp/plateau/site-policy/",
+  "copyright_notice": "'Yokohama PLATEAU 3D City Tile — 533915_tran_6677 (LoD1)' by Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU) (Japan MLIT Project PLATEAU (国土交通省), https://www.geospatial.jp/ckan/dataset/plateau-14100-yokohama-city-2020) is licensed under CC BY 4.0 (https://www.mlit.go.jp/plateau/site-policy/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Yokohama PLATEAU 3D City Tile — 533915_tran_6677 (LoD1)' by Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU) (Japan MLIT Project PLATEAU (国土交通省), https://www.geospatial.jp/ckan/dataset/plateau-14100-yokohama-city-2020) is licensed under CC BY 4.0 (https://www.mlit.go.jp/plateau/site-policy/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "OBJ/GLB",
+    "vertices": 250911,
+    "triangles": 230608,
+    "materials": 1,
+    "texture_resolution": 2,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -4484.1602,
+        0,
+        -5122.873
+      ],
+      "max": [
+        4484.1602,
+        0,
+        5122.873
+      ],
+      "size": [
+        8968.3203,
+        0,
+        10245.7461
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 88.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 24,703,965 B (230,608 tris) -> WEB 2,004,008 B (225,012 tris, meshopt) / VR 2,003,952 B (225,012 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "c45ea8b9f2217179bf96278a74d7d1d4b0980a0aaea45c558dffcaae8e69d708",
+  "downloaded_at": "2026-12-27T06:16:09Z",
+  "verified_at": "2026-12-27T06:16:09Z",
+  "tags": [
+    "japan",
+    "yokohama",
+    "plateau",
+    "mlit",
+    "city",
+    "digital-twin",
+    "urban",
+    "cc-by",
+    "일본",
+    "요코하마",
+    "도시",
+    "건축"
+  ],
+  "preview_image": "assets/city_tile/jp_plateau_yokohama_533915_tran_6677/preview.png",
+  "turntable_image": "assets/city_tile/jp_plateau_yokohama_533915_tran_6677/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 140812,
+      "vertices": 6007,
+      "triangles": 11297,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "96564f314e15b80807c616bb8dc7ae0ceb11487873aff4d788b409b09efa9ad0",
+      "repo_file": "assets/city_tile/jp_plateau_yokohama_533915_tran_6677/jp_plateau_yokohama_533915_tran_6677_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_yokohama_533915_tran_6677/jp_plateau_yokohama_533915_tran_6677_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 16604776,
+      "vertices": 691824,
+      "triangles": 230608,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b7dbe1e44de0e78d85c0b05e6578bee996fc2e2ddab708dfa5c6aa1d74217053"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 16604776,
+      "vertices": 691824,
+      "triangles": 230608,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b7dbe1e44de0e78d85c0b05e6578bee996fc2e2ddab708dfa5c6aa1d74217053"
+    },
+    "SOURCE": {
+      "format": "OBJ",
+      "file_size": 24703965,
+      "vertices": 250911,
+      "triangles": 230608,
+      "draw_calls": 1,
+      "texture_max_res": 2,
+      "compression": "original",
+      "checksum": "c45ea8b9f2217179bf96278a74d7d1d4b0980a0aaea45c558dffcaae8e69d708"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 2003952,
+      "vertices": 674723,
+      "triangles": 225012,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "a2584ae3841cc72c7f651af7dd16b92132100738239529edbec218600ebdc1f9",
+      "repo_file": "assets/city_tile/jp_plateau_yokohama_533915_tran_6677/jp_plateau_yokohama_533915_tran_6677_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_yokohama_533915_tran_6677/jp_plateau_yokohama_533915_tran_6677_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 2004008,
+      "vertices": 674723,
+      "triangles": 225012,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "f14d71fef6d598aeee1d2ecadc3a8c0551dba1945185034cf616d416bde2709d",
+      "repo_file": "assets/city_tile/jp_plateau_yokohama_533915_tran_6677/jp_plateau_yokohama_533915_tran_6677_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_yokohama_533915_tran_6677/jp_plateau_yokohama_533915_tran_6677_web.glb"
+    }
+  }
+}

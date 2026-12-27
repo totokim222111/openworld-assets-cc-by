@@ -1,0 +1,154 @@
+{
+  "asset_id": "nl_3dbag_steenwijk_fortress",
+  "name": "Steenwijk Historic Fortress Town 3DBAG LoD2.2 Tile",
+  "name_ko": "네덜란드 스테인베이크 성곽도시 3DBAG 실측 타일",
+  "description": "Real-world LoD 2.2 3D city building tile from Netherlands 3DBAG OGC Features API (Steenwijk, Netherlands, CC BY 4.0).",
+  "description_ko": "네덜란드 3DBAG 공식 API에서 수집한 실측 LoD2.2 3D 도시 건축 타일 (Steenwijk, Netherlands, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "european_city",
+  "asset_tier": "S",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Steenwijk, Netherlands",
+  "provider": "3DBAG (TU Delft / 3D Geoinformation)",
+  "author": "3D Geoinformation Research Group, TU Delft (3DBAG)",
+  "source_url": "https://3dbag.nl/en/download",
+  "original_download_url": "https://api.3dbag.nl/collections/pand/items?bbox=204000,533400,204500,533900&limit=45",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Steenwijk Historic Fortress Town 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Steenwijk Historic Fortress Town 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "CityJSON/GLB",
+    "vertices": 5368,
+    "triangles": 9491,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -269.3695,
+        0,
+        -258.712
+      ],
+      "max": [
+        269.3695,
+        19.145,
+        258.712
+      ],
+      "size": [
+        538.739,
+        19.145,
+        517.424
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 622,059 B (9,491 tris) -> WEB 165,292 B (9,491 tris, meshopt) / VR 174,932 B (9,491 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "755e66c533b5ba4cf2db19440c8d4fc3b923814b8e193daaa8904483ef0458e8",
+  "downloaded_at": "2026-12-27T05:25:37Z",
+  "verified_at": "2026-12-27T05:25:37Z",
+  "tags": [
+    "3dbag",
+    "netherlands",
+    "city",
+    "digital-twin",
+    "cityjson",
+    "lod2",
+    "europe",
+    "cc-by",
+    "도시",
+    "건축",
+    "유럽"
+  ],
+  "preview_image": "assets/city_tile/nl_3dbag_steenwijk_fortress/preview.png",
+  "turntable_image": "assets/city_tile/nl_3dbag_steenwijk_fortress/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 28816,
+      "vertices": 1318,
+      "triangles": 2000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "49f9f5ffd1b53e548eba80de69b508c297b14394a6a15215e94b34c39ad0a35e",
+      "repo_file": "assets/city_tile/nl_3dbag_steenwijk_fortress/nl_3dbag_steenwijk_fortress_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_steenwijk_fortress/nl_3dbag_steenwijk_fortress_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 684412,
+      "vertices": 28473,
+      "triangles": 9491,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "c8640d36888e01cef338f42e38f8910d036f3ce10f557bdc3dc6b81f9d3bc07a"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 684412,
+      "vertices": 28473,
+      "triangles": 9491,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "c8640d36888e01cef338f42e38f8910d036f3ce10f557bdc3dc6b81f9d3bc07a"
+    },
+    "SOURCE": {
+      "format": "JSON",
+      "file_size": 622059,
+      "vertices": 5368,
+      "triangles": 9491,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "755e66c533b5ba4cf2db19440c8d4fc3b923814b8e193daaa8904483ef0458e8"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 174932,
+      "vertices": 28473,
+      "triangles": 9491,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "15deb0c92b1afb7de605ee842147a1bfe84d522c51fcfb407af8585a2e0cd6c4",
+      "repo_file": "assets/city_tile/nl_3dbag_steenwijk_fortress/nl_3dbag_steenwijk_fortress_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_steenwijk_fortress/nl_3dbag_steenwijk_fortress_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 165292,
+      "vertices": 28473,
+      "triangles": 9491,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "e26bfe059473efd9a33c939cd32278168b833fe19501071079b020fbad921009",
+      "repo_file": "assets/city_tile/nl_3dbag_steenwijk_fortress/nl_3dbag_steenwijk_fortress_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_steenwijk_fortress/nl_3dbag_steenwijk_fortress_web.glb"
+    }
+  }
+}

@@ -1,0 +1,154 @@
+{
+  "asset_id": "nl_3dbag_nijmegen_valkhof",
+  "name": "Nijmegen Valkhof Fortress Hill 3DBAG LoD2.2 Tile",
+  "name_ko": "네덜란드 네이메헌 발크호프 성채언덕 3DBAG 실측 타일",
+  "description": "Real-world LoD 2.2 3D city building tile from Netherlands 3DBAG OGC Features API (Nijmegen, Netherlands, CC BY 4.0).",
+  "description_ko": "네덜란드 3DBAG 공식 API에서 수집한 실측 LoD2.2 3D 도시 건축 타일 (Nijmegen, Netherlands, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "european_city",
+  "asset_tier": "S",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Nijmegen, Netherlands",
+  "provider": "3DBAG (TU Delft / 3D Geoinformation)",
+  "author": "3D Geoinformation Research Group, TU Delft (3DBAG)",
+  "source_url": "https://3dbag.nl/en/download",
+  "original_download_url": "https://api.3dbag.nl/collections/pand/items?bbox=187900,428500,188400,429000&limit=45",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Nijmegen Valkhof Fortress Hill 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Nijmegen Valkhof Fortress Hill 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "CityJSON/GLB",
+    "vertices": 2627,
+    "triangles": 4733,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -201.1225,
+        0,
+        -132.58
+      ],
+      "max": [
+        201.1225,
+        51.245,
+        132.58
+      ],
+      "size": [
+        402.245,
+        51.245,
+        265.16
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 421,361 B (4,733 tris) -> WEB 87,264 B (4,733 tris, meshopt) / VR 92,148 B (4,733 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "533854d396d46fc3a050dba5f93d5523dfed736dc1fc71d10c9b1f9a4e6a863b",
+  "downloaded_at": "2026-12-27T05:24:44Z",
+  "verified_at": "2026-12-27T05:24:44Z",
+  "tags": [
+    "3dbag",
+    "netherlands",
+    "city",
+    "digital-twin",
+    "cityjson",
+    "lod2",
+    "europe",
+    "cc-by",
+    "도시",
+    "건축",
+    "유럽"
+  ],
+  "preview_image": "assets/city_tile/nl_3dbag_nijmegen_valkhof/preview.png",
+  "turntable_image": "assets/city_tile/nl_3dbag_nijmegen_valkhof/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 27352,
+      "vertices": 1197,
+      "triangles": 1998,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "256e02cef409d11d316dba20c0c39f02fd716e9f839406dcdabd04e6e94341e0",
+      "repo_file": "assets/city_tile/nl_3dbag_nijmegen_valkhof/nl_3dbag_nijmegen_valkhof_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_nijmegen_valkhof/nl_3dbag_nijmegen_valkhof_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 341836,
+      "vertices": 14199,
+      "triangles": 4733,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "f37f09abf0387ff53ff9fbd7527badcaaefdd8f4c696b50c669d2db4dba4b6e3"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 341836,
+      "vertices": 14199,
+      "triangles": 4733,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "f37f09abf0387ff53ff9fbd7527badcaaefdd8f4c696b50c669d2db4dba4b6e3"
+    },
+    "SOURCE": {
+      "format": "JSON",
+      "file_size": 421361,
+      "vertices": 2627,
+      "triangles": 4733,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "533854d396d46fc3a050dba5f93d5523dfed736dc1fc71d10c9b1f9a4e6a863b"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 92148,
+      "vertices": 14199,
+      "triangles": 4733,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "04cc9e9a18e2198bea0f4dd4fc22b5700a5a9086fdab26c6a84ba6d469f19109",
+      "repo_file": "assets/city_tile/nl_3dbag_nijmegen_valkhof/nl_3dbag_nijmegen_valkhof_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_nijmegen_valkhof/nl_3dbag_nijmegen_valkhof_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 87264,
+      "vertices": 14199,
+      "triangles": 4733,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "46bff2cd16a2b15c87becfcbcef7c9c6f0863fc0b80202bd6f812e0a60dcdaff",
+      "repo_file": "assets/city_tile/nl_3dbag_nijmegen_valkhof/nl_3dbag_nijmegen_valkhof_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_nijmegen_valkhof/nl_3dbag_nijmegen_valkhof_web.glb"
+    }
+  }
+}

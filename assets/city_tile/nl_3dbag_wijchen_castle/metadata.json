@@ -1,0 +1,154 @@
+{
+  "asset_id": "nl_3dbag_wijchen_castle",
+  "name": "Wijchen Historic Castle Center 3DBAG LoD2.2 Tile",
+  "name_ko": "네덜란드 베이헌 고성 중심지구 3DBAG 실측 타일",
+  "description": "Real-world LoD 2.2 3D city building tile from Netherlands 3DBAG OGC Features API (Wijchen, Netherlands, CC BY 4.0).",
+  "description_ko": "네덜란드 3DBAG 공식 API에서 수집한 실측 LoD2.2 3D 도시 건축 타일 (Wijchen, Netherlands, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "european_city",
+  "asset_tier": "S",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Wijchen, Netherlands",
+  "provider": "3DBAG (TU Delft / 3D Geoinformation)",
+  "author": "3D Geoinformation Research Group, TU Delft (3DBAG)",
+  "source_url": "https://3dbag.nl/en/download",
+  "original_download_url": "https://api.3dbag.nl/collections/pand/items?bbox=178400,424100,178900,424600&limit=45",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Wijchen Historic Castle Center 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Wijchen Historic Castle Center 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "CityJSON/GLB",
+    "vertices": 2222,
+    "triangles": 3837,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -269.5165,
+        0,
+        -152.3815
+      ],
+      "max": [
+        269.5165,
+        37.475,
+        152.3815
+      ],
+      "size": [
+        539.033,
+        37.475,
+        304.763
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 361,899 B (3,837 tris) -> WEB 69,256 B (3,837 tris, meshopt) / VR 73,248 B (3,837 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "73046aef9342195fc3004819610954fa0758097935e9b2fd3295fd6671b58da8",
+  "downloaded_at": "2026-12-27T05:25:50Z",
+  "verified_at": "2026-12-27T05:25:50Z",
+  "tags": [
+    "3dbag",
+    "netherlands",
+    "city",
+    "digital-twin",
+    "cityjson",
+    "lod2",
+    "europe",
+    "cc-by",
+    "도시",
+    "건축",
+    "유럽"
+  ],
+  "preview_image": "assets/city_tile/nl_3dbag_wijchen_castle/preview.png",
+  "turntable_image": "assets/city_tile/nl_3dbag_wijchen_castle/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 27936,
+      "vertices": 1245,
+      "triangles": 1999,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "56725f6c5f4c1a1cb56da04a4dfeb9ca070b6d5778d353c395a74f092f6bd5a1",
+      "repo_file": "assets/city_tile/nl_3dbag_wijchen_castle/nl_3dbag_wijchen_castle_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_wijchen_castle/nl_3dbag_wijchen_castle_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 277320,
+      "vertices": 11511,
+      "triangles": 3837,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "e978e60a5900f7f8c684de89e1aa42351d09a9bb54213f23c1c7e08f9f9eb8af"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 277320,
+      "vertices": 11511,
+      "triangles": 3837,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "e978e60a5900f7f8c684de89e1aa42351d09a9bb54213f23c1c7e08f9f9eb8af"
+    },
+    "SOURCE": {
+      "format": "JSON",
+      "file_size": 361899,
+      "vertices": 2222,
+      "triangles": 3837,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "73046aef9342195fc3004819610954fa0758097935e9b2fd3295fd6671b58da8"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 73248,
+      "vertices": 11511,
+      "triangles": 3837,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "fa8e72339c750c7099e327afcd4ec54374f27f7d3376916275b5b282e3813d4e",
+      "repo_file": "assets/city_tile/nl_3dbag_wijchen_castle/nl_3dbag_wijchen_castle_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_wijchen_castle/nl_3dbag_wijchen_castle_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 69256,
+      "vertices": 11511,
+      "triangles": 3837,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "278171f665b4a4e46d8030d7215786449d6dac4dcf9970a8bb53353d0277eee9",
+      "repo_file": "assets/city_tile/nl_3dbag_wijchen_castle/nl_3dbag_wijchen_castle_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_wijchen_castle/nl_3dbag_wijchen_castle_web.glb"
+    }
+  }
+}

@@ -1,0 +1,154 @@
+{
+  "asset_id": "nl_3dbag_zeist_slot",
+  "name": "Zeist Historic Castle & Town Quarter 3DBAG LoD2.2 Tile",
+  "name_ko": "네덜란드 제이스트 궁전·도심지구 3DBAG 실측 타일",
+  "description": "Real-world LoD 2.2 3D city building tile from Netherlands 3DBAG OGC Features API (Zeist, Netherlands, CC BY 4.0).",
+  "description_ko": "네덜란드 3DBAG 공식 API에서 수집한 실측 LoD2.2 3D 도시 건축 타일 (Zeist, Netherlands, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "european_city",
+  "asset_tier": "S",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Zeist, Netherlands",
+  "provider": "3DBAG (TU Delft / 3D Geoinformation)",
+  "author": "3D Geoinformation Research Group, TU Delft (3DBAG)",
+  "source_url": "https://3dbag.nl/en/download",
+  "original_download_url": "https://api.3dbag.nl/collections/pand/items?bbox=143800,455200,144300,455700&limit=45",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Zeist Historic Castle & Town Quarter 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Zeist Historic Castle & Town Quarter 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "CityJSON/GLB",
+    "vertices": 1394,
+    "triangles": 2235,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -253.5325,
+        0,
+        -218.9075
+      ],
+      "max": [
+        253.5325,
+        14.949,
+        218.9075
+      ],
+      "size": [
+        507.065,
+        14.949,
+        437.815
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 275,770 B (2,235 tris) -> WEB 41,168 B (2,235 tris, meshopt) / VR 43,552 B (2,235 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "e9e7f5d12836fa36ed7d9d6804e401924b33557fe6ae45638a9ec21546b47678",
+  "downloaded_at": "2026-12-27T06:18:08Z",
+  "verified_at": "2026-12-27T06:18:08Z",
+  "tags": [
+    "3dbag",
+    "netherlands",
+    "city",
+    "digital-twin",
+    "cityjson",
+    "lod2",
+    "europe",
+    "cc-by",
+    "도시",
+    "건축",
+    "유럽"
+  ],
+  "preview_image": "assets/city_tile/nl_3dbag_zeist_slot/preview.png",
+  "turntable_image": "assets/city_tile/nl_3dbag_zeist_slot/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 28224,
+      "vertices": 1269,
+      "triangles": 1999,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "902f69b0024bad4d47c0b048a49296b87cd0bfb59f4dc6035da59adbc90a4546",
+      "repo_file": "assets/city_tile/nl_3dbag_zeist_slot/nl_3dbag_zeist_slot_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_zeist_slot/nl_3dbag_zeist_slot_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 161976,
+      "vertices": 6705,
+      "triangles": 2235,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "78c51fcaedf9f5e1a5ca4fd7909550e1470ab4dfb5bc3f5871fc6f902f59eb05"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 161976,
+      "vertices": 6705,
+      "triangles": 2235,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "78c51fcaedf9f5e1a5ca4fd7909550e1470ab4dfb5bc3f5871fc6f902f59eb05"
+    },
+    "SOURCE": {
+      "format": "JSON",
+      "file_size": 275770,
+      "vertices": 1394,
+      "triangles": 2235,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "e9e7f5d12836fa36ed7d9d6804e401924b33557fe6ae45638a9ec21546b47678"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 43552,
+      "vertices": 6705,
+      "triangles": 2235,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "da8f9a962c3406871de6faed7802d547500eab08fce588ded0b78d34122337fe",
+      "repo_file": "assets/city_tile/nl_3dbag_zeist_slot/nl_3dbag_zeist_slot_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_zeist_slot/nl_3dbag_zeist_slot_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 41168,
+      "vertices": 6705,
+      "triangles": 2235,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "1cd44024819193adfb5e8189f40f77edb88fbf212c65b98ae5c2f63eca0b0087",
+      "repo_file": "assets/city_tile/nl_3dbag_zeist_slot/nl_3dbag_zeist_slot_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_zeist_slot/nl_3dbag_zeist_slot_web.glb"
+    }
+  }
+}
