@@ -1,0 +1,156 @@
+{
+  "asset_id": "nl_3dbag_harderwijk_g_s2",
+  "name": "Harderwijk Outer South District 3DBAG LoD2.2 Tile",
+  "name_ko": "네덜란드 하르더르베이크 외곽 남부 지구 3DBAG 실측 타일",
+  "description": "Real-world LoD 2.2 3D city building tile from Netherlands 3DBAG OGC Features API (Harderwijk Outer South District, CC BY 4.0).",
+  "description_ko": "네덜란드 3DBAG 공식 API 실측 LoD2.2 3D 도시 건축 타일 (하르더르베이크 외곽 남부 지구, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "european_city",
+  "asset_tier": "S",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Harderwijk, Netherlands",
+  "provider": "3DBAG (TU Delft / 3D Geoinformation)",
+  "author": "3D Geoinformation Research Group, TU Delft (3DBAG)",
+  "source_url": "https://3dbag.nl/en/download",
+  "original_download_url": "https://api.3dbag.nl/collections/pand/items?bbox=170575,483475,171025,483925&limit=45",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Harderwijk Outer South District 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Harderwijk Outer South District 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "CityJSON/GLB",
+    "vertices": 1656,
+    "triangles": 2743,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -203.0335,
+        0,
+        -234.67
+      ],
+      "max": [
+        203.0335,
+        21.276,
+        234.67
+      ],
+      "size": [
+        406.067,
+        21.276,
+        469.34
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 298,923 B (2,743 tris) -> WEB 50,404 B (2,743 tris, meshopt) / VR 53,296 B (2,743 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "958c95aa786fbcdaf0f91163988e0cfddcd6938506198af17b122045a45acf47",
+  "downloaded_at": "2026-12-27T15:47:12Z",
+  "verified_at": "2026-12-27T15:47:12Z",
+  "tags": [
+    "3dbag",
+    "netherlands",
+    "harderwijk",
+    "city",
+    "digital-twin",
+    "cityjson",
+    "lod2",
+    "europe",
+    "cc-by",
+    "도시",
+    "건축",
+    "유럽",
+    "하르더르베이크"
+  ],
+  "preview_image": "assets/city_tile/nl_3dbag_harderwijk_g_s2/preview.png",
+  "turntable_image": "assets/city_tile/nl_3dbag_harderwijk_g_s2/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 28284,
+      "vertices": 1274,
+      "triangles": 1999,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "d6c47ff44d640e207e526437645c6402da7fb4490d7960eaeeaab17bf69e17e9",
+      "repo_file": "assets/city_tile/nl_3dbag_harderwijk_g_s2/nl_3dbag_harderwijk_g_s2_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_harderwijk_g_s2/nl_3dbag_harderwijk_g_s2_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 198552,
+      "vertices": 8229,
+      "triangles": 2743,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "756649f223e944c306c099a2f23f9253f7f11fa74707959271245e88984677c7"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 198552,
+      "vertices": 8229,
+      "triangles": 2743,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "756649f223e944c306c099a2f23f9253f7f11fa74707959271245e88984677c7"
+    },
+    "SOURCE": {
+      "format": "JSON",
+      "file_size": 298923,
+      "vertices": 1656,
+      "triangles": 2743,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "958c95aa786fbcdaf0f91163988e0cfddcd6938506198af17b122045a45acf47"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 53296,
+      "vertices": 8229,
+      "triangles": 2743,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "9757d242b874b25601e497f384cdee26646e93677893297fae1046f33c6edd05",
+      "repo_file": "assets/city_tile/nl_3dbag_harderwijk_g_s2/nl_3dbag_harderwijk_g_s2_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_harderwijk_g_s2/nl_3dbag_harderwijk_g_s2_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 50404,
+      "vertices": 8229,
+      "triangles": 2743,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "42da5c0b35b930e93cb80d936c1b7b7303d3000068576f3311826a72fdcafe06",
+      "repo_file": "assets/city_tile/nl_3dbag_harderwijk_g_s2/nl_3dbag_harderwijk_g_s2_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_harderwijk_g_s2/nl_3dbag_harderwijk_g_s2_web.glb"
+    }
+  }
+}

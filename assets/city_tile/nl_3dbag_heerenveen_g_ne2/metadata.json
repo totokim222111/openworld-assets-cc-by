@@ -1,0 +1,156 @@
+{
+  "asset_id": "nl_3dbag_heerenveen_g_ne2",
+  "name": "Heerenveen Outer Northeast District 3DBAG LoD2.2 Tile",
+  "name_ko": "네덜란드 헤이렌베인 외곽 북동 지구 3DBAG 실측 타일",
+  "description": "Real-world LoD 2.2 3D city building tile from Netherlands 3DBAG OGC Features API (Heerenveen Outer Northeast District, CC BY 4.0).",
+  "description_ko": "네덜란드 3DBAG 공식 API 실측 LoD2.2 3D 도시 건축 타일 (헤이렌베인 외곽 북동 지구, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "european_city",
+  "asset_tier": "S",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Heerenveen, Netherlands",
+  "provider": "3DBAG (TU Delft / 3D Geoinformation)",
+  "author": "3D Geoinformation Research Group, TU Delft (3DBAG)",
+  "source_url": "https://3dbag.nl/en/download",
+  "original_download_url": "https://api.3dbag.nl/collections/pand/items?bbox=191675,552925,192125,553375&limit=45",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Heerenveen Outer Northeast District 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Heerenveen Outer Northeast District 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "CityJSON/GLB",
+    "vertices": 1671,
+    "triangles": 2800,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -232.245,
+        0,
+        -183.754
+      ],
+      "max": [
+        232.245,
+        9.999,
+        183.754
+      ],
+      "size": [
+        464.49,
+        9.999,
+        367.508
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 298,279 B (2,800 tris) -> WEB 51,900 B (2,800 tris, meshopt) / VR 54,852 B (2,800 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "6d613dbd1394d53d2d35a225e90400a796e1184fd13df8d5eda238beb96991d0",
+  "downloaded_at": "2026-12-27T15:28:21Z",
+  "verified_at": "2026-12-27T15:28:21Z",
+  "tags": [
+    "3dbag",
+    "netherlands",
+    "heerenveen",
+    "city",
+    "digital-twin",
+    "cityjson",
+    "lod2",
+    "europe",
+    "cc-by",
+    "도시",
+    "건축",
+    "유럽",
+    "헤이렌베인"
+  ],
+  "preview_image": "assets/city_tile/nl_3dbag_heerenveen_g_ne2/preview.png",
+  "turntable_image": "assets/city_tile/nl_3dbag_heerenveen_g_ne2/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 28236,
+      "vertices": 1270,
+      "triangles": 2000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "4b0257ffaad2e6effbcd408b0f2217bc615120c3744ff2c45dd868a41efabee2",
+      "repo_file": "assets/city_tile/nl_3dbag_heerenveen_g_ne2/nl_3dbag_heerenveen_g_ne2_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_heerenveen_g_ne2/nl_3dbag_heerenveen_g_ne2_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 202652,
+      "vertices": 8400,
+      "triangles": 2800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "16d3f7ea5f2fbbd66560f49bed441e4bbf71a11ac6e36e634048e8864b8920b1"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 202652,
+      "vertices": 8400,
+      "triangles": 2800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "16d3f7ea5f2fbbd66560f49bed441e4bbf71a11ac6e36e634048e8864b8920b1"
+    },
+    "SOURCE": {
+      "format": "JSON",
+      "file_size": 298279,
+      "vertices": 1671,
+      "triangles": 2800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "6d613dbd1394d53d2d35a225e90400a796e1184fd13df8d5eda238beb96991d0"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 54852,
+      "vertices": 8400,
+      "triangles": 2800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "6da47f163524ba231e7c6159ec9392626f4d441a6e0fff81a126958455ff222e",
+      "repo_file": "assets/city_tile/nl_3dbag_heerenveen_g_ne2/nl_3dbag_heerenveen_g_ne2_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_heerenveen_g_ne2/nl_3dbag_heerenveen_g_ne2_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 51900,
+      "vertices": 8400,
+      "triangles": 2800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "713d59ecab157d5c7fc88ea6686fa4d24efa3047fba03dd3a441322ac19cadb5",
+      "repo_file": "assets/city_tile/nl_3dbag_heerenveen_g_ne2/nl_3dbag_heerenveen_g_ne2_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_heerenveen_g_ne2/nl_3dbag_heerenveen_g_ne2_web.glb"
+    }
+  }
+}

@@ -1,0 +1,156 @@
+{
+  "asset_id": "nl_3dbag_maastricht_g_ne2",
+  "name": "Maastricht Outer Northeast District 3DBAG LoD2.2 Tile",
+  "name_ko": "네덜란드 마스트리흐트 외곽 북동 지구 3DBAG 실측 타일",
+  "description": "Real-world LoD 2.2 3D city building tile from Netherlands 3DBAG OGC Features API (Maastricht Outer Northeast District, CC BY 4.0).",
+  "description_ko": "네덜란드 3DBAG 공식 API 실측 LoD2.2 3D 도시 건축 타일 (마스트리흐트 외곽 북동 지구, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "european_city",
+  "asset_tier": "S",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Maastricht, Netherlands",
+  "provider": "3DBAG (TU Delft / 3D Geoinformation)",
+  "author": "3D Geoinformation Research Group, TU Delft (3DBAG)",
+  "source_url": "https://3dbag.nl/en/download",
+  "original_download_url": "https://api.3dbag.nl/collections/pand/items?bbox=177175,318025,177625,318475&limit=45",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Maastricht Outer Northeast District 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Maastricht Outer Northeast District 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "CityJSON/GLB",
+    "vertices": 1751,
+    "triangles": 3019,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -33.6775,
+        0,
+        -217.5915
+      ],
+      "max": [
+        33.6775,
+        62.722,
+        217.5915
+      ],
+      "size": [
+        67.355,
+        62.722,
+        435.183
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 323,865 B (3,019 tris) -> WEB 56,560 B (3,019 tris, meshopt) / VR 59,728 B (3,019 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "b27801fe589589e9082b5723e5629c693f4c6d37148bf599c2fb3963cbe0a9c1",
+  "downloaded_at": "2026-12-27T14:52:14Z",
+  "verified_at": "2026-12-27T14:52:14Z",
+  "tags": [
+    "3dbag",
+    "netherlands",
+    "maastricht",
+    "city",
+    "digital-twin",
+    "cityjson",
+    "lod2",
+    "europe",
+    "cc-by",
+    "도시",
+    "건축",
+    "유럽",
+    "마스트리흐트"
+  ],
+  "preview_image": "assets/city_tile/nl_3dbag_maastricht_g_ne2/preview.png",
+  "turntable_image": "assets/city_tile/nl_3dbag_maastricht_g_ne2/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 27468,
+      "vertices": 1206,
+      "triangles": 2000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "963e4d3242dbbb93b620af7a7ccd0283b780a98cc07bdb16315ee342c72c7c1d",
+      "repo_file": "assets/city_tile/nl_3dbag_maastricht_g_ne2/nl_3dbag_maastricht_g_ne2_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_maastricht_g_ne2/nl_3dbag_maastricht_g_ne2_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 218420,
+      "vertices": 9057,
+      "triangles": 3019,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "ecfd74124514ef20059204ec170f1d08ff706df10ecf5e9f834550815a09ce39"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 218420,
+      "vertices": 9057,
+      "triangles": 3019,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "ecfd74124514ef20059204ec170f1d08ff706df10ecf5e9f834550815a09ce39"
+    },
+    "SOURCE": {
+      "format": "JSON",
+      "file_size": 323865,
+      "vertices": 1751,
+      "triangles": 3019,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "b27801fe589589e9082b5723e5629c693f4c6d37148bf599c2fb3963cbe0a9c1"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 59728,
+      "vertices": 9057,
+      "triangles": 3019,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "a1e16ab213d7ba7606e0efb46253be1e4fd88ea877b953a549d86ddc04daccfb",
+      "repo_file": "assets/city_tile/nl_3dbag_maastricht_g_ne2/nl_3dbag_maastricht_g_ne2_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_maastricht_g_ne2/nl_3dbag_maastricht_g_ne2_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 56560,
+      "vertices": 9057,
+      "triangles": 3019,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "e0afc7affa66b3c8a7f48860d5eb493277dbb6a3501f436f990f91045f8472f4",
+      "repo_file": "assets/city_tile/nl_3dbag_maastricht_g_ne2/nl_3dbag_maastricht_g_ne2_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_maastricht_g_ne2/nl_3dbag_maastricht_g_ne2_web.glb"
+    }
+  }
+}

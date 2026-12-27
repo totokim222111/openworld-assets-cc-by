@@ -1,0 +1,156 @@
+{
+  "asset_id": "nl_3dbag_roosendaal_g_se2",
+  "name": "Roosendaal Outer Southeast District 3DBAG LoD2.2 Tile",
+  "name_ko": "네덜란드 로선달 외곽 남동 지구 3DBAG 실측 타일",
+  "description": "Real-world LoD 2.2 3D city building tile from Netherlands 3DBAG OGC Features API (Roosendaal Outer Southeast District, CC BY 4.0).",
+  "description_ko": "네덜란드 3DBAG 공식 API 실측 LoD2.2 3D 도시 건축 타일 (로선달 외곽 남동 지구, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "european_city",
+  "asset_tier": "S",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Roosendaal, Netherlands",
+  "provider": "3DBAG (TU Delft / 3D Geoinformation)",
+  "author": "3D Geoinformation Research Group, TU Delft (3DBAG)",
+  "source_url": "https://3dbag.nl/en/download",
+  "original_download_url": "https://api.3dbag.nl/collections/pand/items?bbox=91875,393025,92325,393475&limit=45",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Roosendaal Outer Southeast District 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Roosendaal Outer Southeast District 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "CityJSON/GLB",
+    "vertices": 2312,
+    "triangles": 3867,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -261.673,
+        0,
+        -234.3355
+      ],
+      "max": [
+        261.673,
+        28.537,
+        234.3355
+      ],
+      "size": [
+        523.346,
+        28.537,
+        468.671
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 366,819 B (3,867 tris) -> WEB 68,956 B (3,867 tris, meshopt) / VR 72,980 B (3,867 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "d66c5b4a71ba8e5cd42ecf8426e1ef8292a81e7186f1381afe673f6ac81c3fb5",
+  "downloaded_at": "2026-12-27T15:33:12Z",
+  "verified_at": "2026-12-27T15:33:12Z",
+  "tags": [
+    "3dbag",
+    "netherlands",
+    "roosendaal",
+    "city",
+    "digital-twin",
+    "cityjson",
+    "lod2",
+    "europe",
+    "cc-by",
+    "도시",
+    "건축",
+    "유럽",
+    "로선달"
+  ],
+  "preview_image": "assets/city_tile/nl_3dbag_roosendaal_g_se2/preview.png",
+  "turntable_image": "assets/city_tile/nl_3dbag_roosendaal_g_se2/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 28820,
+      "vertices": 1320,
+      "triangles": 1997,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "a46bc67051643a36f1683a3d4c8583dce765a9626d7a11105bfa3062cc748f03",
+      "repo_file": "assets/city_tile/nl_3dbag_roosendaal_g_se2/nl_3dbag_roosendaal_g_se2_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_roosendaal_g_se2/nl_3dbag_roosendaal_g_se2_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 279476,
+      "vertices": 11601,
+      "triangles": 3867,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "629086acd4e3c36fc5430e94be4543d3bbf2f4e74f135c01a42c26539b6ed712"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 279476,
+      "vertices": 11601,
+      "triangles": 3867,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "629086acd4e3c36fc5430e94be4543d3bbf2f4e74f135c01a42c26539b6ed712"
+    },
+    "SOURCE": {
+      "format": "JSON",
+      "file_size": 366819,
+      "vertices": 2312,
+      "triangles": 3867,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "d66c5b4a71ba8e5cd42ecf8426e1ef8292a81e7186f1381afe673f6ac81c3fb5"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 72980,
+      "vertices": 11601,
+      "triangles": 3867,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "905f3ec96a73067d1472b798fbc8dd7da16efeb0f73c279a47bb34ade6d92823",
+      "repo_file": "assets/city_tile/nl_3dbag_roosendaal_g_se2/nl_3dbag_roosendaal_g_se2_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_roosendaal_g_se2/nl_3dbag_roosendaal_g_se2_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 68956,
+      "vertices": 11601,
+      "triangles": 3867,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "3c95f1f366a3cbd8095528c796d9d48e9e611087ecfce08b10e0972a8e3da5ea",
+      "repo_file": "assets/city_tile/nl_3dbag_roosendaal_g_se2/nl_3dbag_roosendaal_g_se2_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_roosendaal_g_se2/nl_3dbag_roosendaal_g_se2_web.glb"
+    }
+  }
+}

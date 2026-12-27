@@ -1,0 +1,156 @@
+{
+  "asset_id": "nl_3dbag_roosendaal_g_e2",
+  "name": "Roosendaal Outer East District 3DBAG LoD2.2 Tile",
+  "name_ko": "네덜란드 로선달 외곽 동부 지구 3DBAG 실측 타일",
+  "description": "Real-world LoD 2.2 3D city building tile from Netherlands 3DBAG OGC Features API (Roosendaal Outer East District, CC BY 4.0).",
+  "description_ko": "네덜란드 3DBAG 공식 API 실측 LoD2.2 3D 도시 건축 타일 (로선달 외곽 동부 지구, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "european_city",
+  "asset_tier": "S",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Roosendaal, Netherlands",
+  "provider": "3DBAG (TU Delft / 3D Geoinformation)",
+  "author": "3D Geoinformation Research Group, TU Delft (3DBAG)",
+  "source_url": "https://3dbag.nl/en/download",
+  "original_download_url": "https://api.3dbag.nl/collections/pand/items?bbox=91875,393575,92325,394025&limit=45",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Roosendaal Outer East District 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Roosendaal Outer East District 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "CityJSON/GLB",
+    "vertices": 2005,
+    "triangles": 3352,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -219.9235,
+        0,
+        -202.1305
+      ],
+      "max": [
+        219.9235,
+        15.922,
+        202.1305
+      ],
+      "size": [
+        439.847,
+        15.922,
+        404.261
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 337,514 B (3,352 tris) -> WEB 61,196 B (3,352 tris, meshopt) / VR 64,704 B (3,352 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "09b76cebcf2940f13cad160554e3849c20ab45032dd627b33fe918b15974cd20",
+  "downloaded_at": "2026-12-27T15:33:02Z",
+  "verified_at": "2026-12-27T15:33:02Z",
+  "tags": [
+    "3dbag",
+    "netherlands",
+    "roosendaal",
+    "city",
+    "digital-twin",
+    "cityjson",
+    "lod2",
+    "europe",
+    "cc-by",
+    "도시",
+    "건축",
+    "유럽",
+    "로선달"
+  ],
+  "preview_image": "assets/city_tile/nl_3dbag_roosendaal_g_e2/preview.png",
+  "turntable_image": "assets/city_tile/nl_3dbag_roosendaal_g_e2/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 28376,
+      "vertices": 1283,
+      "triangles": 1998,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "c44869eda47442e0541d2aeb1269b521465e412225f30d5fb4a93978d3626d57",
+      "repo_file": "assets/city_tile/nl_3dbag_roosendaal_g_e2/nl_3dbag_roosendaal_g_e2_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_roosendaal_g_e2/nl_3dbag_roosendaal_g_e2_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 242396,
+      "vertices": 10056,
+      "triangles": 3352,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "686bc1bd1b54ea1231592a92f999ff519e8283f4bb7326e712ec0658180f1228"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 242396,
+      "vertices": 10056,
+      "triangles": 3352,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "686bc1bd1b54ea1231592a92f999ff519e8283f4bb7326e712ec0658180f1228"
+    },
+    "SOURCE": {
+      "format": "JSON",
+      "file_size": 337514,
+      "vertices": 2005,
+      "triangles": 3352,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "09b76cebcf2940f13cad160554e3849c20ab45032dd627b33fe918b15974cd20"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 64704,
+      "vertices": 10056,
+      "triangles": 3352,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "aee3f84d64fbcecf7bdf8b93ec71a7161ee2d0db004b0caedb053fadda5e5aa8",
+      "repo_file": "assets/city_tile/nl_3dbag_roosendaal_g_e2/nl_3dbag_roosendaal_g_e2_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_roosendaal_g_e2/nl_3dbag_roosendaal_g_e2_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 61196,
+      "vertices": 10056,
+      "triangles": 3352,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "6313425b969f6dbbbe23f7e6f02c46b94962987b78498c8d4a8b92a0183a3444",
+      "repo_file": "assets/city_tile/nl_3dbag_roosendaal_g_e2/nl_3dbag_roosendaal_g_e2_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_roosendaal_g_e2/nl_3dbag_roosendaal_g_e2_web.glb"
+    }
+  }
+}

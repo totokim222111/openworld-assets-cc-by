@@ -1,0 +1,156 @@
+{
+  "asset_id": "nl_3dbag_meppel_g_n2",
+  "name": "Meppel Outer North District 3DBAG LoD2.2 Tile",
+  "name_ko": "네덜란드 메펄 외곽 북부 지구 3DBAG 실측 타일",
+  "description": "Real-world LoD 2.2 3D city building tile from Netherlands 3DBAG OGC Features API (Meppel Outer North District, CC BY 4.0).",
+  "description_ko": "네덜란드 3DBAG 공식 API 실측 LoD2.2 3D 도시 건축 타일 (메펄 외곽 북부 지구, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "european_city",
+  "asset_tier": "S",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Meppel, Netherlands",
+  "provider": "3DBAG (TU Delft / 3D Geoinformation)",
+  "author": "3D Geoinformation Research Group, TU Delft (3DBAG)",
+  "source_url": "https://3dbag.nl/en/download",
+  "original_download_url": "https://api.3dbag.nl/collections/pand/items?bbox=209175,524675,209625,525125&limit=45",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Meppel Outer North District 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Meppel Outer North District 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "CityJSON/GLB",
+    "vertices": 1065,
+    "triangles": 1637,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -177.72,
+        0,
+        -247.372
+      ],
+      "max": [
+        177.72,
+        14.438,
+        247.372
+      ],
+      "size": [
+        355.44,
+        14.438,
+        494.744
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 243,318 B (1,637 tris) -> WEB 31,044 B (1,637 tris, meshopt) / VR 32,832 B (1,637 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "4450041a646b65025e8f78b27771193c11f8ba348dbae1b05aac6cdc718857c4",
+  "downloaded_at": "2026-12-27T15:26:11Z",
+  "verified_at": "2026-12-27T15:26:11Z",
+  "tags": [
+    "3dbag",
+    "netherlands",
+    "meppel",
+    "city",
+    "digital-twin",
+    "cityjson",
+    "lod2",
+    "europe",
+    "cc-by",
+    "도시",
+    "건축",
+    "유럽",
+    "메펄"
+  ],
+  "preview_image": "assets/city_tile/nl_3dbag_meppel_g_n2/preview.png",
+  "turntable_image": "assets/city_tile/nl_3dbag_meppel_g_n2/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 23600,
+      "vertices": 1065,
+      "triangles": 1637,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "23c64f29e6a37075689eccabb4b349fa8ece04d9271431ee28b356b70630a34c",
+      "repo_file": "assets/city_tile/nl_3dbag_meppel_g_n2/nl_3dbag_meppel_g_n2_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_meppel_g_n2/nl_3dbag_meppel_g_n2_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 118920,
+      "vertices": 4911,
+      "triangles": 1637,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "acd4e4bdcc418af4bb2102bc308a0e5d0c1535252ac083af965bccc345ad4136"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 118920,
+      "vertices": 4911,
+      "triangles": 1637,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "acd4e4bdcc418af4bb2102bc308a0e5d0c1535252ac083af965bccc345ad4136"
+    },
+    "SOURCE": {
+      "format": "JSON",
+      "file_size": 243318,
+      "vertices": 1065,
+      "triangles": 1637,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "4450041a646b65025e8f78b27771193c11f8ba348dbae1b05aac6cdc718857c4"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 32832,
+      "vertices": 4911,
+      "triangles": 1637,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "37b937e7313b6a75a94b1d034271e7f3b8d09d982e98601951c9095d86802e1d",
+      "repo_file": "assets/city_tile/nl_3dbag_meppel_g_n2/nl_3dbag_meppel_g_n2_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_meppel_g_n2/nl_3dbag_meppel_g_n2_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 31044,
+      "vertices": 4911,
+      "triangles": 1637,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "71efb919df6cbbcf8af7ea6bf25639ffe1f0130e114926d619a186d8d2c79a50",
+      "repo_file": "assets/city_tile/nl_3dbag_meppel_g_n2/nl_3dbag_meppel_g_n2_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_meppel_g_n2/nl_3dbag_meppel_g_n2_web.glb"
+    }
+  }
+}

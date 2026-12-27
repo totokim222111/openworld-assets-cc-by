@@ -1,0 +1,156 @@
+{
+  "asset_id": "nl_3dbag_leeuwarden_g_s2",
+  "name": "Leeuwarden Outer South District 3DBAG LoD2.2 Tile",
+  "name_ko": "네덜란드 레이우아르던 외곽 남부 지구 3DBAG 실측 타일",
+  "description": "Real-world LoD 2.2 3D city building tile from Netherlands 3DBAG OGC Features API (Leeuwarden Outer South District, CC BY 4.0).",
+  "description_ko": "네덜란드 3DBAG 공식 API 실측 LoD2.2 3D 도시 건축 타일 (레이우아르던 외곽 남부 지구, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "european_city",
+  "asset_tier": "S",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Leeuwarden, Netherlands",
+  "provider": "3DBAG (TU Delft / 3D Geoinformation)",
+  "author": "3D Geoinformation Research Group, TU Delft (3DBAG)",
+  "source_url": "https://3dbag.nl/en/download",
+  "original_download_url": "https://api.3dbag.nl/collections/pand/items?bbox=182075,578175,182525,578625&limit=45",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Leeuwarden Outer South District 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Leeuwarden Outer South District 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "CityJSON/GLB",
+    "vertices": 1977,
+    "triangles": 3287,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -217.464,
+        0,
+        -234.472
+      ],
+      "max": [
+        217.464,
+        12.733,
+        234.472
+      ],
+      "size": [
+        434.928,
+        12.733,
+        468.944
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 331,074 B (3,287 tris) -> WEB 58,596 B (3,287 tris, meshopt) / VR 62,036 B (3,287 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "855412d69c206944e108f13869a150e7740509294369ccfb54721389922140af",
+  "downloaded_at": "2026-12-27T15:01:05Z",
+  "verified_at": "2026-12-27T15:01:05Z",
+  "tags": [
+    "3dbag",
+    "netherlands",
+    "leeuwarden",
+    "city",
+    "digital-twin",
+    "cityjson",
+    "lod2",
+    "europe",
+    "cc-by",
+    "도시",
+    "건축",
+    "유럽",
+    "레이우아르던"
+  ],
+  "preview_image": "assets/city_tile/nl_3dbag_leeuwarden_g_s2/preview.png",
+  "turntable_image": "assets/city_tile/nl_3dbag_leeuwarden_g_s2/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 28456,
+      "vertices": 1288,
+      "triangles": 2000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "3959e4bdba011e26f407699d3112ba28cfa643d22678767e3eae73b859022a49",
+      "repo_file": "assets/city_tile/nl_3dbag_leeuwarden_g_s2/nl_3dbag_leeuwarden_g_s2_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_leeuwarden_g_s2/nl_3dbag_leeuwarden_g_s2_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 237720,
+      "vertices": 9861,
+      "triangles": 3287,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b42de272dccf35aecd64b00e06ba1e82816a1fb3a98dab850021e34e60a34d69"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 237720,
+      "vertices": 9861,
+      "triangles": 3287,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b42de272dccf35aecd64b00e06ba1e82816a1fb3a98dab850021e34e60a34d69"
+    },
+    "SOURCE": {
+      "format": "JSON",
+      "file_size": 331074,
+      "vertices": 1977,
+      "triangles": 3287,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "855412d69c206944e108f13869a150e7740509294369ccfb54721389922140af"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 62036,
+      "vertices": 9861,
+      "triangles": 3287,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "8333b32a752a50f190068c9d17c6a4d5b6aee3f024db1fb51d780587cf8dcd1b",
+      "repo_file": "assets/city_tile/nl_3dbag_leeuwarden_g_s2/nl_3dbag_leeuwarden_g_s2_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_leeuwarden_g_s2/nl_3dbag_leeuwarden_g_s2_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 58596,
+      "vertices": 9861,
+      "triangles": 3287,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "63eef983935d8f4a953c3faa6fb24a6aeb0cab37c2d135d4ac4da2b29ad3944b",
+      "repo_file": "assets/city_tile/nl_3dbag_leeuwarden_g_s2/nl_3dbag_leeuwarden_g_s2_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_leeuwarden_g_s2/nl_3dbag_leeuwarden_g_s2_web.glb"
+    }
+  }
+}

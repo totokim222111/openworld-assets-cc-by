@@ -1,0 +1,156 @@
+{
+  "asset_id": "nl_3dbag_rotterdam_g_s2",
+  "name": "Rotterdam Outer South District 3DBAG LoD2.2 Tile",
+  "name_ko": "네덜란드 로테르담 외곽 남부 지구 3DBAG 실측 타일",
+  "description": "Real-world LoD 2.2 3D city building tile from Netherlands 3DBAG OGC Features API (Rotterdam Outer South District, CC BY 4.0).",
+  "description_ko": "네덜란드 3DBAG 공식 API 실측 LoD2.2 3D 도시 건축 타일 (로테르담 외곽 남부 지구, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "european_city",
+  "asset_tier": "S",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Rotterdam, Netherlands",
+  "provider": "3DBAG (TU Delft / 3D Geoinformation)",
+  "author": "3D Geoinformation Research Group, TU Delft (3DBAG)",
+  "source_url": "https://3dbag.nl/en/download",
+  "original_download_url": "https://api.3dbag.nl/collections/pand/items?bbox=92375,436075,92825,436525&limit=45",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Rotterdam Outer South District 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Rotterdam Outer South District 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "CityJSON/GLB",
+    "vertices": 2903,
+    "triangles": 5110,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -222.673,
+        0,
+        -208.269
+      ],
+      "max": [
+        222.673,
+        106.948,
+        208.269
+      ],
+      "size": [
+        445.346,
+        106.948,
+        416.538
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 414,690 B (5,110 tris) -> WEB 93,304 B (5,110 tris, meshopt) / VR 98,568 B (5,110 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "6f01a43598c3b1cc503a6ca9ebd5738ee3ce8211149583231958081c40bf94db",
+  "downloaded_at": "2026-12-27T14:47:22Z",
+  "verified_at": "2026-12-27T14:47:22Z",
+  "tags": [
+    "3dbag",
+    "netherlands",
+    "rotterdam",
+    "city",
+    "digital-twin",
+    "cityjson",
+    "lod2",
+    "europe",
+    "cc-by",
+    "도시",
+    "건축",
+    "유럽",
+    "로테르담"
+  ],
+  "preview_image": "assets/city_tile/nl_3dbag_rotterdam_g_s2/preview.png",
+  "turntable_image": "assets/city_tile/nl_3dbag_rotterdam_g_s2/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 27800,
+      "vertices": 1234,
+      "triangles": 1999,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "25026d9688f31f85af6d1f43d69d11bd993da71216b907f8871ef200164b3a8f",
+      "repo_file": "assets/city_tile/nl_3dbag_rotterdam_g_s2/nl_3dbag_rotterdam_g_s2_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_rotterdam_g_s2/nl_3dbag_rotterdam_g_s2_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 368976,
+      "vertices": 15330,
+      "triangles": 5110,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "1b65942fe7ecc8a2d742964aeb274316ce8844cbb5b2f721285fed84cb216736"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 368976,
+      "vertices": 15330,
+      "triangles": 5110,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "1b65942fe7ecc8a2d742964aeb274316ce8844cbb5b2f721285fed84cb216736"
+    },
+    "SOURCE": {
+      "format": "JSON",
+      "file_size": 414690,
+      "vertices": 2903,
+      "triangles": 5110,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "6f01a43598c3b1cc503a6ca9ebd5738ee3ce8211149583231958081c40bf94db"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 98568,
+      "vertices": 15330,
+      "triangles": 5110,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "764b419e581f5ee965de9359780ecf93e44e602817cba26366a7b3c43d9723fb",
+      "repo_file": "assets/city_tile/nl_3dbag_rotterdam_g_s2/nl_3dbag_rotterdam_g_s2_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_rotterdam_g_s2/nl_3dbag_rotterdam_g_s2_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 93304,
+      "vertices": 15330,
+      "triangles": 5110,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "229e11491d0bcf4bed539e89523ca008d59ab07e8ddb4681ae56d636aab1ec0c",
+      "repo_file": "assets/city_tile/nl_3dbag_rotterdam_g_s2/nl_3dbag_rotterdam_g_s2_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_rotterdam_g_s2/nl_3dbag_rotterdam_g_s2_web.glb"
+    }
+  }
+}

@@ -1,0 +1,156 @@
+{
+  "asset_id": "nl_3dbag_helmond_g_e2",
+  "name": "Helmond Outer East District 3DBAG LoD2.2 Tile",
+  "name_ko": "네덜란드 헬몬트 외곽 동부 지구 3DBAG 실측 타일",
+  "description": "Real-world LoD 2.2 3D city building tile from Netherlands 3DBAG OGC Features API (Helmond Outer East District, CC BY 4.0).",
+  "description_ko": "네덜란드 3DBAG 공식 API 실측 LoD2.2 3D 도시 건축 타일 (헬몬트 외곽 동부 지구, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "european_city",
+  "asset_tier": "S",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Helmond, Netherlands",
+  "provider": "3DBAG (TU Delft / 3D Geoinformation)",
+  "author": "3D Geoinformation Research Group, TU Delft (3DBAG)",
+  "source_url": "https://3dbag.nl/en/download",
+  "original_download_url": "https://api.3dbag.nl/collections/pand/items?bbox=174675,387375,175125,387825&limit=45",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Helmond Outer East District 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Helmond Outer East District 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "CityJSON/GLB",
+    "vertices": 1507,
+    "triangles": 2533,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -252.3735,
+        0,
+        -274.5225
+      ],
+      "max": [
+        252.3735,
+        28.846,
+        274.5225
+      ],
+      "size": [
+        504.747,
+        28.846,
+        549.045
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 285,420 B (2,533 tris) -> WEB 46,652 B (2,533 tris, meshopt) / VR 49,340 B (2,533 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "eff06bc3c6692ce065e50e8c65574542d72ff8b0acbbd447d9e2d4a536e0d2cd",
+  "downloaded_at": "2026-12-27T15:19:26Z",
+  "verified_at": "2026-12-27T15:19:26Z",
+  "tags": [
+    "3dbag",
+    "netherlands",
+    "helmond",
+    "city",
+    "digital-twin",
+    "cityjson",
+    "lod2",
+    "europe",
+    "cc-by",
+    "도시",
+    "건축",
+    "유럽",
+    "헬몬트"
+  ],
+  "preview_image": "assets/city_tile/nl_3dbag_helmond_g_e2/preview.png",
+  "turntable_image": "assets/city_tile/nl_3dbag_helmond_g_e2/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 27684,
+      "vertices": 1224,
+      "triangles": 1999,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "ad87894631fa302d6b088ab18cc00acc5e64ba791828949006ea6f7087aaecf0",
+      "repo_file": "assets/city_tile/nl_3dbag_helmond_g_e2/nl_3dbag_helmond_g_e2_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_helmond_g_e2/nl_3dbag_helmond_g_e2_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 183432,
+      "vertices": 7599,
+      "triangles": 2533,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "52757cf134cd7054124a365303bc7a7790a6554e6148a324c887886dbccee28f"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 183432,
+      "vertices": 7599,
+      "triangles": 2533,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "52757cf134cd7054124a365303bc7a7790a6554e6148a324c887886dbccee28f"
+    },
+    "SOURCE": {
+      "format": "JSON",
+      "file_size": 285420,
+      "vertices": 1507,
+      "triangles": 2533,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "eff06bc3c6692ce065e50e8c65574542d72ff8b0acbbd447d9e2d4a536e0d2cd"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 49340,
+      "vertices": 7599,
+      "triangles": 2533,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "a417fbbbb94fc8b9dceb8070742fd465cebaf7f079ef7f2852627263766902af",
+      "repo_file": "assets/city_tile/nl_3dbag_helmond_g_e2/nl_3dbag_helmond_g_e2_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_helmond_g_e2/nl_3dbag_helmond_g_e2_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 46652,
+      "vertices": 7599,
+      "triangles": 2533,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "4fcf7cdcd3c398a7623d4430f597028a7e169ceccbfceb6fc0711f25bb6ca486",
+      "repo_file": "assets/city_tile/nl_3dbag_helmond_g_e2/nl_3dbag_helmond_g_e2_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_helmond_g_e2/nl_3dbag_helmond_g_e2_web.glb"
+    }
+  }
+}

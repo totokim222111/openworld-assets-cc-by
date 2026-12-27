@@ -1,0 +1,156 @@
+{
+  "asset_id": "nl_3dbag_leeuwarden_g_nw2",
+  "name": "Leeuwarden Outer Northwest District 3DBAG LoD2.2 Tile",
+  "name_ko": "네덜란드 레이우아르던 외곽 북서 지구 3DBAG 실측 타일",
+  "description": "Real-world LoD 2.2 3D city building tile from Netherlands 3DBAG OGC Features API (Leeuwarden Outer Northwest District, CC BY 4.0).",
+  "description_ko": "네덜란드 3DBAG 공식 API 실측 LoD2.2 3D 도시 건축 타일 (레이우아르던 외곽 북서 지구, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "european_city",
+  "asset_tier": "S",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Leeuwarden, Netherlands",
+  "provider": "3DBAG (TU Delft / 3D Geoinformation)",
+  "author": "3D Geoinformation Research Group, TU Delft (3DBAG)",
+  "source_url": "https://3dbag.nl/en/download",
+  "original_download_url": "https://api.3dbag.nl/collections/pand/items?bbox=180975,579825,181425,580275&limit=45",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Leeuwarden Outer Northwest District 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Leeuwarden Outer Northwest District 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "CityJSON/GLB",
+    "vertices": 1948,
+    "triangles": 3262,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -197.6425,
+        0,
+        -225.8925
+      ],
+      "max": [
+        197.6425,
+        31.393,
+        225.8925
+      ],
+      "size": [
+        395.285,
+        31.393,
+        451.785
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 335,377 B (3,262 tris) -> WEB 58,596 B (3,262 tris, meshopt) / VR 62,008 B (3,262 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "a85240881391235a9d769537f8a7d23579b393c45b2d20a410ff4e703a3cd928",
+  "downloaded_at": "2026-12-27T15:01:16Z",
+  "verified_at": "2026-12-27T15:01:16Z",
+  "tags": [
+    "3dbag",
+    "netherlands",
+    "leeuwarden",
+    "city",
+    "digital-twin",
+    "cityjson",
+    "lod2",
+    "europe",
+    "cc-by",
+    "도시",
+    "건축",
+    "유럽",
+    "레이우아르던"
+  ],
+  "preview_image": "assets/city_tile/nl_3dbag_leeuwarden_g_nw2/preview.png",
+  "turntable_image": "assets/city_tile/nl_3dbag_leeuwarden_g_nw2/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 28180,
+      "vertices": 1265,
+      "triangles": 1999,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "3375d0e5d3e30ba8062af7d4739786d8aea499fee136780a6c57098cdbf8fd7e",
+      "repo_file": "assets/city_tile/nl_3dbag_leeuwarden_g_nw2/nl_3dbag_leeuwarden_g_nw2_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_leeuwarden_g_nw2/nl_3dbag_leeuwarden_g_nw2_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 235924,
+      "vertices": 9786,
+      "triangles": 3262,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "69d03fc259e379770297a5b89b45ba8afb68451290688552adbfed34bb7e9e47"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 235924,
+      "vertices": 9786,
+      "triangles": 3262,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "69d03fc259e379770297a5b89b45ba8afb68451290688552adbfed34bb7e9e47"
+    },
+    "SOURCE": {
+      "format": "JSON",
+      "file_size": 335377,
+      "vertices": 1948,
+      "triangles": 3262,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "a85240881391235a9d769537f8a7d23579b393c45b2d20a410ff4e703a3cd928"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 62008,
+      "vertices": 9786,
+      "triangles": 3262,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "38541cf217450271bc059b1712c990291e271fb44f7b56c7c81f0750b42360bb",
+      "repo_file": "assets/city_tile/nl_3dbag_leeuwarden_g_nw2/nl_3dbag_leeuwarden_g_nw2_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_leeuwarden_g_nw2/nl_3dbag_leeuwarden_g_nw2_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 58596,
+      "vertices": 9786,
+      "triangles": 3262,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "50c3178f39b50be88a2faba4c173d56c969cca8a532163e81a128ac0d092adee",
+      "repo_file": "assets/city_tile/nl_3dbag_leeuwarden_g_nw2/nl_3dbag_leeuwarden_g_nw2_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_leeuwarden_g_nw2/nl_3dbag_leeuwarden_g_nw2_web.glb"
+    }
+  }
+}

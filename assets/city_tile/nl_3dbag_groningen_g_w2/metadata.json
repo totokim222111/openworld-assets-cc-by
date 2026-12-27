@@ -1,0 +1,156 @@
+{
+  "asset_id": "nl_3dbag_groningen_g_w2",
+  "name": "Groningen Outer West District 3DBAG LoD2.2 Tile",
+  "name_ko": "네덜란드 흐로닝언 외곽 서부 지구 3DBAG 실측 타일",
+  "description": "Real-world LoD 2.2 3D city building tile from Netherlands 3DBAG OGC Features API (Groningen Outer West District, CC BY 4.0).",
+  "description_ko": "네덜란드 3DBAG 공식 API 실측 LoD2.2 3D 도시 건축 타일 (흐로닝언 외곽 서부 지구, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "european_city",
+  "asset_tier": "S",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Groningen, Netherlands",
+  "provider": "3DBAG (TU Delft / 3D Geoinformation)",
+  "author": "3D Geoinformation Research Group, TU Delft (3DBAG)",
+  "source_url": "https://3dbag.nl/en/download",
+  "original_download_url": "https://api.3dbag.nl/collections/pand/items?bbox=232475,581875,232925,582325&limit=45",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Groningen Outer West District 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Groningen Outer West District 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "CityJSON/GLB",
+    "vertices": 2139,
+    "triangles": 3578,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -209.162,
+        0,
+        -225.9925
+      ],
+      "max": [
+        209.162,
+        17.239,
+        225.9925
+      ],
+      "size": [
+        418.324,
+        17.239,
+        451.985
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 346,969 B (3,578 tris) -> WEB 63,864 B (3,578 tris, meshopt) / VR 67,596 B (3,578 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "1bf782a1541a3b4a94b6d960fa55d0ea8f9cc5bce8c9f354899468b2c245cdfc",
+  "downloaded_at": "2026-12-27T14:51:22Z",
+  "verified_at": "2026-12-27T14:51:22Z",
+  "tags": [
+    "3dbag",
+    "netherlands",
+    "groningen",
+    "city",
+    "digital-twin",
+    "cityjson",
+    "lod2",
+    "europe",
+    "cc-by",
+    "도시",
+    "건축",
+    "유럽",
+    "흐로닝언"
+  ],
+  "preview_image": "assets/city_tile/nl_3dbag_groningen_g_w2/preview.png",
+  "turntable_image": "assets/city_tile/nl_3dbag_groningen_g_w2/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 28428,
+      "vertices": 1286,
+      "triangles": 2000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "bb3f7664b605aa47a112e7b6fcf66d927f818a8e2b18d7aaee98776f6cec5b7a",
+      "repo_file": "assets/city_tile/nl_3dbag_groningen_g_w2/nl_3dbag_groningen_g_w2_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_groningen_g_w2/nl_3dbag_groningen_g_w2_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 258672,
+      "vertices": 10734,
+      "triangles": 3578,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "e748d0644ba16ca703bcb02202654d319018bd9add49339971a7b696e5634491"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 258672,
+      "vertices": 10734,
+      "triangles": 3578,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "e748d0644ba16ca703bcb02202654d319018bd9add49339971a7b696e5634491"
+    },
+    "SOURCE": {
+      "format": "JSON",
+      "file_size": 346969,
+      "vertices": 2139,
+      "triangles": 3578,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "1bf782a1541a3b4a94b6d960fa55d0ea8f9cc5bce8c9f354899468b2c245cdfc"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 67596,
+      "vertices": 10734,
+      "triangles": 3578,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "391a5fae20448a977d83c3e9877b97ed4bc599d3f5914cf22ba7b0ba089cd27a",
+      "repo_file": "assets/city_tile/nl_3dbag_groningen_g_w2/nl_3dbag_groningen_g_w2_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_groningen_g_w2/nl_3dbag_groningen_g_w2_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 63864,
+      "vertices": 10734,
+      "triangles": 3578,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "f1ce9020a31a3a254ebfa3ca433e9982cd8c6d0b6be4f190904680d0c163ecf6",
+      "repo_file": "assets/city_tile/nl_3dbag_groningen_g_w2/nl_3dbag_groningen_g_w2_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_groningen_g_w2/nl_3dbag_groningen_g_w2_web.glb"
+    }
+  }
+}

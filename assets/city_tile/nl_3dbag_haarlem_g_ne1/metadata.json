@@ -1,0 +1,156 @@
+{
+  "asset_id": "nl_3dbag_haarlem_g_ne1",
+  "name": "Haarlem Northeast Quarter 3DBAG LoD2.2 Tile",
+  "name_ko": "네덜란드 하를럼 북동 지구 3DBAG 실측 타일",
+  "description": "Real-world LoD 2.2 3D city building tile from Netherlands 3DBAG OGC Features API (Haarlem Northeast Quarter, CC BY 4.0).",
+  "description_ko": "네덜란드 3DBAG 공식 API 실측 LoD2.2 3D 도시 건축 타일 (하를럼 북동 지구, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "european_city",
+  "asset_tier": "S",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Haarlem, Netherlands",
+  "provider": "3DBAG (TU Delft / 3D Geoinformation)",
+  "author": "3D Geoinformation Research Group, TU Delft (3DBAG)",
+  "source_url": "https://3dbag.nl/en/download",
+  "original_download_url": "https://api.3dbag.nl/collections/pand/items?bbox=104125,488725,104575,489175&limit=45",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Haarlem Northeast Quarter 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Haarlem Northeast Quarter 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "CityJSON/GLB",
+    "vertices": 1434,
+    "triangles": 2375,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -213.58,
+        0,
+        -225.3555
+      ],
+      "max": [
+        213.58,
+        14.929,
+        225.3555
+      ],
+      "size": [
+        427.16,
+        14.929,
+        450.711
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 287,598 B (2,375 tris) -> WEB 43,720 B (2,375 tris, meshopt) / VR 46,240 B (2,375 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "ee654f5ee2f7baff605d232bc447118e43f358356adf4de68feb458e645839c6",
+  "downloaded_at": "2026-12-27T14:54:05Z",
+  "verified_at": "2026-12-27T14:54:05Z",
+  "tags": [
+    "3dbag",
+    "netherlands",
+    "haarlem",
+    "city",
+    "digital-twin",
+    "cityjson",
+    "lod2",
+    "europe",
+    "cc-by",
+    "도시",
+    "건축",
+    "유럽",
+    "하를럼"
+  ],
+  "preview_image": "assets/city_tile/nl_3dbag_haarlem_g_ne1/preview.png",
+  "turntable_image": "assets/city_tile/nl_3dbag_haarlem_g_ne1/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 27804,
+      "vertices": 1234,
+      "triangles": 1999,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "a8ed9331a4a8c47f577e54d15dc898fbcc82caee3342e5d064b1f2321231f017",
+      "repo_file": "assets/city_tile/nl_3dbag_haarlem_g_ne1/nl_3dbag_haarlem_g_ne1_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_haarlem_g_ne1/nl_3dbag_haarlem_g_ne1_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 172056,
+      "vertices": 7125,
+      "triangles": 2375,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "081859c6ff4214980c4c0aba6f1dd89ca73b003a80386c168048f4d401ee265b"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 172056,
+      "vertices": 7125,
+      "triangles": 2375,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "081859c6ff4214980c4c0aba6f1dd89ca73b003a80386c168048f4d401ee265b"
+    },
+    "SOURCE": {
+      "format": "JSON",
+      "file_size": 287598,
+      "vertices": 1434,
+      "triangles": 2375,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "ee654f5ee2f7baff605d232bc447118e43f358356adf4de68feb458e645839c6"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 46240,
+      "vertices": 7125,
+      "triangles": 2375,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "7c9b55e2fe8a0faa8d7aa39381156a98f718e073de2c3c9a5590d00d303459f9",
+      "repo_file": "assets/city_tile/nl_3dbag_haarlem_g_ne1/nl_3dbag_haarlem_g_ne1_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_haarlem_g_ne1/nl_3dbag_haarlem_g_ne1_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 43720,
+      "vertices": 7125,
+      "triangles": 2375,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "25c706789e86fb99a104a5b694af360c6ed609a6daa17c7337b02504c0ab50ad",
+      "repo_file": "assets/city_tile/nl_3dbag_haarlem_g_ne1/nl_3dbag_haarlem_g_ne1_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_haarlem_g_ne1/nl_3dbag_haarlem_g_ne1_web.glb"
+    }
+  }
+}

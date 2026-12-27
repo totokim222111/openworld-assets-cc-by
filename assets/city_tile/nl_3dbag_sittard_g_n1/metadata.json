@@ -1,0 +1,156 @@
+{
+  "asset_id": "nl_3dbag_sittard_g_n1",
+  "name": "Sittard North Quarter 3DBAG LoD2.2 Tile",
+  "name_ko": "네덜란드 시타르트 북부 지구 3DBAG 실측 타일",
+  "description": "Real-world LoD 2.2 3D city building tile from Netherlands 3DBAG OGC Features API (Sittard North Quarter, CC BY 4.0).",
+  "description_ko": "네덜란드 3DBAG 공식 API 실측 LoD2.2 3D 도시 건축 타일 (시타르트 북부 지구, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "european_city",
+  "asset_tier": "S",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Sittard, Netherlands",
+  "provider": "3DBAG (TU Delft / 3D Geoinformation)",
+  "author": "3D Geoinformation Research Group, TU Delft (3DBAG)",
+  "source_url": "https://3dbag.nl/en/download",
+  "original_download_url": "https://api.3dbag.nl/collections/pand/items?bbox=188375,334625,188825,335075&limit=45",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Sittard North Quarter 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Sittard North Quarter 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "CityJSON/GLB",
+    "vertices": 1619,
+    "triangles": 2720,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -178.088,
+        0,
+        -103.942
+      ],
+      "max": [
+        178.088,
+        65.98,
+        103.942
+      ],
+      "size": [
+        356.176,
+        65.98,
+        207.884
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 315,012 B (2,720 tris) -> WEB 51,468 B (2,720 tris, meshopt) / VR 54,336 B (2,720 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "ead73d3938a3e04cdfa7575c3eaa0420326917cabd2dda4961326373d74a977a",
+  "downloaded_at": "2026-12-27T15:51:42Z",
+  "verified_at": "2026-12-27T15:51:42Z",
+  "tags": [
+    "3dbag",
+    "netherlands",
+    "sittard",
+    "city",
+    "digital-twin",
+    "cityjson",
+    "lod2",
+    "europe",
+    "cc-by",
+    "도시",
+    "건축",
+    "유럽",
+    "시타르트"
+  ],
+  "preview_image": "assets/city_tile/nl_3dbag_sittard_g_n1/preview.png",
+  "turntable_image": "assets/city_tile/nl_3dbag_sittard_g_n1/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 27808,
+      "vertices": 1234,
+      "triangles": 2000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "951e83e1fb95e0617a25aa3453bbe789c68c0d9ae46df6bb5dc4d90013ef97ba",
+      "repo_file": "assets/city_tile/nl_3dbag_sittard_g_n1/nl_3dbag_sittard_g_n1_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_sittard_g_n1/nl_3dbag_sittard_g_n1_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 196896,
+      "vertices": 8160,
+      "triangles": 2720,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "3375722d98df27e961136de29aa997c6f783caf1990f400ef03ab74bef3e7afe"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 196896,
+      "vertices": 8160,
+      "triangles": 2720,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "3375722d98df27e961136de29aa997c6f783caf1990f400ef03ab74bef3e7afe"
+    },
+    "SOURCE": {
+      "format": "JSON",
+      "file_size": 315012,
+      "vertices": 1619,
+      "triangles": 2720,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "ead73d3938a3e04cdfa7575c3eaa0420326917cabd2dda4961326373d74a977a"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 54336,
+      "vertices": 8160,
+      "triangles": 2720,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "4bcef602152cf0ab9ac7c326fe45c15df24328a5558006f78f015753afe3b592",
+      "repo_file": "assets/city_tile/nl_3dbag_sittard_g_n1/nl_3dbag_sittard_g_n1_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_sittard_g_n1/nl_3dbag_sittard_g_n1_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 51468,
+      "vertices": 8160,
+      "triangles": 2720,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "2cf2f1d8b48a9e3c05a4fa48fe6f2c6c6546235b33ab1ba1c35b62c1f1a7e6d0",
+      "repo_file": "assets/city_tile/nl_3dbag_sittard_g_n1/nl_3dbag_sittard_g_n1_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_sittard_g_n1/nl_3dbag_sittard_g_n1_web.glb"
+    }
+  }
+}

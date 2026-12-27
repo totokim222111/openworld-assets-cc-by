@@ -1,0 +1,156 @@
+{
+  "asset_id": "nl_3dbag_sneek_g_nw2",
+  "name": "Sneek Outer Northwest District 3DBAG LoD2.2 Tile",
+  "name_ko": "네덜란드 스네이크 외곽 북서 지구 3DBAG 실측 타일",
+  "description": "Real-world LoD 2.2 3D city building tile from Netherlands 3DBAG OGC Features API (Sneek Outer Northwest District, CC BY 4.0).",
+  "description_ko": "네덜란드 3DBAG 공식 API 실측 LoD2.2 3D 도시 건축 타일 (스네이크 외곽 북서 지구, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "european_city",
+  "asset_tier": "S",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Sneek, Netherlands",
+  "provider": "3DBAG (TU Delft / 3D Geoinformation)",
+  "author": "3D Geoinformation Research Group, TU Delft (3DBAG)",
+  "source_url": "https://3dbag.nl/en/download",
+  "original_download_url": "https://api.3dbag.nl/collections/pand/items?bbox=171975,560925,172425,561375&limit=45",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Sneek Outer Northwest District 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Sneek Outer Northwest District 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "CityJSON/GLB",
+    "vertices": 5542,
+    "triangles": 9831,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -279.7045,
+        0,
+        -349.166
+      ],
+      "max": [
+        279.7045,
+        23.195,
+        349.166
+      ],
+      "size": [
+        559.409,
+        23.195,
+        698.332
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 567,202 B (9,831 tris) -> WEB 175,352 B (9,831 tris, meshopt) / VR 185,332 B (9,831 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "d3882938e696301418bc3af4538d9244b347819b46ddf20849cfcaf4f1db2cc0",
+  "downloaded_at": "2026-12-27T15:47:52Z",
+  "verified_at": "2026-12-27T15:47:52Z",
+  "tags": [
+    "3dbag",
+    "netherlands",
+    "sneek",
+    "city",
+    "digital-twin",
+    "cityjson",
+    "lod2",
+    "europe",
+    "cc-by",
+    "도시",
+    "건축",
+    "유럽",
+    "스네이크"
+  ],
+  "preview_image": "assets/city_tile/nl_3dbag_sneek_g_nw2/preview.png",
+  "turntable_image": "assets/city_tile/nl_3dbag_sneek_g_nw2/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 28312,
+      "vertices": 1277,
+      "triangles": 1998,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "0f556234a0be3c6d52c3e0f8976812fadb842241be266035e1fb8e86bffc834a",
+      "repo_file": "assets/city_tile/nl_3dbag_sneek_g_nw2/nl_3dbag_sneek_g_nw2_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_sneek_g_nw2/nl_3dbag_sneek_g_nw2_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 708888,
+      "vertices": 29493,
+      "triangles": 9831,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "c834111f3ca7c7197f7eb515b462d9d10db0df342740cd8175c23e4fbe03b978"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 708888,
+      "vertices": 29493,
+      "triangles": 9831,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "c834111f3ca7c7197f7eb515b462d9d10db0df342740cd8175c23e4fbe03b978"
+    },
+    "SOURCE": {
+      "format": "JSON",
+      "file_size": 567202,
+      "vertices": 5542,
+      "triangles": 9831,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "d3882938e696301418bc3af4538d9244b347819b46ddf20849cfcaf4f1db2cc0"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 185332,
+      "vertices": 29493,
+      "triangles": 9831,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "cf9b6952766d4876a3f2f890b09cb4cf290f55db7bd6017eadbe94d043f43bbb",
+      "repo_file": "assets/city_tile/nl_3dbag_sneek_g_nw2/nl_3dbag_sneek_g_nw2_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_sneek_g_nw2/nl_3dbag_sneek_g_nw2_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 175352,
+      "vertices": 29493,
+      "triangles": 9831,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "c2587decbcb1eee750c81dbac7fc4694f7f9d0d0b5a13134f634fad3f2b3461d",
+      "repo_file": "assets/city_tile/nl_3dbag_sneek_g_nw2/nl_3dbag_sneek_g_nw2_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_sneek_g_nw2/nl_3dbag_sneek_g_nw2_web.glb"
+    }
+  }
+}

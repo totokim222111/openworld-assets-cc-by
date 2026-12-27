@@ -1,0 +1,156 @@
+{
+  "asset_id": "nl_3dbag_hilversum_g_sw2",
+  "name": "Hilversum Outer Southwest District 3DBAG LoD2.2 Tile",
+  "name_ko": "네덜란드 힐베르쉼 외곽 남서 지구 3DBAG 실측 타일",
+  "description": "Real-world LoD 2.2 3D city building tile from Netherlands 3DBAG OGC Features API (Hilversum Outer Southwest District, CC BY 4.0).",
+  "description_ko": "네덜란드 3DBAG 공식 API 실측 LoD2.2 3D 도시 건축 타일 (힐베르쉼 외곽 남서 지구, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "european_city",
+  "asset_tier": "S",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Hilversum, Netherlands",
+  "provider": "3DBAG (TU Delft / 3D Geoinformation)",
+  "author": "3D Geoinformation Research Group, TU Delft (3DBAG)",
+  "source_url": "https://3dbag.nl/en/download",
+  "original_download_url": "https://api.3dbag.nl/collections/pand/items?bbox=139175,470225,139625,470675&limit=45",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Hilversum Outer Southwest District 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Hilversum Outer Southwest District 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "CityJSON/GLB",
+    "vertices": 2795,
+    "triangles": 4840,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -236.0185,
+        0,
+        -216.9675
+      ],
+      "max": [
+        236.0185,
+        27.721,
+        216.9675
+      ],
+      "size": [
+        472.037,
+        27.721,
+        433.935
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 415,147 B (4,840 tris) -> WEB 85,704 B (4,840 tris, meshopt) / VR 90,696 B (4,840 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "ec2b8ecf125b3b2be6d16c57dc393d4cc23a08adeff3082b1974dd51eb82efcf",
+  "downloaded_at": "2026-12-27T15:18:30Z",
+  "verified_at": "2026-12-27T15:18:30Z",
+  "tags": [
+    "3dbag",
+    "netherlands",
+    "hilversum",
+    "city",
+    "digital-twin",
+    "cityjson",
+    "lod2",
+    "europe",
+    "cc-by",
+    "도시",
+    "건축",
+    "유럽",
+    "힐베르쉼"
+  ],
+  "preview_image": "assets/city_tile/nl_3dbag_hilversum_g_sw2/preview.png",
+  "turntable_image": "assets/city_tile/nl_3dbag_hilversum_g_sw2/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 28276,
+      "vertices": 1273,
+      "triangles": 2000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "ed170039c654ba2707fc0ebf36598c125417b040ab6353a9fa40f4ac4e1ebbcb",
+      "repo_file": "assets/city_tile/nl_3dbag_hilversum_g_sw2/nl_3dbag_hilversum_g_sw2_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_hilversum_g_sw2/nl_3dbag_hilversum_g_sw2_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 349536,
+      "vertices": 14520,
+      "triangles": 4840,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "d772a8de1d2bd7ffc9313c729f5f4705582f986c161f3c8f18dac23865eff826"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 349536,
+      "vertices": 14520,
+      "triangles": 4840,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "d772a8de1d2bd7ffc9313c729f5f4705582f986c161f3c8f18dac23865eff826"
+    },
+    "SOURCE": {
+      "format": "JSON",
+      "file_size": 415147,
+      "vertices": 2795,
+      "triangles": 4840,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "ec2b8ecf125b3b2be6d16c57dc393d4cc23a08adeff3082b1974dd51eb82efcf"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 90696,
+      "vertices": 14520,
+      "triangles": 4840,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "9b121ea21cc6cf470631c428d96e58b3fb83376b593b0aea54bead51dccf281a",
+      "repo_file": "assets/city_tile/nl_3dbag_hilversum_g_sw2/nl_3dbag_hilversum_g_sw2_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_hilversum_g_sw2/nl_3dbag_hilversum_g_sw2_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 85704,
+      "vertices": 14520,
+      "triangles": 4840,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "07ef0b211df34770851e3f04247d08dd13d97135d18e7a0583ece7da64cb9b01",
+      "repo_file": "assets/city_tile/nl_3dbag_hilversum_g_sw2/nl_3dbag_hilversum_g_sw2_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_hilversum_g_sw2/nl_3dbag_hilversum_g_sw2_web.glb"
+    }
+  }
+}

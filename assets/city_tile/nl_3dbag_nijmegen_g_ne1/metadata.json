@@ -1,0 +1,156 @@
+{
+  "asset_id": "nl_3dbag_nijmegen_g_ne1",
+  "name": "Nijmegen Northeast Quarter 3DBAG LoD2.2 Tile",
+  "name_ko": "네덜란드 네이메헌 북동 지구 3DBAG 실측 타일",
+  "description": "Real-world LoD 2.2 3D city building tile from Netherlands 3DBAG OGC Features API (Nijmegen Northeast Quarter, CC BY 4.0).",
+  "description_ko": "네덜란드 3DBAG 공식 API 실측 LoD2.2 3D 도시 건축 타일 (네이메헌 북동 지구, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "european_city",
+  "asset_tier": "S",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Nijmegen, Netherlands",
+  "provider": "3DBAG (TU Delft / 3D Geoinformation)",
+  "author": "3D Geoinformation Research Group, TU Delft (3DBAG)",
+  "source_url": "https://3dbag.nl/en/download",
+  "original_download_url": "https://api.3dbag.nl/collections/pand/items?bbox=187925,429025,188375,429475&limit=45",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Nijmegen Northeast Quarter 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Nijmegen Northeast Quarter 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "CityJSON/GLB",
+    "vertices": 2999,
+    "triangles": 5417,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -143.8005,
+        0,
+        -64.0195
+      ],
+      "max": [
+        143.8005,
+        33.886,
+        64.0195
+      ],
+      "size": [
+        287.601,
+        33.886,
+        128.039
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 401,490 B (5,417 tris) -> WEB 102,508 B (5,417 tris, meshopt) / VR 108,076 B (5,417 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "21208a701df12424b1ceb8f38883762c7e025cbf929897269fe84e6ae0d0fd04",
+  "downloaded_at": "2026-12-27T14:55:37Z",
+  "verified_at": "2026-12-27T14:55:37Z",
+  "tags": [
+    "3dbag",
+    "netherlands",
+    "nijmegen",
+    "city",
+    "digital-twin",
+    "cityjson",
+    "lod2",
+    "europe",
+    "cc-by",
+    "도시",
+    "건축",
+    "유럽",
+    "네이메헌"
+  ],
+  "preview_image": "assets/city_tile/nl_3dbag_nijmegen_g_ne1/preview.png",
+  "turntable_image": "assets/city_tile/nl_3dbag_nijmegen_g_ne1/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 27556,
+      "vertices": 1213,
+      "triangles": 2000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "8d2debb13694f9149b2d4099add2e5b8c2dcb26927beb03640cad8af6a6c6b48",
+      "repo_file": "assets/city_tile/nl_3dbag_nijmegen_g_ne1/nl_3dbag_nijmegen_g_ne1_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_nijmegen_g_ne1/nl_3dbag_nijmegen_g_ne1_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 391084,
+      "vertices": 16251,
+      "triangles": 5417,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "19dcf8218bacc97bb7aa8d7b058bf5dce681862ba5a20509b4317373aa0da15a"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 391084,
+      "vertices": 16251,
+      "triangles": 5417,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "19dcf8218bacc97bb7aa8d7b058bf5dce681862ba5a20509b4317373aa0da15a"
+    },
+    "SOURCE": {
+      "format": "JSON",
+      "file_size": 401490,
+      "vertices": 2999,
+      "triangles": 5417,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "21208a701df12424b1ceb8f38883762c7e025cbf929897269fe84e6ae0d0fd04"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 108076,
+      "vertices": 16251,
+      "triangles": 5417,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "448a4079331524d26383923cac21ceea11c42c7ac89fb659e5dc96bebf6000c2",
+      "repo_file": "assets/city_tile/nl_3dbag_nijmegen_g_ne1/nl_3dbag_nijmegen_g_ne1_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_nijmegen_g_ne1/nl_3dbag_nijmegen_g_ne1_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 102508,
+      "vertices": 16251,
+      "triangles": 5417,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "6808167830114d7e1337e47f20050c3d1d61a900d996843c7ea5eade5731c902",
+      "repo_file": "assets/city_tile/nl_3dbag_nijmegen_g_ne1/nl_3dbag_nijmegen_g_ne1_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_nijmegen_g_ne1/nl_3dbag_nijmegen_g_ne1_web.glb"
+    }
+  }
+}

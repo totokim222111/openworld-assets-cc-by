@@ -1,0 +1,156 @@
+{
+  "asset_id": "nl_3dbag_roermond_g_s1",
+  "name": "Roermond South Quarter 3DBAG LoD2.2 Tile",
+  "name_ko": "네덜란드 루르몬트 남부 지구 3DBAG 실측 타일",
+  "description": "Real-world LoD 2.2 3D city building tile from Netherlands 3DBAG OGC Features API (Roermond South Quarter, CC BY 4.0).",
+  "description_ko": "네덜란드 3DBAG 공식 API 실측 LoD2.2 3D 도시 건축 타일 (루르몬트 남부 지구, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "european_city",
+  "asset_tier": "S",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Roermond, Netherlands",
+  "provider": "3DBAG (TU Delft / 3D Geoinformation)",
+  "author": "3D Geoinformation Research Group, TU Delft (3DBAG)",
+  "source_url": "https://3dbag.nl/en/download",
+  "original_download_url": "https://api.3dbag.nl/collections/pand/items?bbox=196775,355325,197225,355775&limit=45",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Roermond South Quarter 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Roermond South Quarter 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "CityJSON/GLB",
+    "vertices": 3361,
+    "triangles": 5906,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -234.3615,
+        0,
+        -102.09
+      ],
+      "max": [
+        234.3615,
+        42.58,
+        102.09
+      ],
+      "size": [
+        468.723,
+        42.58,
+        204.18
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 476,606 B (5,906 tris) -> WEB 105,392 B (5,906 tris, meshopt) / VR 111,448 B (5,906 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "59a2f3b1551c5a1061a0f32c4f41ad67fb64b22304a2c62f91089fddadb599fd",
+  "downloaded_at": "2026-12-27T15:15:07Z",
+  "verified_at": "2026-12-27T15:15:07Z",
+  "tags": [
+    "3dbag",
+    "netherlands",
+    "roermond",
+    "city",
+    "digital-twin",
+    "cityjson",
+    "lod2",
+    "europe",
+    "cc-by",
+    "도시",
+    "건축",
+    "유럽",
+    "루르몬트"
+  ],
+  "preview_image": "assets/city_tile/nl_3dbag_roermond_g_s1/preview.png",
+  "turntable_image": "assets/city_tile/nl_3dbag_roermond_g_s1/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 28312,
+      "vertices": 1276,
+      "triangles": 2000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "792f2a210c6ae3db35b24d045dc12f4a3b0a22a35edec313e70175dcd93e1211",
+      "repo_file": "assets/city_tile/nl_3dbag_roermond_g_s1/nl_3dbag_roermond_g_s1_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_roermond_g_s1/nl_3dbag_roermond_g_s1_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 426292,
+      "vertices": 17718,
+      "triangles": 5906,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "3a34b83965a961c99195995a5ad029352598ce40baae42f1e289e4dcd8de4279"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 426292,
+      "vertices": 17718,
+      "triangles": 5906,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "3a34b83965a961c99195995a5ad029352598ce40baae42f1e289e4dcd8de4279"
+    },
+    "SOURCE": {
+      "format": "JSON",
+      "file_size": 476606,
+      "vertices": 3361,
+      "triangles": 5906,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "59a2f3b1551c5a1061a0f32c4f41ad67fb64b22304a2c62f91089fddadb599fd"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 111448,
+      "vertices": 17718,
+      "triangles": 5906,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "0dc0a8daa8eabd989f6b44a6401bf4dfe0e02383ac828907f07f813e4cf04916",
+      "repo_file": "assets/city_tile/nl_3dbag_roermond_g_s1/nl_3dbag_roermond_g_s1_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_roermond_g_s1/nl_3dbag_roermond_g_s1_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 105392,
+      "vertices": 17718,
+      "triangles": 5906,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "720377cb1b3393897db44b06eb28211d37a4fc2582fee188ef06728492c7394a",
+      "repo_file": "assets/city_tile/nl_3dbag_roermond_g_s1/nl_3dbag_roermond_g_s1_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_roermond_g_s1/nl_3dbag_roermond_g_s1_web.glb"
+    }
+  }
+}

@@ -1,0 +1,156 @@
+{
+  "asset_id": "nl_3dbag_oosterhout_g_sw2",
+  "name": "Oosterhout Outer Southwest District 3DBAG LoD2.2 Tile",
+  "name_ko": "네덜란드 오스터르하우트 외곽 남서 지구 3DBAG 실측 타일",
+  "description": "Real-world LoD 2.2 3D city building tile from Netherlands 3DBAG OGC Features API (Oosterhout Outer Southwest District, CC BY 4.0).",
+  "description_ko": "네덜란드 3DBAG 공식 API 실측 LoD2.2 3D 도시 건축 타일 (오스터르하우트 외곽 남서 지구, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "european_city",
+  "asset_tier": "S",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Oosterhout, Netherlands",
+  "provider": "3DBAG (TU Delft / 3D Geoinformation)",
+  "author": "3D Geoinformation Research Group, TU Delft (3DBAG)",
+  "source_url": "https://3dbag.nl/en/download",
+  "original_download_url": "https://api.3dbag.nl/collections/pand/items?bbox=117175,405425,117625,405875&limit=45",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Oosterhout Outer Southwest District 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Oosterhout Outer Southwest District 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "CityJSON/GLB",
+    "vertices": 3220,
+    "triangles": 5467,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -247.394,
+        0,
+        -228.7505
+      ],
+      "max": [
+        247.394,
+        21.138,
+        228.7505
+      ],
+      "size": [
+        494.788,
+        21.138,
+        457.501
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 440,405 B (5,467 tris) -> WEB 95,840 B (5,467 tris, meshopt) / VR 101,456 B (5,467 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "81aa7c198218928fb3b6623c9f59d43e455fd14ee6d01ae2c13d709efa667927",
+  "downloaded_at": "2026-12-27T15:34:45Z",
+  "verified_at": "2026-12-27T15:34:45Z",
+  "tags": [
+    "3dbag",
+    "netherlands",
+    "oosterhout",
+    "city",
+    "digital-twin",
+    "cityjson",
+    "lod2",
+    "europe",
+    "cc-by",
+    "도시",
+    "건축",
+    "유럽",
+    "오스터르하우트"
+  ],
+  "preview_image": "assets/city_tile/nl_3dbag_oosterhout_g_sw2/preview.png",
+  "turntable_image": "assets/city_tile/nl_3dbag_oosterhout_g_sw2/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 28444,
+      "vertices": 1287,
+      "triangles": 2000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "67559fb0b3142baf3eaa8fd7a5590c1864fe43b437e0903d46a9becc8fdeb04f",
+      "repo_file": "assets/city_tile/nl_3dbag_oosterhout_g_sw2/nl_3dbag_oosterhout_g_sw2_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_oosterhout_g_sw2/nl_3dbag_oosterhout_g_sw2_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 394680,
+      "vertices": 16401,
+      "triangles": 5467,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "2fd016a92e63e4af967218106868b9a5089df5745a4085723e765edafae02653"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 394680,
+      "vertices": 16401,
+      "triangles": 5467,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "2fd016a92e63e4af967218106868b9a5089df5745a4085723e765edafae02653"
+    },
+    "SOURCE": {
+      "format": "JSON",
+      "file_size": 440405,
+      "vertices": 3220,
+      "triangles": 5467,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "81aa7c198218928fb3b6623c9f59d43e455fd14ee6d01ae2c13d709efa667927"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 101456,
+      "vertices": 16401,
+      "triangles": 5467,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "3ead9bfd1678d342708cf867415e33f7a73f7a21db8576efabbc7ecb9042f544",
+      "repo_file": "assets/city_tile/nl_3dbag_oosterhout_g_sw2/nl_3dbag_oosterhout_g_sw2_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_oosterhout_g_sw2/nl_3dbag_oosterhout_g_sw2_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 95840,
+      "vertices": 16401,
+      "triangles": 5467,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "2abb2b16750a0b830d3a51da8503fbe697f003afa25148873e95a92be35567d0",
+      "repo_file": "assets/city_tile/nl_3dbag_oosterhout_g_sw2/nl_3dbag_oosterhout_g_sw2_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_oosterhout_g_sw2/nl_3dbag_oosterhout_g_sw2_web.glb"
+    }
+  }
+}

@@ -1,0 +1,156 @@
+{
+  "asset_id": "nl_3dbag_middelburg_g_w1",
+  "name": "Middelburg West Quarter 3DBAG LoD2.2 Tile",
+  "name_ko": "네덜란드 미델뷔르흐 서부 지구 3DBAG 실측 타일",
+  "description": "Real-world LoD 2.2 3D city building tile from Netherlands 3DBAG OGC Features API (Middelburg West Quarter, CC BY 4.0).",
+  "description_ko": "네덜란드 3DBAG 공식 API 실측 LoD2.2 3D 도시 건축 타일 (미델뷔르흐 서부 지구, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "european_city",
+  "asset_tier": "S",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Middelburg, Netherlands",
+  "provider": "3DBAG (TU Delft / 3D Geoinformation)",
+  "author": "3D Geoinformation Research Group, TU Delft (3DBAG)",
+  "source_url": "https://3dbag.nl/en/download",
+  "original_download_url": "https://api.3dbag.nl/collections/pand/items?bbox=30725,391375,31175,391825&limit=45",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Middelburg West Quarter 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Middelburg West Quarter 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "CityJSON/GLB",
+    "vertices": 535,
+    "triangles": 718,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -195.3575,
+        0,
+        -218.669
+      ],
+      "max": [
+        195.3575,
+        4.859,
+        218.669
+      ],
+      "size": [
+        390.715,
+        4.859,
+        437.338
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 200,384 B (718 tris) -> WEB 15,424 B (718 tris, meshopt) / VR 16,288 B (718 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "cee05d453ca573915fa1e376e972788a292af4759e31134079ccd3a75da09ce8",
+  "downloaded_at": "2026-12-27T15:11:58Z",
+  "verified_at": "2026-12-27T15:11:58Z",
+  "tags": [
+    "3dbag",
+    "netherlands",
+    "middelburg",
+    "city",
+    "digital-twin",
+    "cityjson",
+    "lod2",
+    "europe",
+    "cc-by",
+    "도시",
+    "건축",
+    "유럽",
+    "미델뷔르흐"
+  ],
+  "preview_image": "assets/city_tile/nl_3dbag_middelburg_g_w1/preview.png",
+  "turntable_image": "assets/city_tile/nl_3dbag_middelburg_g_w1/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 11724,
+      "vertices": 535,
+      "triangles": 718,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "519eb6ad062a7df0d7ec7f76e6f7ed5619ad1cc89ec951be933fb8b6fbf3ee09",
+      "repo_file": "assets/city_tile/nl_3dbag_middelburg_g_w1/nl_3dbag_middelburg_g_w1_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_middelburg_g_w1/nl_3dbag_middelburg_g_w1_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 52752,
+      "vertices": 2154,
+      "triangles": 718,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "907b43e9ea082446227d235e6cf4f37d1c3969cbe048220b3d3fac183d99fd4c"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 52752,
+      "vertices": 2154,
+      "triangles": 718,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "907b43e9ea082446227d235e6cf4f37d1c3969cbe048220b3d3fac183d99fd4c"
+    },
+    "SOURCE": {
+      "format": "JSON",
+      "file_size": 200384,
+      "vertices": 535,
+      "triangles": 718,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "cee05d453ca573915fa1e376e972788a292af4759e31134079ccd3a75da09ce8"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 16288,
+      "vertices": 2154,
+      "triangles": 718,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "c8955585f28125378ff65c558981d7363d36a401ae0e062f2493d257005315f7",
+      "repo_file": "assets/city_tile/nl_3dbag_middelburg_g_w1/nl_3dbag_middelburg_g_w1_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_middelburg_g_w1/nl_3dbag_middelburg_g_w1_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 15424,
+      "vertices": 2154,
+      "triangles": 718,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "19811fe149cd43970cb29af2a254a66b4a348b38a81338888490b109bb883ab3",
+      "repo_file": "assets/city_tile/nl_3dbag_middelburg_g_w1/nl_3dbag_middelburg_g_w1_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_middelburg_g_w1/nl_3dbag_middelburg_g_w1_web.glb"
+    }
+  }
+}

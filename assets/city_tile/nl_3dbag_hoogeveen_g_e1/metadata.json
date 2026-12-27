@@ -1,0 +1,156 @@
+{
+  "asset_id": "nl_3dbag_hoogeveen_g_e1",
+  "name": "Hoogeveen East Quarter 3DBAG LoD2.2 Tile",
+  "name_ko": "네덜란드 호허베인 동부 지구 3DBAG 실측 타일",
+  "description": "Real-world LoD 2.2 3D city building tile from Netherlands 3DBAG OGC Features API (Hoogeveen East Quarter, CC BY 4.0).",
+  "description_ko": "네덜란드 3DBAG 공식 API 실측 LoD2.2 3D 도시 건축 타일 (호허베인 동부 지구, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "european_city",
+  "asset_tier": "S",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Hoogeveen, Netherlands",
+  "provider": "3DBAG (TU Delft / 3D Geoinformation)",
+  "author": "3D Geoinformation Research Group, TU Delft (3DBAG)",
+  "source_url": "https://3dbag.nl/en/download",
+  "original_download_url": "https://api.3dbag.nl/collections/pand/items?bbox=229025,526675,229475,527125&limit=45",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Hoogeveen East Quarter 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Hoogeveen East Quarter 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "CityJSON/GLB",
+    "vertices": 2582,
+    "triangles": 4320,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -237.7225,
+        0,
+        -234.6395
+      ],
+      "max": [
+        237.7225,
+        22.647,
+        234.6395
+      ],
+      "size": [
+        475.445,
+        22.647,
+        469.279
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 391,195 B (4,320 tris) -> WEB 76,572 B (4,320 tris, meshopt) / VR 81,044 B (4,320 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "23762f8a31370cc7d6005da45a218c9708856b44903b938fb51f0e084220d7cd",
+  "downloaded_at": "2026-12-27T15:26:35Z",
+  "verified_at": "2026-12-27T15:26:35Z",
+  "tags": [
+    "3dbag",
+    "netherlands",
+    "hoogeveen",
+    "city",
+    "digital-twin",
+    "cityjson",
+    "lod2",
+    "europe",
+    "cc-by",
+    "도시",
+    "건축",
+    "유럽",
+    "호허베인"
+  ],
+  "preview_image": "assets/city_tile/nl_3dbag_hoogeveen_g_e1/preview.png",
+  "turntable_image": "assets/city_tile/nl_3dbag_hoogeveen_g_e1/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 29060,
+      "vertices": 1338,
+      "triangles": 2000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "725003cd24c1dd158bc465c99bdd9dc214a0b2c827e1e8821ebf7cd41af465e1",
+      "repo_file": "assets/city_tile/nl_3dbag_hoogeveen_g_e1/nl_3dbag_hoogeveen_g_e1_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_hoogeveen_g_e1/nl_3dbag_hoogeveen_g_e1_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 312100,
+      "vertices": 12960,
+      "triangles": 4320,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "f0df96a719c1a842cf1d3b342238fcb022489929ba011d5a6e30d06e0f1d70d2"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 312100,
+      "vertices": 12960,
+      "triangles": 4320,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "f0df96a719c1a842cf1d3b342238fcb022489929ba011d5a6e30d06e0f1d70d2"
+    },
+    "SOURCE": {
+      "format": "JSON",
+      "file_size": 391195,
+      "vertices": 2582,
+      "triangles": 4320,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "23762f8a31370cc7d6005da45a218c9708856b44903b938fb51f0e084220d7cd"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 81044,
+      "vertices": 12960,
+      "triangles": 4320,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "194cd1fe533dca26f942dd2a086dd1de5550bbbf72a61a3045799f1163457d7a",
+      "repo_file": "assets/city_tile/nl_3dbag_hoogeveen_g_e1/nl_3dbag_hoogeveen_g_e1_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_hoogeveen_g_e1/nl_3dbag_hoogeveen_g_e1_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 76572,
+      "vertices": 12960,
+      "triangles": 4320,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "22ca3dbc54c2c66d6a77dc0dbcbbcc9f16c443d5c1c06ab6f681e67e38f5ecda",
+      "repo_file": "assets/city_tile/nl_3dbag_hoogeveen_g_e1/nl_3dbag_hoogeveen_g_e1_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_hoogeveen_g_e1/nl_3dbag_hoogeveen_g_e1_web.glb"
+    }
+  }
+}

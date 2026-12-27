@@ -1,0 +1,156 @@
+{
+  "asset_id": "nl_3dbag_kerkrade_g_e2",
+  "name": "Kerkrade Outer East District 3DBAG LoD2.2 Tile",
+  "name_ko": "네덜란드 케르크라더 외곽 동부 지구 3DBAG 실측 타일",
+  "description": "Real-world LoD 2.2 3D city building tile from Netherlands 3DBAG OGC Features API (Kerkrade Outer East District, CC BY 4.0).",
+  "description_ko": "네덜란드 3DBAG 공식 API 실측 LoD2.2 3D 도시 건축 타일 (케르크라더 외곽 동부 지구, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "european_city",
+  "asset_tier": "S",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Kerkrade, Netherlands",
+  "provider": "3DBAG (TU Delft / 3D Geoinformation)",
+  "author": "3D Geoinformation Research Group, TU Delft (3DBAG)",
+  "source_url": "https://3dbag.nl/en/download",
+  "original_download_url": "https://api.3dbag.nl/collections/pand/items?bbox=203075,319175,203525,319625&limit=45",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Kerkrade Outer East District 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Kerkrade Outer East District 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "CityJSON/GLB",
+    "vertices": 768,
+    "triangles": 1049,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -234.4625,
+        0,
+        -176.65
+      ],
+      "max": [
+        234.4625,
+        169.526,
+        176.65
+      ],
+      "size": [
+        468.925,
+        169.526,
+        353.3
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 215,921 B (1,049 tris) -> WEB 21,128 B (1,049 tris, meshopt) / VR 22,328 B (1,049 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "0b73757dfc283ff2e2ebe5f8387692dfe8a572fea503362ce8ef3be6fc3c55ab",
+  "downloaded_at": "2026-12-27T15:53:15Z",
+  "verified_at": "2026-12-27T15:53:15Z",
+  "tags": [
+    "3dbag",
+    "netherlands",
+    "kerkrade",
+    "city",
+    "digital-twin",
+    "cityjson",
+    "lod2",
+    "europe",
+    "cc-by",
+    "도시",
+    "건축",
+    "유럽",
+    "케르크라더"
+  ],
+  "preview_image": "assets/city_tile/nl_3dbag_kerkrade_g_e2/preview.png",
+  "turntable_image": "assets/city_tile/nl_3dbag_kerkrade_g_e2/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 16504,
+      "vertices": 768,
+      "triangles": 1049,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "2e53e69415a87660ffe05986696dea4a2f350e4bade4c7de0b29d73f7a3f3248",
+      "repo_file": "assets/city_tile/nl_3dbag_kerkrade_g_e2/nl_3dbag_kerkrade_g_e2_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_kerkrade_g_e2/nl_3dbag_kerkrade_g_e2_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 76580,
+      "vertices": 3147,
+      "triangles": 1049,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "fa09e9a76c2a555259fefcfd81380f76ae6484601629d780bd24ea44fb306682"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 76580,
+      "vertices": 3147,
+      "triangles": 1049,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "fa09e9a76c2a555259fefcfd81380f76ae6484601629d780bd24ea44fb306682"
+    },
+    "SOURCE": {
+      "format": "JSON",
+      "file_size": 215921,
+      "vertices": 768,
+      "triangles": 1049,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "0b73757dfc283ff2e2ebe5f8387692dfe8a572fea503362ce8ef3be6fc3c55ab"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 22328,
+      "vertices": 3147,
+      "triangles": 1049,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "a7d8ce04f1534c3f2d315eae24ca6117655f5072e385db9a19681e9a2bcb52c2",
+      "repo_file": "assets/city_tile/nl_3dbag_kerkrade_g_e2/nl_3dbag_kerkrade_g_e2_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_kerkrade_g_e2/nl_3dbag_kerkrade_g_e2_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 21128,
+      "vertices": 3147,
+      "triangles": 1049,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "854df4047404d7e22bed71d357688411e801e70bb909ac7ae2d9ddb6eac229bc",
+      "repo_file": "assets/city_tile/nl_3dbag_kerkrade_g_e2/nl_3dbag_kerkrade_g_e2_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_kerkrade_g_e2/nl_3dbag_kerkrade_g_e2_web.glb"
+    }
+  }
+}

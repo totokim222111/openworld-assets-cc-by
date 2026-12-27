@@ -1,0 +1,156 @@
+{
+  "asset_id": "nl_3dbag_purmerend_g_s1",
+  "name": "Purmerend South Quarter 3DBAG LoD2.2 Tile",
+  "name_ko": "네덜란드 퓌르머런트 남부 지구 3DBAG 실측 타일",
+  "description": "Real-world LoD 2.2 3D city building tile from Netherlands 3DBAG OGC Features API (Purmerend South Quarter, CC BY 4.0).",
+  "description_ko": "네덜란드 3DBAG 공식 API 실측 LoD2.2 3D 도시 건축 타일 (퓌르머런트 남부 지구, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "european_city",
+  "asset_tier": "S",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Purmerend, Netherlands",
+  "provider": "3DBAG (TU Delft / 3D Geoinformation)",
+  "author": "3D Geoinformation Research Group, TU Delft (3DBAG)",
+  "source_url": "https://3dbag.nl/en/download",
+  "original_download_url": "https://api.3dbag.nl/collections/pand/items?bbox=125075,501425,125525,501875&limit=45",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Purmerend South Quarter 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Purmerend South Quarter 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "CityJSON/GLB",
+    "vertices": 1247,
+    "triangles": 2011,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -109.4875,
+        0,
+        -68.1615
+      ],
+      "max": [
+        109.4875,
+        8.876,
+        68.1615
+      ],
+      "size": [
+        218.975,
+        8.876,
+        136.323
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 260,865 B (2,011 tris) -> WEB 39,756 B (2,011 tris, meshopt) / VR 41,912 B (2,011 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "0278162c7ae994cc015f8df775a7290913562b466737a8c007b9a70f1056ef07",
+  "downloaded_at": "2026-12-27T15:29:03Z",
+  "verified_at": "2026-12-27T15:29:03Z",
+  "tags": [
+    "3dbag",
+    "netherlands",
+    "purmerend",
+    "city",
+    "digital-twin",
+    "cityjson",
+    "lod2",
+    "europe",
+    "cc-by",
+    "도시",
+    "건축",
+    "유럽",
+    "퓌르머런트"
+  ],
+  "preview_image": "assets/city_tile/nl_3dbag_purmerend_g_s1/preview.png",
+  "turntable_image": "assets/city_tile/nl_3dbag_purmerend_g_s1/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 26776,
+      "vertices": 1194,
+      "triangles": 1910,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "bba8d4b0e2d38c874061588a8260dab7292929a084cb135287ac54b860ee7936",
+      "repo_file": "assets/city_tile/nl_3dbag_purmerend_g_s1/nl_3dbag_purmerend_g_s1_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_purmerend_g_s1/nl_3dbag_purmerend_g_s1_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 145836,
+      "vertices": 6033,
+      "triangles": 2011,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "8e8298b1f6d92e1098e71aeb5fed63408fe6899a8a866aae60d3ac3598c1f4c4"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 145836,
+      "vertices": 6033,
+      "triangles": 2011,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "8e8298b1f6d92e1098e71aeb5fed63408fe6899a8a866aae60d3ac3598c1f4c4"
+    },
+    "SOURCE": {
+      "format": "JSON",
+      "file_size": 260865,
+      "vertices": 1247,
+      "triangles": 2011,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "0278162c7ae994cc015f8df775a7290913562b466737a8c007b9a70f1056ef07"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 41912,
+      "vertices": 6033,
+      "triangles": 2011,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "324d0fe9e18e5a808f522249d48c398568d0396eacff20ac734cb5e85b020574",
+      "repo_file": "assets/city_tile/nl_3dbag_purmerend_g_s1/nl_3dbag_purmerend_g_s1_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_purmerend_g_s1/nl_3dbag_purmerend_g_s1_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 39756,
+      "vertices": 6033,
+      "triangles": 2011,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "3d8903a0cae93e293a480e6a4a26ac378428900d6fa61f9904fa23c4e7634088",
+      "repo_file": "assets/city_tile/nl_3dbag_purmerend_g_s1/nl_3dbag_purmerend_g_s1_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_purmerend_g_s1/nl_3dbag_purmerend_g_s1_web.glb"
+    }
+  }
+}

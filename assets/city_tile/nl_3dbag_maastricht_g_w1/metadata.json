@@ -1,0 +1,156 @@
+{
+  "asset_id": "nl_3dbag_maastricht_g_w1",
+  "name": "Maastricht West Quarter 3DBAG LoD2.2 Tile",
+  "name_ko": "네덜란드 마스트리흐트 서부 지구 3DBAG 실측 타일",
+  "description": "Real-world LoD 2.2 3D city building tile from Netherlands 3DBAG OGC Features API (Maastricht West Quarter, CC BY 4.0).",
+  "description_ko": "네덜란드 3DBAG 공식 API 실측 LoD2.2 3D 도시 건축 타일 (마스트리흐트 서부 지구, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "european_city",
+  "asset_tier": "S",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Maastricht, Netherlands",
+  "provider": "3DBAG (TU Delft / 3D Geoinformation)",
+  "author": "3D Geoinformation Research Group, TU Delft (3DBAG)",
+  "source_url": "https://3dbag.nl/en/download",
+  "original_download_url": "https://api.3dbag.nl/collections/pand/items?bbox=175525,317475,175975,317925&limit=45",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Maastricht West Quarter 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Maastricht West Quarter 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "CityJSON/GLB",
+    "vertices": 2425,
+    "triangles": 4221,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -34.5845,
+        0,
+        -232.2125
+      ],
+      "max": [
+        34.5845,
+        79.059,
+        232.2125
+      ],
+      "size": [
+        69.169,
+        79.059,
+        464.425
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 395,360 B (4,221 tris) -> WEB 76,800 B (4,221 tris, meshopt) / VR 81,172 B (4,221 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "0646aa35ed5bceecebead755174cc6ceec9dcc1aa9f4db9eb5fcfd26d022aede",
+  "downloaded_at": "2026-12-27T14:51:47Z",
+  "verified_at": "2026-12-27T14:51:47Z",
+  "tags": [
+    "3dbag",
+    "netherlands",
+    "maastricht",
+    "city",
+    "digital-twin",
+    "cityjson",
+    "lod2",
+    "europe",
+    "cc-by",
+    "도시",
+    "건축",
+    "유럽",
+    "마스트리흐트"
+  ],
+  "preview_image": "assets/city_tile/nl_3dbag_maastricht_g_w1/preview.png",
+  "turntable_image": "assets/city_tile/nl_3dbag_maastricht_g_w1/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 27792,
+      "vertices": 1233,
+      "triangles": 2000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "a254ee3d2796cf47e337fe4e4afd4907c78f1a56c8a8534810ebe56c5519e3b7",
+      "repo_file": "assets/city_tile/nl_3dbag_maastricht_g_w1/nl_3dbag_maastricht_g_w1_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_maastricht_g_w1/nl_3dbag_maastricht_g_w1_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 304968,
+      "vertices": 12663,
+      "triangles": 4221,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "c32863ecf4d2ee79e4e020a57ac965bf2385a891e5c0dacf057f993912f94a70"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 304968,
+      "vertices": 12663,
+      "triangles": 4221,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "c32863ecf4d2ee79e4e020a57ac965bf2385a891e5c0dacf057f993912f94a70"
+    },
+    "SOURCE": {
+      "format": "JSON",
+      "file_size": 395360,
+      "vertices": 2425,
+      "triangles": 4221,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "0646aa35ed5bceecebead755174cc6ceec9dcc1aa9f4db9eb5fcfd26d022aede"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 81172,
+      "vertices": 12663,
+      "triangles": 4221,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "86fcc702f7c1b769ab27337c98f72428dadeef631b6017dd34e6754a6ca5074e",
+      "repo_file": "assets/city_tile/nl_3dbag_maastricht_g_w1/nl_3dbag_maastricht_g_w1_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_maastricht_g_w1/nl_3dbag_maastricht_g_w1_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 76800,
+      "vertices": 12663,
+      "triangles": 4221,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "554331735da7a93526a059c27fd642009f56b3c0b669782465e39b1f207f39ae",
+      "repo_file": "assets/city_tile/nl_3dbag_maastricht_g_w1/nl_3dbag_maastricht_g_w1_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_maastricht_g_w1/nl_3dbag_maastricht_g_w1_web.glb"
+    }
+  }
+}

@@ -1,0 +1,156 @@
+{
+  "asset_id": "nl_3dbag_katwijk_g_ne2",
+  "name": "Katwijk Outer Northeast District 3DBAG LoD2.2 Tile",
+  "name_ko": "네덜란드 카트베이크 외곽 북동 지구 3DBAG 실측 타일",
+  "description": "Real-world LoD 2.2 3D city building tile from Netherlands 3DBAG OGC Features API (Katwijk Outer Northeast District, CC BY 4.0).",
+  "description_ko": "네덜란드 3DBAG 공식 API 실측 LoD2.2 3D 도시 건축 타일 (카트베이크 외곽 북동 지구, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "european_city",
+  "asset_tier": "S",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Katwijk, Netherlands",
+  "provider": "3DBAG (TU Delft / 3D Geoinformation)",
+  "author": "3D Geoinformation Research Group, TU Delft (3DBAG)",
+  "source_url": "https://3dbag.nl/en/download",
+  "original_download_url": "https://api.3dbag.nl/collections/pand/items?bbox=88275,469325,88725,469775&limit=45",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Katwijk Outer Northeast District 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Katwijk Outer Northeast District 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "CityJSON/GLB",
+    "vertices": 1583,
+    "triangles": 2604,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -281.5375,
+        0,
+        -156.4085
+      ],
+      "max": [
+        281.5375,
+        16.16,
+        156.4085
+      ],
+      "size": [
+        563.075,
+        16.16,
+        312.817
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 299,903 B (2,604 tris) -> WEB 47,464 B (2,604 tris, meshopt) / VR 50,220 B (2,604 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "1c2343f63e2bfc690b68dd67b4d894a41ee783b82e3b00d3a48d89fa8950e265",
+  "downloaded_at": "2026-12-27T15:30:40Z",
+  "verified_at": "2026-12-27T15:30:40Z",
+  "tags": [
+    "3dbag",
+    "netherlands",
+    "katwijk",
+    "city",
+    "digital-twin",
+    "cityjson",
+    "lod2",
+    "europe",
+    "cc-by",
+    "도시",
+    "건축",
+    "유럽",
+    "카트베이크"
+  ],
+  "preview_image": "assets/city_tile/nl_3dbag_katwijk_g_ne2/preview.png",
+  "turntable_image": "assets/city_tile/nl_3dbag_katwijk_g_ne2/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 27732,
+      "vertices": 1229,
+      "triangles": 2000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "3ada7b38796dd23511055ecd65373233caabe08ae596fe3a1f9cdb8020cb8b08",
+      "repo_file": "assets/city_tile/nl_3dbag_katwijk_g_ne2/nl_3dbag_katwijk_g_ne2_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_katwijk_g_ne2/nl_3dbag_katwijk_g_ne2_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 188528,
+      "vertices": 7812,
+      "triangles": 2604,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "6f620a72a46d69d3059705db05401d3bc8b9e20351f9fb1833f1ef70a2a85da3"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 188528,
+      "vertices": 7812,
+      "triangles": 2604,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "6f620a72a46d69d3059705db05401d3bc8b9e20351f9fb1833f1ef70a2a85da3"
+    },
+    "SOURCE": {
+      "format": "JSON",
+      "file_size": 299903,
+      "vertices": 1583,
+      "triangles": 2604,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "1c2343f63e2bfc690b68dd67b4d894a41ee783b82e3b00d3a48d89fa8950e265"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 50220,
+      "vertices": 7812,
+      "triangles": 2604,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "f5b2911583f7d6bfcfb084aa6d8d5d20a7799bdb8e03bb90493e42167b0e405c",
+      "repo_file": "assets/city_tile/nl_3dbag_katwijk_g_ne2/nl_3dbag_katwijk_g_ne2_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_katwijk_g_ne2/nl_3dbag_katwijk_g_ne2_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 47464,
+      "vertices": 7812,
+      "triangles": 2604,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "9b232d20e097207f6cd056eb89656f09dabce32bb2f24318dd81c4aeff3506be",
+      "repo_file": "assets/city_tile/nl_3dbag_katwijk_g_ne2/nl_3dbag_katwijk_g_ne2_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_katwijk_g_ne2/nl_3dbag_katwijk_g_ne2_web.glb"
+    }
+  }
+}

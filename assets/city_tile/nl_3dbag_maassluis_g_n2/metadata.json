@@ -1,0 +1,156 @@
+{
+  "asset_id": "nl_3dbag_maassluis_g_n2",
+  "name": "Maassluis Outer North District 3DBAG LoD2.2 Tile",
+  "name_ko": "네덜란드 마스슬라위스 외곽 북부 지구 3DBAG 실측 타일",
+  "description": "Real-world LoD 2.2 3D city building tile from Netherlands 3DBAG OGC Features API (Maassluis Outer North District, CC BY 4.0).",
+  "description_ko": "네덜란드 3DBAG 공식 API 실측 LoD2.2 3D 도시 건축 타일 (마스슬라위스 외곽 북부 지구, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "european_city",
+  "asset_tier": "S",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Maassluis, Netherlands",
+  "provider": "3DBAG (TU Delft / 3D Geoinformation)",
+  "author": "3D Geoinformation Research Group, TU Delft (3DBAG)",
+  "source_url": "https://3dbag.nl/en/download",
+  "original_download_url": "https://api.3dbag.nl/collections/pand/items?bbox=76775,438275,77225,438725&limit=45",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Maassluis Outer North District 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Maassluis Outer North District 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "CityJSON/GLB",
+    "vertices": 955,
+    "triangles": 1487,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -82.5445,
+        0,
+        -35.3195
+      ],
+      "max": [
+        82.5445,
+        9.751,
+        35.3195
+      ],
+      "size": [
+        165.089,
+        9.751,
+        70.639
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 236,878 B (1,487 tris) -> WEB 31,656 B (1,487 tris, meshopt) / VR 33,288 B (1,487 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "e707e1b3072597749c94b4576b92f2f043ff3906410c10c83dc9d3321e2b771e",
+  "downloaded_at": "2026-12-27T15:51:27Z",
+  "verified_at": "2026-12-27T15:51:27Z",
+  "tags": [
+    "3dbag",
+    "netherlands",
+    "maassluis",
+    "city",
+    "digital-twin",
+    "cityjson",
+    "lod2",
+    "europe",
+    "cc-by",
+    "도시",
+    "건축",
+    "유럽",
+    "마스슬라위스"
+  ],
+  "preview_image": "assets/city_tile/nl_3dbag_maassluis_g_n2/preview.png",
+  "turntable_image": "assets/city_tile/nl_3dbag_maassluis_g_n2/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 21368,
+      "vertices": 955,
+      "triangles": 1487,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "ac871102c2c8af9221de1ab5ad82164cba491987e36394e296bb3eef359049da",
+      "repo_file": "assets/city_tile/nl_3dbag_maassluis_g_n2/nl_3dbag_maassluis_g_n2_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_maassluis_g_n2/nl_3dbag_maassluis_g_n2_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 108104,
+      "vertices": 4461,
+      "triangles": 1487,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "5850051eaa35f8450accd116286f6d88b7bef5f9683bf370d407813ed701db0a"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 108104,
+      "vertices": 4461,
+      "triangles": 1487,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "5850051eaa35f8450accd116286f6d88b7bef5f9683bf370d407813ed701db0a"
+    },
+    "SOURCE": {
+      "format": "JSON",
+      "file_size": 236878,
+      "vertices": 955,
+      "triangles": 1487,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "e707e1b3072597749c94b4576b92f2f043ff3906410c10c83dc9d3321e2b771e"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 33288,
+      "vertices": 4461,
+      "triangles": 1487,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "fc6e32e211cc158afba12e58fc1df5b170037df33b82c2dff00b030cfe2c4ade",
+      "repo_file": "assets/city_tile/nl_3dbag_maassluis_g_n2/nl_3dbag_maassluis_g_n2_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_maassluis_g_n2/nl_3dbag_maassluis_g_n2_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 31656,
+      "vertices": 4461,
+      "triangles": 1487,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "d47946da98314999f8fb36bdf4753d8a73599874145f88cd14cf7557a8ef665e",
+      "repo_file": "assets/city_tile/nl_3dbag_maassluis_g_n2/nl_3dbag_maassluis_g_n2_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_maassluis_g_n2/nl_3dbag_maassluis_g_n2_web.glb"
+    }
+  }
+}

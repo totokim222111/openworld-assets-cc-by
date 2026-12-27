@@ -1,0 +1,156 @@
+{
+  "asset_id": "nl_3dbag_schiedam_g_ne1",
+  "name": "Schiedam Northeast Quarter 3DBAG LoD2.2 Tile",
+  "name_ko": "네덜란드 스히담 북동 지구 3DBAG 실측 타일",
+  "description": "Real-world LoD 2.2 3D city building tile from Netherlands 3DBAG OGC Features API (Schiedam Northeast Quarter, CC BY 4.0).",
+  "description_ko": "네덜란드 3DBAG 공식 API 실측 LoD2.2 3D 도시 건축 타일 (스히담 북동 지구, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "european_city",
+  "asset_tier": "S",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Schiedam, Netherlands",
+  "provider": "3DBAG (TU Delft / 3D Geoinformation)",
+  "author": "3D Geoinformation Research Group, TU Delft (3DBAG)",
+  "source_url": "https://3dbag.nl/en/download",
+  "original_download_url": "https://api.3dbag.nl/collections/pand/items?bbox=87125,437325,87575,437775&limit=45",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Schiedam Northeast Quarter 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Schiedam Northeast Quarter 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "CityJSON/GLB",
+    "vertices": 1619,
+    "triangles": 2595,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -213.744,
+        0,
+        -215.115
+      ],
+      "max": [
+        213.744,
+        34.061,
+        215.115
+      ],
+      "size": [
+        427.488,
+        34.061,
+        430.23
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 293,715 B (2,595 tris) -> WEB 47,436 B (2,595 tris, meshopt) / VR 50,184 B (2,595 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "08ee48b0c2c5936dcff93174c037a521c163b460fd43239890a6ee5ebed7f770",
+  "downloaded_at": "2026-12-27T15:14:24Z",
+  "verified_at": "2026-12-27T15:14:24Z",
+  "tags": [
+    "3dbag",
+    "netherlands",
+    "schiedam",
+    "city",
+    "digital-twin",
+    "cityjson",
+    "lod2",
+    "europe",
+    "cc-by",
+    "도시",
+    "건축",
+    "유럽",
+    "스히담"
+  ],
+  "preview_image": "assets/city_tile/nl_3dbag_schiedam_g_ne1/preview.png",
+  "turntable_image": "assets/city_tile/nl_3dbag_schiedam_g_ne1/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 28324,
+      "vertices": 1277,
+      "triangles": 2000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b30a7affbfba0b78152fa4d74504c5c727e530739787f71afabd9b5457051f73",
+      "repo_file": "assets/city_tile/nl_3dbag_schiedam_g_ne1/nl_3dbag_schiedam_g_ne1_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_schiedam_g_ne1/nl_3dbag_schiedam_g_ne1_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 187896,
+      "vertices": 7785,
+      "triangles": 2595,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "a780cfa3eb7d624a75de7aea527672955cf657d90d7ba84c21e32789cc98216f"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 187896,
+      "vertices": 7785,
+      "triangles": 2595,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "a780cfa3eb7d624a75de7aea527672955cf657d90d7ba84c21e32789cc98216f"
+    },
+    "SOURCE": {
+      "format": "JSON",
+      "file_size": 293715,
+      "vertices": 1619,
+      "triangles": 2595,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "08ee48b0c2c5936dcff93174c037a521c163b460fd43239890a6ee5ebed7f770"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 50184,
+      "vertices": 7785,
+      "triangles": 2595,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "991176e7e8a59b5e92dd433ed4a34afce5ac5ed1e56de4ce24fb25dd10558318",
+      "repo_file": "assets/city_tile/nl_3dbag_schiedam_g_ne1/nl_3dbag_schiedam_g_ne1_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_schiedam_g_ne1/nl_3dbag_schiedam_g_ne1_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 47436,
+      "vertices": 7785,
+      "triangles": 2595,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "6cb6a6662d30d7f1550abffe2924d1e1488867227569a23b3cad99a61e6e6d44",
+      "repo_file": "assets/city_tile/nl_3dbag_schiedam_g_ne1/nl_3dbag_schiedam_g_ne1_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_schiedam_g_ne1/nl_3dbag_schiedam_g_ne1_web.glb"
+    }
+  }
+}

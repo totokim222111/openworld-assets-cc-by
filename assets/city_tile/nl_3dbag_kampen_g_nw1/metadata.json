@@ -1,0 +1,156 @@
+{
+  "asset_id": "nl_3dbag_kampen_g_nw1",
+  "name": "Kampen Northwest Quarter 3DBAG LoD2.2 Tile",
+  "name_ko": "네덜란드 캄펀 북서 지구 3DBAG 실측 타일",
+  "description": "Real-world LoD 2.2 3D city building tile from Netherlands 3DBAG OGC Features API (Kampen Northwest Quarter, CC BY 4.0).",
+  "description_ko": "네덜란드 3DBAG 공식 API 실측 LoD2.2 3D 도시 건축 타일 (캄펀 북서 지구, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "european_city",
+  "asset_tier": "S",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Kampen, Netherlands",
+  "provider": "3DBAG (TU Delft / 3D Geoinformation)",
+  "author": "3D Geoinformation Research Group, TU Delft (3DBAG)",
+  "source_url": "https://3dbag.nl/en/download",
+  "original_download_url": "https://api.3dbag.nl/collections/pand/items?bbox=189925,507925,190375,508375&limit=45",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Kampen Northwest Quarter 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Kampen Northwest Quarter 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "CityJSON/GLB",
+    "vertices": 2102,
+    "triangles": 3681,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -85.486,
+        0,
+        -43.7715
+      ],
+      "max": [
+        85.486,
+        12.406,
+        43.7715
+      ],
+      "size": [
+        170.972,
+        12.406,
+        87.543
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 353,676 B (3,681 tris) -> WEB 71,764 B (3,681 tris, meshopt) / VR 75,596 B (3,681 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "840d107562d6804a642511d480ee5de7bfeeadb1a1ded389caac83b894f339b0",
+  "downloaded_at": "2026-12-27T15:10:48Z",
+  "verified_at": "2026-12-27T15:10:48Z",
+  "tags": [
+    "3dbag",
+    "netherlands",
+    "kampen",
+    "city",
+    "digital-twin",
+    "cityjson",
+    "lod2",
+    "europe",
+    "cc-by",
+    "도시",
+    "건축",
+    "유럽",
+    "캄펀"
+  ],
+  "preview_image": "assets/city_tile/nl_3dbag_kampen_g_nw1/preview.png",
+  "turntable_image": "assets/city_tile/nl_3dbag_kampen_g_nw1/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 27688,
+      "vertices": 1224,
+      "triangles": 2000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "fc64b2dc4cc0f4120f82ea32f2f76d04692c6800c7b775f2d12355e3b5ef29c6",
+      "repo_file": "assets/city_tile/nl_3dbag_kampen_g_nw1/nl_3dbag_kampen_g_nw1_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_kampen_g_nw1/nl_3dbag_kampen_g_nw1_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 266088,
+      "vertices": 11043,
+      "triangles": 3681,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "5048e0edfdf82c3786029f6eb8d33f23cf99c3d3c7896fa9b0ac105aed9c2c7e"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 266088,
+      "vertices": 11043,
+      "triangles": 3681,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "5048e0edfdf82c3786029f6eb8d33f23cf99c3d3c7896fa9b0ac105aed9c2c7e"
+    },
+    "SOURCE": {
+      "format": "JSON",
+      "file_size": 353676,
+      "vertices": 2102,
+      "triangles": 3681,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "840d107562d6804a642511d480ee5de7bfeeadb1a1ded389caac83b894f339b0"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 75596,
+      "vertices": 11043,
+      "triangles": 3681,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "a93fe619436493b9a6a6cd5255be71495ad39eb7807329c3ad5b7292dc2ce90a",
+      "repo_file": "assets/city_tile/nl_3dbag_kampen_g_nw1/nl_3dbag_kampen_g_nw1_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_kampen_g_nw1/nl_3dbag_kampen_g_nw1_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 71764,
+      "vertices": 11043,
+      "triangles": 3681,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "1bf726da5ddd85093e9b368eb25082c2e27d60e9b9a72823811960867156cf3c",
+      "repo_file": "assets/city_tile/nl_3dbag_kampen_g_nw1/nl_3dbag_kampen_g_nw1_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_kampen_g_nw1/nl_3dbag_kampen_g_nw1_web.glb"
+    }
+  }
+}

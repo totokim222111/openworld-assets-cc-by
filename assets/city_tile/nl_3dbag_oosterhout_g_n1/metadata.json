@@ -1,0 +1,156 @@
+{
+  "asset_id": "nl_3dbag_oosterhout_g_n1",
+  "name": "Oosterhout North Quarter 3DBAG LoD2.2 Tile",
+  "name_ko": "네덜란드 오스터르하우트 북부 지구 3DBAG 실측 타일",
+  "description": "Real-world LoD 2.2 3D city building tile from Netherlands 3DBAG OGC Features API (Oosterhout North Quarter, CC BY 4.0).",
+  "description_ko": "네덜란드 3DBAG 공식 API 실측 LoD2.2 3D 도시 건축 타일 (오스터르하우트 북부 지구, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "european_city",
+  "asset_tier": "S",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Oosterhout, Netherlands",
+  "provider": "3DBAG (TU Delft / 3D Geoinformation)",
+  "author": "3D Geoinformation Research Group, TU Delft (3DBAG)",
+  "source_url": "https://3dbag.nl/en/download",
+  "original_download_url": "https://api.3dbag.nl/collections/pand/items?bbox=118275,406525,118725,406975&limit=45",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Oosterhout North Quarter 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Oosterhout North Quarter 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "CityJSON/GLB",
+    "vertices": 1664,
+    "triangles": 2787,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -235.7845,
+        0,
+        -222.838
+      ],
+      "max": [
+        235.7845,
+        15.345,
+        222.838
+      ],
+      "size": [
+        471.569,
+        15.345,
+        445.676
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 301,683 B (2,787 tris) -> WEB 50,112 B (2,787 tris, meshopt) / VR 53,048 B (2,787 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "d499e3c300849fefefee5c1d77c1b2244b4f61b63be3548d91be412d84300c67",
+  "downloaded_at": "2026-12-27T15:34:01Z",
+  "verified_at": "2026-12-27T15:34:01Z",
+  "tags": [
+    "3dbag",
+    "netherlands",
+    "oosterhout",
+    "city",
+    "digital-twin",
+    "cityjson",
+    "lod2",
+    "europe",
+    "cc-by",
+    "도시",
+    "건축",
+    "유럽",
+    "오스터르하우트"
+  ],
+  "preview_image": "assets/city_tile/nl_3dbag_oosterhout_g_n1/preview.png",
+  "turntable_image": "assets/city_tile/nl_3dbag_oosterhout_g_n1/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 27972,
+      "vertices": 1248,
+      "triangles": 1999,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "6218576b5097b71101c1c56c112414bee96657bbdeacb57086e455394a0bf97c",
+      "repo_file": "assets/city_tile/nl_3dbag_oosterhout_g_n1/nl_3dbag_oosterhout_g_n1_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_oosterhout_g_n1/nl_3dbag_oosterhout_g_n1_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 201720,
+      "vertices": 8361,
+      "triangles": 2787,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "d18423b31dfcbd84806acdbf02cd7b6df2cc729f41608d6fc44e0af79d7b42d3"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 201720,
+      "vertices": 8361,
+      "triangles": 2787,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "d18423b31dfcbd84806acdbf02cd7b6df2cc729f41608d6fc44e0af79d7b42d3"
+    },
+    "SOURCE": {
+      "format": "JSON",
+      "file_size": 301683,
+      "vertices": 1664,
+      "triangles": 2787,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "d499e3c300849fefefee5c1d77c1b2244b4f61b63be3548d91be412d84300c67"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 53048,
+      "vertices": 8361,
+      "triangles": 2787,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "731a1b378fa7d1db606f3fbbd060daf0b68d3616f8f91f90e17a7fe2d300e60b",
+      "repo_file": "assets/city_tile/nl_3dbag_oosterhout_g_n1/nl_3dbag_oosterhout_g_n1_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_oosterhout_g_n1/nl_3dbag_oosterhout_g_n1_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 50112,
+      "vertices": 8361,
+      "triangles": 2787,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "889ab2cf3b6ab568650801bc5183f618bb38b450cdb17735104f44cd707166f1",
+      "repo_file": "assets/city_tile/nl_3dbag_oosterhout_g_n1/nl_3dbag_oosterhout_g_n1_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_oosterhout_g_n1/nl_3dbag_oosterhout_g_n1_web.glb"
+    }
+  }
+}

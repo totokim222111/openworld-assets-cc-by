@@ -1,0 +1,156 @@
+{
+  "asset_id": "nl_3dbag_hengelo_g_nw2",
+  "name": "Hengelo Outer Northwest District 3DBAG LoD2.2 Tile",
+  "name_ko": "네덜란드 헹엘로 외곽 북서 지구 3DBAG 실측 타일",
+  "description": "Real-world LoD 2.2 3D city building tile from Netherlands 3DBAG OGC Features API (Hengelo Outer Northwest District, CC BY 4.0).",
+  "description_ko": "네덜란드 3DBAG 공식 API 실측 LoD2.2 3D 도시 건축 타일 (헹엘로 외곽 북서 지구, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "european_city",
+  "asset_tier": "S",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Hengelo, Netherlands",
+  "provider": "3DBAG (TU Delft / 3D Geoinformation)",
+  "author": "3D Geoinformation Research Group, TU Delft (3DBAG)",
+  "source_url": "https://3dbag.nl/en/download",
+  "original_download_url": "https://api.3dbag.nl/collections/pand/items?bbox=249575,476425,250025,476875&limit=45",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Hengelo Outer Northwest District 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Hengelo Outer Northwest District 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "CityJSON/GLB",
+    "vertices": 2319,
+    "triangles": 3938,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -223.8985,
+        0,
+        -128.975
+      ],
+      "max": [
+        223.8985,
+        28.081,
+        128.975
+      ],
+      "size": [
+        447.797,
+        28.081,
+        257.95
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 369,886 B (3,938 tris) -> WEB 70,788 B (3,938 tris, meshopt) / VR 74,880 B (3,938 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "93107a927aa3c550a56ddaf13c268556daac62fc741853e1a24ce5caa8f9de7e",
+  "downloaded_at": "2026-12-27T15:25:07Z",
+  "verified_at": "2026-12-27T15:25:07Z",
+  "tags": [
+    "3dbag",
+    "netherlands",
+    "hengelo",
+    "city",
+    "digital-twin",
+    "cityjson",
+    "lod2",
+    "europe",
+    "cc-by",
+    "도시",
+    "건축",
+    "유럽",
+    "헹엘로"
+  ],
+  "preview_image": "assets/city_tile/nl_3dbag_hengelo_g_nw2/preview.png",
+  "turntable_image": "assets/city_tile/nl_3dbag_hengelo_g_nw2/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 28452,
+      "vertices": 1288,
+      "triangles": 1999,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "9634c695419c585b3daac77aedb0959f8feb3d1f0dd8f85b10e1a359929b17db",
+      "repo_file": "assets/city_tile/nl_3dbag_hengelo_g_nw2/nl_3dbag_hengelo_g_nw2_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_hengelo_g_nw2/nl_3dbag_hengelo_g_nw2_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 284596,
+      "vertices": 11814,
+      "triangles": 3938,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "2198884d2b564ed8933df50f372341539a58652c4d61670cce53288961868743"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 284596,
+      "vertices": 11814,
+      "triangles": 3938,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "2198884d2b564ed8933df50f372341539a58652c4d61670cce53288961868743"
+    },
+    "SOURCE": {
+      "format": "JSON",
+      "file_size": 369886,
+      "vertices": 2319,
+      "triangles": 3938,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "93107a927aa3c550a56ddaf13c268556daac62fc741853e1a24ce5caa8f9de7e"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 74880,
+      "vertices": 11814,
+      "triangles": 3938,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "8489c9ca737c576ce72d74063508d4884c812664e518bbadaad3a881bce5d835",
+      "repo_file": "assets/city_tile/nl_3dbag_hengelo_g_nw2/nl_3dbag_hengelo_g_nw2_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_hengelo_g_nw2/nl_3dbag_hengelo_g_nw2_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 70788,
+      "vertices": 11814,
+      "triangles": 3938,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "8c52f46e2eb0b0775d0a30962c9700f577c05872c19d40c3918af50ba52e3b88",
+      "repo_file": "assets/city_tile/nl_3dbag_hengelo_g_nw2/nl_3dbag_hengelo_g_nw2_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_hengelo_g_nw2/nl_3dbag_hengelo_g_nw2_web.glb"
+    }
+  }
+}

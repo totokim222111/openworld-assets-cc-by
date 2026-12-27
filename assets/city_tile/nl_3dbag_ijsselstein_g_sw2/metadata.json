@@ -1,0 +1,156 @@
+{
+  "asset_id": "nl_3dbag_ijsselstein_g_sw2",
+  "name": "IJsselstein Outer Southwest District 3DBAG LoD2.2 Tile",
+  "name_ko": "네덜란드 에이설스테인 외곽 남서 지구 3DBAG 실측 타일",
+  "description": "Real-world LoD 2.2 3D city building tile from Netherlands 3DBAG OGC Features API (IJsselstein Outer Southwest District, CC BY 4.0).",
+  "description_ko": "네덜란드 3DBAG 공식 API 실측 LoD2.2 3D 도시 건축 타일 (에이설스테인 외곽 남서 지구, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "european_city",
+  "asset_tier": "S",
+  "country": "NL",
+  "region": "Europe",
+  "location": "IJsselstein, Netherlands",
+  "provider": "3DBAG (TU Delft / 3D Geoinformation)",
+  "author": "3D Geoinformation Research Group, TU Delft (3DBAG)",
+  "source_url": "https://3dbag.nl/en/download",
+  "original_download_url": "https://api.3dbag.nl/collections/pand/items?bbox=130075,447225,130525,447675&limit=45",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'IJsselstein Outer Southwest District 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'IJsselstein Outer Southwest District 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "CityJSON/GLB",
+    "vertices": 1350,
+    "triangles": 2125,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -212.2335,
+        0,
+        -249.723
+      ],
+      "max": [
+        212.2335,
+        11.565,
+        249.723
+      ],
+      "size": [
+        424.467,
+        11.565,
+        499.446
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 263,961 B (2,125 tris) -> WEB 39,760 B (2,125 tris, meshopt) / VR 42,036 B (2,125 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "f014266cfff9effdc40331a9840d60162577017121b52d513170fde5559ed1f1",
+  "downloaded_at": "2026-12-27T15:50:37Z",
+  "verified_at": "2026-12-27T15:50:37Z",
+  "tags": [
+    "3dbag",
+    "netherlands",
+    "ijsselstein",
+    "city",
+    "digital-twin",
+    "cityjson",
+    "lod2",
+    "europe",
+    "cc-by",
+    "도시",
+    "건축",
+    "유럽",
+    "에이설스테인"
+  ],
+  "preview_image": "assets/city_tile/nl_3dbag_ijsselstein_g_sw2/preview.png",
+  "turntable_image": "assets/city_tile/nl_3dbag_ijsselstein_g_sw2/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 28392,
+      "vertices": 1283,
+      "triangles": 1999,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "fe9eb976653629f3d93e876a7acea722a1d5b0f941e9a19082ab82e7659e3bbc",
+      "repo_file": "assets/city_tile/nl_3dbag_ijsselstein_g_sw2/nl_3dbag_ijsselstein_g_sw2_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_ijsselstein_g_sw2/nl_3dbag_ijsselstein_g_sw2_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 154056,
+      "vertices": 6375,
+      "triangles": 2125,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "2771b2ca0de47b44ff4a3aa123975002c0f975c7c20e751f8e39c2c19261281c"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 154056,
+      "vertices": 6375,
+      "triangles": 2125,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "2771b2ca0de47b44ff4a3aa123975002c0f975c7c20e751f8e39c2c19261281c"
+    },
+    "SOURCE": {
+      "format": "JSON",
+      "file_size": 263961,
+      "vertices": 1350,
+      "triangles": 2125,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "f014266cfff9effdc40331a9840d60162577017121b52d513170fde5559ed1f1"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 42036,
+      "vertices": 6375,
+      "triangles": 2125,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "cbd4ccc1545e511788d475d094b4c4adb5031f0251b34ea1b95ba58d1479447d",
+      "repo_file": "assets/city_tile/nl_3dbag_ijsselstein_g_sw2/nl_3dbag_ijsselstein_g_sw2_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_ijsselstein_g_sw2/nl_3dbag_ijsselstein_g_sw2_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 39760,
+      "vertices": 6375,
+      "triangles": 2125,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "a0a8dc94d4dedb1c0853113c81b573a08813f52e9d42da818dc6d8287e4e9b4c",
+      "repo_file": "assets/city_tile/nl_3dbag_ijsselstein_g_sw2/nl_3dbag_ijsselstein_g_sw2_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_ijsselstein_g_sw2/nl_3dbag_ijsselstein_g_sw2_web.glb"
+    }
+  }
+}

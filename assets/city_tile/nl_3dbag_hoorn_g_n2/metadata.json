@@ -1,0 +1,156 @@
+{
+  "asset_id": "nl_3dbag_hoorn_g_n2",
+  "name": "Hoorn Outer North District 3DBAG LoD2.2 Tile",
+  "name_ko": "네덜란드 호른 외곽 북부 지구 3DBAG 실측 타일",
+  "description": "Real-world LoD 2.2 3D city building tile from Netherlands 3DBAG OGC Features API (Hoorn Outer North District, CC BY 4.0).",
+  "description_ko": "네덜란드 3DBAG 공식 API 실측 LoD2.2 3D 도시 건축 타일 (호른 외곽 북부 지구, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "european_city",
+  "asset_tier": "S",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Hoorn, Netherlands",
+  "provider": "3DBAG (TU Delft / 3D Geoinformation)",
+  "author": "3D Geoinformation Research Group, TU Delft (3DBAG)",
+  "source_url": "https://3dbag.nl/en/download",
+  "original_download_url": "https://api.3dbag.nl/collections/pand/items?bbox=132475,517775,132925,518225&limit=45",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Hoorn Outer North District 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Hoorn Outer North District 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "CityJSON/GLB",
+    "vertices": 1700,
+    "triangles": 2828,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -217.5235,
+        0,
+        -232.7155
+      ],
+      "max": [
+        217.5235,
+        10.937,
+        232.7155
+      ],
+      "size": [
+        435.047,
+        10.937,
+        465.431
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 312,281 B (2,828 tris) -> WEB 51,356 B (2,828 tris, meshopt) / VR 54,332 B (2,828 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "6132a83a29ee7c18da373f6e038e48fcfb4b64b32108728a7d897a6f29a6be8e",
+  "downloaded_at": "2026-12-27T15:13:06Z",
+  "verified_at": "2026-12-27T15:13:06Z",
+  "tags": [
+    "3dbag",
+    "netherlands",
+    "hoorn",
+    "city",
+    "digital-twin",
+    "cityjson",
+    "lod2",
+    "europe",
+    "cc-by",
+    "도시",
+    "건축",
+    "유럽",
+    "호른"
+  ],
+  "preview_image": "assets/city_tile/nl_3dbag_hoorn_g_n2/preview.png",
+  "turntable_image": "assets/city_tile/nl_3dbag_hoorn_g_n2/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 28100,
+      "vertices": 1258,
+      "triangles": 2000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "028becff3397f3829319c91699e2e180043ab429540ec03e9ce4fb26716bb388",
+      "repo_file": "assets/city_tile/nl_3dbag_hoorn_g_n2/nl_3dbag_hoorn_g_n2_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_hoorn_g_n2/nl_3dbag_hoorn_g_n2_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 204676,
+      "vertices": 8484,
+      "triangles": 2828,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "d7aea1fc50b64b25b54d725848428b5e2b0492c64c5c1389083d8c82cdb7b4fc"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 204676,
+      "vertices": 8484,
+      "triangles": 2828,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "d7aea1fc50b64b25b54d725848428b5e2b0492c64c5c1389083d8c82cdb7b4fc"
+    },
+    "SOURCE": {
+      "format": "JSON",
+      "file_size": 312281,
+      "vertices": 1700,
+      "triangles": 2828,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "6132a83a29ee7c18da373f6e038e48fcfb4b64b32108728a7d897a6f29a6be8e"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 54332,
+      "vertices": 8484,
+      "triangles": 2828,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "e52703d5b0b65fbf6c6a239e3da936d0baf1d134d4843d037ec402db5a1b1e76",
+      "repo_file": "assets/city_tile/nl_3dbag_hoorn_g_n2/nl_3dbag_hoorn_g_n2_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_hoorn_g_n2/nl_3dbag_hoorn_g_n2_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 51356,
+      "vertices": 8484,
+      "triangles": 2828,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "877d791f22d626a64806fce7b8dce8722f59675ca8cc90794f082b460212d203",
+      "repo_file": "assets/city_tile/nl_3dbag_hoorn_g_n2/nl_3dbag_hoorn_g_n2_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_hoorn_g_n2/nl_3dbag_hoorn_g_n2_web.glb"
+    }
+  }
+}

@@ -1,0 +1,156 @@
+{
+  "asset_id": "nl_3dbag_hilversum_g_nw2",
+  "name": "Hilversum Outer Northwest District 3DBAG LoD2.2 Tile",
+  "name_ko": "네덜란드 힐베르쉼 외곽 북서 지구 3DBAG 실측 타일",
+  "description": "Real-world LoD 2.2 3D city building tile from Netherlands 3DBAG OGC Features API (Hilversum Outer Northwest District, CC BY 4.0).",
+  "description_ko": "네덜란드 3DBAG 공식 API 실측 LoD2.2 3D 도시 건축 타일 (힐베르쉼 외곽 북서 지구, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "european_city",
+  "asset_tier": "S",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Hilversum, Netherlands",
+  "provider": "3DBAG (TU Delft / 3D Geoinformation)",
+  "author": "3D Geoinformation Research Group, TU Delft (3DBAG)",
+  "source_url": "https://3dbag.nl/en/download",
+  "original_download_url": "https://api.3dbag.nl/collections/pand/items?bbox=139175,471325,139625,471775&limit=45",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Hilversum Outer Northwest District 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Hilversum Outer Northwest District 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "CityJSON/GLB",
+    "vertices": 4800,
+    "triangles": 8648,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -216.5045,
+        0,
+        -230.8885
+      ],
+      "max": [
+        216.5045,
+        30.136,
+        230.8885
+      ],
+      "size": [
+        433.009,
+        30.136,
+        461.777
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 592,860 B (8,648 tris) -> WEB 152,812 B (8,648 tris, meshopt) / VR 161,616 B (8,648 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "5abc90a6dffa49ab1d5aa137a4b6da049eeaed4ee383ce0cbeb2e59c3c37a475",
+  "downloaded_at": "2026-12-27T15:18:25Z",
+  "verified_at": "2026-12-27T15:18:25Z",
+  "tags": [
+    "3dbag",
+    "netherlands",
+    "hilversum",
+    "city",
+    "digital-twin",
+    "cityjson",
+    "lod2",
+    "europe",
+    "cc-by",
+    "도시",
+    "건축",
+    "유럽",
+    "힐베르쉼"
+  ],
+  "preview_image": "assets/city_tile/nl_3dbag_hilversum_g_nw2/preview.png",
+  "turntable_image": "assets/city_tile/nl_3dbag_hilversum_g_nw2/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 28700,
+      "vertices": 1309,
+      "triangles": 1999,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "6ddd9b18e1c648dba8b340589c33bbbbcdc2699c2f57dc50be9b2f8c51f4a2c8",
+      "repo_file": "assets/city_tile/nl_3dbag_hilversum_g_nw2/nl_3dbag_hilversum_g_nw2_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_hilversum_g_nw2/nl_3dbag_hilversum_g_nw2_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 623712,
+      "vertices": 25944,
+      "triangles": 8648,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "2e98e71043c61e2741b3f61335580bfac5ac472435aab3fd340f2efc75676cab"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 623712,
+      "vertices": 25944,
+      "triangles": 8648,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "2e98e71043c61e2741b3f61335580bfac5ac472435aab3fd340f2efc75676cab"
+    },
+    "SOURCE": {
+      "format": "JSON",
+      "file_size": 592860,
+      "vertices": 4800,
+      "triangles": 8648,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "5abc90a6dffa49ab1d5aa137a4b6da049eeaed4ee383ce0cbeb2e59c3c37a475"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 161616,
+      "vertices": 25944,
+      "triangles": 8648,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "2f20733c545a8d2dd023c2d123872c6480368586097db27dbcf5e9ebfbc54fd1",
+      "repo_file": "assets/city_tile/nl_3dbag_hilversum_g_nw2/nl_3dbag_hilversum_g_nw2_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_hilversum_g_nw2/nl_3dbag_hilversum_g_nw2_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 152812,
+      "vertices": 25944,
+      "triangles": 8648,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "2a7ed6c03e04a6b4579959cd7865d4f3c947f91de54ab5448b93bf1150f1a82e",
+      "repo_file": "assets/city_tile/nl_3dbag_hilversum_g_nw2/nl_3dbag_hilversum_g_nw2_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_hilversum_g_nw2/nl_3dbag_hilversum_g_nw2_web.glb"
+    }
+  }
+}

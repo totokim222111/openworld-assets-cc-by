@@ -1,0 +1,156 @@
+{
+  "asset_id": "nl_3dbag_leiden_g_w1",
+  "name": "Leiden West Quarter 3DBAG LoD2.2 Tile",
+  "name_ko": "네덜란드 레이던 서부 지구 3DBAG 실측 타일",
+  "description": "Real-world LoD 2.2 3D city building tile from Netherlands 3DBAG OGC Features API (Leiden West Quarter, CC BY 4.0).",
+  "description_ko": "네덜란드 3DBAG 공식 API 실측 LoD2.2 3D 도시 건축 타일 (레이던 서부 지구, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "european_city",
+  "asset_tier": "S",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Leiden, Netherlands",
+  "provider": "3DBAG (TU Delft / 3D Geoinformation)",
+  "author": "3D Geoinformation Research Group, TU Delft (3DBAG)",
+  "source_url": "https://3dbag.nl/en/download",
+  "original_download_url": "https://api.3dbag.nl/collections/pand/items?bbox=92925,463775,93375,464225&limit=45",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Leiden West Quarter 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Leiden West Quarter 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "CityJSON/GLB",
+    "vertices": 1803,
+    "triangles": 3148,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -48.1965,
+        0,
+        -78.986
+      ],
+      "max": [
+        48.1965,
+        14.648,
+        78.986
+      ],
+      "size": [
+        96.393,
+        14.648,
+        157.972
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 320,207 B (3,148 tris) -> WEB 62,600 B (3,148 tris, meshopt) / VR 65,900 B (3,148 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "86b7284e343e7cecfe606f59988e4681d301d933f4f25ea59219c317f9b590f7",
+  "downloaded_at": "2026-12-27T14:52:35Z",
+  "verified_at": "2026-12-27T14:52:35Z",
+  "tags": [
+    "3dbag",
+    "netherlands",
+    "leiden",
+    "city",
+    "digital-twin",
+    "cityjson",
+    "lod2",
+    "europe",
+    "cc-by",
+    "도시",
+    "건축",
+    "유럽",
+    "레이던"
+  ],
+  "preview_image": "assets/city_tile/nl_3dbag_leiden_g_w1/preview.png",
+  "turntable_image": "assets/city_tile/nl_3dbag_leiden_g_w1/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 27280,
+      "vertices": 1191,
+      "triangles": 1998,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "5e276638b6f527b847e3868f88edbb21517a0211f5241ce0797808da3db34890",
+      "repo_file": "assets/city_tile/nl_3dbag_leiden_g_w1/nl_3dbag_leiden_g_w1_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_leiden_g_w1/nl_3dbag_leiden_g_w1_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 227712,
+      "vertices": 9444,
+      "triangles": 3148,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "bfbff436a924c1d6140ee05add6db3f96d979510be2af4d0ed4d00221a9c13d7"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 227712,
+      "vertices": 9444,
+      "triangles": 3148,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "bfbff436a924c1d6140ee05add6db3f96d979510be2af4d0ed4d00221a9c13d7"
+    },
+    "SOURCE": {
+      "format": "JSON",
+      "file_size": 320207,
+      "vertices": 1803,
+      "triangles": 3148,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "86b7284e343e7cecfe606f59988e4681d301d933f4f25ea59219c317f9b590f7"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 65900,
+      "vertices": 9444,
+      "triangles": 3148,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "cd08607f8d57c92eac93c3c57335587380058880731a73caa7d26853c314efcc",
+      "repo_file": "assets/city_tile/nl_3dbag_leiden_g_w1/nl_3dbag_leiden_g_w1_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_leiden_g_w1/nl_3dbag_leiden_g_w1_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 62600,
+      "vertices": 9444,
+      "triangles": 3148,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "cfb066376d5a6f12a2233cb779f3b78f32555b0c9032dadf09a7149e9c1f6b2f",
+      "repo_file": "assets/city_tile/nl_3dbag_leiden_g_w1/nl_3dbag_leiden_g_w1_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_leiden_g_w1/nl_3dbag_leiden_g_w1_web.glb"
+    }
+  }
+}

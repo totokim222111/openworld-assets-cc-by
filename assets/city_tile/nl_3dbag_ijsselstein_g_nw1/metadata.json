@@ -1,0 +1,156 @@
+{
+  "asset_id": "nl_3dbag_ijsselstein_g_nw1",
+  "name": "IJsselstein Northwest Quarter 3DBAG LoD2.2 Tile",
+  "name_ko": "네덜란드 에이설스테인 북서 지구 3DBAG 실측 타일",
+  "description": "Real-world LoD 2.2 3D city building tile from Netherlands 3DBAG OGC Features API (IJsselstein Northwest Quarter, CC BY 4.0).",
+  "description_ko": "네덜란드 3DBAG 공식 API 실측 LoD2.2 3D 도시 건축 타일 (에이설스테인 북서 지구, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "european_city",
+  "asset_tier": "S",
+  "country": "NL",
+  "region": "Europe",
+  "location": "IJsselstein, Netherlands",
+  "provider": "3DBAG (TU Delft / 3D Geoinformation)",
+  "author": "3D Geoinformation Research Group, TU Delft (3DBAG)",
+  "source_url": "https://3dbag.nl/en/download",
+  "original_download_url": "https://api.3dbag.nl/collections/pand/items?bbox=130625,448325,131075,448775&limit=45",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'IJsselstein Northwest Quarter 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'IJsselstein Northwest Quarter 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "CityJSON/GLB",
+    "vertices": 557,
+    "triangles": 683,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -173.958,
+        0,
+        -191.47
+      ],
+      "max": [
+        173.958,
+        4.857,
+        191.47
+      ],
+      "size": [
+        347.916,
+        4.857,
+        382.94
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 197,923 B (683 tris) -> WEB 14,268 B (683 tris, meshopt) / VR 15,096 B (683 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "042eec4933e2bf39ed85d4a4c4ea39d22c90f8d4b08d8d20a2d7c1f1d6402bf1",
+  "downloaded_at": "2026-12-27T15:50:18Z",
+  "verified_at": "2026-12-27T15:50:18Z",
+  "tags": [
+    "3dbag",
+    "netherlands",
+    "ijsselstein",
+    "city",
+    "digital-twin",
+    "cityjson",
+    "lod2",
+    "europe",
+    "cc-by",
+    "도시",
+    "건축",
+    "유럽",
+    "에이설스테인"
+  ],
+  "preview_image": "assets/city_tile/nl_3dbag_ijsselstein_g_nw1/preview.png",
+  "turntable_image": "assets/city_tile/nl_3dbag_ijsselstein_g_nw1/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 11776,
+      "vertices": 557,
+      "triangles": 683,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "77ac55fb6b6f5a6bcb0d86dbcca9e96bea93bf809ab89e8b3bcf9f7e4ee31094",
+      "repo_file": "assets/city_tile/nl_3dbag_ijsselstein_g_nw1/nl_3dbag_ijsselstein_g_nw1_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_ijsselstein_g_nw1/nl_3dbag_ijsselstein_g_nw1_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 50228,
+      "vertices": 2049,
+      "triangles": 683,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "0eab5ef5fe2913bf83d0b1f7fef99012e0e3fb7d1c9feeff57aa76a86c7e5552"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 50228,
+      "vertices": 2049,
+      "triangles": 683,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "0eab5ef5fe2913bf83d0b1f7fef99012e0e3fb7d1c9feeff57aa76a86c7e5552"
+    },
+    "SOURCE": {
+      "format": "JSON",
+      "file_size": 197923,
+      "vertices": 557,
+      "triangles": 683,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "042eec4933e2bf39ed85d4a4c4ea39d22c90f8d4b08d8d20a2d7c1f1d6402bf1"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 15096,
+      "vertices": 2049,
+      "triangles": 683,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "6f7c79b6de98216c4d23cc31070a98b5ab2fecc4b5b309efd27ce272eff27aa6",
+      "repo_file": "assets/city_tile/nl_3dbag_ijsselstein_g_nw1/nl_3dbag_ijsselstein_g_nw1_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_ijsselstein_g_nw1/nl_3dbag_ijsselstein_g_nw1_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 14268,
+      "vertices": 2049,
+      "triangles": 683,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "c869d132b2fcc8881827febe27a5885ab4322827f8c9db60314616a94ab99cf4",
+      "repo_file": "assets/city_tile/nl_3dbag_ijsselstein_g_nw1/nl_3dbag_ijsselstein_g_nw1_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_ijsselstein_g_nw1/nl_3dbag_ijsselstein_g_nw1_web.glb"
+    }
+  }
+}
