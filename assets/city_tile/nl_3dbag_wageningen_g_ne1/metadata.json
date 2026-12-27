@@ -1,0 +1,156 @@
+{
+  "asset_id": "nl_3dbag_wageningen_g_ne1",
+  "name": "Wageningen Northeast Quarter 3DBAG LoD2.2 Tile",
+  "name_ko": "네덜란드 바헤닝언 북동 지구 3DBAG 실측 타일",
+  "description": "Real-world LoD 2.2 3D city building tile from Netherlands 3DBAG OGC Features API (Wageningen Northeast Quarter, CC BY 4.0).",
+  "description_ko": "네덜란드 3DBAG 공식 API 실측 LoD2.2 3D 도시 건축 타일 (바헤닝언 북동 지구, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "european_city",
+  "asset_tier": "S",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Wageningen, Netherlands",
+  "provider": "3DBAG (TU Delft / 3D Geoinformation)",
+  "author": "3D Geoinformation Research Group, TU Delft (3DBAG)",
+  "source_url": "https://3dbag.nl/en/download",
+  "original_download_url": "https://api.3dbag.nl/collections/pand/items?bbox=174525,442325,174975,442775&limit=45",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Wageningen Northeast Quarter 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Wageningen Northeast Quarter 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "CityJSON/GLB",
+    "vertices": 2725,
+    "triangles": 4717,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -76.1495,
+        0,
+        -214.299
+      ],
+      "max": [
+        76.1495,
+        37.123,
+        214.299
+      ],
+      "size": [
+        152.299,
+        37.123,
+        428.598
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 410,907 B (4,717 tris) -> WEB 85,620 B (4,717 tris, meshopt) / VR 90,488 B (4,717 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "731416828a07b2e7c7603bc19afadaa096a253f9b5be07e23241a86c16b1ebd1",
+  "downloaded_at": "2026-12-27T15:45:21Z",
+  "verified_at": "2026-12-27T15:45:21Z",
+  "tags": [
+    "3dbag",
+    "netherlands",
+    "wageningen",
+    "city",
+    "digital-twin",
+    "cityjson",
+    "lod2",
+    "europe",
+    "cc-by",
+    "도시",
+    "건축",
+    "유럽",
+    "바헤닝언"
+  ],
+  "preview_image": "assets/city_tile/nl_3dbag_wageningen_g_ne1/preview.png",
+  "turntable_image": "assets/city_tile/nl_3dbag_wageningen_g_ne1/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 28524,
+      "vertices": 1294,
+      "triangles": 2000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "9eb1d904ac0f482a8e23251e3a3ca259f3c6ed42172dbb0c84ca8c85bd7dd0fd",
+      "repo_file": "assets/city_tile/nl_3dbag_wageningen_g_ne1/nl_3dbag_wageningen_g_ne1_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_wageningen_g_ne1/nl_3dbag_wageningen_g_ne1_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 340676,
+      "vertices": 14151,
+      "triangles": 4717,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "691b59aaf93135c819fe5fd3d32283106e4a4ddf031cfed472af1850bef22339"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 340676,
+      "vertices": 14151,
+      "triangles": 4717,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "691b59aaf93135c819fe5fd3d32283106e4a4ddf031cfed472af1850bef22339"
+    },
+    "SOURCE": {
+      "format": "JSON",
+      "file_size": 410907,
+      "vertices": 2725,
+      "triangles": 4717,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "731416828a07b2e7c7603bc19afadaa096a253f9b5be07e23241a86c16b1ebd1"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 90488,
+      "vertices": 14151,
+      "triangles": 4717,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "a573f4dfd35d7c0d25bfffee3e1e1728de15e034b4b627570ae2da3b8de704c0",
+      "repo_file": "assets/city_tile/nl_3dbag_wageningen_g_ne1/nl_3dbag_wageningen_g_ne1_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_wageningen_g_ne1/nl_3dbag_wageningen_g_ne1_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 85620,
+      "vertices": 14151,
+      "triangles": 4717,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "03b2370e8e968ed0510de536e10c8028bfd1bcc4b1fb97420ce530c8617b2920",
+      "repo_file": "assets/city_tile/nl_3dbag_wageningen_g_ne1/nl_3dbag_wageningen_g_ne1_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_wageningen_g_ne1/nl_3dbag_wageningen_g_ne1_web.glb"
+    }
+  }
+}

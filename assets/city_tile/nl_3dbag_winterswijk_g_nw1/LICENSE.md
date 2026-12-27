@@ -1,0 +1,38 @@
+# License & Provenance Record
+
+- **Asset ID**: `nl_3dbag_winterswijk_g_nw1`
+- **Asset Name**: Winterswijk Northwest Quarter 3DBAG LoD2.2 Tile (네덜란드 빈터르스베이크 북서 지구 3DBAG 실측 타일)
+- **Original Author / Creator**: 3D Geoinformation Research Group, TU Delft (3DBAG)
+- **Provider / Institution**: 3DBAG (TU Delft / 3D Geoinformation)
+- **Original Source URL**: https://3dbag.nl/en/download
+- **Original Download URL**: https://api.3dbag.nl/collections/pand/items?bbox=245225,443625,245675,444075&limit=45
+- **License**: CC BY 4.0 (`GREEN` / `cc_by`)
+- **License URL**: https://creativecommons.org/licenses/by/4.0/
+- **Copyright Notice**: 'Winterswijk Northwest Quarter 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.
+- **Verified Date**: 2026-12-27T15:44:03Z
+- **Downloaded Date**: 2026-12-27T15:44:03Z
+- **Original SHA-256 Checksum**: `b53221e0c2e56de9059d65877d98f1a5a57d1828fcb0ec4d0dec5a24494996f8`
+
+## Usage Rights Matrix
+
+| Right / Obligation | Status |
+| :--- | :--- |
+| Free Download | `allowed` |
+| Commercial Use | `allowed` |
+| Modification & Optimization | `allowed` |
+| YouTube Monetized Video | `allowed` |
+| Commercial Game | `allowed` |
+| Web / WebXR Client Distribution | `allowed` |
+| Original Asset Redistribution | `allowed` |
+| Derived / Optimized Redistribution | `allowed` |
+| AI Training | `allowed` |
+| Attribution Required | `allowed` |
+| ShareAlike Required | `denied` |
+
+## Required Attribution / Credits
+
+> 'Winterswijk Northwest Quarter 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.
+
+## Modifications & Optimization History
+
+Normalized (meter-scale preserved); SOURCE 513,416 B (7,014 tris) -> WEB 123,024 B (7,014 tris, meshopt) / VR 130,188 B (7,014 tris, 1 drawcalls) + COLLISION mesh.

@@ -1,0 +1,156 @@
+{
+  "asset_id": "nl_3dbag_spijkenisse_g_sw2",
+  "name": "Spijkenisse Outer Southwest District 3DBAG LoD2.2 Tile",
+  "name_ko": "네덜란드 스페이커니서 외곽 남서 지구 3DBAG 실측 타일",
+  "description": "Real-world LoD 2.2 3D city building tile from Netherlands 3DBAG OGC Features API (Spijkenisse Outer Southwest District, CC BY 4.0).",
+  "description_ko": "네덜란드 3DBAG 공식 API 실측 LoD2.2 3D 도시 건축 타일 (스페이커니서 외곽 남서 지구, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "european_city",
+  "asset_tier": "S",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Spijkenisse, Netherlands",
+  "provider": "3DBAG (TU Delft / 3D Geoinformation)",
+  "author": "3D Geoinformation Research Group, TU Delft (3DBAG)",
+  "source_url": "https://3dbag.nl/en/download",
+  "original_download_url": "https://api.3dbag.nl/collections/pand/items?bbox=81075,429225,81525,429675&limit=45",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Spijkenisse Outer Southwest District 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Spijkenisse Outer Southwest District 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "CityJSON/GLB",
+    "vertices": 1360,
+    "triangles": 2190,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -228.372,
+        0,
+        -232.915
+      ],
+      "max": [
+        228.372,
+        9.508,
+        232.915
+      ],
+      "size": [
+        456.744,
+        9.508,
+        465.83
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 280,650 B (2,190 tris) -> WEB 40,456 B (2,190 tris, meshopt) / VR 42,800 B (2,190 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "f9a68197a97f34d4ffc56f7629a589d3dc134c7e98edfa33097fcb73753828ce",
+  "downloaded_at": "2026-12-27T15:51:10Z",
+  "verified_at": "2026-12-27T15:51:10Z",
+  "tags": [
+    "3dbag",
+    "netherlands",
+    "spijkenisse",
+    "city",
+    "digital-twin",
+    "cityjson",
+    "lod2",
+    "europe",
+    "cc-by",
+    "도시",
+    "건축",
+    "유럽",
+    "스페이커니서"
+  ],
+  "preview_image": "assets/city_tile/nl_3dbag_spijkenisse_g_sw2/preview.png",
+  "turntable_image": "assets/city_tile/nl_3dbag_spijkenisse_g_sw2/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 28064,
+      "vertices": 1256,
+      "triangles": 1999,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "5485a9b96c4daa95a66f88526f5f0fc3fe86e10d067de3856f70738c17f345fe",
+      "repo_file": "assets/city_tile/nl_3dbag_spijkenisse_g_sw2/nl_3dbag_spijkenisse_g_sw2_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_spijkenisse_g_sw2/nl_3dbag_spijkenisse_g_sw2_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 158732,
+      "vertices": 6570,
+      "triangles": 2190,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "d3e340d4edf718d5527274b535c65edb298d8ea99be2155cc7c19443aafb4425"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 158732,
+      "vertices": 6570,
+      "triangles": 2190,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "d3e340d4edf718d5527274b535c65edb298d8ea99be2155cc7c19443aafb4425"
+    },
+    "SOURCE": {
+      "format": "JSON",
+      "file_size": 280650,
+      "vertices": 1360,
+      "triangles": 2190,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "f9a68197a97f34d4ffc56f7629a589d3dc134c7e98edfa33097fcb73753828ce"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 42800,
+      "vertices": 6570,
+      "triangles": 2190,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "e51838170d35d89c8abb9cb13ab82f9117513f33decdc9477787a9ef3ac75d5b",
+      "repo_file": "assets/city_tile/nl_3dbag_spijkenisse_g_sw2/nl_3dbag_spijkenisse_g_sw2_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_spijkenisse_g_sw2/nl_3dbag_spijkenisse_g_sw2_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 40456,
+      "vertices": 6570,
+      "triangles": 2190,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "bda16429cde8151fe83f81b68d279d0d0c129ee1684cd89c149abb2bb4a4d14c",
+      "repo_file": "assets/city_tile/nl_3dbag_spijkenisse_g_sw2/nl_3dbag_spijkenisse_g_sw2_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_spijkenisse_g_sw2/nl_3dbag_spijkenisse_g_sw2_web.glb"
+    }
+  }
+}

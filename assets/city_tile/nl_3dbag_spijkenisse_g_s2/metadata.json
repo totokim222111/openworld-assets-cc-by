@@ -1,0 +1,156 @@
+{
+  "asset_id": "nl_3dbag_spijkenisse_g_s2",
+  "name": "Spijkenisse Outer South District 3DBAG LoD2.2 Tile",
+  "name_ko": "네덜란드 스페이커니서 외곽 남부 지구 3DBAG 실측 타일",
+  "description": "Real-world LoD 2.2 3D city building tile from Netherlands 3DBAG OGC Features API (Spijkenisse Outer South District, CC BY 4.0).",
+  "description_ko": "네덜란드 3DBAG 공식 API 실측 LoD2.2 3D 도시 건축 타일 (스페이커니서 외곽 남부 지구, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "european_city",
+  "asset_tier": "S",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Spijkenisse, Netherlands",
+  "provider": "3DBAG (TU Delft / 3D Geoinformation)",
+  "author": "3D Geoinformation Research Group, TU Delft (3DBAG)",
+  "source_url": "https://3dbag.nl/en/download",
+  "original_download_url": "https://api.3dbag.nl/collections/pand/items?bbox=82175,428675,82625,429125&limit=45",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Spijkenisse Outer South District 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Spijkenisse Outer South District 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "CityJSON/GLB",
+    "vertices": 1095,
+    "triangles": 1740,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -229.3335,
+        0,
+        -122.449
+      ],
+      "max": [
+        229.3335,
+        15.87,
+        122.449
+      ],
+      "size": [
+        458.667,
+        15.87,
+        244.898
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 251,487 B (1,740 tris) -> WEB 33,388 B (1,740 tris, meshopt) / VR 35,280 B (1,740 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "098fb0edfff066eef19efcdaf6f5358da8e22790a60cb341685ba14e628d6a0b",
+  "downloaded_at": "2026-12-27T15:50:57Z",
+  "verified_at": "2026-12-27T15:50:57Z",
+  "tags": [
+    "3dbag",
+    "netherlands",
+    "spijkenisse",
+    "city",
+    "digital-twin",
+    "cityjson",
+    "lod2",
+    "europe",
+    "cc-by",
+    "도시",
+    "건축",
+    "유럽",
+    "스페이커니서"
+  ],
+  "preview_image": "assets/city_tile/nl_3dbag_spijkenisse_g_s2/preview.png",
+  "turntable_image": "assets/city_tile/nl_3dbag_spijkenisse_g_s2/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 24576,
+      "vertices": 1095,
+      "triangles": 1740,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "af7579fee5c5bc44ae67a591056fb9beee807f410f37386b07cfaf4a2bf6c7d5",
+      "repo_file": "assets/city_tile/nl_3dbag_spijkenisse_g_s2/nl_3dbag_spijkenisse_g_s2_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_spijkenisse_g_s2/nl_3dbag_spijkenisse_g_s2_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 126332,
+      "vertices": 5220,
+      "triangles": 1740,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "ff38c9ceae1a0b6ed1fb482626e7a54d5dcb2f6ca7f25a23c820351510e9afd6"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 126332,
+      "vertices": 5220,
+      "triangles": 1740,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "ff38c9ceae1a0b6ed1fb482626e7a54d5dcb2f6ca7f25a23c820351510e9afd6"
+    },
+    "SOURCE": {
+      "format": "JSON",
+      "file_size": 251487,
+      "vertices": 1095,
+      "triangles": 1740,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "098fb0edfff066eef19efcdaf6f5358da8e22790a60cb341685ba14e628d6a0b"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 35280,
+      "vertices": 5220,
+      "triangles": 1740,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "fd0ca76db2c9b37720faf53d81f848f5882037b8264b6e26145776cb9ceebf1c",
+      "repo_file": "assets/city_tile/nl_3dbag_spijkenisse_g_s2/nl_3dbag_spijkenisse_g_s2_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_spijkenisse_g_s2/nl_3dbag_spijkenisse_g_s2_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 33388,
+      "vertices": 5220,
+      "triangles": 1740,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "1bf00c671307873c9c8df9b10df227bfae5e0204ad0abed9d285daf304a7a746",
+      "repo_file": "assets/city_tile/nl_3dbag_spijkenisse_g_s2/nl_3dbag_spijkenisse_g_s2_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_spijkenisse_g_s2/nl_3dbag_spijkenisse_g_s2_web.glb"
+    }
+  }
+}

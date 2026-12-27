@@ -1,0 +1,156 @@
+{
+  "asset_id": "nl_3dbag_utrecht_g_e2",
+  "name": "Utrecht Outer East District 3DBAG LoD2.2 Tile",
+  "name_ko": "네덜란드 위트레흐트 외곽 동부 지구 3DBAG 실측 타일",
+  "description": "Real-world LoD 2.2 3D city building tile from Netherlands 3DBAG OGC Features API (Utrecht Outer East District, CC BY 4.0).",
+  "description_ko": "네덜란드 3DBAG 공식 API 실측 LoD2.2 3D 도시 건축 타일 (위트레흐트 외곽 동부 지구, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "european_city",
+  "asset_tier": "S",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Utrecht, Netherlands",
+  "provider": "3DBAG (TU Delft / 3D Geoinformation)",
+  "author": "3D Geoinformation Research Group, TU Delft (3DBAG)",
+  "source_url": "https://3dbag.nl/en/download",
+  "original_download_url": "https://api.3dbag.nl/collections/pand/items?bbox=137675,455675,138125,456125&limit=45",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Utrecht Outer East District 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Utrecht Outer East District 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "CityJSON/GLB",
+    "vertices": 2023,
+    "triangles": 3439,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -206.558,
+        0,
+        -218.939
+      ],
+      "max": [
+        206.558,
+        16.313,
+        218.939
+      ],
+      "size": [
+        413.116,
+        16.313,
+        437.878
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 344,717 B (3,439 tris) -> WEB 62,680 B (3,439 tris, meshopt) / VR 66,268 B (3,439 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "3daacb0feca0d5faab6a1b1bbc19ac96ffc64e0d25203272189a035e992ac3ca",
+  "downloaded_at": "2026-12-27T14:48:46Z",
+  "verified_at": "2026-12-27T14:48:46Z",
+  "tags": [
+    "3dbag",
+    "netherlands",
+    "utrecht",
+    "city",
+    "digital-twin",
+    "cityjson",
+    "lod2",
+    "europe",
+    "cc-by",
+    "도시",
+    "건축",
+    "유럽",
+    "위트레흐트"
+  ],
+  "preview_image": "assets/city_tile/nl_3dbag_utrecht_g_e2/preview.png",
+  "turntable_image": "assets/city_tile/nl_3dbag_utrecht_g_e2/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 28148,
+      "vertices": 1263,
+      "triangles": 1999,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "cb8fa640596062f107f868a9164687998cdbc03b6c5f1a64480df80fd136e17c",
+      "repo_file": "assets/city_tile/nl_3dbag_utrecht_g_e2/nl_3dbag_utrecht_g_e2_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_utrecht_g_e2/nl_3dbag_utrecht_g_e2_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 248664,
+      "vertices": 10317,
+      "triangles": 3439,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "ad37f0b52823d61fc58aaf60532bcf2b7a188227699c8263fa5115ea3cf2c64c"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 248664,
+      "vertices": 10317,
+      "triangles": 3439,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "ad37f0b52823d61fc58aaf60532bcf2b7a188227699c8263fa5115ea3cf2c64c"
+    },
+    "SOURCE": {
+      "format": "JSON",
+      "file_size": 344717,
+      "vertices": 2023,
+      "triangles": 3439,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "3daacb0feca0d5faab6a1b1bbc19ac96ffc64e0d25203272189a035e992ac3ca"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 66268,
+      "vertices": 10317,
+      "triangles": 3439,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "2620375648cacbd4f1c498504b427756688d07fbdfa48ef6d942f32429647dc3",
+      "repo_file": "assets/city_tile/nl_3dbag_utrecht_g_e2/nl_3dbag_utrecht_g_e2_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_utrecht_g_e2/nl_3dbag_utrecht_g_e2_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 62680,
+      "vertices": 10317,
+      "triangles": 3439,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "08017c4afc85d48722f94be63d2d9a826665b16888e35c8bb43094d56abaf9b3",
+      "repo_file": "assets/city_tile/nl_3dbag_utrecht_g_e2/nl_3dbag_utrecht_g_e2_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_utrecht_g_e2/nl_3dbag_utrecht_g_e2_web.glb"
+    }
+  }
+}

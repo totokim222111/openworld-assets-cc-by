@@ -1,0 +1,156 @@
+{
+  "asset_id": "nl_3dbag_weert_g_s2",
+  "name": "Weert Outer South District 3DBAG LoD2.2 Tile",
+  "name_ko": "네덜란드 베이르트 외곽 남부 지구 3DBAG 실측 타일",
+  "description": "Real-world LoD 2.2 3D city building tile from Netherlands 3DBAG OGC Features API (Weert Outer South District, CC BY 4.0).",
+  "description_ko": "네덜란드 3DBAG 공식 API 실측 LoD2.2 3D 도시 건축 타일 (베이르트 외곽 남부 지구, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "european_city",
+  "asset_tier": "S",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Weert, Netherlands",
+  "provider": "3DBAG (TU Delft / 3D Geoinformation)",
+  "author": "3D Geoinformation Research Group, TU Delft (3DBAG)",
+  "source_url": "https://3dbag.nl/en/download",
+  "original_download_url": "https://api.3dbag.nl/collections/pand/items?bbox=177075,361075,177525,361525&limit=45",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Weert Outer South District 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Weert Outer South District 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "CityJSON/GLB",
+    "vertices": 982,
+    "triangles": 1513,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -26.8265,
+        0,
+        -162.415
+      ],
+      "max": [
+        26.8265,
+        42.785,
+        162.415
+      ],
+      "size": [
+        53.653,
+        42.785,
+        324.83
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 242,128 B (1,513 tris) -> WEB 29,908 B (1,513 tris, meshopt) / VR 31,568 B (1,513 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "46faab70a4bbfafce07809f26ca33c6f69819c5513e8c3b5a3ccc897d75945c8",
+  "downloaded_at": "2026-12-27T15:33:44Z",
+  "verified_at": "2026-12-27T15:33:44Z",
+  "tags": [
+    "3dbag",
+    "netherlands",
+    "weert",
+    "city",
+    "digital-twin",
+    "cityjson",
+    "lod2",
+    "europe",
+    "cc-by",
+    "도시",
+    "건축",
+    "유럽",
+    "베이르트"
+  ],
+  "preview_image": "assets/city_tile/nl_3dbag_weert_g_s2/preview.png",
+  "turntable_image": "assets/city_tile/nl_3dbag_weert_g_s2/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 21860,
+      "vertices": 982,
+      "triangles": 1513,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "3c10da856f278fcc8c05d0efc036032d74d45e755a1f26852c0029019e496e7e",
+      "repo_file": "assets/city_tile/nl_3dbag_weert_g_s2/nl_3dbag_weert_g_s2_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_weert_g_s2/nl_3dbag_weert_g_s2_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 109988,
+      "vertices": 4539,
+      "triangles": 1513,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "bfba4bc4337d00b5d1e8ff61bb4763e0316d8a2203a93d68629bc82b990da887"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 109988,
+      "vertices": 4539,
+      "triangles": 1513,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "bfba4bc4337d00b5d1e8ff61bb4763e0316d8a2203a93d68629bc82b990da887"
+    },
+    "SOURCE": {
+      "format": "JSON",
+      "file_size": 242128,
+      "vertices": 982,
+      "triangles": 1513,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "46faab70a4bbfafce07809f26ca33c6f69819c5513e8c3b5a3ccc897d75945c8"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 31568,
+      "vertices": 4539,
+      "triangles": 1513,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "76f715bdf674b16a5c9d2c27cab3969e0b235d2a85ffec31edc4e619db748ce1",
+      "repo_file": "assets/city_tile/nl_3dbag_weert_g_s2/nl_3dbag_weert_g_s2_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_weert_g_s2/nl_3dbag_weert_g_s2_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 29908,
+      "vertices": 4539,
+      "triangles": 1513,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "af96427b245cd8ec39e92aef2a9a88a38410f5d2bb3ec014eee0e8be362d909b",
+      "repo_file": "assets/city_tile/nl_3dbag_weert_g_s2/nl_3dbag_weert_g_s2_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_weert_g_s2/nl_3dbag_weert_g_s2_web.glb"
+    }
+  }
+}

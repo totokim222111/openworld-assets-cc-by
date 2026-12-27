@@ -1,0 +1,156 @@
+{
+  "asset_id": "nl_3dbag_veenendaal_g_se1",
+  "name": "Veenendaal Southeast Quarter 3DBAG LoD2.2 Tile",
+  "name_ko": "네덜란드 베이넌달 남동 지구 3DBAG 실측 타일",
+  "description": "Real-world LoD 2.2 3D city building tile from Netherlands 3DBAG OGC Features API (Veenendaal Southeast Quarter, CC BY 4.0).",
+  "description_ko": "네덜란드 3DBAG 공식 API 실측 LoD2.2 3D 도시 건축 타일 (베이넌달 남동 지구, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "european_city",
+  "asset_tier": "S",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Veenendaal, Netherlands",
+  "provider": "3DBAG (TU Delft / 3D Geoinformation)",
+  "author": "3D Geoinformation Research Group, TU Delft (3DBAG)",
+  "source_url": "https://3dbag.nl/en/download",
+  "original_download_url": "https://api.3dbag.nl/collections/pand/items?bbox=166925,447825,167375,448275&limit=45",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Veenendaal Southeast Quarter 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Veenendaal Southeast Quarter 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "CityJSON/GLB",
+    "vertices": 2099,
+    "triangles": 3517,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -111.38,
+        0,
+        -216.151
+      ],
+      "max": [
+        111.38,
+        29.961,
+        216.151
+      ],
+      "size": [
+        222.76,
+        29.961,
+        432.302
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 339,949 B (3,517 tris) -> WEB 63,684 B (3,517 tris, meshopt) / VR 67,348 B (3,517 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "1cd82a74bca4bb9ce628aa41e8dd64aab3206cb53f106f9f5ca4a43357240b89",
+  "downloaded_at": "2026-12-27T15:35:45Z",
+  "verified_at": "2026-12-27T15:35:45Z",
+  "tags": [
+    "3dbag",
+    "netherlands",
+    "veenendaal",
+    "city",
+    "digital-twin",
+    "cityjson",
+    "lod2",
+    "europe",
+    "cc-by",
+    "도시",
+    "건축",
+    "유럽",
+    "베이넌달"
+  ],
+  "preview_image": "assets/city_tile/nl_3dbag_veenendaal_g_se1/preview.png",
+  "turntable_image": "assets/city_tile/nl_3dbag_veenendaal_g_se1/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 28504,
+      "vertices": 1292,
+      "triangles": 1999,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "c9add2b09be27aaf42db78f8af8c475b0b85db5c0a01e9692e90774ef4156dd9",
+      "repo_file": "assets/city_tile/nl_3dbag_veenendaal_g_se1/nl_3dbag_veenendaal_g_se1_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_veenendaal_g_se1/nl_3dbag_veenendaal_g_se1_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 254284,
+      "vertices": 10551,
+      "triangles": 3517,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b6e415b702ec6be4942a29fcf481364d88ee8615acf2459e98b787c03f1e5901"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 254284,
+      "vertices": 10551,
+      "triangles": 3517,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b6e415b702ec6be4942a29fcf481364d88ee8615acf2459e98b787c03f1e5901"
+    },
+    "SOURCE": {
+      "format": "JSON",
+      "file_size": 339949,
+      "vertices": 2099,
+      "triangles": 3517,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "1cd82a74bca4bb9ce628aa41e8dd64aab3206cb53f106f9f5ca4a43357240b89"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 67348,
+      "vertices": 10551,
+      "triangles": 3517,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "ae7b17cbdb9e19e9efa298581a50f6790e41a1b05d9388ca0c937b64d91aa0bf",
+      "repo_file": "assets/city_tile/nl_3dbag_veenendaal_g_se1/nl_3dbag_veenendaal_g_se1_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_veenendaal_g_se1/nl_3dbag_veenendaal_g_se1_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 63684,
+      "vertices": 10551,
+      "triangles": 3517,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "0e757cd48676f357ea5195dd14cf11be2e9b4fa32a0b87a9172035d5d662a9d0",
+      "repo_file": "assets/city_tile/nl_3dbag_veenendaal_g_se1/nl_3dbag_veenendaal_g_se1_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_veenendaal_g_se1/nl_3dbag_veenendaal_g_se1_web.glb"
+    }
+  }
+}

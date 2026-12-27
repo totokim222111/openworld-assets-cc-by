@@ -1,0 +1,156 @@
+{
+  "asset_id": "nl_3dbag_winterswijk_g_nw2",
+  "name": "Winterswijk Outer Northwest District 3DBAG LoD2.2 Tile",
+  "name_ko": "네덜란드 빈터르스베이크 외곽 북서 지구 3DBAG 실측 타일",
+  "description": "Real-world LoD 2.2 3D city building tile from Netherlands 3DBAG OGC Features API (Winterswijk Outer Northwest District, CC BY 4.0).",
+  "description_ko": "네덜란드 3DBAG 공식 API 실측 LoD2.2 3D 도시 건축 타일 (빈터르스베이크 외곽 북서 지구, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "european_city",
+  "asset_tier": "S",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Winterswijk, Netherlands",
+  "provider": "3DBAG (TU Delft / 3D Geoinformation)",
+  "author": "3D Geoinformation Research Group, TU Delft (3DBAG)",
+  "source_url": "https://3dbag.nl/en/download",
+  "original_download_url": "https://api.3dbag.nl/collections/pand/items?bbox=244675,443625,245125,444075&limit=45",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Winterswijk Outer Northwest District 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Winterswijk Outer Northwest District 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "CityJSON/GLB",
+    "vertices": 512,
+    "triangles": 897,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -235.3175,
+        0,
+        -219.37
+      ],
+      "max": [
+        235.3175,
+        42.631,
+        219.37
+      ],
+      "size": [
+        470.635,
+        42.631,
+        438.74
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 82,258 B (897 tris) -> WEB 18,060 B (897 tris, meshopt) / VR 19,104 B (897 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "6d1b24ae04c5c5410179ad0b4d136c2312b7f27404902596b5f84c8c22765d43",
+  "downloaded_at": "2026-12-27T15:44:21Z",
+  "verified_at": "2026-12-27T15:44:21Z",
+  "tags": [
+    "3dbag",
+    "netherlands",
+    "winterswijk",
+    "city",
+    "digital-twin",
+    "cityjson",
+    "lod2",
+    "europe",
+    "cc-by",
+    "도시",
+    "건축",
+    "유럽",
+    "빈터르스베이크"
+  ],
+  "preview_image": "assets/city_tile/nl_3dbag_winterswijk_g_nw2/preview.png",
+  "turntable_image": "assets/city_tile/nl_3dbag_winterswijk_g_nw2/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 12524,
+      "vertices": 512,
+      "triangles": 897,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "f9fc8c69b276a723a34dd3fbbb7214369f7ecb55996418208769c41e92ebbdd7",
+      "repo_file": "assets/city_tile/nl_3dbag_winterswijk_g_nw2/nl_3dbag_winterswijk_g_nw2_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_winterswijk_g_nw2/nl_3dbag_winterswijk_g_nw2_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 65640,
+      "vertices": 2691,
+      "triangles": 897,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "c1e2174f23ad97c2bf67912d1346dd873aebc235cf3415ae9d8aac34da33ccb3"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 65640,
+      "vertices": 2691,
+      "triangles": 897,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "c1e2174f23ad97c2bf67912d1346dd873aebc235cf3415ae9d8aac34da33ccb3"
+    },
+    "SOURCE": {
+      "format": "JSON",
+      "file_size": 82258,
+      "vertices": 512,
+      "triangles": 897,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "6d1b24ae04c5c5410179ad0b4d136c2312b7f27404902596b5f84c8c22765d43"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 19104,
+      "vertices": 2691,
+      "triangles": 897,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "6fb6d1dbc0cfa2a856f7b11276c2efdd2418740a16d8325e25fa5fd20a041320",
+      "repo_file": "assets/city_tile/nl_3dbag_winterswijk_g_nw2/nl_3dbag_winterswijk_g_nw2_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_winterswijk_g_nw2/nl_3dbag_winterswijk_g_nw2_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 18060,
+      "vertices": 2691,
+      "triangles": 897,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "05161b3ac3cf247b99c89b107924d7d30b23fe8a13b21dc7b2263c33c4022bd0",
+      "repo_file": "assets/city_tile/nl_3dbag_winterswijk_g_nw2/nl_3dbag_winterswijk_g_nw2_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_winterswijk_g_nw2/nl_3dbag_winterswijk_g_nw2_web.glb"
+    }
+  }
+}

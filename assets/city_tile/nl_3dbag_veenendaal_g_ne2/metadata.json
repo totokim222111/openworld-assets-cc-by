@@ -1,0 +1,156 @@
+{
+  "asset_id": "nl_3dbag_veenendaal_g_ne2",
+  "name": "Veenendaal Outer Northeast District 3DBAG LoD2.2 Tile",
+  "name_ko": "네덜란드 베이넌달 외곽 북동 지구 3DBAG 실측 타일",
+  "description": "Real-world LoD 2.2 3D city building tile from Netherlands 3DBAG OGC Features API (Veenendaal Outer Northeast District, CC BY 4.0).",
+  "description_ko": "네덜란드 3DBAG 공식 API 실측 LoD2.2 3D 도시 건축 타일 (베이넌달 외곽 북동 지구, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "european_city",
+  "asset_tier": "S",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Veenendaal, Netherlands",
+  "provider": "3DBAG (TU Delft / 3D Geoinformation)",
+  "author": "3D Geoinformation Research Group, TU Delft (3DBAG)",
+  "source_url": "https://3dbag.nl/en/download",
+  "original_download_url": "https://api.3dbag.nl/collections/pand/items?bbox=167475,448925,167925,449375&limit=45",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Veenendaal Outer Northeast District 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Veenendaal Outer Northeast District 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "CityJSON/GLB",
+    "vertices": 1262,
+    "triangles": 2005,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -124.3035,
+        0,
+        -42.428
+      ],
+      "max": [
+        124.3035,
+        16.112,
+        42.428
+      ],
+      "size": [
+        248.607,
+        16.112,
+        84.856
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 270,376 B (2,005 tris) -> WEB 38,696 B (2,005 tris, meshopt) / VR 40,852 B (2,005 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "e69015ef7bda91d006b0d12c91e120c55ef725eb14fbac1358a5f24a5f57abbc",
+  "downloaded_at": "2026-12-27T15:36:01Z",
+  "verified_at": "2026-12-27T15:36:01Z",
+  "tags": [
+    "3dbag",
+    "netherlands",
+    "veenendaal",
+    "city",
+    "digital-twin",
+    "cityjson",
+    "lod2",
+    "europe",
+    "cc-by",
+    "도시",
+    "건축",
+    "유럽",
+    "베이넌달"
+  ],
+  "preview_image": "assets/city_tile/nl_3dbag_veenendaal_g_ne2/preview.png",
+  "turntable_image": "assets/city_tile/nl_3dbag_veenendaal_g_ne2/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 26916,
+      "vertices": 1208,
+      "triangles": 1904,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "97628b4d5199a0b39bb87bd25ba9eb92abcfb2fad138bd3bdb1a2d5123008f79",
+      "repo_file": "assets/city_tile/nl_3dbag_veenendaal_g_ne2/nl_3dbag_veenendaal_g_ne2_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_veenendaal_g_ne2/nl_3dbag_veenendaal_g_ne2_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 145412,
+      "vertices": 6015,
+      "triangles": 2005,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "e6d7bb828a0cc17dbe7db941f91aec92668c21654bae373802cbd5bdf5d96625"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 145412,
+      "vertices": 6015,
+      "triangles": 2005,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "e6d7bb828a0cc17dbe7db941f91aec92668c21654bae373802cbd5bdf5d96625"
+    },
+    "SOURCE": {
+      "format": "JSON",
+      "file_size": 270376,
+      "vertices": 1262,
+      "triangles": 2005,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "e69015ef7bda91d006b0d12c91e120c55ef725eb14fbac1358a5f24a5f57abbc"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 40852,
+      "vertices": 6015,
+      "triangles": 2005,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "f5dd35f0add68288963ddcc4e62b8dc573e28cd95c62bfdab9b42305763c193c",
+      "repo_file": "assets/city_tile/nl_3dbag_veenendaal_g_ne2/nl_3dbag_veenendaal_g_ne2_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_veenendaal_g_ne2/nl_3dbag_veenendaal_g_ne2_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 38696,
+      "vertices": 6015,
+      "triangles": 2005,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "21992e8158246a02bbfb7cb6d815a09182067d412fafb006760e7092b46a7fcd",
+      "repo_file": "assets/city_tile/nl_3dbag_veenendaal_g_ne2/nl_3dbag_veenendaal_g_ne2_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_veenendaal_g_ne2/nl_3dbag_veenendaal_g_ne2_web.glb"
+    }
+  }
+}

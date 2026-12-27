@@ -1,0 +1,156 @@
+{
+  "asset_id": "nl_3dbag_vlaardingen_g_s1",
+  "name": "Vlaardingen South Quarter 3DBAG LoD2.2 Tile",
+  "name_ko": "네덜란드 블라르딩언 남부 지구 3DBAG 실측 타일",
+  "description": "Real-world LoD 2.2 3D city building tile from Netherlands 3DBAG OGC Features API (Vlaardingen South Quarter, CC BY 4.0).",
+  "description_ko": "네덜란드 3DBAG 공식 API 실측 LoD2.2 3D 도시 건축 타일 (블라르딩언 남부 지구, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "european_city",
+  "asset_tier": "S",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Vlaardingen, Netherlands",
+  "provider": "3DBAG (TU Delft / 3D Geoinformation)",
+  "author": "3D Geoinformation Research Group, TU Delft (3DBAG)",
+  "source_url": "https://3dbag.nl/en/download",
+  "original_download_url": "https://api.3dbag.nl/collections/pand/items?bbox=83175,435125,83625,435575&limit=45",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Vlaardingen South Quarter 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Vlaardingen South Quarter 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "CityJSON/GLB",
+    "vertices": 1434,
+    "triangles": 2433,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -228.9135,
+        0,
+        -241.161
+      ],
+      "max": [
+        228.9135,
+        25.908,
+        241.161
+      ],
+      "size": [
+        457.827,
+        25.908,
+        482.322
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 289,837 B (2,433 tris) -> WEB 46,504 B (2,433 tris, meshopt) / VR 49,092 B (2,433 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "839c6d064296580c1e61bf920e03fa4e987c8caeb9a0ab9f42c42b1c3546ca37",
+  "downloaded_at": "2026-12-27T15:32:02Z",
+  "verified_at": "2026-12-27T15:32:02Z",
+  "tags": [
+    "3dbag",
+    "netherlands",
+    "vlaardingen",
+    "city",
+    "digital-twin",
+    "cityjson",
+    "lod2",
+    "europe",
+    "cc-by",
+    "도시",
+    "건축",
+    "유럽",
+    "블라르딩언"
+  ],
+  "preview_image": "assets/city_tile/nl_3dbag_vlaardingen_g_s1/preview.png",
+  "turntable_image": "assets/city_tile/nl_3dbag_vlaardingen_g_s1/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 27320,
+      "vertices": 1194,
+      "triangles": 1999,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "d2fb0739ca02056300ca832c7af2e64af9bd41cac4bf12e3d89191c3254d7769",
+      "repo_file": "assets/city_tile/nl_3dbag_vlaardingen_g_s1/nl_3dbag_vlaardingen_g_s1_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_vlaardingen_g_s1/nl_3dbag_vlaardingen_g_s1_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 176228,
+      "vertices": 7299,
+      "triangles": 2433,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "6cd3bcbfff3e4f414b7f56f83ed3f1a90e6d3320e6d16034d549211e530b00b0"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 176228,
+      "vertices": 7299,
+      "triangles": 2433,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "6cd3bcbfff3e4f414b7f56f83ed3f1a90e6d3320e6d16034d549211e530b00b0"
+    },
+    "SOURCE": {
+      "format": "JSON",
+      "file_size": 289837,
+      "vertices": 1434,
+      "triangles": 2433,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "839c6d064296580c1e61bf920e03fa4e987c8caeb9a0ab9f42c42b1c3546ca37"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 49092,
+      "vertices": 7299,
+      "triangles": 2433,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "673776f906685e73c6c8df0b01b0cf3857f6077d3bd7820708448667837c7d53",
+      "repo_file": "assets/city_tile/nl_3dbag_vlaardingen_g_s1/nl_3dbag_vlaardingen_g_s1_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_vlaardingen_g_s1/nl_3dbag_vlaardingen_g_s1_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 46504,
+      "vertices": 7299,
+      "triangles": 2433,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "7dd1e6baa884688311bb858a0a02607a4df96bd2389d6606e324a07edf8ee146",
+      "repo_file": "assets/city_tile/nl_3dbag_vlaardingen_g_s1/nl_3dbag_vlaardingen_g_s1_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_vlaardingen_g_s1/nl_3dbag_vlaardingen_g_s1_web.glb"
+    }
+  }
+}

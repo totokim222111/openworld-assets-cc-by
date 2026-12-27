@@ -1,0 +1,156 @@
+{
+  "asset_id": "nl_3dbag_winterswijk_g_ne2",
+  "name": "Winterswijk Outer Northeast District 3DBAG LoD2.2 Tile",
+  "name_ko": "네덜란드 빈터르스베이크 외곽 북동 지구 3DBAG 실측 타일",
+  "description": "Real-world LoD 2.2 3D city building tile from Netherlands 3DBAG OGC Features API (Winterswijk Outer Northeast District, CC BY 4.0).",
+  "description_ko": "네덜란드 3DBAG 공식 API 실측 LoD2.2 3D 도시 건축 타일 (빈터르스베이크 외곽 북동 지구, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "european_city",
+  "asset_tier": "S",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Winterswijk, Netherlands",
+  "provider": "3DBAG (TU Delft / 3D Geoinformation)",
+  "author": "3D Geoinformation Research Group, TU Delft (3DBAG)",
+  "source_url": "https://3dbag.nl/en/download",
+  "original_download_url": "https://api.3dbag.nl/collections/pand/items?bbox=246875,443625,247325,444075&limit=45",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Winterswijk Outer Northeast District 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Winterswijk Outer Northeast District 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "CityJSON/GLB",
+    "vertices": 2281,
+    "triangles": 3869,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -223.512,
+        0,
+        -194.238
+      ],
+      "max": [
+        223.512,
+        45.728,
+        194.238
+      ],
+      "size": [
+        447.024,
+        45.728,
+        388.476
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 359,899 B (3,869 tris) -> WEB 69,252 B (3,869 tris, meshopt) / VR 73,276 B (3,869 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "e7c3c63f261c0a7d36e3acb64cf5456974f929ecfeb2d25be2a5dd73d512f2e0",
+  "downloaded_at": "2026-12-27T15:44:20Z",
+  "verified_at": "2026-12-27T15:44:20Z",
+  "tags": [
+    "3dbag",
+    "netherlands",
+    "winterswijk",
+    "city",
+    "digital-twin",
+    "cityjson",
+    "lod2",
+    "europe",
+    "cc-by",
+    "도시",
+    "건축",
+    "유럽",
+    "빈터르스베이크"
+  ],
+  "preview_image": "assets/city_tile/nl_3dbag_winterswijk_g_ne2/preview.png",
+  "turntable_image": "assets/city_tile/nl_3dbag_winterswijk_g_ne2/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 28612,
+      "vertices": 1301,
+      "triangles": 2000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "845f12db7bc487365763440c63e6b33ce82c8922f5f6dca470b6806dedf31ff8",
+      "repo_file": "assets/city_tile/nl_3dbag_winterswijk_g_ne2/nl_3dbag_winterswijk_g_ne2_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_winterswijk_g_ne2/nl_3dbag_winterswijk_g_ne2_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 279628,
+      "vertices": 11607,
+      "triangles": 3869,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "01ce3c5ddbeb3ea90f872f3ee31946b2c043b7c5eae7f49e70e91f198dfe7233"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 279628,
+      "vertices": 11607,
+      "triangles": 3869,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "01ce3c5ddbeb3ea90f872f3ee31946b2c043b7c5eae7f49e70e91f198dfe7233"
+    },
+    "SOURCE": {
+      "format": "JSON",
+      "file_size": 359899,
+      "vertices": 2281,
+      "triangles": 3869,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "e7c3c63f261c0a7d36e3acb64cf5456974f929ecfeb2d25be2a5dd73d512f2e0"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 73276,
+      "vertices": 11607,
+      "triangles": 3869,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "96c6df33c3acfa233f6262b9c1e4dba0cdc68919c4fa6410043d43620a1728f2",
+      "repo_file": "assets/city_tile/nl_3dbag_winterswijk_g_ne2/nl_3dbag_winterswijk_g_ne2_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_winterswijk_g_ne2/nl_3dbag_winterswijk_g_ne2_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 69252,
+      "vertices": 11607,
+      "triangles": 3869,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "a5191bbed9a0a03d0604f9a04d8d2d84d89f885e188d63679e3719a807eef9e4",
+      "repo_file": "assets/city_tile/nl_3dbag_winterswijk_g_ne2/nl_3dbag_winterswijk_g_ne2_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_winterswijk_g_ne2/nl_3dbag_winterswijk_g_ne2_web.glb"
+    }
+  }
+}

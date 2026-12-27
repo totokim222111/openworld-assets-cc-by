@@ -1,0 +1,156 @@
+{
+  "asset_id": "nl_3dbag_tilburg_g_e2",
+  "name": "Tilburg Outer East District 3DBAG LoD2.2 Tile",
+  "name_ko": "네덜란드 틸뷔르흐 외곽 동부 지구 3DBAG 실측 타일",
+  "description": "Real-world LoD 2.2 3D city building tile from Netherlands 3DBAG OGC Features API (Tilburg Outer East District, CC BY 4.0).",
+  "description_ko": "네덜란드 3DBAG 공식 API 실측 LoD2.2 3D 도시 건축 타일 (틸뷔르흐 외곽 동부 지구, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "european_city",
+  "asset_tier": "S",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Tilburg, Netherlands",
+  "provider": "3DBAG (TU Delft / 3D Geoinformation)",
+  "author": "3D Geoinformation Research Group, TU Delft (3DBAG)",
+  "source_url": "https://3dbag.nl/en/download",
+  "original_download_url": "https://api.3dbag.nl/collections/pand/items?bbox=135375,396275,135825,396725&limit=45",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Tilburg Outer East District 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Tilburg Outer East District 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "CityJSON/GLB",
+    "vertices": 1889,
+    "triangles": 3161,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -201.998,
+        0,
+        -231.8765
+      ],
+      "max": [
+        201.998,
+        25.9,
+        231.8765
+      ],
+      "size": [
+        403.996,
+        25.9,
+        463.753
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 333,734 B (3,161 tris) -> WEB 57,408 B (3,161 tris, meshopt) / VR 60,716 B (3,161 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "6266102d5182b9932bd1586e07e7c0bea015dd43ddfd008a0f229df7f36227b1",
+  "downloaded_at": "2026-12-27T14:58:26Z",
+  "verified_at": "2026-12-27T14:58:26Z",
+  "tags": [
+    "3dbag",
+    "netherlands",
+    "tilburg",
+    "city",
+    "digital-twin",
+    "cityjson",
+    "lod2",
+    "europe",
+    "cc-by",
+    "도시",
+    "건축",
+    "유럽",
+    "틸뷔르흐"
+  ],
+  "preview_image": "assets/city_tile/nl_3dbag_tilburg_g_e2/preview.png",
+  "turntable_image": "assets/city_tile/nl_3dbag_tilburg_g_e2/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 28428,
+      "vertices": 1286,
+      "triangles": 1999,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "42e68717f4315f408c0026033ed2f1784709d501eee4bed8d574ccdc16ebcda0",
+      "repo_file": "assets/city_tile/nl_3dbag_tilburg_g_e2/nl_3dbag_tilburg_g_e2_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_tilburg_g_e2/nl_3dbag_tilburg_g_e2_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 228648,
+      "vertices": 9483,
+      "triangles": 3161,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "f35afbfb2c8335d739c1b209ab2854650bb81b0fc3a5acfe80341b4957370b6a"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 228648,
+      "vertices": 9483,
+      "triangles": 3161,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "f35afbfb2c8335d739c1b209ab2854650bb81b0fc3a5acfe80341b4957370b6a"
+    },
+    "SOURCE": {
+      "format": "JSON",
+      "file_size": 333734,
+      "vertices": 1889,
+      "triangles": 3161,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "6266102d5182b9932bd1586e07e7c0bea015dd43ddfd008a0f229df7f36227b1"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 60716,
+      "vertices": 9483,
+      "triangles": 3161,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "4958044f7c26479d9eaa24117f9bb2f56354660a9af51f56d4ab9a106fdc534d",
+      "repo_file": "assets/city_tile/nl_3dbag_tilburg_g_e2/nl_3dbag_tilburg_g_e2_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_tilburg_g_e2/nl_3dbag_tilburg_g_e2_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 57408,
+      "vertices": 9483,
+      "triangles": 3161,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "abdaf36ef8671f39c513c4faa1bc88fbd5d54f7a22cc90eb39db36d695789e3a",
+      "repo_file": "assets/city_tile/nl_3dbag_tilburg_g_e2/nl_3dbag_tilburg_g_e2_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_tilburg_g_e2/nl_3dbag_tilburg_g_e2_web.glb"
+    }
+  }
+}

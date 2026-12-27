@@ -1,0 +1,156 @@
+{
+  "asset_id": "nl_3dbag_vlissingen_g_nw1",
+  "name": "Vlissingen Northwest Quarter 3DBAG LoD2.2 Tile",
+  "name_ko": "네덜란드 블리싱언 북서 지구 3DBAG 실측 타일",
+  "description": "Real-world LoD 2.2 3D city building tile from Netherlands 3DBAG OGC Features API (Vlissingen Northwest Quarter, CC BY 4.0).",
+  "description_ko": "네덜란드 3DBAG 공식 API 실측 LoD2.2 3D 도시 건축 타일 (블리싱언 북서 지구, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "european_city",
+  "asset_tier": "S",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Vlissingen, Netherlands",
+  "provider": "3DBAG (TU Delft / 3D Geoinformation)",
+  "author": "3D Geoinformation Research Group, TU Delft (3DBAG)",
+  "source_url": "https://3dbag.nl/en/download",
+  "original_download_url": "https://api.3dbag.nl/collections/pand/items?bbox=28825,385525,29275,385975&limit=45",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Vlissingen Northwest Quarter 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Vlissingen Northwest Quarter 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "CityJSON/GLB",
+    "vertices": 2892,
+    "triangles": 5248,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -283.1765,
+        0,
+        -105.3735
+      ],
+      "max": [
+        283.1765,
+        26.143,
+        105.3735
+      ],
+      "size": [
+        566.353,
+        26.143,
+        210.747
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 417,203 B (5,248 tris) -> WEB 94,576 B (5,248 tris, meshopt) / VR 99,976 B (5,248 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "4f8e805328c45aa4d57811d76b08cb8e0bc9472a0d11dd01cd63425176dd92a2",
+  "downloaded_at": "2026-12-27T15:12:33Z",
+  "verified_at": "2026-12-27T15:12:33Z",
+  "tags": [
+    "3dbag",
+    "netherlands",
+    "vlissingen",
+    "city",
+    "digital-twin",
+    "cityjson",
+    "lod2",
+    "europe",
+    "cc-by",
+    "도시",
+    "건축",
+    "유럽",
+    "블리싱언"
+  ],
+  "preview_image": "assets/city_tile/nl_3dbag_vlissingen_g_nw1/preview.png",
+  "turntable_image": "assets/city_tile/nl_3dbag_vlissingen_g_nw1/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 27568,
+      "vertices": 1214,
+      "triangles": 2000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b85b408d547bc5a2050106a8bf863e7a866a909a724fb064c06a1f8b83d1090f",
+      "repo_file": "assets/city_tile/nl_3dbag_vlissingen_g_nw1/nl_3dbag_vlissingen_g_nw1_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_vlissingen_g_nw1/nl_3dbag_vlissingen_g_nw1_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 378916,
+      "vertices": 15744,
+      "triangles": 5248,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "4e829899e52eccb9d148619bbca38e909dff2f050f8b4270f94fa931b8b2ff7b"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 378916,
+      "vertices": 15744,
+      "triangles": 5248,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "4e829899e52eccb9d148619bbca38e909dff2f050f8b4270f94fa931b8b2ff7b"
+    },
+    "SOURCE": {
+      "format": "JSON",
+      "file_size": 417203,
+      "vertices": 2892,
+      "triangles": 5248,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "4f8e805328c45aa4d57811d76b08cb8e0bc9472a0d11dd01cd63425176dd92a2"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 99976,
+      "vertices": 15744,
+      "triangles": 5248,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "51da69f91c922b8e2cd4f6b8d3358cf14ece04dd2bb0f0aa3dbdf0e5c3317713",
+      "repo_file": "assets/city_tile/nl_3dbag_vlissingen_g_nw1/nl_3dbag_vlissingen_g_nw1_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_vlissingen_g_nw1/nl_3dbag_vlissingen_g_nw1_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 94576,
+      "vertices": 15744,
+      "triangles": 5248,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "d6f2b9a6905dfa4643b954ce8446fbbeec0f30bf855b5a03440cf1e943e312e2",
+      "repo_file": "assets/city_tile/nl_3dbag_vlissingen_g_nw1/nl_3dbag_vlissingen_g_nw1_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_vlissingen_g_nw1/nl_3dbag_vlissingen_g_nw1_web.glb"
+    }
+  }
+}

@@ -1,0 +1,156 @@
+{
+  "asset_id": "nl_3dbag_venlo_g_w1",
+  "name": "Venlo West Quarter 3DBAG LoD2.2 Tile",
+  "name_ko": "네덜란드 펜로 서부 지구 3DBAG 실측 타일",
+  "description": "Real-world LoD 2.2 3D city building tile from Netherlands 3DBAG OGC Features API (Venlo West Quarter, CC BY 4.0).",
+  "description_ko": "네덜란드 3DBAG 공식 API 실측 LoD2.2 3D 도시 건축 타일 (펜로 서부 지구, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "european_city",
+  "asset_tier": "S",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Venlo, Netherlands",
+  "provider": "3DBAG (TU Delft / 3D Geoinformation)",
+  "author": "3D Geoinformation Research Group, TU Delft (3DBAG)",
+  "source_url": "https://3dbag.nl/en/download",
+  "original_download_url": "https://api.3dbag.nl/collections/pand/items?bbox=208525,375375,208975,375825&limit=45",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Venlo West Quarter 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Venlo West Quarter 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "CityJSON/GLB",
+    "vertices": 2924,
+    "triangles": 5206,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -198.6095,
+        0,
+        -241.079
+      ],
+      "max": [
+        198.6095,
+        52.8,
+        241.079
+      ],
+      "size": [
+        397.219,
+        52.8,
+        482.158
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 433,903 B (5,206 tris) -> WEB 94,416 B (5,206 tris, meshopt) / VR 99,772 B (5,206 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "39cced94a734a87c528b736b28774f7bdc15f6beca05aad5328b1261c5ddbea4",
+  "downloaded_at": "2026-12-27T15:15:57Z",
+  "verified_at": "2026-12-27T15:15:57Z",
+  "tags": [
+    "3dbag",
+    "netherlands",
+    "venlo",
+    "city",
+    "digital-twin",
+    "cityjson",
+    "lod2",
+    "europe",
+    "cc-by",
+    "도시",
+    "건축",
+    "유럽",
+    "펜로"
+  ],
+  "preview_image": "assets/city_tile/nl_3dbag_venlo_g_w1/preview.png",
+  "turntable_image": "assets/city_tile/nl_3dbag_venlo_g_w1/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 27772,
+      "vertices": 1231,
+      "triangles": 2000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "218b1bedd66b4f9b3db346c20fa4bc55d3ffd8970a6526465c1db8cf52b92d0c",
+      "repo_file": "assets/city_tile/nl_3dbag_venlo_g_w1/nl_3dbag_venlo_g_w1_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_venlo_g_w1/nl_3dbag_venlo_g_w1_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 375892,
+      "vertices": 15618,
+      "triangles": 5206,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "1ea5c40504d70b35b8703eaafa72add8f1820e6cba19ff52a970413ac4d2b479"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 375892,
+      "vertices": 15618,
+      "triangles": 5206,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "1ea5c40504d70b35b8703eaafa72add8f1820e6cba19ff52a970413ac4d2b479"
+    },
+    "SOURCE": {
+      "format": "JSON",
+      "file_size": 433903,
+      "vertices": 2924,
+      "triangles": 5206,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "39cced94a734a87c528b736b28774f7bdc15f6beca05aad5328b1261c5ddbea4"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 99772,
+      "vertices": 15618,
+      "triangles": 5206,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "b64bad1e9ea322d4662710043fa57700adc8e4ede4c8bfcd22a502e9a69d7aaa",
+      "repo_file": "assets/city_tile/nl_3dbag_venlo_g_w1/nl_3dbag_venlo_g_w1_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_venlo_g_w1/nl_3dbag_venlo_g_w1_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 94416,
+      "vertices": 15618,
+      "triangles": 5206,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "f4a3946a4e2f690266055408636aab29380e1812131954a069f4ae7efedc2dd8",
+      "repo_file": "assets/city_tile/nl_3dbag_venlo_g_w1/nl_3dbag_venlo_g_w1_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_venlo_g_w1/nl_3dbag_venlo_g_w1_web.glb"
+    }
+  }
+}

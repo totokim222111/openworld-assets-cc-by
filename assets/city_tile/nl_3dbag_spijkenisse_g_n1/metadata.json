@@ -1,0 +1,156 @@
+{
+  "asset_id": "nl_3dbag_spijkenisse_g_n1",
+  "name": "Spijkenisse North Quarter 3DBAG LoD2.2 Tile",
+  "name_ko": "네덜란드 스페이커니서 북부 지구 3DBAG 실측 타일",
+  "description": "Real-world LoD 2.2 3D city building tile from Netherlands 3DBAG OGC Features API (Spijkenisse North Quarter, CC BY 4.0).",
+  "description_ko": "네덜란드 3DBAG 공식 API 실측 LoD2.2 3D 도시 건축 타일 (스페이커니서 북부 지구, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "european_city",
+  "asset_tier": "S",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Spijkenisse, Netherlands",
+  "provider": "3DBAG (TU Delft / 3D Geoinformation)",
+  "author": "3D Geoinformation Research Group, TU Delft (3DBAG)",
+  "source_url": "https://3dbag.nl/en/download",
+  "original_download_url": "https://api.3dbag.nl/collections/pand/items?bbox=82175,430325,82625,430775&limit=45",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Spijkenisse North Quarter 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Spijkenisse North Quarter 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "CityJSON/GLB",
+    "vertices": 446,
+    "triangles": 717,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -202.7695,
+        0,
+        -268.2485
+      ],
+      "max": [
+        202.7695,
+        12.092,
+        268.2485
+      ],
+      "size": [
+        405.539,
+        12.092,
+        536.497
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 84,462 B (717 tris) -> WEB 14,860 B (717 tris, meshopt) / VR 15,720 B (717 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "3dc28549f14b9dd70c3c508763edf795c07621aaae3d55cd6167c8f9b23fa015",
+  "downloaded_at": "2026-12-27T15:50:39Z",
+  "verified_at": "2026-12-27T15:50:39Z",
+  "tags": [
+    "3dbag",
+    "netherlands",
+    "spijkenisse",
+    "city",
+    "digital-twin",
+    "cityjson",
+    "lod2",
+    "europe",
+    "cc-by",
+    "도시",
+    "건축",
+    "유럽",
+    "스페이커니서"
+  ],
+  "preview_image": "assets/city_tile/nl_3dbag_spijkenisse_g_n1/preview.png",
+  "turntable_image": "assets/city_tile/nl_3dbag_spijkenisse_g_n1/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10652,
+      "vertices": 446,
+      "triangles": 717,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "1c7cce25ab4ce7debe05f2b211e4c78ab22936c942d972f5fbfaec6469e09c35",
+      "repo_file": "assets/city_tile/nl_3dbag_spijkenisse_g_n1/nl_3dbag_spijkenisse_g_n1_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_spijkenisse_g_n1/nl_3dbag_spijkenisse_g_n1_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 52676,
+      "vertices": 2151,
+      "triangles": 717,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "1c80a99844591a2c11624887407e1b3506c89ad8b2545f42cc2920bf215fa1d6"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 52676,
+      "vertices": 2151,
+      "triangles": 717,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "1c80a99844591a2c11624887407e1b3506c89ad8b2545f42cc2920bf215fa1d6"
+    },
+    "SOURCE": {
+      "format": "JSON",
+      "file_size": 84462,
+      "vertices": 446,
+      "triangles": 717,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "3dc28549f14b9dd70c3c508763edf795c07621aaae3d55cd6167c8f9b23fa015"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 15720,
+      "vertices": 2151,
+      "triangles": 717,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "510c1df122bd0b246658f2110f3d5d200b108a471601b580e5bebf45e3e1ec4a",
+      "repo_file": "assets/city_tile/nl_3dbag_spijkenisse_g_n1/nl_3dbag_spijkenisse_g_n1_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_spijkenisse_g_n1/nl_3dbag_spijkenisse_g_n1_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 14860,
+      "vertices": 2151,
+      "triangles": 717,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "dc2bc5550dc50f8a97a421d1aef69b81e8161c92a8d4df2b1026a0efb5f814ed",
+      "repo_file": "assets/city_tile/nl_3dbag_spijkenisse_g_n1/nl_3dbag_spijkenisse_g_n1_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_spijkenisse_g_n1/nl_3dbag_spijkenisse_g_n1_web.glb"
+    }
+  }
+}

@@ -1,0 +1,156 @@
+{
+  "asset_id": "nl_3dbag_woerden_g_s1",
+  "name": "Woerden South Quarter 3DBAG LoD2.2 Tile",
+  "name_ko": "네덜란드 부르던 남부 지구 3DBAG 실측 타일",
+  "description": "Real-world LoD 2.2 3D city building tile from Netherlands 3DBAG OGC Features API (Woerden South Quarter, CC BY 4.0).",
+  "description_ko": "네덜란드 3DBAG 공식 API 실측 LoD2.2 3D 도시 건축 타일 (부르던 남부 지구, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "european_city",
+  "asset_tier": "S",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Woerden, Netherlands",
+  "provider": "3DBAG (TU Delft / 3D Geoinformation)",
+  "author": "3D Geoinformation Research Group, TU Delft (3DBAG)",
+  "source_url": "https://3dbag.nl/en/download",
+  "original_download_url": "https://api.3dbag.nl/collections/pand/items?bbox=120275,454425,120725,454875&limit=45",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Woerden South Quarter 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Woerden South Quarter 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "CityJSON/GLB",
+    "vertices": 3224,
+    "triangles": 5529,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -254.12,
+        0,
+        -282.7445
+      ],
+      "max": [
+        254.12,
+        25.06,
+        282.7445
+      ],
+      "size": [
+        508.24,
+        25.06,
+        565.489
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 447,581 B (5,529 tris) -> WEB 100,032 B (5,529 tris, meshopt) / VR 105,716 B (5,529 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "13c268b2b93fdd10a700566b28395159f0d4f3cd5ce6052dc2afc1e0afed0ce8",
+  "downloaded_at": "2026-12-27T15:49:34Z",
+  "verified_at": "2026-12-27T15:49:34Z",
+  "tags": [
+    "3dbag",
+    "netherlands",
+    "woerden",
+    "city",
+    "digital-twin",
+    "cityjson",
+    "lod2",
+    "europe",
+    "cc-by",
+    "도시",
+    "건축",
+    "유럽",
+    "부르던"
+  ],
+  "preview_image": "assets/city_tile/nl_3dbag_woerden_g_s1/preview.png",
+  "turntable_image": "assets/city_tile/nl_3dbag_woerden_g_s1/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 28236,
+      "vertices": 1270,
+      "triangles": 1999,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "f3278eb3cadcd0e932c03f6a1853dd66b3af9c23acdf688512435a61d466f364",
+      "repo_file": "assets/city_tile/nl_3dbag_woerden_g_s1/nl_3dbag_woerden_g_s1_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_woerden_g_s1/nl_3dbag_woerden_g_s1_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 399144,
+      "vertices": 16587,
+      "triangles": 5529,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "69ee1e5db0197d874110a40bef074bda035ca0cd42ff7a69477ae58f193763dd"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 399144,
+      "vertices": 16587,
+      "triangles": 5529,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "69ee1e5db0197d874110a40bef074bda035ca0cd42ff7a69477ae58f193763dd"
+    },
+    "SOURCE": {
+      "format": "JSON",
+      "file_size": 447581,
+      "vertices": 3224,
+      "triangles": 5529,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "13c268b2b93fdd10a700566b28395159f0d4f3cd5ce6052dc2afc1e0afed0ce8"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 105716,
+      "vertices": 16587,
+      "triangles": 5529,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "55f97958828c2df64e68747d45385e32b737310f62a53e3bc4ed60bd71a48a7d",
+      "repo_file": "assets/city_tile/nl_3dbag_woerden_g_s1/nl_3dbag_woerden_g_s1_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_woerden_g_s1/nl_3dbag_woerden_g_s1_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 100032,
+      "vertices": 16587,
+      "triangles": 5529,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "5b87918a798c41b4964e33aeae95b18747f9b9c876ab456d22aa1de729712dd9",
+      "repo_file": "assets/city_tile/nl_3dbag_woerden_g_s1/nl_3dbag_woerden_g_s1_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_woerden_g_s1/nl_3dbag_woerden_g_s1_web.glb"
+    }
+  }
+}

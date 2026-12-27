@@ -1,0 +1,156 @@
+{
+  "asset_id": "nl_3dbag_zutphen_g_e1",
+  "name": "Zutphen East Quarter 3DBAG LoD2.2 Tile",
+  "name_ko": "네덜란드 쥣펀 동부 지구 3DBAG 실측 타일",
+  "description": "Real-world LoD 2.2 3D city building tile from Netherlands 3DBAG OGC Features API (Zutphen East Quarter, CC BY 4.0).",
+  "description_ko": "네덜란드 3DBAG 공식 API 실측 LoD2.2 3D 도시 건축 타일 (쥣펀 동부 지구, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "european_city",
+  "asset_tier": "S",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Zutphen, Netherlands",
+  "provider": "3DBAG (TU Delft / 3D Geoinformation)",
+  "author": "3D Geoinformation Research Group, TU Delft (3DBAG)",
+  "source_url": "https://3dbag.nl/en/download",
+  "original_download_url": "https://api.3dbag.nl/collections/pand/items?bbox=210625,461475,211075,461925&limit=45",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Zutphen East Quarter 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Zutphen East Quarter 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "CityJSON/GLB",
+    "vertices": 1443,
+    "triangles": 2396,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -221.6295,
+        0,
+        -252.195
+      ],
+      "max": [
+        221.6295,
+        35.464,
+        252.195
+      ],
+      "size": [
+        443.259,
+        35.464,
+        504.39
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 285,214 B (2,396 tris) -> WEB 45,268 B (2,396 tris, meshopt) / VR 47,812 B (2,396 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "2bf05ca01ed140960fd344c4daa0d675295da7a304b99fe8b1e2d705f79fce89",
+  "downloaded_at": "2026-12-27T15:11:21Z",
+  "verified_at": "2026-12-27T15:11:21Z",
+  "tags": [
+    "3dbag",
+    "netherlands",
+    "zutphen",
+    "city",
+    "digital-twin",
+    "cityjson",
+    "lod2",
+    "europe",
+    "cc-by",
+    "도시",
+    "건축",
+    "유럽",
+    "쥣펀"
+  ],
+  "preview_image": "assets/city_tile/nl_3dbag_zutphen_g_e1/preview.png",
+  "turntable_image": "assets/city_tile/nl_3dbag_zutphen_g_e1/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 27832,
+      "vertices": 1236,
+      "triangles": 1999,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "fec58844fa09bcb0c76835a985630c1e62428bdfb6d7128d4a50de4bb9a8e1d8",
+      "repo_file": "assets/city_tile/nl_3dbag_zutphen_g_e1/nl_3dbag_zutphen_g_e1_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_zutphen_g_e1/nl_3dbag_zutphen_g_e1_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 173572,
+      "vertices": 7188,
+      "triangles": 2396,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "a4b0cebad2f96c21abbf2a1b9afbf1ab51652f460b56a5cb91b6cdf1b753d24f"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 173572,
+      "vertices": 7188,
+      "triangles": 2396,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "a4b0cebad2f96c21abbf2a1b9afbf1ab51652f460b56a5cb91b6cdf1b753d24f"
+    },
+    "SOURCE": {
+      "format": "JSON",
+      "file_size": 285214,
+      "vertices": 1443,
+      "triangles": 2396,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "2bf05ca01ed140960fd344c4daa0d675295da7a304b99fe8b1e2d705f79fce89"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 47812,
+      "vertices": 7188,
+      "triangles": 2396,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "f778951013916baa37c7bb95492acfdf6e4d7549a53c87f2a074a506aa3d4181",
+      "repo_file": "assets/city_tile/nl_3dbag_zutphen_g_e1/nl_3dbag_zutphen_g_e1_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_zutphen_g_e1/nl_3dbag_zutphen_g_e1_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 45268,
+      "vertices": 7188,
+      "triangles": 2396,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "b24836599e97ba3317e9bc4992d0e4df4a3f861efea467ff339b36b23872ea33",
+      "repo_file": "assets/city_tile/nl_3dbag_zutphen_g_e1/nl_3dbag_zutphen_g_e1_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_zutphen_g_e1/nl_3dbag_zutphen_g_e1_web.glb"
+    }
+  }
+}

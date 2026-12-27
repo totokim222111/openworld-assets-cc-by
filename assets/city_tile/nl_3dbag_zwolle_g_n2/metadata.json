@@ -1,0 +1,156 @@
+{
+  "asset_id": "nl_3dbag_zwolle_g_n2",
+  "name": "Zwolle Outer North District 3DBAG LoD2.2 Tile",
+  "name_ko": "네덜란드 즈볼러 외곽 북부 지구 3DBAG 실측 타일",
+  "description": "Real-world LoD 2.2 3D city building tile from Netherlands 3DBAG OGC Features API (Zwolle Outer North District, CC BY 4.0).",
+  "description_ko": "네덜란드 3DBAG 공식 API 실측 LoD2.2 3D 도시 건축 타일 (즈볼러 외곽 북부 지구, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "european_city",
+  "asset_tier": "S",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Zwolle, Netherlands",
+  "provider": "3DBAG (TU Delft / 3D Geoinformation)",
+  "author": "3D Geoinformation Research Group, TU Delft (3DBAG)",
+  "source_url": "https://3dbag.nl/en/download",
+  "original_download_url": "https://api.3dbag.nl/collections/pand/items?bbox=202775,503875,203225,504325&limit=45",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Zwolle Outer North District 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Zwolle Outer North District 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "CityJSON/GLB",
+    "vertices": 1532,
+    "triangles": 2410,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -203.2215,
+        0,
+        -234.8235
+      ],
+      "max": [
+        203.2215,
+        40.671,
+        234.8235
+      ],
+      "size": [
+        406.443,
+        40.671,
+        469.647
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 285,364 B (2,410 tris) -> WEB 44,988 B (2,410 tris, meshopt) / VR 47,544 B (2,410 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "85ba6a9aa04dc792152f0b9536b3b0c0f40542f8603dab85e1552a2513045e44",
+  "downloaded_at": "2026-12-27T14:57:34Z",
+  "verified_at": "2026-12-27T14:57:34Z",
+  "tags": [
+    "3dbag",
+    "netherlands",
+    "zwolle",
+    "city",
+    "digital-twin",
+    "cityjson",
+    "lod2",
+    "europe",
+    "cc-by",
+    "도시",
+    "건축",
+    "유럽",
+    "즈볼러"
+  ],
+  "preview_image": "assets/city_tile/nl_3dbag_zwolle_g_n2/preview.png",
+  "turntable_image": "assets/city_tile/nl_3dbag_zwolle_g_n2/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 28660,
+      "vertices": 1305,
+      "triangles": 2000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "f0892ed5051ecbf19f8dc30bb3de9b5fb9c9fd1375bbb8fd5e95d6335f97b467",
+      "repo_file": "assets/city_tile/nl_3dbag_zwolle_g_n2/nl_3dbag_zwolle_g_n2_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_zwolle_g_n2/nl_3dbag_zwolle_g_n2_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 174576,
+      "vertices": 7230,
+      "triangles": 2410,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "9908f8a1084e35200abe6025bf68597c420e1aba9f6574b22f16daf6b0ab796e"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 174576,
+      "vertices": 7230,
+      "triangles": 2410,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "9908f8a1084e35200abe6025bf68597c420e1aba9f6574b22f16daf6b0ab796e"
+    },
+    "SOURCE": {
+      "format": "JSON",
+      "file_size": 285364,
+      "vertices": 1532,
+      "triangles": 2410,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "85ba6a9aa04dc792152f0b9536b3b0c0f40542f8603dab85e1552a2513045e44"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 47544,
+      "vertices": 7230,
+      "triangles": 2410,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "1cf46c58f608baa71d28c542761028b17613a1b2dcce135122b18d0e65643483",
+      "repo_file": "assets/city_tile/nl_3dbag_zwolle_g_n2/nl_3dbag_zwolle_g_n2_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_zwolle_g_n2/nl_3dbag_zwolle_g_n2_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 44988,
+      "vertices": 7230,
+      "triangles": 2410,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "4eb434310962bcaf14c2120e254a16945dd490737eb3560193cbf62689b1e889",
+      "repo_file": "assets/city_tile/nl_3dbag_zwolle_g_n2/nl_3dbag_zwolle_g_n2_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_zwolle_g_n2/nl_3dbag_zwolle_g_n2_web.glb"
+    }
+  }
+}
