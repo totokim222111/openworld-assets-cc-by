@@ -1,0 +1,156 @@
+{
+  "asset_id": "nl_3dbag_doetinchem_g_s1",
+  "name": "Doetinchem South Quarter 3DBAG LoD2.2 Tile",
+  "name_ko": "네덜란드 두틴험 남부 지구 3DBAG 실측 타일",
+  "description": "Real-world LoD 2.2 3D city building tile from Netherlands 3DBAG OGC Features API (Doetinchem South Quarter, CC BY 4.0).",
+  "description_ko": "네덜란드 3DBAG 공식 API 실측 LoD2.2 3D 도시 건축 타일 (두틴험 남부 지구, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "european_city",
+  "asset_tier": "S",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Doetinchem, Netherlands",
+  "provider": "3DBAG (TU Delft / 3D Geoinformation)",
+  "author": "3D Geoinformation Research Group, TU Delft (3DBAG)",
+  "source_url": "https://3dbag.nl/en/download",
+  "original_download_url": "https://api.3dbag.nl/collections/pand/items?bbox=216775,441325,217225,441775&limit=45",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Doetinchem South Quarter 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Doetinchem South Quarter 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "CityJSON/GLB",
+    "vertices": 4938,
+    "triangles": 9026,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -294.202,
+        0,
+        -252.2465
+      ],
+      "max": [
+        294.202,
+        80.197,
+        252.2465
+      ],
+      "size": [
+        588.404,
+        80.197,
+        504.493
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 594,019 B (9,026 tris) -> WEB 161,844 B (9,026 tris, meshopt) / VR 171,020 B (9,026 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "4934cbf33c8de7c4bcc589fb7330d388dfb63c9e09ab3c2bfbb760283b8f353d",
+  "downloaded_at": "2026-12-27T15:43:12Z",
+  "verified_at": "2026-12-27T15:43:12Z",
+  "tags": [
+    "3dbag",
+    "netherlands",
+    "doetinchem",
+    "city",
+    "digital-twin",
+    "cityjson",
+    "lod2",
+    "europe",
+    "cc-by",
+    "도시",
+    "건축",
+    "유럽",
+    "두틴험"
+  ],
+  "preview_image": "assets/city_tile/nl_3dbag_doetinchem_g_s1/preview.png",
+  "turntable_image": "assets/city_tile/nl_3dbag_doetinchem_g_s1/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 28552,
+      "vertices": 1296,
+      "triangles": 2000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "61bea7f381e799f32fc2decd2626123b6c048895ab6135a8480b07ebbb0d3882",
+      "repo_file": "assets/city_tile/nl_3dbag_doetinchem_g_s1/nl_3dbag_doetinchem_g_s1_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_doetinchem_g_s1/nl_3dbag_doetinchem_g_s1_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 650932,
+      "vertices": 27078,
+      "triangles": 9026,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "c5980bd6f47b14168b5bfc2223eb6fe7b1df3f2ba857a4ccf36cfb02ebfbc8df"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 650932,
+      "vertices": 27078,
+      "triangles": 9026,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "c5980bd6f47b14168b5bfc2223eb6fe7b1df3f2ba857a4ccf36cfb02ebfbc8df"
+    },
+    "SOURCE": {
+      "format": "JSON",
+      "file_size": 594019,
+      "vertices": 4938,
+      "triangles": 9026,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "4934cbf33c8de7c4bcc589fb7330d388dfb63c9e09ab3c2bfbb760283b8f353d"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 171020,
+      "vertices": 27078,
+      "triangles": 9026,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "baccc1cf7262bf9fb630e3f96605ab48a763cc9e927db8aa5bc5480e7bf1748b",
+      "repo_file": "assets/city_tile/nl_3dbag_doetinchem_g_s1/nl_3dbag_doetinchem_g_s1_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_doetinchem_g_s1/nl_3dbag_doetinchem_g_s1_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 161844,
+      "vertices": 27078,
+      "triangles": 9026,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "93f354162accaf4fe1d064c31c76601ac703370d8fa4fd5e43160a56ffadc21f",
+      "repo_file": "assets/city_tile/nl_3dbag_doetinchem_g_s1/nl_3dbag_doetinchem_g_s1_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_doetinchem_g_s1/nl_3dbag_doetinchem_g_s1_web.glb"
+    }
+  }
+}

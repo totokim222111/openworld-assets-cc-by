@@ -1,0 +1,156 @@
+{
+  "asset_id": "nl_3dbag_amsterdam_g_ne1",
+  "name": "Amsterdam Northeast Quarter 3DBAG LoD2.2 Tile",
+  "name_ko": "네덜란드 암스테르담 북동 지구 3DBAG 실측 타일",
+  "description": "Real-world LoD 2.2 3D city building tile from Netherlands 3DBAG OGC Features API (Amsterdam Northeast Quarter, CC BY 4.0).",
+  "description_ko": "네덜란드 3DBAG 공식 API 실측 LoD2.2 3D 도시 건축 타일 (암스테르담 북동 지구, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "european_city",
+  "asset_tier": "S",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Amsterdam, Netherlands",
+  "provider": "3DBAG (TU Delft / 3D Geoinformation)",
+  "author": "3D Geoinformation Research Group, TU Delft (3DBAG)",
+  "source_url": "https://3dbag.nl/en/download",
+  "original_download_url": "https://api.3dbag.nl/collections/pand/items?bbox=121625,487625,122075,488075&limit=45",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Amsterdam Northeast Quarter 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Amsterdam Northeast Quarter 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "CityJSON/GLB",
+    "vertices": 6860,
+    "triangles": 12699,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -189.6135,
+        0,
+        -224.7265
+      ],
+      "max": [
+        189.6135,
+        57.732,
+        224.7265
+      ],
+      "size": [
+        379.227,
+        57.732,
+        449.453
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 780,904 B (12,699 tris) -> WEB 231,776 B (12,699 tris, meshopt) / VR 244,628 B (12,699 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "ba92684b78d50ced136706f58798d4e4620bbf61fdb33ad09e0a6555f1976880",
+  "downloaded_at": "2026-12-27T14:45:52Z",
+  "verified_at": "2026-12-27T14:45:52Z",
+  "tags": [
+    "3dbag",
+    "netherlands",
+    "amsterdam",
+    "city",
+    "digital-twin",
+    "cityjson",
+    "lod2",
+    "europe",
+    "cc-by",
+    "도시",
+    "건축",
+    "유럽",
+    "암스테르담"
+  ],
+  "preview_image": "assets/city_tile/nl_3dbag_amsterdam_g_ne1/preview.png",
+  "turntable_image": "assets/city_tile/nl_3dbag_amsterdam_g_ne1/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 27420,
+      "vertices": 1202,
+      "triangles": 1999,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "53536b5379481dcd968c62826cc113aeb5d94d6d61c2bc6bbfd56d133e39cafa",
+      "repo_file": "assets/city_tile/nl_3dbag_amsterdam_g_ne1/nl_3dbag_amsterdam_g_ne1_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_amsterdam_g_ne1/nl_3dbag_amsterdam_g_ne1_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 915388,
+      "vertices": 38097,
+      "triangles": 12699,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "fba4b7f9fd5c25897d936cf2fa8fba58240d1131e1726ab333116462dcac4b59"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 915388,
+      "vertices": 38097,
+      "triangles": 12699,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "fba4b7f9fd5c25897d936cf2fa8fba58240d1131e1726ab333116462dcac4b59"
+    },
+    "SOURCE": {
+      "format": "JSON",
+      "file_size": 780904,
+      "vertices": 6860,
+      "triangles": 12699,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "ba92684b78d50ced136706f58798d4e4620bbf61fdb33ad09e0a6555f1976880"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 244628,
+      "vertices": 38097,
+      "triangles": 12699,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "13a29df6a98454fccd89e0e5060fd9db83740a680e5457772bdb7b110cf9752b",
+      "repo_file": "assets/city_tile/nl_3dbag_amsterdam_g_ne1/nl_3dbag_amsterdam_g_ne1_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_amsterdam_g_ne1/nl_3dbag_amsterdam_g_ne1_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 231776,
+      "vertices": 38097,
+      "triangles": 12699,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "51af8dff7457333eb6a8656589b7b1cd67f485af2542e94244c60dd37ae9da31",
+      "repo_file": "assets/city_tile/nl_3dbag_amsterdam_g_ne1/nl_3dbag_amsterdam_g_ne1_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_amsterdam_g_ne1/nl_3dbag_amsterdam_g_ne1_web.glb"
+    }
+  }
+}

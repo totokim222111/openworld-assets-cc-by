@@ -1,0 +1,156 @@
+{
+  "asset_id": "nl_3dbag_culemborg_g_se2",
+  "name": "Culemborg Outer Southeast District 3DBAG LoD2.2 Tile",
+  "name_ko": "네덜란드 퀼럼보르흐 외곽 남동 지구 3DBAG 실측 타일",
+  "description": "Real-world LoD 2.2 3D city building tile from Netherlands 3DBAG OGC Features API (Culemborg Outer Southeast District, CC BY 4.0).",
+  "description_ko": "네덜란드 3DBAG 공식 API 실측 LoD2.2 3D 도시 건축 타일 (퀼럼보르흐 외곽 남동 지구, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "european_city",
+  "asset_tier": "S",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Culemborg, Netherlands",
+  "provider": "3DBAG (TU Delft / 3D Geoinformation)",
+  "author": "3D Geoinformation Research Group, TU Delft (3DBAG)",
+  "source_url": "https://3dbag.nl/en/download",
+  "original_download_url": "https://api.3dbag.nl/collections/pand/items?bbox=144675,440125,145125,440575&limit=45",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Culemborg Outer Southeast District 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Culemborg Outer Southeast District 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "CityJSON/GLB",
+    "vertices": 829,
+    "triangles": 1166,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -106.905,
+        0,
+        -224.488
+      ],
+      "max": [
+        106.905,
+        12.261,
+        224.488
+      ],
+      "size": [
+        213.81,
+        12.261,
+        448.976
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 221,907 B (1,166 tris) -> WEB 23,080 B (1,166 tris, meshopt) / VR 24,396 B (1,166 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "869e5592fbdbb1594674f9c9fd9f3dd6eb09b2220cc7d3e9f754d60ba8a0a66a",
+  "downloaded_at": "2026-12-27T15:46:49Z",
+  "verified_at": "2026-12-27T15:46:49Z",
+  "tags": [
+    "3dbag",
+    "netherlands",
+    "culemborg",
+    "city",
+    "digital-twin",
+    "cityjson",
+    "lod2",
+    "europe",
+    "cc-by",
+    "도시",
+    "건축",
+    "유럽",
+    "퀼럼보르흐"
+  ],
+  "preview_image": "assets/city_tile/nl_3dbag_culemborg_g_se2/preview.png",
+  "turntable_image": "assets/city_tile/nl_3dbag_culemborg_g_se2/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 17940,
+      "vertices": 829,
+      "triangles": 1166,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "2dbceb7b00be3ea3712c07c7a999fc483733d4dde5c403f5d67ba9ade95f0145",
+      "repo_file": "assets/city_tile/nl_3dbag_culemborg_g_se2/nl_3dbag_culemborg_g_se2_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_culemborg_g_se2/nl_3dbag_culemborg_g_se2_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 85004,
+      "vertices": 3498,
+      "triangles": 1166,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "a987ed83a6f26cfd6f19f67a879052a5192c34ecf5349d5f1fe19947fb327f67"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 85004,
+      "vertices": 3498,
+      "triangles": 1166,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "a987ed83a6f26cfd6f19f67a879052a5192c34ecf5349d5f1fe19947fb327f67"
+    },
+    "SOURCE": {
+      "format": "JSON",
+      "file_size": 221907,
+      "vertices": 829,
+      "triangles": 1166,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "869e5592fbdbb1594674f9c9fd9f3dd6eb09b2220cc7d3e9f754d60ba8a0a66a"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 24396,
+      "vertices": 3498,
+      "triangles": 1166,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "6a01c6b0ef68f616c16b98471633121818da3ce85fdd8c75bd25e2c1ae3d1c9b",
+      "repo_file": "assets/city_tile/nl_3dbag_culemborg_g_se2/nl_3dbag_culemborg_g_se2_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_culemborg_g_se2/nl_3dbag_culemborg_g_se2_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 23080,
+      "vertices": 3498,
+      "triangles": 1166,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "15e052d2d952b441fe44692638b1c226464ec43f410aa026d8a2df7242f2bd12",
+      "repo_file": "assets/city_tile/nl_3dbag_culemborg_g_se2/nl_3dbag_culemborg_g_se2_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_culemborg_g_se2/nl_3dbag_culemborg_g_se2_web.glb"
+    }
+  }
+}

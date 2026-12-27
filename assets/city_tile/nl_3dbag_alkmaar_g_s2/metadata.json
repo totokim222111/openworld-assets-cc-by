@@ -1,0 +1,156 @@
+{
+  "asset_id": "nl_3dbag_alkmaar_g_s2",
+  "name": "Alkmaar Outer South District 3DBAG LoD2.2 Tile",
+  "name_ko": "네덜란드 알크마르 외곽 남부 지구 3DBAG 실측 타일",
+  "description": "Real-world LoD 2.2 3D city building tile from Netherlands 3DBAG OGC Features API (Alkmaar Outer South District, CC BY 4.0).",
+  "description_ko": "네덜란드 3DBAG 공식 API 실측 LoD2.2 3D 도시 건축 타일 (알크마르 외곽 남부 지구, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "european_city",
+  "asset_tier": "S",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Alkmaar, Netherlands",
+  "provider": "3DBAG (TU Delft / 3D Geoinformation)",
+  "author": "3D Geoinformation Research Group, TU Delft (3DBAG)",
+  "source_url": "https://3dbag.nl/en/download",
+  "original_download_url": "https://api.3dbag.nl/collections/pand/items?bbox=111775,514975,112225,515425&limit=45",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Alkmaar Outer South District 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Alkmaar Outer South District 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "CityJSON/GLB",
+    "vertices": 2206,
+    "triangles": 3776,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -155.334,
+        0,
+        -225.083
+      ],
+      "max": [
+        155.334,
+        19.457,
+        225.083
+      ],
+      "size": [
+        310.668,
+        19.457,
+        450.166
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 347,793 B (3,776 tris) -> WEB 69,516 B (3,776 tris, meshopt) / VR 73,444 B (3,776 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "3bf2cb159290ae57ac19ad6a3270ae2b61d39f96a04508b8860453e03cf701df",
+  "downloaded_at": "2026-12-27T15:08:50Z",
+  "verified_at": "2026-12-27T15:08:50Z",
+  "tags": [
+    "3dbag",
+    "netherlands",
+    "alkmaar",
+    "city",
+    "digital-twin",
+    "cityjson",
+    "lod2",
+    "europe",
+    "cc-by",
+    "도시",
+    "건축",
+    "유럽",
+    "알크마르"
+  ],
+  "preview_image": "assets/city_tile/nl_3dbag_alkmaar_g_s2/preview.png",
+  "turntable_image": "assets/city_tile/nl_3dbag_alkmaar_g_s2/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 27996,
+      "vertices": 1250,
+      "triangles": 1999,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "a99a4af6bcc2791f647d9a845a53a69bba5ea8004c235bffd9c978bbdcf82c56",
+      "repo_file": "assets/city_tile/nl_3dbag_alkmaar_g_s2/nl_3dbag_alkmaar_g_s2_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_alkmaar_g_s2/nl_3dbag_alkmaar_g_s2_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 272932,
+      "vertices": 11328,
+      "triangles": 3776,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "9d607b4b48b6dc46d4143972ae81db2e94cce4715176e4e7001fe7d85ee604ad"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 272932,
+      "vertices": 11328,
+      "triangles": 3776,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "9d607b4b48b6dc46d4143972ae81db2e94cce4715176e4e7001fe7d85ee604ad"
+    },
+    "SOURCE": {
+      "format": "JSON",
+      "file_size": 347793,
+      "vertices": 2206,
+      "triangles": 3776,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "3bf2cb159290ae57ac19ad6a3270ae2b61d39f96a04508b8860453e03cf701df"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 73444,
+      "vertices": 11328,
+      "triangles": 3776,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "3d5169a754c2d4125f129d08e5b3d29f3b1ca1d24d00e28e1184473680994b9f",
+      "repo_file": "assets/city_tile/nl_3dbag_alkmaar_g_s2/nl_3dbag_alkmaar_g_s2_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_alkmaar_g_s2/nl_3dbag_alkmaar_g_s2_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 69516,
+      "vertices": 11328,
+      "triangles": 3776,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "34f1c5cb39df6bf034a7450ad88434ae5f41201a7979406476598d8b47775064",
+      "repo_file": "assets/city_tile/nl_3dbag_alkmaar_g_s2/nl_3dbag_alkmaar_g_s2_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_alkmaar_g_s2/nl_3dbag_alkmaar_g_s2_web.glb"
+    }
+  }
+}

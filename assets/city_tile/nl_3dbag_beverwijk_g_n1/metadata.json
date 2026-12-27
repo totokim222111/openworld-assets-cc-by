@@ -1,0 +1,156 @@
+{
+  "asset_id": "nl_3dbag_beverwijk_g_n1",
+  "name": "Beverwijk North Quarter 3DBAG LoD2.2 Tile",
+  "name_ko": "네덜란드 베베르베이크 북부 지구 3DBAG 실측 타일",
+  "description": "Real-world LoD 2.2 3D city building tile from Netherlands 3DBAG OGC Features API (Beverwijk North Quarter, CC BY 4.0).",
+  "description_ko": "네덜란드 3DBAG 공식 API 실측 LoD2.2 3D 도시 건축 타일 (베베르베이크 북부 지구, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "european_city",
+  "asset_tier": "S",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Beverwijk, Netherlands",
+  "provider": "3DBAG (TU Delft / 3D Geoinformation)",
+  "author": "3D Geoinformation Research Group, TU Delft (3DBAG)",
+  "source_url": "https://3dbag.nl/en/download",
+  "original_download_url": "https://api.3dbag.nl/collections/pand/items?bbox=105075,499925,105525,500375&limit=45",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Beverwijk North Quarter 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Beverwijk North Quarter 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "CityJSON/GLB",
+    "vertices": 1424,
+    "triangles": 2350,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -188.6955,
+        0,
+        -69.7495
+      ],
+      "max": [
+        188.6955,
+        13.93,
+        69.7495
+      ],
+      "size": [
+        377.391,
+        13.93,
+        139.499
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 278,176 B (2,350 tris) -> WEB 43,748 B (2,350 tris, meshopt) / VR 46,252 B (2,350 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "b3bd887dc27e7086b645bf6a200b4667133b329259be257690f3684310c7cd68",
+  "downloaded_at": "2026-12-27T15:29:36Z",
+  "verified_at": "2026-12-27T15:29:36Z",
+  "tags": [
+    "3dbag",
+    "netherlands",
+    "beverwijk",
+    "city",
+    "digital-twin",
+    "cityjson",
+    "lod2",
+    "europe",
+    "cc-by",
+    "도시",
+    "건축",
+    "유럽",
+    "베베르베이크"
+  ],
+  "preview_image": "assets/city_tile/nl_3dbag_beverwijk_g_n1/preview.png",
+  "turntable_image": "assets/city_tile/nl_3dbag_beverwijk_g_n1/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 27792,
+      "vertices": 1233,
+      "triangles": 2000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "61a5868d7f6f710dfacbb81f7e19c55c3f833aa627d665b23bee806956c0524f",
+      "repo_file": "assets/city_tile/nl_3dbag_beverwijk_g_n1/nl_3dbag_beverwijk_g_n1_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_beverwijk_g_n1/nl_3dbag_beverwijk_g_n1_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 170252,
+      "vertices": 7050,
+      "triangles": 2350,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "89fc38bf7bcf34276bd8fe5c00ce4fc5a9cb27ed0c4e15cfb46c198a5955be2d"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 170252,
+      "vertices": 7050,
+      "triangles": 2350,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "89fc38bf7bcf34276bd8fe5c00ce4fc5a9cb27ed0c4e15cfb46c198a5955be2d"
+    },
+    "SOURCE": {
+      "format": "JSON",
+      "file_size": 278176,
+      "vertices": 1424,
+      "triangles": 2350,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "b3bd887dc27e7086b645bf6a200b4667133b329259be257690f3684310c7cd68"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 46252,
+      "vertices": 7050,
+      "triangles": 2350,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "1d19bea0cee576da8fbb22cc1f1bb0293077708bb927d28b07856bb6ddcfd69f",
+      "repo_file": "assets/city_tile/nl_3dbag_beverwijk_g_n1/nl_3dbag_beverwijk_g_n1_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_beverwijk_g_n1/nl_3dbag_beverwijk_g_n1_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 43748,
+      "vertices": 7050,
+      "triangles": 2350,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "2864e36f59ba94f7be882e0d12723d064f9f4dd33fb4db01d5e266d98fb34421",
+      "repo_file": "assets/city_tile/nl_3dbag_beverwijk_g_n1/nl_3dbag_beverwijk_g_n1_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_beverwijk_g_n1/nl_3dbag_beverwijk_g_n1_web.glb"
+    }
+  }
+}

@@ -1,0 +1,156 @@
+{
+  "asset_id": "nl_3dbag_enkhuizen_g_ne1",
+  "name": "Enkhuizen Northeast Quarter 3DBAG LoD2.2 Tile",
+  "name_ko": "네덜란드 엥크하위전 북동 지구 3DBAG 실측 타일",
+  "description": "Real-world LoD 2.2 3D city building tile from Netherlands 3DBAG OGC Features API (Enkhuizen Northeast Quarter, CC BY 4.0).",
+  "description_ko": "네덜란드 3DBAG 공식 API 실측 LoD2.2 3D 도시 건축 타일 (엥크하위전 북동 지구, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "european_city",
+  "asset_tier": "S",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Enkhuizen, Netherlands",
+  "provider": "3DBAG (TU Delft / 3D Geoinformation)",
+  "author": "3D Geoinformation Research Group, TU Delft (3DBAG)",
+  "source_url": "https://3dbag.nl/en/download",
+  "original_download_url": "https://api.3dbag.nl/collections/pand/items?bbox=148725,524125,149175,524575&limit=45",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Enkhuizen Northeast Quarter 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Enkhuizen Northeast Quarter 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "CityJSON/GLB",
+    "vertices": 1501,
+    "triangles": 2491,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -146.9725,
+        0,
+        -128.7155
+      ],
+      "max": [
+        146.9725,
+        14.056,
+        128.7155
+      ],
+      "size": [
+        293.945,
+        14.056,
+        257.431
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 291,078 B (2,491 tris) -> WEB 47,068 B (2,491 tris, meshopt) / VR 49,704 B (2,491 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "62feb20670d680238ac34f97cad43adaed99814248c3364bb4a16f7fd059b73b",
+  "downloaded_at": "2026-12-27T15:49:10Z",
+  "verified_at": "2026-12-27T15:49:10Z",
+  "tags": [
+    "3dbag",
+    "netherlands",
+    "enkhuizen",
+    "city",
+    "digital-twin",
+    "cityjson",
+    "lod2",
+    "europe",
+    "cc-by",
+    "도시",
+    "건축",
+    "유럽",
+    "엥크하위전"
+  ],
+  "preview_image": "assets/city_tile/nl_3dbag_enkhuizen_g_ne1/preview.png",
+  "turntable_image": "assets/city_tile/nl_3dbag_enkhuizen_g_ne1/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 27888,
+      "vertices": 1241,
+      "triangles": 1999,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "6de2ec0ffaf79f5eb92daddea47feb58acf233baf9d55f6097c98e864bcd6b29",
+      "repo_file": "assets/city_tile/nl_3dbag_enkhuizen_g_ne1/nl_3dbag_enkhuizen_g_ne1_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_enkhuizen_g_ne1/nl_3dbag_enkhuizen_g_ne1_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 180408,
+      "vertices": 7473,
+      "triangles": 2491,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "54696e7bb2fdcf22e55934a1d564f4b9d3983f67f14fadfac74945eef20fced5"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 180408,
+      "vertices": 7473,
+      "triangles": 2491,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "54696e7bb2fdcf22e55934a1d564f4b9d3983f67f14fadfac74945eef20fced5"
+    },
+    "SOURCE": {
+      "format": "JSON",
+      "file_size": 291078,
+      "vertices": 1501,
+      "triangles": 2491,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "62feb20670d680238ac34f97cad43adaed99814248c3364bb4a16f7fd059b73b"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 49704,
+      "vertices": 7473,
+      "triangles": 2491,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "4e048304606806c23120c7dae531260c33f8497c25b3c1f4f1d49c9728a560c4",
+      "repo_file": "assets/city_tile/nl_3dbag_enkhuizen_g_ne1/nl_3dbag_enkhuizen_g_ne1_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_enkhuizen_g_ne1/nl_3dbag_enkhuizen_g_ne1_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 47068,
+      "vertices": 7473,
+      "triangles": 2491,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "391d92abe23872ae0ad6bc2f5082622c710cabd7ece82718cc864ba024ad947e",
+      "repo_file": "assets/city_tile/nl_3dbag_enkhuizen_g_ne1/nl_3dbag_enkhuizen_g_ne1_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_enkhuizen_g_ne1/nl_3dbag_enkhuizen_g_ne1_web.glb"
+    }
+  }
+}

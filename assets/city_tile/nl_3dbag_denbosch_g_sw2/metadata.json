@@ -1,0 +1,156 @@
+{
+  "asset_id": "nl_3dbag_denbosch_g_sw2",
+  "name": "s-Hertogenbosch Outer Southwest District 3DBAG LoD2.2 Tile",
+  "name_ko": "네덜란드 스헤르토헨보스 외곽 남서 지구 3DBAG 실측 타일",
+  "description": "Real-world LoD 2.2 3D city building tile from Netherlands 3DBAG OGC Features API (s-Hertogenbosch Outer Southwest District, CC BY 4.0).",
+  "description_ko": "네덜란드 3DBAG 공식 API 실측 LoD2.2 3D 도시 건축 타일 (스헤르토헨보스 외곽 남서 지구, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "european_city",
+  "asset_tier": "S",
+  "country": "NL",
+  "region": "Europe",
+  "location": "s-Hertogenbosch, Netherlands",
+  "provider": "3DBAG (TU Delft / 3D Geoinformation)",
+  "author": "3D Geoinformation Research Group, TU Delft (3DBAG)",
+  "source_url": "https://3dbag.nl/en/download",
+  "original_download_url": "https://api.3dbag.nl/collections/pand/items?bbox=147975,410225,148425,410675&limit=45",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'s-Hertogenbosch Outer Southwest District 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'s-Hertogenbosch Outer Southwest District 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "CityJSON/GLB",
+    "vertices": 8467,
+    "triangles": 15585,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -288.972,
+        0,
+        -271.7895
+      ],
+      "max": [
+        288.972,
+        68.924,
+        271.7895
+      ],
+      "size": [
+        577.944,
+        68.924,
+        543.579
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 987,148 B (15,585 tris) -> WEB 277,628 B (15,585 tris, meshopt) / VR 293,364 B (15,585 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "6ebfab35842ab3a1ad599c90a5e99de52fb4113b1bef04773b83eac28de6d5c0",
+  "downloaded_at": "2026-12-27T14:59:41Z",
+  "verified_at": "2026-12-27T14:59:41Z",
+  "tags": [
+    "3dbag",
+    "netherlands",
+    "denbosch",
+    "city",
+    "digital-twin",
+    "cityjson",
+    "lod2",
+    "europe",
+    "cc-by",
+    "도시",
+    "건축",
+    "유럽",
+    "스헤르토헨보스"
+  ],
+  "preview_image": "assets/city_tile/nl_3dbag_denbosch_g_sw2/preview.png",
+  "turntable_image": "assets/city_tile/nl_3dbag_denbosch_g_sw2/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 27208,
+      "vertices": 1185,
+      "triangles": 1998,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "f674e6965fd2273486b8628b2378b08b552840ba7d4bfcf7ef2c73ee55b4c968",
+      "repo_file": "assets/city_tile/nl_3dbag_denbosch_g_sw2/nl_3dbag_denbosch_g_sw2_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_denbosch_g_sw2/nl_3dbag_denbosch_g_sw2_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1123180,
+      "vertices": 46755,
+      "triangles": 15585,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "a37152543dbf7544f483659c9235f839de942a4359325a1f6c47c4e8e5667b91"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1123180,
+      "vertices": 46755,
+      "triangles": 15585,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "a37152543dbf7544f483659c9235f839de942a4359325a1f6c47c4e8e5667b91"
+    },
+    "SOURCE": {
+      "format": "JSON",
+      "file_size": 987148,
+      "vertices": 8467,
+      "triangles": 15585,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "6ebfab35842ab3a1ad599c90a5e99de52fb4113b1bef04773b83eac28de6d5c0"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 293364,
+      "vertices": 46755,
+      "triangles": 15585,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "dc58897faafabf8ed949de915aa0e113b3875779fd0ec6fba21d7c853fdf30fb",
+      "repo_file": "assets/city_tile/nl_3dbag_denbosch_g_sw2/nl_3dbag_denbosch_g_sw2_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_denbosch_g_sw2/nl_3dbag_denbosch_g_sw2_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 277628,
+      "vertices": 46755,
+      "triangles": 15585,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "f90da8d13defafd16c96bc76515ba39abd7ce0572cab744adc1c7948212358a3",
+      "repo_file": "assets/city_tile/nl_3dbag_denbosch_g_sw2/nl_3dbag_denbosch_g_sw2_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_denbosch_g_sw2/nl_3dbag_denbosch_g_sw2_web.glb"
+    }
+  }
+}

@@ -1,0 +1,156 @@
+{
+  "asset_id": "nl_3dbag_dokkum_g_sw1",
+  "name": "Dokkum Southwest Quarter 3DBAG LoD2.2 Tile",
+  "name_ko": "네덜란드 도쿰 남서 지구 3DBAG 실측 타일",
+  "description": "Real-world LoD 2.2 3D city building tile from Netherlands 3DBAG OGC Features API (Dokkum Southwest Quarter, CC BY 4.0).",
+  "description_ko": "네덜란드 3DBAG 공식 API 실측 LoD2.2 3D 도시 건축 타일 (도쿰 남서 지구, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "european_city",
+  "asset_tier": "S",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Dokkum, Netherlands",
+  "provider": "3DBAG (TU Delft / 3D Geoinformation)",
+  "author": "3D Geoinformation Research Group, TU Delft (3DBAG)",
+  "source_url": "https://3dbag.nl/en/download",
+  "original_download_url": "https://api.3dbag.nl/collections/pand/items?bbox=195025,592925,195475,593375&limit=45",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Dokkum Southwest Quarter 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Dokkum Southwest Quarter 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "CityJSON/GLB",
+    "vertices": 1589,
+    "triangles": 2636,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -216.5585,
+        0,
+        -158.1875
+      ],
+      "max": [
+        216.5585,
+        9.887,
+        158.1875
+      ],
+      "size": [
+        433.117,
+        9.887,
+        316.375
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 316,047 B (2,636 tris) -> WEB 47,764 B (2,636 tris, meshopt) / VR 50,552 B (2,636 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "28a0abc7592257c74691543a34d22805882655e4018db8ac174b050f61c12f78",
+  "downloaded_at": "2026-12-27T15:48:42Z",
+  "verified_at": "2026-12-27T15:48:42Z",
+  "tags": [
+    "3dbag",
+    "netherlands",
+    "dokkum",
+    "city",
+    "digital-twin",
+    "cityjson",
+    "lod2",
+    "europe",
+    "cc-by",
+    "도시",
+    "건축",
+    "유럽",
+    "도쿰"
+  ],
+  "preview_image": "assets/city_tile/nl_3dbag_dokkum_g_sw1/preview.png",
+  "turntable_image": "assets/city_tile/nl_3dbag_dokkum_g_sw1/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 28008,
+      "vertices": 1251,
+      "triangles": 1999,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "8fe09dc20d172ecf4764bf6e74a7128e01bda25c82aba76586dede610bbe5f78",
+      "repo_file": "assets/city_tile/nl_3dbag_dokkum_g_sw1/nl_3dbag_dokkum_g_sw1_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_dokkum_g_sw1/nl_3dbag_dokkum_g_sw1_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 190848,
+      "vertices": 7908,
+      "triangles": 2636,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "65189765d27e9e4564b9075b5755644361da44cb2d21a7095260b19215809f0e"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 190848,
+      "vertices": 7908,
+      "triangles": 2636,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "65189765d27e9e4564b9075b5755644361da44cb2d21a7095260b19215809f0e"
+    },
+    "SOURCE": {
+      "format": "JSON",
+      "file_size": 316047,
+      "vertices": 1589,
+      "triangles": 2636,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "28a0abc7592257c74691543a34d22805882655e4018db8ac174b050f61c12f78"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 50552,
+      "vertices": 7908,
+      "triangles": 2636,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "6f58e56190f037c335a12ce74fee78d6f0f5b552456c9a5063dcf30e72e77097",
+      "repo_file": "assets/city_tile/nl_3dbag_dokkum_g_sw1/nl_3dbag_dokkum_g_sw1_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_dokkum_g_sw1/nl_3dbag_dokkum_g_sw1_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 47764,
+      "vertices": 7908,
+      "triangles": 2636,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "6753e1fbb806c808425d75daa78ff8eeff51d4afd114f4cd7a996e4155e0d559",
+      "repo_file": "assets/city_tile/nl_3dbag_dokkum_g_sw1/nl_3dbag_dokkum_g_sw1_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_dokkum_g_sw1/nl_3dbag_dokkum_g_sw1_web.glb"
+    }
+  }
+}

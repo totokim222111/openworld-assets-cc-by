@@ -1,0 +1,156 @@
+{
+  "asset_id": "nl_3dbag_gorinchem_g_w1",
+  "name": "Gorinchem West Quarter 3DBAG LoD2.2 Tile",
+  "name_ko": "네덜란드 호린험 서부 지구 3DBAG 실측 타일",
+  "description": "Real-world LoD 2.2 3D city building tile from Netherlands 3DBAG OGC Features API (Gorinchem West Quarter, CC BY 4.0).",
+  "description_ko": "네덜란드 3DBAG 공식 API 실측 LoD2.2 3D 도시 건축 타일 (호린험 서부 지구, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "european_city",
+  "asset_tier": "S",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Gorinchem, Netherlands",
+  "provider": "3DBAG (TU Delft / 3D Geoinformation)",
+  "author": "3D Geoinformation Research Group, TU Delft (3DBAG)",
+  "source_url": "https://3dbag.nl/en/download",
+  "original_download_url": "https://api.3dbag.nl/collections/pand/items?bbox=125525,426475,125975,426925&limit=45",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Gorinchem West Quarter 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Gorinchem West Quarter 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "CityJSON/GLB",
+    "vertices": 920,
+    "triangles": 1459,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -216.479,
+        0,
+        -156.6405
+      ],
+      "max": [
+        216.479,
+        34.751,
+        156.6405
+      ],
+      "size": [
+        432.958,
+        34.751,
+        313.281
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 174,097 B (1,459 tris) -> WEB 28,796 B (1,459 tris, meshopt) / VR 30,404 B (1,459 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "93348a2f7485817a38c543966fb739f5191555e4a0b5e3d050aaafb6d563a19d",
+  "downloaded_at": "2026-12-27T15:21:42Z",
+  "verified_at": "2026-12-27T15:21:42Z",
+  "tags": [
+    "3dbag",
+    "netherlands",
+    "gorinchem",
+    "city",
+    "digital-twin",
+    "cityjson",
+    "lod2",
+    "europe",
+    "cc-by",
+    "도시",
+    "건축",
+    "유럽",
+    "호린험"
+  ],
+  "preview_image": "assets/city_tile/nl_3dbag_gorinchem_g_w1/preview.png",
+  "turntable_image": "assets/city_tile/nl_3dbag_gorinchem_g_w1/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 20796,
+      "vertices": 920,
+      "triangles": 1459,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "f4cada71bb41c35a54cb74c9c7c2d2f385bb8e5bf27db474468a25084b0232de",
+      "repo_file": "assets/city_tile/nl_3dbag_gorinchem_g_w1/nl_3dbag_gorinchem_g_w1_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_gorinchem_g_w1/nl_3dbag_gorinchem_g_w1_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 106108,
+      "vertices": 4377,
+      "triangles": 1459,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "c88981e9b090446820faf2e7e9c274e2604fead8b05475c7286d9c9f3e5ea103"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 106108,
+      "vertices": 4377,
+      "triangles": 1459,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "c88981e9b090446820faf2e7e9c274e2604fead8b05475c7286d9c9f3e5ea103"
+    },
+    "SOURCE": {
+      "format": "JSON",
+      "file_size": 174097,
+      "vertices": 920,
+      "triangles": 1459,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "93348a2f7485817a38c543966fb739f5191555e4a0b5e3d050aaafb6d563a19d"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 30404,
+      "vertices": 4377,
+      "triangles": 1459,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "6e974bed7dd87afca6157b7538b57a3dfca9a612dbce2824afa9026a3ecf9273",
+      "repo_file": "assets/city_tile/nl_3dbag_gorinchem_g_w1/nl_3dbag_gorinchem_g_w1_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_gorinchem_g_w1/nl_3dbag_gorinchem_g_w1_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 28796,
+      "vertices": 4377,
+      "triangles": 1459,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "3d71ea003774e6702672baa4fae2f7a959427f6ee5acdaf96f871a4ce5161c1e",
+      "repo_file": "assets/city_tile/nl_3dbag_gorinchem_g_w1/nl_3dbag_gorinchem_g_w1_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_gorinchem_g_w1/nl_3dbag_gorinchem_g_w1_web.glb"
+    }
+  }
+}

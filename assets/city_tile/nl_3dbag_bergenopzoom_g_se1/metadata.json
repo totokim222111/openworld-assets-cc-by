@@ -1,0 +1,156 @@
+{
+  "asset_id": "nl_3dbag_bergenopzoom_g_se1",
+  "name": "Bergen op Zoom Southeast Quarter 3DBAG LoD2.2 Tile",
+  "name_ko": "네덜란드 베르헌옵좀 남동 지구 3DBAG 실측 타일",
+  "description": "Real-world LoD 2.2 3D city building tile from Netherlands 3DBAG OGC Features API (Bergen op Zoom Southeast Quarter, CC BY 4.0).",
+  "description_ko": "네덜란드 3DBAG 공식 API 실측 LoD2.2 3D 도시 건축 타일 (베르헌옵좀 남동 지구, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "european_city",
+  "asset_tier": "S",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Bergen op Zoom, Netherlands",
+  "provider": "3DBAG (TU Delft / 3D Geoinformation)",
+  "author": "3D Geoinformation Research Group, TU Delft (3DBAG)",
+  "source_url": "https://3dbag.nl/en/download",
+  "original_download_url": "https://api.3dbag.nl/collections/pand/items?bbox=79625,389225,80075,389675&limit=45",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Bergen op Zoom Southeast Quarter 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Bergen op Zoom Southeast Quarter 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "CityJSON/GLB",
+    "vertices": 1764,
+    "triangles": 2915,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -254.7285,
+        0,
+        -240.099
+      ],
+      "max": [
+        254.7285,
+        20.34,
+        240.099
+      ],
+      "size": [
+        509.457,
+        20.34,
+        480.198
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 313,388 B (2,915 tris) -> WEB 51,664 B (2,915 tris, meshopt) / VR 54,740 B (2,915 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "5aee30aece9c8cdb2e3431aadae37306d8cdfcb340a4902e110d156a755c7244",
+  "downloaded_at": "2026-12-27T15:21:13Z",
+  "verified_at": "2026-12-27T15:21:13Z",
+  "tags": [
+    "3dbag",
+    "netherlands",
+    "bergenopzoom",
+    "city",
+    "digital-twin",
+    "cityjson",
+    "lod2",
+    "europe",
+    "cc-by",
+    "도시",
+    "건축",
+    "유럽",
+    "베르헌옵좀"
+  ],
+  "preview_image": "assets/city_tile/nl_3dbag_bergenopzoom_g_se1/preview.png",
+  "turntable_image": "assets/city_tile/nl_3dbag_bergenopzoom_g_se1/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 28288,
+      "vertices": 1276,
+      "triangles": 2000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "66f21677fd83e4369a853649b65fccf5b6d1ad402ff5e9a0b9ed08142a072ea1",
+      "repo_file": "assets/city_tile/nl_3dbag_bergenopzoom_g_se1/nl_3dbag_bergenopzoom_g_se1_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_bergenopzoom_g_se1/nl_3dbag_bergenopzoom_g_se1_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 210912,
+      "vertices": 8745,
+      "triangles": 2915,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "3cd9668914db83fe650276a9922c3f9c830495549508386352f41e60cb49c429"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 210912,
+      "vertices": 8745,
+      "triangles": 2915,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "3cd9668914db83fe650276a9922c3f9c830495549508386352f41e60cb49c429"
+    },
+    "SOURCE": {
+      "format": "JSON",
+      "file_size": 313388,
+      "vertices": 1764,
+      "triangles": 2915,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "5aee30aece9c8cdb2e3431aadae37306d8cdfcb340a4902e110d156a755c7244"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 54740,
+      "vertices": 8745,
+      "triangles": 2915,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "84355eb4f138ed3865321ef3d5168eaad8a0bd6554f1740d7055b1d05fec35fe",
+      "repo_file": "assets/city_tile/nl_3dbag_bergenopzoom_g_se1/nl_3dbag_bergenopzoom_g_se1_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_bergenopzoom_g_se1/nl_3dbag_bergenopzoom_g_se1_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 51664,
+      "vertices": 8745,
+      "triangles": 2915,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "818017a8ad374b7716ae0724b84fcbfe2d8bec5fa23f8d0b796daa045ee24d28",
+      "repo_file": "assets/city_tile/nl_3dbag_bergenopzoom_g_se1/nl_3dbag_bergenopzoom_g_se1_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_bergenopzoom_g_se1/nl_3dbag_bergenopzoom_g_se1_web.glb"
+    }
+  }
+}

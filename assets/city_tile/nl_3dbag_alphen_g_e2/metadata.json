@@ -1,0 +1,156 @@
+{
+  "asset_id": "nl_3dbag_alphen_g_e2",
+  "name": "Alphen aan den Rijn Outer East District 3DBAG LoD2.2 Tile",
+  "name_ko": "네덜란드 알펀안덴레인 외곽 동부 지구 3DBAG 실측 타일",
+  "description": "Real-world LoD 2.2 3D city building tile from Netherlands 3DBAG OGC Features API (Alphen aan den Rijn Outer East District, CC BY 4.0).",
+  "description_ko": "네덜란드 3DBAG 공식 API 실측 LoD2.2 3D 도시 건축 타일 (알펀안덴레인 외곽 동부 지구, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "european_city",
+  "asset_tier": "S",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Alphen aan den Rijn, Netherlands",
+  "provider": "3DBAG (TU Delft / 3D Geoinformation)",
+  "author": "3D Geoinformation Research Group, TU Delft (3DBAG)",
+  "source_url": "https://3dbag.nl/en/download",
+  "original_download_url": "https://api.3dbag.nl/collections/pand/items?bbox=106275,460175,106725,460625&limit=45",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Alphen aan den Rijn Outer East District 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Alphen aan den Rijn Outer East District 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "CityJSON/GLB",
+    "vertices": 694,
+    "triangles": 1160,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -200.7765,
+        0,
+        -246.509
+      ],
+      "max": [
+        200.7765,
+        12.789,
+        246.509
+      ],
+      "size": [
+        401.553,
+        12.789,
+        493.018
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 93,398 B (1,160 tris) -> WEB 21,968 B (1,160 tris, meshopt) / VR 23,280 B (1,160 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "9fbd4f1e15f043487ae1891bd1f1b65110813f6cbf842b098b1c567db340c924",
+  "downloaded_at": "2026-12-27T15:31:11Z",
+  "verified_at": "2026-12-27T15:31:11Z",
+  "tags": [
+    "3dbag",
+    "netherlands",
+    "alphen",
+    "city",
+    "digital-twin",
+    "cityjson",
+    "lod2",
+    "europe",
+    "cc-by",
+    "도시",
+    "건축",
+    "유럽",
+    "알펀안덴레인"
+  ],
+  "preview_image": "assets/city_tile/nl_3dbag_alphen_g_e2/preview.png",
+  "turntable_image": "assets/city_tile/nl_3dbag_alphen_g_e2/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 16280,
+      "vertices": 694,
+      "triangles": 1160,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "524a3f5e22e2985c5c191345ed52690a73e25d09b38636499d35b2ca8850ca4d",
+      "repo_file": "assets/city_tile/nl_3dbag_alphen_g_e2/nl_3dbag_alphen_g_e2_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_alphen_g_e2/nl_3dbag_alphen_g_e2_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 84572,
+      "vertices": 3480,
+      "triangles": 1160,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "c4bbcabea40d73083760fd250158539fa5c74f820243679cd06db15024098e22"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 84572,
+      "vertices": 3480,
+      "triangles": 1160,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "c4bbcabea40d73083760fd250158539fa5c74f820243679cd06db15024098e22"
+    },
+    "SOURCE": {
+      "format": "JSON",
+      "file_size": 93398,
+      "vertices": 694,
+      "triangles": 1160,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "9fbd4f1e15f043487ae1891bd1f1b65110813f6cbf842b098b1c567db340c924"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 23280,
+      "vertices": 3480,
+      "triangles": 1160,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "34203498e4f0e21fd258f9c0ff1189263a598b1b6eccd4b6b3a9bc7edc2eb4b0",
+      "repo_file": "assets/city_tile/nl_3dbag_alphen_g_e2/nl_3dbag_alphen_g_e2_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_alphen_g_e2/nl_3dbag_alphen_g_e2_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 21968,
+      "vertices": 3480,
+      "triangles": 1160,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "6d15af844916936ca53a069b72c083a3d95feacb4f94a0659ed3aa1f69e37250",
+      "repo_file": "assets/city_tile/nl_3dbag_alphen_g_e2/nl_3dbag_alphen_g_e2_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_alphen_g_e2/nl_3dbag_alphen_g_e2_web.glb"
+    }
+  }
+}

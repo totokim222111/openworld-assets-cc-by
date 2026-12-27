@@ -1,0 +1,156 @@
+{
+  "asset_id": "nl_3dbag_eindhoven_g_w2",
+  "name": "Eindhoven Outer West District 3DBAG LoD2.2 Tile",
+  "name_ko": "네덜란드 에인트호번 외곽 서부 지구 3DBAG 실측 타일",
+  "description": "Real-world LoD 2.2 3D city building tile from Netherlands 3DBAG OGC Features API (Eindhoven Outer West District, CC BY 4.0).",
+  "description_ko": "네덜란드 3DBAG 공식 API 실측 LoD2.2 3D 도시 건축 타일 (에인트호번 외곽 서부 지구, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "european_city",
+  "asset_tier": "S",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Eindhoven, Netherlands",
+  "provider": "3DBAG (TU Delft / 3D Geoinformation)",
+  "author": "3D Geoinformation Research Group, TU Delft (3DBAG)",
+  "source_url": "https://3dbag.nl/en/download",
+  "original_download_url": "https://api.3dbag.nl/collections/pand/items?bbox=159975,382975,160425,383425&limit=45",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Eindhoven Outer West District 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Eindhoven Outer West District 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "CityJSON/GLB",
+    "vertices": 1859,
+    "triangles": 3086,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -236.11,
+        0,
+        -84.161
+      ],
+      "max": [
+        236.11,
+        51.133,
+        84.161
+      ],
+      "size": [
+        472.22,
+        51.133,
+        168.322
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 321,441 B (3,086 tris) -> WEB 56,476 B (3,086 tris, meshopt) / VR 59,716 B (3,086 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "c04a6f7842cd52c220d2efe3c08ad12bffdca426693ee4317c67c5c942252bcc",
+  "downloaded_at": "2026-12-27T14:50:39Z",
+  "verified_at": "2026-12-27T14:50:39Z",
+  "tags": [
+    "3dbag",
+    "netherlands",
+    "eindhoven",
+    "city",
+    "digital-twin",
+    "cityjson",
+    "lod2",
+    "europe",
+    "cc-by",
+    "도시",
+    "건축",
+    "유럽",
+    "에인트호번"
+  ],
+  "preview_image": "assets/city_tile/nl_3dbag_eindhoven_g_w2/preview.png",
+  "turntable_image": "assets/city_tile/nl_3dbag_eindhoven_g_w2/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 28168,
+      "vertices": 1265,
+      "triangles": 1998,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "605242037a95f7e9c9b31ded818acc6e6c98945b7f961cf0ab8ff089e98eddc6",
+      "repo_file": "assets/city_tile/nl_3dbag_eindhoven_g_w2/nl_3dbag_eindhoven_g_w2_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_eindhoven_g_w2/nl_3dbag_eindhoven_g_w2_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 223248,
+      "vertices": 9258,
+      "triangles": 3086,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "eb6985e54366465dd62cf1b6df65e966372c101598ed3b0bcef14c4655e3ea3b"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 223248,
+      "vertices": 9258,
+      "triangles": 3086,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "eb6985e54366465dd62cf1b6df65e966372c101598ed3b0bcef14c4655e3ea3b"
+    },
+    "SOURCE": {
+      "format": "JSON",
+      "file_size": 321441,
+      "vertices": 1859,
+      "triangles": 3086,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "c04a6f7842cd52c220d2efe3c08ad12bffdca426693ee4317c67c5c942252bcc"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 59716,
+      "vertices": 9258,
+      "triangles": 3086,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "5ba8e8890fe9cd6c69e544120f0673e4d495ff69821dfe04528e822ac584dc46",
+      "repo_file": "assets/city_tile/nl_3dbag_eindhoven_g_w2/nl_3dbag_eindhoven_g_w2_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_eindhoven_g_w2/nl_3dbag_eindhoven_g_w2_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 56476,
+      "vertices": 9258,
+      "triangles": 3086,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "22f088f2ad5daa898347189c6c3f4211ca166f1cdfd26c712d20caec0a0cb05c",
+      "repo_file": "assets/city_tile/nl_3dbag_eindhoven_g_w2/nl_3dbag_eindhoven_g_w2_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_eindhoven_g_w2/nl_3dbag_eindhoven_g_w2_web.glb"
+    }
+  }
+}

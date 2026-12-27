@@ -1,0 +1,156 @@
+{
+  "asset_id": "nl_3dbag_delft_g_e1",
+  "name": "Delft East Quarter 3DBAG LoD2.2 Tile",
+  "name_ko": "네덜란드 델프트 동부 지구 3DBAG 실측 타일",
+  "description": "Real-world LoD 2.2 3D city building tile from Netherlands 3DBAG OGC Features API (Delft East Quarter, CC BY 4.0).",
+  "description_ko": "네덜란드 3DBAG 공식 API 실측 LoD2.2 3D 도시 건축 타일 (델프트 동부 지구, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "european_city",
+  "asset_tier": "S",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Delft, Netherlands",
+  "provider": "3DBAG (TU Delft / 3D Geoinformation)",
+  "author": "3D Geoinformation Research Group, TU Delft (3DBAG)",
+  "source_url": "https://3dbag.nl/en/download",
+  "original_download_url": "https://api.3dbag.nl/collections/pand/items?bbox=84825,446775,85275,447225&limit=45",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Delft East Quarter 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Delft East Quarter 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "CityJSON/GLB",
+    "vertices": 4143,
+    "triangles": 7242,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -223.3255,
+        0,
+        -256.522
+      ],
+      "max": [
+        223.3255,
+        32.565,
+        256.522
+      ],
+      "size": [
+        446.651,
+        32.565,
+        513.044
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 538,180 B (7,242 tris) -> WEB 131,832 B (7,242 tris, meshopt) / VR 139,236 B (7,242 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "4a9ce5d6cf2a18d6865140d995e5cd205fee39d5762c7bda4c69fb776a341927",
+  "downloaded_at": "2026-12-27T14:53:21Z",
+  "verified_at": "2026-12-27T14:53:21Z",
+  "tags": [
+    "3dbag",
+    "netherlands",
+    "delft",
+    "city",
+    "digital-twin",
+    "cityjson",
+    "lod2",
+    "europe",
+    "cc-by",
+    "도시",
+    "건축",
+    "유럽",
+    "델프트"
+  ],
+  "preview_image": "assets/city_tile/nl_3dbag_delft_g_e1/preview.png",
+  "turntable_image": "assets/city_tile/nl_3dbag_delft_g_e1/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 28172,
+      "vertices": 1267,
+      "triangles": 1996,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "59104db65e3c4ee1f9df765d93c00a19cc533ede987cfd3139a84912a5e3ae23",
+      "repo_file": "assets/city_tile/nl_3dbag_delft_g_e1/nl_3dbag_delft_g_e1_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_delft_g_e1/nl_3dbag_delft_g_e1_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 522476,
+      "vertices": 21726,
+      "triangles": 7242,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "02139a1bd87014112782d1d2857ac42e5b138b57c3ecd3804d553a361ad9a39b"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 522476,
+      "vertices": 21726,
+      "triangles": 7242,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "02139a1bd87014112782d1d2857ac42e5b138b57c3ecd3804d553a361ad9a39b"
+    },
+    "SOURCE": {
+      "format": "JSON",
+      "file_size": 538180,
+      "vertices": 4143,
+      "triangles": 7242,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "4a9ce5d6cf2a18d6865140d995e5cd205fee39d5762c7bda4c69fb776a341927"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 139236,
+      "vertices": 21726,
+      "triangles": 7242,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "02ee4772d5402aa2a306c240278bdc0be65a17a6cdd79e7bd51c5eec0b5cfb41",
+      "repo_file": "assets/city_tile/nl_3dbag_delft_g_e1/nl_3dbag_delft_g_e1_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_delft_g_e1/nl_3dbag_delft_g_e1_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 131832,
+      "vertices": 21726,
+      "triangles": 7242,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "6f63b48f6133942c4ebdc12cea42aff9bb9a110d513dcf2bbef17e8d5ad26b27",
+      "repo_file": "assets/city_tile/nl_3dbag_delft_g_e1/nl_3dbag_delft_g_e1_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_delft_g_e1/nl_3dbag_delft_g_e1_web.glb"
+    }
+  }
+}

@@ -1,0 +1,156 @@
+{
+  "asset_id": "nl_3dbag_dordrecht_g_sw1",
+  "name": "Dordrecht Southwest Quarter 3DBAG LoD2.2 Tile",
+  "name_ko": "네덜란드 도르드레흐트 남서 지구 3DBAG 실측 타일",
+  "description": "Real-world LoD 2.2 3D city building tile from Netherlands 3DBAG OGC Features API (Dordrecht Southwest Quarter, CC BY 4.0).",
+  "description_ko": "네덜란드 3DBAG 공식 API 실측 LoD2.2 3D 도시 건축 타일 (도르드레흐트 남서 지구, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "european_city",
+  "asset_tier": "S",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Dordrecht, Netherlands",
+  "provider": "3DBAG (TU Delft / 3D Geoinformation)",
+  "author": "3D Geoinformation Research Group, TU Delft (3DBAG)",
+  "source_url": "https://3dbag.nl/en/download",
+  "original_download_url": "https://api.3dbag.nl/collections/pand/items?bbox=104725,424625,105175,425075&limit=45",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Dordrecht Southwest Quarter 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Dordrecht Southwest Quarter 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "CityJSON/GLB",
+    "vertices": 2390,
+    "triangles": 4276,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -215.9925,
+        0,
+        -165.332
+      ],
+      "max": [
+        215.9925,
+        20.186,
+        165.332
+      ],
+      "size": [
+        431.985,
+        20.186,
+        330.664
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 383,646 B (4,276 tris) -> WEB 78,420 B (4,276 tris, meshopt) / VR 82,852 B (4,276 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "23a19c873d369cdeeb2b37968e87875a432c66737413a83d550866d94af974d4",
+  "downloaded_at": "2026-12-27T15:01:50Z",
+  "verified_at": "2026-12-27T15:01:50Z",
+  "tags": [
+    "3dbag",
+    "netherlands",
+    "dordrecht",
+    "city",
+    "digital-twin",
+    "cityjson",
+    "lod2",
+    "europe",
+    "cc-by",
+    "도시",
+    "건축",
+    "유럽",
+    "도르드레흐트"
+  ],
+  "preview_image": "assets/city_tile/nl_3dbag_dordrecht_g_sw1/preview.png",
+  "turntable_image": "assets/city_tile/nl_3dbag_dordrecht_g_sw1/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 27504,
+      "vertices": 1210,
+      "triangles": 1997,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "cec13dce442a7d48914d920a0279542b404b79d50a55cbb853a49db30c81f617",
+      "repo_file": "assets/city_tile/nl_3dbag_dordrecht_g_sw1/nl_3dbag_dordrecht_g_sw1_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_dordrecht_g_sw1/nl_3dbag_dordrecht_g_sw1_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 308928,
+      "vertices": 12828,
+      "triangles": 4276,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "99a224568a59fd0e37f8b0790002166180d6246344f4a7982822ed4922f6e562"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 308928,
+      "vertices": 12828,
+      "triangles": 4276,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "99a224568a59fd0e37f8b0790002166180d6246344f4a7982822ed4922f6e562"
+    },
+    "SOURCE": {
+      "format": "JSON",
+      "file_size": 383646,
+      "vertices": 2390,
+      "triangles": 4276,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "23a19c873d369cdeeb2b37968e87875a432c66737413a83d550866d94af974d4"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 82852,
+      "vertices": 12828,
+      "triangles": 4276,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "cfccc3d201f50e7ab23d16077fa51ba44d03124e7ea42fed4aa0209ea9a3887e",
+      "repo_file": "assets/city_tile/nl_3dbag_dordrecht_g_sw1/nl_3dbag_dordrecht_g_sw1_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_dordrecht_g_sw1/nl_3dbag_dordrecht_g_sw1_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 78420,
+      "vertices": 12828,
+      "triangles": 4276,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "f703c545b3e20b352e88cbc071ceccdfbd892dda61d7870d8aef6dba3048a96e",
+      "repo_file": "assets/city_tile/nl_3dbag_dordrecht_g_sw1/nl_3dbag_dordrecht_g_sw1_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_dordrecht_g_sw1/nl_3dbag_dordrecht_g_sw1_web.glb"
+    }
+  }
+}

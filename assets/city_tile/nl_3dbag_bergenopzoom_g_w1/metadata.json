@@ -1,0 +1,156 @@
+{
+  "asset_id": "nl_3dbag_bergenopzoom_g_w1",
+  "name": "Bergen op Zoom West Quarter 3DBAG LoD2.2 Tile",
+  "name_ko": "네덜란드 베르헌옵좀 서부 지구 3DBAG 실측 타일",
+  "description": "Real-world LoD 2.2 3D city building tile from Netherlands 3DBAG OGC Features API (Bergen op Zoom West Quarter, CC BY 4.0).",
+  "description_ko": "네덜란드 3DBAG 공식 API 실측 LoD2.2 3D 도시 건축 타일 (베르헌옵좀 서부 지구, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "european_city",
+  "asset_tier": "S",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Bergen op Zoom, Netherlands",
+  "provider": "3DBAG (TU Delft / 3D Geoinformation)",
+  "author": "3D Geoinformation Research Group, TU Delft (3DBAG)",
+  "source_url": "https://3dbag.nl/en/download",
+  "original_download_url": "https://api.3dbag.nl/collections/pand/items?bbox=78525,389775,78975,390225&limit=45",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Bergen op Zoom West Quarter 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Bergen op Zoom West Quarter 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "CityJSON/GLB",
+    "vertices": 5836,
+    "triangles": 10691,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -232.933,
+        0,
+        -238.177
+      ],
+      "max": [
+        232.933,
+        33.395,
+        238.177
+      ],
+      "size": [
+        465.866,
+        33.395,
+        476.354
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 698,940 B (10,691 tris) -> WEB 190,580 B (10,691 tris, meshopt) / VR 201,424 B (10,691 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "7b58bc13d9734b689847a4bb7eabef6dd01cd73a8fabe592397d0d736561dd1a",
+  "downloaded_at": "2026-12-27T15:21:06Z",
+  "verified_at": "2026-12-27T15:21:06Z",
+  "tags": [
+    "3dbag",
+    "netherlands",
+    "bergenopzoom",
+    "city",
+    "digital-twin",
+    "cityjson",
+    "lod2",
+    "europe",
+    "cc-by",
+    "도시",
+    "건축",
+    "유럽",
+    "베르헌옵좀"
+  ],
+  "preview_image": "assets/city_tile/nl_3dbag_bergenopzoom_g_w1/preview.png",
+  "turntable_image": "assets/city_tile/nl_3dbag_bergenopzoom_g_w1/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 27988,
+      "vertices": 1249,
+      "triangles": 2000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "d7f4eafdb647df6aee389dd16264d951a75c9195473f29a6b084ac10728596e6",
+      "repo_file": "assets/city_tile/nl_3dbag_bergenopzoom_g_w1/nl_3dbag_bergenopzoom_g_w1_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_bergenopzoom_g_w1/nl_3dbag_bergenopzoom_g_w1_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 770808,
+      "vertices": 32073,
+      "triangles": 10691,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "a986b9a38f94233519a685b8f4e2f70add75b88f31281ed6dcac2da30c2292dd"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 770808,
+      "vertices": 32073,
+      "triangles": 10691,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "a986b9a38f94233519a685b8f4e2f70add75b88f31281ed6dcac2da30c2292dd"
+    },
+    "SOURCE": {
+      "format": "JSON",
+      "file_size": 698940,
+      "vertices": 5836,
+      "triangles": 10691,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "7b58bc13d9734b689847a4bb7eabef6dd01cd73a8fabe592397d0d736561dd1a"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 201424,
+      "vertices": 32073,
+      "triangles": 10691,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "75029559035512346c06dd787967d04e2f8c8cd7e00bd910c04d17fff3a72905",
+      "repo_file": "assets/city_tile/nl_3dbag_bergenopzoom_g_w1/nl_3dbag_bergenopzoom_g_w1_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_bergenopzoom_g_w1/nl_3dbag_bergenopzoom_g_w1_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 190580,
+      "vertices": 32073,
+      "triangles": 10691,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "008f74ef66a3b1104ca878fb0c967b716e17c6d528fff296f99f2e91fafdb6cd",
+      "repo_file": "assets/city_tile/nl_3dbag_bergenopzoom_g_w1/nl_3dbag_bergenopzoom_g_w1_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_bergenopzoom_g_w1/nl_3dbag_bergenopzoom_g_w1_web.glb"
+    }
+  }
+}

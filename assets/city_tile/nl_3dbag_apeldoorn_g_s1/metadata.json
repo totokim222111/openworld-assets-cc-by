@@ -1,0 +1,156 @@
+{
+  "asset_id": "nl_3dbag_apeldoorn_g_s1",
+  "name": "Apeldoorn South Quarter 3DBAG LoD2.2 Tile",
+  "name_ko": "네덜란드 아펠도른 남부 지구 3DBAG 실측 타일",
+  "description": "Real-world LoD 2.2 3D city building tile from Netherlands 3DBAG OGC Features API (Apeldoorn South Quarter, CC BY 4.0).",
+  "description_ko": "네덜란드 3DBAG 공식 API 실측 LoD2.2 3D 도시 건축 타일 (아펠도른 남부 지구, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "european_city",
+  "asset_tier": "S",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Apeldoorn, Netherlands",
+  "provider": "3DBAG (TU Delft / 3D Geoinformation)",
+  "author": "3D Geoinformation Research Group, TU Delft (3DBAG)",
+  "source_url": "https://3dbag.nl/en/download",
+  "original_download_url": "https://api.3dbag.nl/collections/pand/items?bbox=194275,469025,194725,469475&limit=45",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Apeldoorn South Quarter 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Apeldoorn South Quarter 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "CityJSON/GLB",
+    "vertices": 3744,
+    "triangles": 6559,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -231.5155,
+        0,
+        -226.0655
+      ],
+      "max": [
+        231.5155,
+        72.091,
+        226.0655
+      ],
+      "size": [
+        463.031,
+        72.091,
+        452.131
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 475,572 B (6,559 tris) -> WEB 114,764 B (6,559 tris, meshopt) / VR 121,472 B (6,559 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "fd438fd839d7cf7048fad2f2bce16535e11c0d2ea134dc2881b4deb9bf21e732",
+  "downloaded_at": "2026-12-27T15:17:15Z",
+  "verified_at": "2026-12-27T15:17:15Z",
+  "tags": [
+    "3dbag",
+    "netherlands",
+    "apeldoorn",
+    "city",
+    "digital-twin",
+    "cityjson",
+    "lod2",
+    "europe",
+    "cc-by",
+    "도시",
+    "건축",
+    "유럽",
+    "아펠도른"
+  ],
+  "preview_image": "assets/city_tile/nl_3dbag_apeldoorn_g_s1/preview.png",
+  "turntable_image": "assets/city_tile/nl_3dbag_apeldoorn_g_s1/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 27868,
+      "vertices": 1239,
+      "triangles": 2000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "7b62b6230cf7c66750f3a1c7a0f14c10c53a024d8ac32518f6b35a4ba05b4030",
+      "repo_file": "assets/city_tile/nl_3dbag_apeldoorn_g_s1/nl_3dbag_apeldoorn_g_s1_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_apeldoorn_g_s1/nl_3dbag_apeldoorn_g_s1_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 473308,
+      "vertices": 19677,
+      "triangles": 6559,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "4f041743c1496a35c4967dbd011af2cf007e3a44d7df2e89a85653d6bb751178"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 473308,
+      "vertices": 19677,
+      "triangles": 6559,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "4f041743c1496a35c4967dbd011af2cf007e3a44d7df2e89a85653d6bb751178"
+    },
+    "SOURCE": {
+      "format": "JSON",
+      "file_size": 475572,
+      "vertices": 3744,
+      "triangles": 6559,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "fd438fd839d7cf7048fad2f2bce16535e11c0d2ea134dc2881b4deb9bf21e732"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 121472,
+      "vertices": 19677,
+      "triangles": 6559,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "bb60ac83a309389969cfa777e65446a8521f99efc434c1221ec18ad26821e5cb",
+      "repo_file": "assets/city_tile/nl_3dbag_apeldoorn_g_s1/nl_3dbag_apeldoorn_g_s1_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_apeldoorn_g_s1/nl_3dbag_apeldoorn_g_s1_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 114764,
+      "vertices": 19677,
+      "triangles": 6559,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "ff81dd8b066c4cbb89fffc49ae2b2e6c7ea5103ff8cdd1e7e428e80460e14d0c",
+      "repo_file": "assets/city_tile/nl_3dbag_apeldoorn_g_s1/nl_3dbag_apeldoorn_g_s1_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_apeldoorn_g_s1/nl_3dbag_apeldoorn_g_s1_web.glb"
+    }
+  }
+}

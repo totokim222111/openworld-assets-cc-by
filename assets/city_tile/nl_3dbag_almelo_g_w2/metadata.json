@@ -1,0 +1,156 @@
+{
+  "asset_id": "nl_3dbag_almelo_g_w2",
+  "name": "Almelo Outer West District 3DBAG LoD2.2 Tile",
+  "name_ko": "네덜란드 알멜로 외곽 서부 지구 3DBAG 실측 타일",
+  "description": "Real-world LoD 2.2 3D city building tile from Netherlands 3DBAG OGC Features API (Almelo Outer West District, CC BY 4.0).",
+  "description_ko": "네덜란드 3DBAG 공식 API 실측 LoD2.2 3D 도시 건축 타일 (알멜로 외곽 서부 지구, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "european_city",
+  "asset_tier": "S",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Almelo, Netherlands",
+  "provider": "3DBAG (TU Delft / 3D Geoinformation)",
+  "author": "3D Geoinformation Research Group, TU Delft (3DBAG)",
+  "source_url": "https://3dbag.nl/en/download",
+  "original_download_url": "https://api.3dbag.nl/collections/pand/items?bbox=240775,486175,241225,486625&limit=45",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Almelo Outer West District 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Almelo Outer West District 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "CityJSON/GLB",
+    "vertices": 729,
+    "triangles": 1104,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -72.768,
+        0,
+        -43.487
+      ],
+      "max": [
+        72.768,
+        18.508,
+        43.487
+      ],
+      "size": [
+        145.536,
+        18.508,
+        86.974
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 221,654 B (1,104 tris) -> WEB 24,216 B (1,104 tris, meshopt) / VR 25,468 B (1,104 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "e23166ba3c1824b4c5f341f39321421f2b5bb2bdff7f1dbf1744e82360133310",
+  "downloaded_at": "2026-12-27T15:25:38Z",
+  "verified_at": "2026-12-27T15:25:38Z",
+  "tags": [
+    "3dbag",
+    "netherlands",
+    "almelo",
+    "city",
+    "digital-twin",
+    "cityjson",
+    "lod2",
+    "europe",
+    "cc-by",
+    "도시",
+    "건축",
+    "유럽",
+    "알멜로"
+  ],
+  "preview_image": "assets/city_tile/nl_3dbag_almelo_g_w2/preview.png",
+  "turntable_image": "assets/city_tile/nl_3dbag_almelo_g_w2/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 16368,
+      "vertices": 729,
+      "triangles": 1104,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "3877ac18fd7cb23b5a3f90a5b33bda7278dbedd19b6c51c8faba4e2b72cc0b3a",
+      "repo_file": "assets/city_tile/nl_3dbag_almelo_g_w2/nl_3dbag_almelo_g_w2_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_almelo_g_w2/nl_3dbag_almelo_g_w2_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 80544,
+      "vertices": 3312,
+      "triangles": 1104,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "c710ffcc42e04f2ecd7c0c7295a2be83837bce984b28e9408871c12862f14e06"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 80544,
+      "vertices": 3312,
+      "triangles": 1104,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "c710ffcc42e04f2ecd7c0c7295a2be83837bce984b28e9408871c12862f14e06"
+    },
+    "SOURCE": {
+      "format": "JSON",
+      "file_size": 221654,
+      "vertices": 729,
+      "triangles": 1104,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "e23166ba3c1824b4c5f341f39321421f2b5bb2bdff7f1dbf1744e82360133310"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 25468,
+      "vertices": 3312,
+      "triangles": 1104,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "d3aa63a196e7d53705c292dffc3861e64d99a176bdbb5142cf64f28e655f7d0b",
+      "repo_file": "assets/city_tile/nl_3dbag_almelo_g_w2/nl_3dbag_almelo_g_w2_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_almelo_g_w2/nl_3dbag_almelo_g_w2_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 24216,
+      "vertices": 3312,
+      "triangles": 1104,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "935dc6b0434412938165eb01347eb104308a0bd467c95c7bb25d0012694b1b56",
+      "repo_file": "assets/city_tile/nl_3dbag_almelo_g_w2/nl_3dbag_almelo_g_w2_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_almelo_g_w2/nl_3dbag_almelo_g_w2_web.glb"
+    }
+  }
+}

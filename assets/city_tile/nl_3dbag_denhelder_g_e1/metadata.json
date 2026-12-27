@@ -1,0 +1,156 @@
+{
+  "asset_id": "nl_3dbag_denhelder_g_e1",
+  "name": "Den Helder East Quarter 3DBAG LoD2.2 Tile",
+  "name_ko": "네덜란드 덴헬더르 동부 지구 3DBAG 실측 타일",
+  "description": "Real-world LoD 2.2 3D city building tile from Netherlands 3DBAG OGC Features API (Den Helder East Quarter, CC BY 4.0).",
+  "description_ko": "네덜란드 3DBAG 공식 API 실측 LoD2.2 3D 도시 건축 타일 (덴헬더르 동부 지구, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "european_city",
+  "asset_tier": "S",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Den Helder, Netherlands",
+  "provider": "3DBAG (TU Delft / 3D Geoinformation)",
+  "author": "3D Geoinformation Research Group, TU Delft (3DBAG)",
+  "source_url": "https://3dbag.nl/en/download",
+  "original_download_url": "https://api.3dbag.nl/collections/pand/items?bbox=114025,552575,114475,553025&limit=45",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Den Helder East Quarter 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Den Helder East Quarter 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "CityJSON/GLB",
+    "vertices": 820,
+    "triangles": 1315,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -237.962,
+        0,
+        -248.41
+      ],
+      "max": [
+        237.962,
+        14.12,
+        248.41
+      ],
+      "size": [
+        475.924,
+        14.12,
+        496.82
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 135,314 B (1,315 tris) -> WEB 24,816 B (1,315 tris, meshopt) / VR 26,280 B (1,315 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "691ebe1ef76be90c09ddc15e12ef1de17150d0f3191e37a998a0e9e7cdaae254",
+  "downloaded_at": "2026-12-27T15:28:34Z",
+  "verified_at": "2026-12-27T15:28:34Z",
+  "tags": [
+    "3dbag",
+    "netherlands",
+    "denhelder",
+    "city",
+    "digital-twin",
+    "cityjson",
+    "lod2",
+    "europe",
+    "cc-by",
+    "도시",
+    "건축",
+    "유럽",
+    "덴헬더르"
+  ],
+  "preview_image": "assets/city_tile/nl_3dbag_denhelder_g_e1/preview.png",
+  "turntable_image": "assets/city_tile/nl_3dbag_denhelder_g_e1/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 18724,
+      "vertices": 820,
+      "triangles": 1315,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "967a6ec8efe5a9a261aefb92db8f1c35299e70be22116e47e48de0ea0d1276c9",
+      "repo_file": "assets/city_tile/nl_3dbag_denhelder_g_e1/nl_3dbag_denhelder_g_e1_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_denhelder_g_e1/nl_3dbag_denhelder_g_e1_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 95732,
+      "vertices": 3945,
+      "triangles": 1315,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "7258bd79e7359a6b73e1556831ae87aa986861f0db90b66b27577a2a601e214e"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 95732,
+      "vertices": 3945,
+      "triangles": 1315,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "7258bd79e7359a6b73e1556831ae87aa986861f0db90b66b27577a2a601e214e"
+    },
+    "SOURCE": {
+      "format": "JSON",
+      "file_size": 135314,
+      "vertices": 820,
+      "triangles": 1315,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "691ebe1ef76be90c09ddc15e12ef1de17150d0f3191e37a998a0e9e7cdaae254"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 26280,
+      "vertices": 3945,
+      "triangles": 1315,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "0df54fe5553427602388a78ac5039ec8c2033609da0d952a4a3243fd0fc1610c",
+      "repo_file": "assets/city_tile/nl_3dbag_denhelder_g_e1/nl_3dbag_denhelder_g_e1_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_denhelder_g_e1/nl_3dbag_denhelder_g_e1_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 24816,
+      "vertices": 3945,
+      "triangles": 1315,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "b0d4d7ced931ed1677bb5e6675d6d556737186dd08318904b9051c1f75faab31",
+      "repo_file": "assets/city_tile/nl_3dbag_denhelder_g_e1/nl_3dbag_denhelder_g_e1_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_denhelder_g_e1/nl_3dbag_denhelder_g_e1_web.glb"
+    }
+  }
+}

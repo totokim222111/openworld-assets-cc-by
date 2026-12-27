@@ -1,0 +1,156 @@
+{
+  "asset_id": "nl_3dbag_gouda_g_s1",
+  "name": "Gouda South Quarter 3DBAG LoD2.2 Tile",
+  "name_ko": "네덜란드 하우다 남부 지구 3DBAG 실측 타일",
+  "description": "Real-world LoD 2.2 3D city building tile from Netherlands 3DBAG OGC Features API (Gouda South Quarter, CC BY 4.0).",
+  "description_ko": "네덜란드 3DBAG 공식 API 실측 LoD2.2 3D 도시 건축 타일 (하우다 남부 지구, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "european_city",
+  "asset_tier": "S",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Gouda, Netherlands",
+  "provider": "3DBAG (TU Delft / 3D Geoinformation)",
+  "author": "3D Geoinformation Research Group, TU Delft (3DBAG)",
+  "source_url": "https://3dbag.nl/en/download",
+  "original_download_url": "https://api.3dbag.nl/collections/pand/items?bbox=108275,446625,108725,447075&limit=45",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Gouda South Quarter 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Gouda South Quarter 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "CityJSON/GLB",
+    "vertices": 2132,
+    "triangles": 3803,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -148.599,
+        0,
+        -131.757
+      ],
+      "max": [
+        148.599,
+        22.477,
+        131.757
+      ],
+      "size": [
+        297.198,
+        22.477,
+        263.514
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 358,200 B (3,803 tris) -> WEB 72,840 B (3,803 tris, meshopt) / VR 76,796 B (3,803 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "a60970d349b13a4e4b889ffb736151d4f71235271d0d4891780edcb406f4ebab",
+  "downloaded_at": "2026-12-27T15:09:14Z",
+  "verified_at": "2026-12-27T15:09:14Z",
+  "tags": [
+    "3dbag",
+    "netherlands",
+    "gouda",
+    "city",
+    "digital-twin",
+    "cityjson",
+    "lod2",
+    "europe",
+    "cc-by",
+    "도시",
+    "건축",
+    "유럽",
+    "하우다"
+  ],
+  "preview_image": "assets/city_tile/nl_3dbag_gouda_g_s1/preview.png",
+  "turntable_image": "assets/city_tile/nl_3dbag_gouda_g_s1/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 27332,
+      "vertices": 1194,
+      "triangles": 2000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b95066ad27bbac097353b37ccb5fb7e47d68a33477575fc95d86715f3d9a3431",
+      "repo_file": "assets/city_tile/nl_3dbag_gouda_g_s1/nl_3dbag_gouda_g_s1_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_gouda_g_s1/nl_3dbag_gouda_g_s1_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 274876,
+      "vertices": 11409,
+      "triangles": 3803,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "4e39daf949990c27ccca0882a82dbb6a4444edd35dfd5f88d32041c46692dce8"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 274876,
+      "vertices": 11409,
+      "triangles": 3803,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "4e39daf949990c27ccca0882a82dbb6a4444edd35dfd5f88d32041c46692dce8"
+    },
+    "SOURCE": {
+      "format": "JSON",
+      "file_size": 358200,
+      "vertices": 2132,
+      "triangles": 3803,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "a60970d349b13a4e4b889ffb736151d4f71235271d0d4891780edcb406f4ebab"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 76796,
+      "vertices": 11409,
+      "triangles": 3803,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "3e231a286e0e164392c629d3b476ea8ac71e7b75814c75179f75bb05bdb6c2d5",
+      "repo_file": "assets/city_tile/nl_3dbag_gouda_g_s1/nl_3dbag_gouda_g_s1_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_gouda_g_s1/nl_3dbag_gouda_g_s1_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 72840,
+      "vertices": 11409,
+      "triangles": 3803,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "4c8682a6c9a27d2855959d69fbeedd2982ec9e03a44b9562dfb4b956020e720a",
+      "repo_file": "assets/city_tile/nl_3dbag_gouda_g_s1/nl_3dbag_gouda_g_s1_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_gouda_g_s1/nl_3dbag_gouda_g_s1_web.glb"
+    }
+  }
+}

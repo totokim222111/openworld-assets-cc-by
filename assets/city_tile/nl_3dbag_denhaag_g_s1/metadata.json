@@ -1,0 +1,156 @@
+{
+  "asset_id": "nl_3dbag_denhaag_g_s1",
+  "name": "The Hague South Quarter 3DBAG LoD2.2 Tile",
+  "name_ko": "네덜란드 헤이그 남부 지구 3DBAG 실측 타일",
+  "description": "Real-world LoD 2.2 3D city building tile from Netherlands 3DBAG OGC Features API (The Hague South Quarter, CC BY 4.0).",
+  "description_ko": "네덜란드 3DBAG 공식 API 실측 LoD2.2 3D 도시 건축 타일 (헤이그 남부 지구, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "european_city",
+  "asset_tier": "S",
+  "country": "NL",
+  "region": "Europe",
+  "location": "The Hague, Netherlands",
+  "provider": "3DBAG (TU Delft / 3D Geoinformation)",
+  "author": "3D Geoinformation Research Group, TU Delft (3DBAG)",
+  "source_url": "https://3dbag.nl/en/download",
+  "original_download_url": "https://api.3dbag.nl/collections/pand/items?bbox=81075,454425,81525,454875&limit=45",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'The Hague South Quarter 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'The Hague South Quarter 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "CityJSON/GLB",
+    "vertices": 2732,
+    "triangles": 4797,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -236.063,
+        0,
+        -257.6795
+      ],
+      "max": [
+        236.063,
+        20.202,
+        257.6795
+      ],
+      "size": [
+        472.126,
+        20.202,
+        515.359
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 407,877 B (4,797 tris) -> WEB 87,516 B (4,797 tris, meshopt) / VR 92,468 B (4,797 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "37592b39613ceaa8672e8c73b30a147f6948db0acdf9f6a006b6caef30e5f215",
+  "downloaded_at": "2026-12-27T14:49:13Z",
+  "verified_at": "2026-12-27T14:49:13Z",
+  "tags": [
+    "3dbag",
+    "netherlands",
+    "denhaag",
+    "city",
+    "digital-twin",
+    "cityjson",
+    "lod2",
+    "europe",
+    "cc-by",
+    "도시",
+    "건축",
+    "유럽",
+    "헤이그"
+  ],
+  "preview_image": "assets/city_tile/nl_3dbag_denhaag_g_s1/preview.png",
+  "turntable_image": "assets/city_tile/nl_3dbag_denhaag_g_s1/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 28104,
+      "vertices": 1261,
+      "triangles": 1996,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "8bdde9b6ad23da45513686dc0c01501351a7a960558db6174dd4a79d01e16bb5",
+      "repo_file": "assets/city_tile/nl_3dbag_denhaag_g_s1/nl_3dbag_denhaag_g_s1_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_denhaag_g_s1/nl_3dbag_denhaag_g_s1_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 346436,
+      "vertices": 14391,
+      "triangles": 4797,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "0c0cc1d336a9d07d48aa0c501a7b0de8faf60d23eebfc93fd36c89617d200845"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 346436,
+      "vertices": 14391,
+      "triangles": 4797,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "0c0cc1d336a9d07d48aa0c501a7b0de8faf60d23eebfc93fd36c89617d200845"
+    },
+    "SOURCE": {
+      "format": "JSON",
+      "file_size": 407877,
+      "vertices": 2732,
+      "triangles": 4797,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "37592b39613ceaa8672e8c73b30a147f6948db0acdf9f6a006b6caef30e5f215"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 92468,
+      "vertices": 14391,
+      "triangles": 4797,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "6213d4ae9237725a663075e46e2ef10a1244741ea0f24994c5cc7b92ea4ba7f3",
+      "repo_file": "assets/city_tile/nl_3dbag_denhaag_g_s1/nl_3dbag_denhaag_g_s1_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_denhaag_g_s1/nl_3dbag_denhaag_g_s1_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 87516,
+      "vertices": 14391,
+      "triangles": 4797,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "5eebcd5ea6ac4043adb57fabaceed6496c575ec7d1250622a3c597b4cc3ea381",
+      "repo_file": "assets/city_tile/nl_3dbag_denhaag_g_s1/nl_3dbag_denhaag_g_s1_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_denhaag_g_s1/nl_3dbag_denhaag_g_s1_web.glb"
+    }
+  }
+}

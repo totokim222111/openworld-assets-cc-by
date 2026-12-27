@@ -1,0 +1,156 @@
+{
+  "asset_id": "nl_3dbag_denbosch_g_nw2",
+  "name": "s-Hertogenbosch Outer Northwest District 3DBAG LoD2.2 Tile",
+  "name_ko": "네덜란드 스헤르토헨보스 외곽 북서 지구 3DBAG 실측 타일",
+  "description": "Real-world LoD 2.2 3D city building tile from Netherlands 3DBAG OGC Features API (s-Hertogenbosch Outer Northwest District, CC BY 4.0).",
+  "description_ko": "네덜란드 3DBAG 공식 API 실측 LoD2.2 3D 도시 건축 타일 (스헤르토헨보스 외곽 북서 지구, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "european_city",
+  "asset_tier": "S",
+  "country": "NL",
+  "region": "Europe",
+  "location": "s-Hertogenbosch, Netherlands",
+  "provider": "3DBAG (TU Delft / 3D Geoinformation)",
+  "author": "3D Geoinformation Research Group, TU Delft (3DBAG)",
+  "source_url": "https://3dbag.nl/en/download",
+  "original_download_url": "https://api.3dbag.nl/collections/pand/items?bbox=147975,411325,148425,411775&limit=45",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'s-Hertogenbosch Outer Northwest District 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'s-Hertogenbosch Outer Northwest District 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "CityJSON/GLB",
+    "vertices": 881,
+    "triangles": 1272,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -215.2845,
+        0,
+        -187.2525
+      ],
+      "max": [
+        215.2845,
+        35.671,
+        187.2525
+      ],
+      "size": [
+        430.569,
+        35.671,
+        374.505
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 224,650 B (1,272 tris) -> WEB 25,296 B (1,272 tris, meshopt) / VR 26,720 B (1,272 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "3001a05acfdfa540b62bf9d48855492c3640cc9b67d9baabd528436f58616cd6",
+  "downloaded_at": "2026-12-27T14:59:35Z",
+  "verified_at": "2026-12-27T14:59:35Z",
+  "tags": [
+    "3dbag",
+    "netherlands",
+    "denbosch",
+    "city",
+    "digital-twin",
+    "cityjson",
+    "lod2",
+    "europe",
+    "cc-by",
+    "도시",
+    "건축",
+    "유럽",
+    "스헤르토헨보스"
+  ],
+  "preview_image": "assets/city_tile/nl_3dbag_denbosch_g_nw2/preview.png",
+  "turntable_image": "assets/city_tile/nl_3dbag_denbosch_g_nw2/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 19200,
+      "vertices": 881,
+      "triangles": 1272,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "564f6c9f28c876653d38571357ead1702dda1dada645ab7b9d795f2d91fe25fc",
+      "repo_file": "assets/city_tile/nl_3dbag_denbosch_g_nw2/nl_3dbag_denbosch_g_nw2_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_denbosch_g_nw2/nl_3dbag_denbosch_g_nw2_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 92636,
+      "vertices": 3816,
+      "triangles": 1272,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "00f3ef5e1205ae988910c264d88c5c95e1097afebf00bf062d26f2196cdeda4e"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 92636,
+      "vertices": 3816,
+      "triangles": 1272,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "00f3ef5e1205ae988910c264d88c5c95e1097afebf00bf062d26f2196cdeda4e"
+    },
+    "SOURCE": {
+      "format": "JSON",
+      "file_size": 224650,
+      "vertices": 881,
+      "triangles": 1272,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "3001a05acfdfa540b62bf9d48855492c3640cc9b67d9baabd528436f58616cd6"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 26720,
+      "vertices": 3816,
+      "triangles": 1272,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "b9e058edc1be589bd170e38dbed1a61f2c67aef264cdd52d56dc46a0b76d81f0",
+      "repo_file": "assets/city_tile/nl_3dbag_denbosch_g_nw2/nl_3dbag_denbosch_g_nw2_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_denbosch_g_nw2/nl_3dbag_denbosch_g_nw2_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 25296,
+      "vertices": 3816,
+      "triangles": 1272,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "3229371677a82beb92823c8488450e44d70ca79a94cbfcafa8749f6a71859874",
+      "repo_file": "assets/city_tile/nl_3dbag_denbosch_g_nw2/nl_3dbag_denbosch_g_nw2_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_denbosch_g_nw2/nl_3dbag_denbosch_g_nw2_web.glb"
+    }
+  }
+}

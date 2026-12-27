@@ -1,0 +1,156 @@
+{
+  "asset_id": "nl_3dbag_amersfoort_g_se1",
+  "name": "Amersfoort Southeast Quarter 3DBAG LoD2.2 Tile",
+  "name_ko": "네덜란드 아메르스포르트 남동 지구 3DBAG 실측 타일",
+  "description": "Real-world LoD 2.2 3D city building tile from Netherlands 3DBAG OGC Features API (Amersfoort Southeast Quarter, CC BY 4.0).",
+  "description_ko": "네덜란드 3DBAG 공식 API 실측 LoD2.2 3D 도시 건축 타일 (아메르스포르트 남동 지구, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "european_city",
+  "asset_tier": "S",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Amersfoort, Netherlands",
+  "provider": "3DBAG (TU Delft / 3D Geoinformation)",
+  "author": "3D Geoinformation Research Group, TU Delft (3DBAG)",
+  "source_url": "https://3dbag.nl/en/download",
+  "original_download_url": "https://api.3dbag.nl/collections/pand/items?bbox=155325,462425,155775,462875&limit=45",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Amersfoort Southeast Quarter 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Amersfoort Southeast Quarter 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "CityJSON/GLB",
+    "vertices": 1707,
+    "triangles": 2796,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -232.6115,
+        0,
+        -211.2755
+      ],
+      "max": [
+        232.6115,
+        13.863,
+        211.2755
+      ],
+      "size": [
+        465.223,
+        13.863,
+        422.551
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 307,269 B (2,796 tris) -> WEB 50,552 B (2,796 tris, meshopt) / VR 53,500 B (2,796 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "1041bd67cc48df89edf7ee7ece70be6079b17bfb5aa50cc3f9b6a374da655038",
+  "downloaded_at": "2026-12-27T15:00:04Z",
+  "verified_at": "2026-12-27T15:00:04Z",
+  "tags": [
+    "3dbag",
+    "netherlands",
+    "amersfoort",
+    "city",
+    "digital-twin",
+    "cityjson",
+    "lod2",
+    "europe",
+    "cc-by",
+    "도시",
+    "건축",
+    "유럽",
+    "아메르스포르트"
+  ],
+  "preview_image": "assets/city_tile/nl_3dbag_amersfoort_g_se1/preview.png",
+  "turntable_image": "assets/city_tile/nl_3dbag_amersfoort_g_se1/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 28536,
+      "vertices": 1295,
+      "triangles": 2000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "8d614921c1e1b46999eff56f1471f1a0f145ec7812b4d28e6d9788a51a14c966",
+      "repo_file": "assets/city_tile/nl_3dbag_amersfoort_g_se1/nl_3dbag_amersfoort_g_se1_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_amersfoort_g_se1/nl_3dbag_amersfoort_g_se1_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 202364,
+      "vertices": 8388,
+      "triangles": 2796,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b73cd5465c09a61621812744ec7b2d64e90a06ebb043b544947fba1b60dc0f67"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 202364,
+      "vertices": 8388,
+      "triangles": 2796,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b73cd5465c09a61621812744ec7b2d64e90a06ebb043b544947fba1b60dc0f67"
+    },
+    "SOURCE": {
+      "format": "JSON",
+      "file_size": 307269,
+      "vertices": 1707,
+      "triangles": 2796,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "1041bd67cc48df89edf7ee7ece70be6079b17bfb5aa50cc3f9b6a374da655038"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 53500,
+      "vertices": 8388,
+      "triangles": 2796,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "ee388420429911d7794ff9008e02f566cd48769fa6996039dd3b0649a8b3abc7",
+      "repo_file": "assets/city_tile/nl_3dbag_amersfoort_g_se1/nl_3dbag_amersfoort_g_se1_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_amersfoort_g_se1/nl_3dbag_amersfoort_g_se1_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 50552,
+      "vertices": 8388,
+      "triangles": 2796,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "0225c3cd2675186c81f9f509c1032f8de122a01791f5d53dd633014b1fc7c605",
+      "repo_file": "assets/city_tile/nl_3dbag_amersfoort_g_se1/nl_3dbag_amersfoort_g_se1_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_amersfoort_g_se1/nl_3dbag_amersfoort_g_se1_web.glb"
+    }
+  }
+}

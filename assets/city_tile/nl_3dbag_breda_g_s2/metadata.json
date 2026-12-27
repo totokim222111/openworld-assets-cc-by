@@ -1,0 +1,156 @@
+{
+  "asset_id": "nl_3dbag_breda_g_s2",
+  "name": "Breda Outer South District 3DBAG LoD2.2 Tile",
+  "name_ko": "네덜란드 브레다 외곽 남부 지구 3DBAG 실측 타일",
+  "description": "Real-world LoD 2.2 3D city building tile from Netherlands 3DBAG OGC Features API (Breda Outer South District, CC BY 4.0).",
+  "description_ko": "네덜란드 3DBAG 공식 API 실측 LoD2.2 3D 도시 건축 타일 (브레다 외곽 남부 지구, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "european_city",
+  "asset_tier": "S",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Breda, Netherlands",
+  "provider": "3DBAG (TU Delft / 3D Geoinformation)",
+  "author": "3D Geoinformation Research Group, TU Delft (3DBAG)",
+  "source_url": "https://3dbag.nl/en/download",
+  "original_download_url": "https://api.3dbag.nl/collections/pand/items?bbox=112475,398775,112925,399225&limit=45",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Breda Outer South District 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Breda Outer South District 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "CityJSON/GLB",
+    "vertices": 2140,
+    "triangles": 3594,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -234.164,
+        0,
+        -229.7555
+      ],
+      "max": [
+        234.164,
+        17.377,
+        229.7555
+      ],
+      "size": [
+        468.328,
+        17.377,
+        459.511
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 334,107 B (3,594 tris) -> WEB 64,616 B (3,594 tris, meshopt) / VR 68,368 B (3,594 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "830eb367bf0ee014bf587911eecbbe24a8ca5451acedbc5116b2c1d467f67b29",
+  "downloaded_at": "2026-12-27T14:55:01Z",
+  "verified_at": "2026-12-27T14:55:01Z",
+  "tags": [
+    "3dbag",
+    "netherlands",
+    "breda",
+    "city",
+    "digital-twin",
+    "cityjson",
+    "lod2",
+    "europe",
+    "cc-by",
+    "도시",
+    "건축",
+    "유럽",
+    "브레다"
+  ],
+  "preview_image": "assets/city_tile/nl_3dbag_breda_g_s2/preview.png",
+  "turntable_image": "assets/city_tile/nl_3dbag_breda_g_s2/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 28404,
+      "vertices": 1284,
+      "triangles": 2000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "c0e7d5451db814a7f8615772e09b018baee0351315964e9664612478d8703b7c",
+      "repo_file": "assets/city_tile/nl_3dbag_breda_g_s2/nl_3dbag_breda_g_s2_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_breda_g_s2/nl_3dbag_breda_g_s2_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 259820,
+      "vertices": 10782,
+      "triangles": 3594,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "dc02d2e420d185d5448cf4ae93ffd6e353c60cbcdd6497667eda8ee79b9637d3"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 259820,
+      "vertices": 10782,
+      "triangles": 3594,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "dc02d2e420d185d5448cf4ae93ffd6e353c60cbcdd6497667eda8ee79b9637d3"
+    },
+    "SOURCE": {
+      "format": "JSON",
+      "file_size": 334107,
+      "vertices": 2140,
+      "triangles": 3594,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "830eb367bf0ee014bf587911eecbbe24a8ca5451acedbc5116b2c1d467f67b29"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 68368,
+      "vertices": 10782,
+      "triangles": 3594,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "62e63a2341be39ddd60a54a43f423259275883603c77940b8688ef233e4c20f0",
+      "repo_file": "assets/city_tile/nl_3dbag_breda_g_s2/nl_3dbag_breda_g_s2_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_breda_g_s2/nl_3dbag_breda_g_s2_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 64616,
+      "vertices": 10782,
+      "triangles": 3594,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "28141dcebbbad1fea2f5553a2330f2710b49b9dd5f12c2fd231a4d934e95e1c2",
+      "repo_file": "assets/city_tile/nl_3dbag_breda_g_s2/nl_3dbag_breda_g_s2_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_breda_g_s2/nl_3dbag_breda_g_s2_web.glb"
+    }
+  }
+}

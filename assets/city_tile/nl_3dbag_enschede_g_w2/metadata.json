@@ -1,0 +1,156 @@
+{
+  "asset_id": "nl_3dbag_enschede_g_w2",
+  "name": "Enschede Outer West District 3DBAG LoD2.2 Tile",
+  "name_ko": "네덜란드 엔스헤데 외곽 서부 지구 3DBAG 실측 타일",
+  "description": "Real-world LoD 2.2 3D city building tile from Netherlands 3DBAG OGC Features API (Enschede Outer West District, CC BY 4.0).",
+  "description_ko": "네덜란드 3DBAG 공식 API 실측 LoD2.2 3D 도시 건축 타일 (엔스헤데 외곽 서부 지구, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "european_city",
+  "asset_tier": "S",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Enschede, Netherlands",
+  "provider": "3DBAG (TU Delft / 3D Geoinformation)",
+  "author": "3D Geoinformation Research Group, TU Delft (3DBAG)",
+  "source_url": "https://3dbag.nl/en/download",
+  "original_download_url": "https://api.3dbag.nl/collections/pand/items?bbox=256475,471075,256925,471525&limit=45",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Enschede Outer West District 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Enschede Outer West District 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "CityJSON/GLB",
+    "vertices": 3092,
+    "triangles": 5164,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -247.8195,
+        0,
+        -250.339
+      ],
+      "max": [
+        247.8195,
+        58.797,
+        250.339
+      ],
+      "size": [
+        495.639,
+        58.797,
+        500.678
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 424,097 B (5,164 tris) -> WEB 91,552 B (5,164 tris, meshopt) / VR 96,868 B (5,164 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "883569cb49e7c803253190158f57c968f0b86e3a0a82cb630787bda3c512f15b",
+  "downloaded_at": "2026-12-27T15:16:59Z",
+  "verified_at": "2026-12-27T15:16:59Z",
+  "tags": [
+    "3dbag",
+    "netherlands",
+    "enschede",
+    "city",
+    "digital-twin",
+    "cityjson",
+    "lod2",
+    "europe",
+    "cc-by",
+    "도시",
+    "건축",
+    "유럽",
+    "엔스헤데"
+  ],
+  "preview_image": "assets/city_tile/nl_3dbag_enschede_g_w2/preview.png",
+  "turntable_image": "assets/city_tile/nl_3dbag_enschede_g_w2/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 28860,
+      "vertices": 1322,
+      "triangles": 1999,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "e360a2f62743ac7f2f7aa326d51a7608eb287ab37dcca17883114cea490d88a9",
+      "repo_file": "assets/city_tile/nl_3dbag_enschede_g_w2/nl_3dbag_enschede_g_w2_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_enschede_g_w2/nl_3dbag_enschede_g_w2_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 372868,
+      "vertices": 15492,
+      "triangles": 5164,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "0200f6c2778d496304eaf74539f3ef851d89d561f41c44c7d08ffc6ef6c13bf9"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 372868,
+      "vertices": 15492,
+      "triangles": 5164,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "0200f6c2778d496304eaf74539f3ef851d89d561f41c44c7d08ffc6ef6c13bf9"
+    },
+    "SOURCE": {
+      "format": "JSON",
+      "file_size": 424097,
+      "vertices": 3092,
+      "triangles": 5164,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "883569cb49e7c803253190158f57c968f0b86e3a0a82cb630787bda3c512f15b"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 96868,
+      "vertices": 15492,
+      "triangles": 5164,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "cc536bb7327c56d88f2601429771dff9629e7e71ed26eb7039679b53eca3da69",
+      "repo_file": "assets/city_tile/nl_3dbag_enschede_g_w2/nl_3dbag_enschede_g_w2_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_enschede_g_w2/nl_3dbag_enschede_g_w2_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 91552,
+      "vertices": 15492,
+      "triangles": 5164,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "249d47628e2583c520437216268a63075a88e323d5abef4a77cfec3f1bc01ad6",
+      "repo_file": "assets/city_tile/nl_3dbag_enschede_g_w2/nl_3dbag_enschede_g_w2_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_enschede_g_w2/nl_3dbag_enschede_g_w2_web.glb"
+    }
+  }
+}

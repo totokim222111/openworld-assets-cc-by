@@ -1,0 +1,156 @@
+{
+  "asset_id": "nl_3dbag_assen_g_ne2",
+  "name": "Assen Outer Northeast District 3DBAG LoD2.2 Tile",
+  "name_ko": "네덜란드 아선 외곽 북동 지구 3DBAG 실측 타일",
+  "description": "Real-world LoD 2.2 3D city building tile from Netherlands 3DBAG OGC Features API (Assen Outer Northeast District, CC BY 4.0).",
+  "description_ko": "네덜란드 3DBAG 공식 API 실측 LoD2.2 3D 도시 건축 타일 (아선 외곽 북동 지구, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "european_city",
+  "asset_tier": "S",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Assen, Netherlands",
+  "provider": "3DBAG (TU Delft / 3D Geoinformation)",
+  "author": "3D Geoinformation Research Group, TU Delft (3DBAG)",
+  "source_url": "https://3dbag.nl/en/download",
+  "original_download_url": "https://api.3dbag.nl/collections/pand/items?bbox=234575,557225,235025,557675&limit=45",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Assen Outer Northeast District 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Assen Outer Northeast District 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "CityJSON/GLB",
+    "vertices": 2014,
+    "triangles": 3348,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -238.7085,
+        0,
+        -226.741
+      ],
+      "max": [
+        238.7085,
+        38.888,
+        226.741
+      ],
+      "size": [
+        477.417,
+        38.888,
+        453.482
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 330,534 B (3,348 tris) -> WEB 61,484 B (3,348 tris, meshopt) / VR 64,988 B (3,348 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "e6eb24d6d80689da7a0fa5427b2649ec21dd519757bf34ef5dce236dd31ef9fa",
+  "downloaded_at": "2026-12-27T15:23:53Z",
+  "verified_at": "2026-12-27T15:23:53Z",
+  "tags": [
+    "3dbag",
+    "netherlands",
+    "assen",
+    "city",
+    "digital-twin",
+    "cityjson",
+    "lod2",
+    "europe",
+    "cc-by",
+    "도시",
+    "건축",
+    "유럽",
+    "아선"
+  ],
+  "preview_image": "assets/city_tile/nl_3dbag_assen_g_ne2/preview.png",
+  "turntable_image": "assets/city_tile/nl_3dbag_assen_g_ne2/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 28076,
+      "vertices": 1256,
+      "triangles": 2000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "13d78f281fe74f01d85c9351a32ce47d8b2290565b97c9e5f78d3b89da8a4d94",
+      "repo_file": "assets/city_tile/nl_3dbag_assen_g_ne2/nl_3dbag_assen_g_ne2_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_assen_g_ne2/nl_3dbag_assen_g_ne2_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 242116,
+      "vertices": 10044,
+      "triangles": 3348,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "5c95200b0761973b63bd0a412ae160c9029f9cf9424670c3fb9054b01949715e"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 242116,
+      "vertices": 10044,
+      "triangles": 3348,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "5c95200b0761973b63bd0a412ae160c9029f9cf9424670c3fb9054b01949715e"
+    },
+    "SOURCE": {
+      "format": "JSON",
+      "file_size": 330534,
+      "vertices": 2014,
+      "triangles": 3348,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "e6eb24d6d80689da7a0fa5427b2649ec21dd519757bf34ef5dce236dd31ef9fa"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 64988,
+      "vertices": 10044,
+      "triangles": 3348,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "5099f6c7477e0147ea286c62567d84fb57517b5dbffdbe028bc9d368e4b6953a",
+      "repo_file": "assets/city_tile/nl_3dbag_assen_g_ne2/nl_3dbag_assen_g_ne2_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_assen_g_ne2/nl_3dbag_assen_g_ne2_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 61484,
+      "vertices": 10044,
+      "triangles": 3348,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "3b0975835c0e39f65ba0ea12597d127f07853babb0a0ec6dad7c212999963bb2",
+      "repo_file": "assets/city_tile/nl_3dbag_assen_g_ne2/nl_3dbag_assen_g_ne2_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_assen_g_ne2/nl_3dbag_assen_g_ne2_web.glb"
+    }
+  }
+}

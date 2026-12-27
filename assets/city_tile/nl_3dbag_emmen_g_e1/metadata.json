@@ -1,0 +1,156 @@
+{
+  "asset_id": "nl_3dbag_emmen_g_e1",
+  "name": "Emmen East Quarter 3DBAG LoD2.2 Tile",
+  "name_ko": "네덜란드 에먼 동부 지구 3DBAG 실측 타일",
+  "description": "Real-world LoD 2.2 3D city building tile from Netherlands 3DBAG OGC Features API (Emmen East Quarter, CC BY 4.0).",
+  "description_ko": "네덜란드 3DBAG 공식 API 실측 LoD2.2 3D 도시 건축 타일 (에먼 동부 지구, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "european_city",
+  "asset_tier": "S",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Emmen, Netherlands",
+  "provider": "3DBAG (TU Delft / 3D Geoinformation)",
+  "author": "3D Geoinformation Research Group, TU Delft (3DBAG)",
+  "source_url": "https://3dbag.nl/en/download",
+  "original_download_url": "https://api.3dbag.nl/collections/pand/items?bbox=256225,533575,256675,534025&limit=45",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Emmen East Quarter 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Emmen East Quarter 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "CityJSON/GLB",
+    "vertices": 7554,
+    "triangles": 12976,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -378.545,
+        0,
+        -266.846
+      ],
+      "max": [
+        378.545,
+        64.931,
+        266.846
+      ],
+      "size": [
+        757.09,
+        64.931,
+        533.692
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 816,556 B (12,976 tris) -> WEB 210,480 B (12,976 tris, meshopt) / VR 223,608 B (12,976 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "63ce4eec77a4a19c51264b37979d8b52900accf1acb0d4c5e17c50863c759db8",
+  "downloaded_at": "2026-12-27T15:24:08Z",
+  "verified_at": "2026-12-27T15:24:08Z",
+  "tags": [
+    "3dbag",
+    "netherlands",
+    "emmen",
+    "city",
+    "digital-twin",
+    "cityjson",
+    "lod2",
+    "europe",
+    "cc-by",
+    "도시",
+    "건축",
+    "유럽",
+    "에먼"
+  ],
+  "preview_image": "assets/city_tile/nl_3dbag_emmen_g_e1/preview.png",
+  "turntable_image": "assets/city_tile/nl_3dbag_emmen_g_e1/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 28488,
+      "vertices": 1291,
+      "triangles": 2000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b826664cf5d649635aecfc555f5bd5a818fffd9cc019348a561099f9f42f2be8",
+      "repo_file": "assets/city_tile/nl_3dbag_emmen_g_e1/nl_3dbag_emmen_g_e1_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_emmen_g_e1/nl_3dbag_emmen_g_e1_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 935328,
+      "vertices": 38928,
+      "triangles": 12976,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "54b857f684bebc3fea9010bcf0ecb419bb425e4ad41c574d016aaa7d7a983cac"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 935328,
+      "vertices": 38928,
+      "triangles": 12976,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "54b857f684bebc3fea9010bcf0ecb419bb425e4ad41c574d016aaa7d7a983cac"
+    },
+    "SOURCE": {
+      "format": "JSON",
+      "file_size": 816556,
+      "vertices": 7554,
+      "triangles": 12976,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "63ce4eec77a4a19c51264b37979d8b52900accf1acb0d4c5e17c50863c759db8"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 223608,
+      "vertices": 38928,
+      "triangles": 12976,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "351bc3f4585e5a6337f90362f34cc41fb045bf5f03a2e6b57012272192c79392",
+      "repo_file": "assets/city_tile/nl_3dbag_emmen_g_e1/nl_3dbag_emmen_g_e1_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_emmen_g_e1/nl_3dbag_emmen_g_e1_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 210480,
+      "vertices": 38928,
+      "triangles": 12976,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "7407a44e9a2862efaaebde76575e5fc2b65467d496d98101ef34975093cfb775",
+      "repo_file": "assets/city_tile/nl_3dbag_emmen_g_e1/nl_3dbag_emmen_g_e1_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_emmen_g_e1/nl_3dbag_emmen_g_e1_web.glb"
+    }
+  }
+}

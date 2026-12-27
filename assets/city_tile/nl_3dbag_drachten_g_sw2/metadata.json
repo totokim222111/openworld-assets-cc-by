@@ -1,0 +1,156 @@
+{
+  "asset_id": "nl_3dbag_drachten_g_sw2",
+  "name": "Drachten Outer Southwest District 3DBAG LoD2.2 Tile",
+  "name_ko": "네덜란드 드라흐턴 외곽 남서 지구 3DBAG 실측 타일",
+  "description": "Real-world LoD 2.2 3D city building tile from Netherlands 3DBAG OGC Features API (Drachten Outer Southwest District, CC BY 4.0).",
+  "description_ko": "네덜란드 3DBAG 공식 API 실측 LoD2.2 3D 도시 건축 타일 (드라흐턴 외곽 남서 지구, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "european_city",
+  "asset_tier": "S",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Drachten, Netherlands",
+  "provider": "3DBAG (TU Delft / 3D Geoinformation)",
+  "author": "3D Geoinformation Research Group, TU Delft (3DBAG)",
+  "source_url": "https://3dbag.nl/en/download",
+  "original_download_url": "https://api.3dbag.nl/collections/pand/items?bbox=201475,568625,201925,569075&limit=45",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Drachten Outer Southwest District 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Drachten Outer Southwest District 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "CityJSON/GLB",
+    "vertices": 1810,
+    "triangles": 3015,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -190.748,
+        0,
+        -139.2095
+      ],
+      "max": [
+        190.748,
+        10.788,
+        139.2095
+      ],
+      "size": [
+        381.496,
+        10.788,
+        278.419
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 316,091 B (3,015 tris) -> WEB 54,892 B (3,015 tris, meshopt) / VR 58,056 B (3,015 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "dbb371206ba549538543a3c93a2541e03f0182ff43ea6b1a774248df153af547",
+  "downloaded_at": "2026-12-27T15:27:50Z",
+  "verified_at": "2026-12-27T15:27:50Z",
+  "tags": [
+    "3dbag",
+    "netherlands",
+    "drachten",
+    "city",
+    "digital-twin",
+    "cityjson",
+    "lod2",
+    "europe",
+    "cc-by",
+    "도시",
+    "건축",
+    "유럽",
+    "드라흐턴"
+  ],
+  "preview_image": "assets/city_tile/nl_3dbag_drachten_g_sw2/preview.png",
+  "turntable_image": "assets/city_tile/nl_3dbag_drachten_g_sw2/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 28272,
+      "vertices": 1273,
+      "triangles": 1999,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b82a27571c8f3df15b953075796784fe2605e0bf093c56455176c30bf88a45c7",
+      "repo_file": "assets/city_tile/nl_3dbag_drachten_g_sw2/nl_3dbag_drachten_g_sw2_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_drachten_g_sw2/nl_3dbag_drachten_g_sw2_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 218136,
+      "vertices": 9045,
+      "triangles": 3015,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b0d3004e92aa584e7cf8ba7d35204bd9d62a24b9545cfc22472dbde97f48ff7b"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 218136,
+      "vertices": 9045,
+      "triangles": 3015,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b0d3004e92aa584e7cf8ba7d35204bd9d62a24b9545cfc22472dbde97f48ff7b"
+    },
+    "SOURCE": {
+      "format": "JSON",
+      "file_size": 316091,
+      "vertices": 1810,
+      "triangles": 3015,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "dbb371206ba549538543a3c93a2541e03f0182ff43ea6b1a774248df153af547"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 58056,
+      "vertices": 9045,
+      "triangles": 3015,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "408a3b7fbdc7fdae772064f84efdbebe67b16c22500ff2b8ec7626df421201f9",
+      "repo_file": "assets/city_tile/nl_3dbag_drachten_g_sw2/nl_3dbag_drachten_g_sw2_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_drachten_g_sw2/nl_3dbag_drachten_g_sw2_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 54892,
+      "vertices": 9045,
+      "triangles": 3015,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "d66bc1b25c4e3dc00f2ead7c5a3c3feba797d8005a74013708c9a6a2121211e1",
+      "repo_file": "assets/city_tile/nl_3dbag_drachten_g_sw2/nl_3dbag_drachten_g_sw2_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_drachten_g_sw2/nl_3dbag_drachten_g_sw2_web.glb"
+    }
+  }
+}

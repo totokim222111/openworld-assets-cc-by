@@ -1,0 +1,156 @@
+{
+  "asset_id": "nl_3dbag_doetinchem_g_nw2",
+  "name": "Doetinchem Outer Northwest District 3DBAG LoD2.2 Tile",
+  "name_ko": "네덜란드 두틴험 외곽 북서 지구 3DBAG 실측 타일",
+  "description": "Real-world LoD 2.2 3D city building tile from Netherlands 3DBAG OGC Features API (Doetinchem Outer Northwest District, CC BY 4.0).",
+  "description_ko": "네덜란드 3DBAG 공식 API 실측 LoD2.2 3D 도시 건축 타일 (두틴험 외곽 북서 지구, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "european_city",
+  "asset_tier": "S",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Doetinchem, Netherlands",
+  "provider": "3DBAG (TU Delft / 3D Geoinformation)",
+  "author": "3D Geoinformation Research Group, TU Delft (3DBAG)",
+  "source_url": "https://3dbag.nl/en/download",
+  "original_download_url": "https://api.3dbag.nl/collections/pand/items?bbox=215675,442425,216125,442875&limit=45",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Doetinchem Outer Northwest District 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Doetinchem Outer Northwest District 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "CityJSON/GLB",
+    "vertices": 2953,
+    "triangles": 5161,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -270.705,
+        0,
+        -256.6325
+      ],
+      "max": [
+        270.705,
+        36.347,
+        256.6325
+      ],
+      "size": [
+        541.41,
+        36.347,
+        513.265
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 422,622 B (5,161 tris) -> WEB 91,792 B (5,161 tris, meshopt) / VR 97,104 B (5,161 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "114a3ab1617500c69b779dd51848cd2f3654af82b9cb21b605bf3ec77a5ca73e",
+  "downloaded_at": "2026-12-27T15:43:43Z",
+  "verified_at": "2026-12-27T15:43:43Z",
+  "tags": [
+    "3dbag",
+    "netherlands",
+    "doetinchem",
+    "city",
+    "digital-twin",
+    "cityjson",
+    "lod2",
+    "europe",
+    "cc-by",
+    "도시",
+    "건축",
+    "유럽",
+    "두틴험"
+  ],
+  "preview_image": "assets/city_tile/nl_3dbag_doetinchem_g_nw2/preview.png",
+  "turntable_image": "assets/city_tile/nl_3dbag_doetinchem_g_nw2/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 28044,
+      "vertices": 1257,
+      "triangles": 1994,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "4138cf200a858679b24eeac5d07d98d547ab92d6939cf03b1d718e7625c87e01",
+      "repo_file": "assets/city_tile/nl_3dbag_doetinchem_g_nw2/nl_3dbag_doetinchem_g_nw2_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_doetinchem_g_nw2/nl_3dbag_doetinchem_g_nw2_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 372648,
+      "vertices": 15483,
+      "triangles": 5161,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "32a7b77ccf6bd5f53079795639399001fde9de4be7e9043eeff4a2d8db77bb05"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 372648,
+      "vertices": 15483,
+      "triangles": 5161,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "32a7b77ccf6bd5f53079795639399001fde9de4be7e9043eeff4a2d8db77bb05"
+    },
+    "SOURCE": {
+      "format": "JSON",
+      "file_size": 422622,
+      "vertices": 2953,
+      "triangles": 5161,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "114a3ab1617500c69b779dd51848cd2f3654af82b9cb21b605bf3ec77a5ca73e"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 97104,
+      "vertices": 15483,
+      "triangles": 5161,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "425ef4ad8f0fcde03173c34e146ab2ecde3a8dd8dba72c6075cd7f78f2e1cdd5",
+      "repo_file": "assets/city_tile/nl_3dbag_doetinchem_g_nw2/nl_3dbag_doetinchem_g_nw2_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_doetinchem_g_nw2/nl_3dbag_doetinchem_g_nw2_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 91792,
+      "vertices": 15483,
+      "triangles": 5161,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "3458e477511870b737d79c6a29b72d886b3a17abaa9c353061b3621e125ca6b0",
+      "repo_file": "assets/city_tile/nl_3dbag_doetinchem_g_nw2/nl_3dbag_doetinchem_g_nw2_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_doetinchem_g_nw2/nl_3dbag_doetinchem_g_nw2_web.glb"
+    }
+  }
+}

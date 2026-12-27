@@ -1,0 +1,156 @@
+{
+  "asset_id": "nl_3dbag_amersfoort_g_ne2",
+  "name": "Amersfoort Outer Northeast District 3DBAG LoD2.2 Tile",
+  "name_ko": "네덜란드 아메르스포르트 외곽 북동 지구 3DBAG 실측 타일",
+  "description": "Real-world LoD 2.2 3D city building tile from Netherlands 3DBAG OGC Features API (Amersfoort Outer Northeast District, CC BY 4.0).",
+  "description_ko": "네덜란드 3DBAG 공식 API 실측 LoD2.2 3D 도시 건축 타일 (아메르스포르트 외곽 북동 지구, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "european_city",
+  "asset_tier": "S",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Amersfoort, Netherlands",
+  "provider": "3DBAG (TU Delft / 3D Geoinformation)",
+  "author": "3D Geoinformation Research Group, TU Delft (3DBAG)",
+  "source_url": "https://3dbag.nl/en/download",
+  "original_download_url": "https://api.3dbag.nl/collections/pand/items?bbox=155875,463525,156325,463975&limit=45",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Amersfoort Outer Northeast District 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Amersfoort Outer Northeast District 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "CityJSON/GLB",
+    "vertices": 1518,
+    "triangles": 2415,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -251.846,
+        0,
+        -221.294
+      ],
+      "max": [
+        251.846,
+        16.355,
+        221.294
+      ],
+      "size": [
+        503.692,
+        16.355,
+        442.588
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 288,447 B (2,415 tris) -> WEB 44,544 B (2,415 tris, meshopt) / VR 47,108 B (2,415 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "e7e0c99b764728fbeef40927b80bfeb122f04c4c3c07034f76380f95913b31de",
+  "downloaded_at": "2026-12-27T15:00:22Z",
+  "verified_at": "2026-12-27T15:00:22Z",
+  "tags": [
+    "3dbag",
+    "netherlands",
+    "amersfoort",
+    "city",
+    "digital-twin",
+    "cityjson",
+    "lod2",
+    "europe",
+    "cc-by",
+    "도시",
+    "건축",
+    "유럽",
+    "아메르스포르트"
+  ],
+  "preview_image": "assets/city_tile/nl_3dbag_amersfoort_g_ne2/preview.png",
+  "turntable_image": "assets/city_tile/nl_3dbag_amersfoort_g_ne2/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 28468,
+      "vertices": 1290,
+      "triangles": 1999,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b3cb20461ef882cd813a7e79b9268561f0fc1774ff7c82b13e19dd5f4c7d9bd2",
+      "repo_file": "assets/city_tile/nl_3dbag_amersfoort_g_ne2/nl_3dbag_amersfoort_g_ne2_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_amersfoort_g_ne2/nl_3dbag_amersfoort_g_ne2_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 174928,
+      "vertices": 7245,
+      "triangles": 2415,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "4ddeee6fcd4c03e35134d73c8788b27d3870a9c3d8205d3e72ef0a4135632d02"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 174928,
+      "vertices": 7245,
+      "triangles": 2415,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "4ddeee6fcd4c03e35134d73c8788b27d3870a9c3d8205d3e72ef0a4135632d02"
+    },
+    "SOURCE": {
+      "format": "JSON",
+      "file_size": 288447,
+      "vertices": 1518,
+      "triangles": 2415,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "e7e0c99b764728fbeef40927b80bfeb122f04c4c3c07034f76380f95913b31de"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 47108,
+      "vertices": 7245,
+      "triangles": 2415,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "b09379eb2e4ae33601cc5e4c60280b1c8ff3f9dbd6fed0f01821fd5a0a649f89",
+      "repo_file": "assets/city_tile/nl_3dbag_amersfoort_g_ne2/nl_3dbag_amersfoort_g_ne2_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_amersfoort_g_ne2/nl_3dbag_amersfoort_g_ne2_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 44544,
+      "vertices": 7245,
+      "triangles": 2415,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "a475025007f863005b339272f79ee7e037b100089cb30279f20fddfaa7a39ebf",
+      "repo_file": "assets/city_tile/nl_3dbag_amersfoort_g_ne2/nl_3dbag_amersfoort_g_ne2_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_amersfoort_g_ne2/nl_3dbag_amersfoort_g_ne2_web.glb"
+    }
+  }
+}

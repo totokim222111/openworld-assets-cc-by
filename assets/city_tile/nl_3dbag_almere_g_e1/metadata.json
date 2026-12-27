@@ -1,0 +1,156 @@
+{
+  "asset_id": "nl_3dbag_almere_g_e1",
+  "name": "Almere East Quarter 3DBAG LoD2.2 Tile",
+  "name_ko": "네덜란드 알메러 동부 지구 3DBAG 실측 타일",
+  "description": "Real-world LoD 2.2 3D city building tile from Netherlands 3DBAG OGC Features API (Almere East Quarter, CC BY 4.0).",
+  "description_ko": "네덜란드 3DBAG 공식 API 실측 LoD2.2 3D 도시 건축 타일 (알메러 동부 지구, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "european_city",
+  "asset_tier": "S",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Almere, Netherlands",
+  "provider": "3DBAG (TU Delft / 3D Geoinformation)",
+  "author": "3D Geoinformation Research Group, TU Delft (3DBAG)",
+  "source_url": "https://3dbag.nl/en/download",
+  "original_download_url": "https://api.3dbag.nl/collections/pand/items?bbox=144025,486875,144475,487325&limit=45",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Almere East Quarter 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Almere East Quarter 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "CityJSON/GLB",
+    "vertices": 1502,
+    "triangles": 2473,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -223.5115,
+        0,
+        -87.691
+      ],
+      "max": [
+        223.5115,
+        20.285,
+        87.691
+      ],
+      "size": [
+        447.023,
+        20.285,
+        175.382
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 280,000 B (2,473 tris) -> WEB 45,132 B (2,473 tris, meshopt) / VR 47,756 B (2,473 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "7597f6a231e88f2344ca3d5fd973862c2184bdab0f35f3a50fa8e6052b36784d",
+  "downloaded_at": "2026-12-27T15:18:36Z",
+  "verified_at": "2026-12-27T15:18:36Z",
+  "tags": [
+    "3dbag",
+    "netherlands",
+    "almere",
+    "city",
+    "digital-twin",
+    "cityjson",
+    "lod2",
+    "europe",
+    "cc-by",
+    "도시",
+    "건축",
+    "유럽",
+    "알메러"
+  ],
+  "preview_image": "assets/city_tile/nl_3dbag_almere_g_e1/preview.png",
+  "turntable_image": "assets/city_tile/nl_3dbag_almere_g_e1/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 27900,
+      "vertices": 1242,
+      "triangles": 1999,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "084eee6d117ff370570c0f0eaa87d8985a071278d4411a38fb33585d1f43bd2f",
+      "repo_file": "assets/city_tile/nl_3dbag_almere_g_e1/nl_3dbag_almere_g_e1_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_almere_g_e1/nl_3dbag_almere_g_e1_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 179112,
+      "vertices": 7419,
+      "triangles": 2473,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b236be7410229ae978fbd8f7f5133b7694e3a777a744029a4e3d8213cafe5899"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 179112,
+      "vertices": 7419,
+      "triangles": 2473,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b236be7410229ae978fbd8f7f5133b7694e3a777a744029a4e3d8213cafe5899"
+    },
+    "SOURCE": {
+      "format": "JSON",
+      "file_size": 280000,
+      "vertices": 1502,
+      "triangles": 2473,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "7597f6a231e88f2344ca3d5fd973862c2184bdab0f35f3a50fa8e6052b36784d"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 47756,
+      "vertices": 7419,
+      "triangles": 2473,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "266a0934d1b9d8b33b581cd4299b36949c8545e6ba82865d3ae9165c026469c5",
+      "repo_file": "assets/city_tile/nl_3dbag_almere_g_e1/nl_3dbag_almere_g_e1_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_almere_g_e1/nl_3dbag_almere_g_e1_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 45132,
+      "vertices": 7419,
+      "triangles": 2473,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "c5058aedb5f5e0be941d147a5dd193021d1874c08631e317ac7e1058b5033962",
+      "repo_file": "assets/city_tile/nl_3dbag_almere_g_e1/nl_3dbag_almere_g_e1_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_almere_g_e1/nl_3dbag_almere_g_e1_web.glb"
+    }
+  }
+}

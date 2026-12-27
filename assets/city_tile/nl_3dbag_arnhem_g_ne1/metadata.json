@@ -1,0 +1,156 @@
+{
+  "asset_id": "nl_3dbag_arnhem_g_ne1",
+  "name": "Arnhem Northeast Quarter 3DBAG LoD2.2 Tile",
+  "name_ko": "네덜란드 아른험 북동 지구 3DBAG 실측 타일",
+  "description": "Real-world LoD 2.2 3D city building tile from Netherlands 3DBAG OGC Features API (Arnhem Northeast Quarter, CC BY 4.0).",
+  "description_ko": "네덜란드 3DBAG 공식 API 실측 LoD2.2 3D 도시 건축 타일 (아른험 북동 지구, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "european_city",
+  "asset_tier": "S",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Arnhem, Netherlands",
+  "provider": "3DBAG (TU Delft / 3D Geoinformation)",
+  "author": "3D Geoinformation Research Group, TU Delft (3DBAG)",
+  "source_url": "https://3dbag.nl/en/download",
+  "original_download_url": "https://api.3dbag.nl/collections/pand/items?bbox=191125,443925,191575,444375&limit=45",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Arnhem Northeast Quarter 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Arnhem Northeast Quarter 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "CityJSON/GLB",
+    "vertices": 2323,
+    "triangles": 4039,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -208.9015,
+        0,
+        -228.4845
+      ],
+      "max": [
+        208.9015,
+        38.841,
+        228.4845
+      ],
+      "size": [
+        417.803,
+        38.841,
+        456.969
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 373,432 B (4,039 tris) -> WEB 74,308 B (4,039 tris, meshopt) / VR 78,500 B (4,039 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "7fe9a0e45ab0f02feb2acbaac0d109fe7822b1e71f716ec9330d1d34e005af83",
+  "downloaded_at": "2026-12-27T14:56:37Z",
+  "verified_at": "2026-12-27T14:56:37Z",
+  "tags": [
+    "3dbag",
+    "netherlands",
+    "arnhem",
+    "city",
+    "digital-twin",
+    "cityjson",
+    "lod2",
+    "europe",
+    "cc-by",
+    "도시",
+    "건축",
+    "유럽",
+    "아른험"
+  ],
+  "preview_image": "assets/city_tile/nl_3dbag_arnhem_g_ne1/preview.png",
+  "turntable_image": "assets/city_tile/nl_3dbag_arnhem_g_ne1/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 28044,
+      "vertices": 1254,
+      "triangles": 1999,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "6a97e8841135200034281d97d9ca952a65e88d463980d5f7179d15ae41a4bc61",
+      "repo_file": "assets/city_tile/nl_3dbag_arnhem_g_ne1/nl_3dbag_arnhem_g_ne1_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_arnhem_g_ne1/nl_3dbag_arnhem_g_ne1_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 291864,
+      "vertices": 12117,
+      "triangles": 4039,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "23903c09b2763c91e778a5eb28ed47949ae5a5b3db1ef267debd6915b991eb8f"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 291864,
+      "vertices": 12117,
+      "triangles": 4039,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "23903c09b2763c91e778a5eb28ed47949ae5a5b3db1ef267debd6915b991eb8f"
+    },
+    "SOURCE": {
+      "format": "JSON",
+      "file_size": 373432,
+      "vertices": 2323,
+      "triangles": 4039,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "7fe9a0e45ab0f02feb2acbaac0d109fe7822b1e71f716ec9330d1d34e005af83"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 78500,
+      "vertices": 12117,
+      "triangles": 4039,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "0d1e35d16b3ef6a23b02b90f5d26a45b7f9b4e8a1ad13aff91beba32993eee2b",
+      "repo_file": "assets/city_tile/nl_3dbag_arnhem_g_ne1/nl_3dbag_arnhem_g_ne1_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_arnhem_g_ne1/nl_3dbag_arnhem_g_ne1_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 74308,
+      "vertices": 12117,
+      "triangles": 4039,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "ae40675476ed2b0b334961f0e9c422ceee13ac294e90b12c5e239fc2e1ee4287",
+      "repo_file": "assets/city_tile/nl_3dbag_arnhem_g_ne1/nl_3dbag_arnhem_g_ne1_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_arnhem_g_ne1/nl_3dbag_arnhem_g_ne1_web.glb"
+    }
+  }
+}

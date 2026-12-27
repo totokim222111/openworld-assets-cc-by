@@ -1,0 +1,156 @@
+{
+  "asset_id": "nl_3dbag_deventer_g_e1",
+  "name": "Deventer East Quarter 3DBAG LoD2.2 Tile",
+  "name_ko": "네덜란드 데벤터르 동부 지구 3DBAG 실측 타일",
+  "description": "Real-world LoD 2.2 3D city building tile from Netherlands 3DBAG OGC Features API (Deventer East Quarter, CC BY 4.0).",
+  "description_ko": "네덜란드 3DBAG 공식 API 실측 LoD2.2 3D 도시 건축 타일 (데벤터르 동부 지구, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "european_city",
+  "asset_tier": "S",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Deventer, Netherlands",
+  "provider": "3DBAG (TU Delft / 3D Geoinformation)",
+  "author": "3D Geoinformation Research Group, TU Delft (3DBAG)",
+  "source_url": "https://3dbag.nl/en/download",
+  "original_download_url": "https://api.3dbag.nl/collections/pand/items?bbox=208325,473775,208775,474225&limit=45",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Deventer East Quarter 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Deventer East Quarter 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "CityJSON/GLB",
+    "vertices": 1584,
+    "triangles": 2559,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -236.265,
+        0,
+        -234.3535
+      ],
+      "max": [
+        236.265,
+        17.131,
+        234.3535
+      ],
+      "size": [
+        472.53,
+        17.131,
+        468.707
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 288,726 B (2,559 tris) -> WEB 48,036 B (2,559 tris, meshopt) / VR 50,740 B (2,559 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "046078f529e67d306eac3c7c71f712a8f7d5b1ffd79028c01e638feddd5c1558",
+  "downloaded_at": "2026-12-27T15:10:05Z",
+  "verified_at": "2026-12-27T15:10:05Z",
+  "tags": [
+    "3dbag",
+    "netherlands",
+    "deventer",
+    "city",
+    "digital-twin",
+    "cityjson",
+    "lod2",
+    "europe",
+    "cc-by",
+    "도시",
+    "건축",
+    "유럽",
+    "데벤터르"
+  ],
+  "preview_image": "assets/city_tile/nl_3dbag_deventer_g_e1/preview.png",
+  "turntable_image": "assets/city_tile/nl_3dbag_deventer_g_e1/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 28304,
+      "vertices": 1275,
+      "triangles": 2000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "514c80f6774f211e6049ad6bb7c1ef3ba05b3ada3fd4215d5b166734378af753",
+      "repo_file": "assets/city_tile/nl_3dbag_deventer_g_e1/nl_3dbag_deventer_g_e1_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_deventer_g_e1/nl_3dbag_deventer_g_e1_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 185308,
+      "vertices": 7677,
+      "triangles": 2559,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "151679cbc355ca311111cad6fc735f9afc2778ee14cd83fdc6fcb831a5043868"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 185308,
+      "vertices": 7677,
+      "triangles": 2559,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "151679cbc355ca311111cad6fc735f9afc2778ee14cd83fdc6fcb831a5043868"
+    },
+    "SOURCE": {
+      "format": "JSON",
+      "file_size": 288726,
+      "vertices": 1584,
+      "triangles": 2559,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "046078f529e67d306eac3c7c71f712a8f7d5b1ffd79028c01e638feddd5c1558"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 50740,
+      "vertices": 7677,
+      "triangles": 2559,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "43b590f6177ea6a500283be76e4270018c6a31453eaf9912b32bcfb0e20081d5",
+      "repo_file": "assets/city_tile/nl_3dbag_deventer_g_e1/nl_3dbag_deventer_g_e1_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_deventer_g_e1/nl_3dbag_deventer_g_e1_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 48036,
+      "vertices": 7677,
+      "triangles": 2559,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "12820d743b2b2c3ee37d67965788d9e837f4a6f84b9f492fe1fbe271f1126595",
+      "repo_file": "assets/city_tile/nl_3dbag_deventer_g_e1/nl_3dbag_deventer_g_e1_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_deventer_g_e1/nl_3dbag_deventer_g_e1_web.glb"
+    }
+  }
+}
