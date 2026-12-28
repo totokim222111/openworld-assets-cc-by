@@ -1,0 +1,157 @@
+{
+  "asset_id": "jp_plateau_hiroshima_data11",
+  "name": "Hiroshima PLATEAU 3D City Tile — data11 (LoD2)",
+  "name_ko": "일본 국토교통성 PLATEAU 3D 도시 타일 — 히로시마 data11 (LoD2)",
+  "description": "Official Japan MLIT Project PLATEAU 3D Tiles (B3DM) real-world city block (Hiroshima, LoD2, tile data11, CC BY 4.0).",
+  "description_ko": "일본 국토교통성 Project PLATEAU 공식 3D Tiles(B3DM) 실측 도시 모델 (히로시마, LoD2, data11, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "japanese_city",
+  "asset_tier": "S",
+  "country": "JP",
+  "region": "Asia",
+  "location": "Hiroshima, Japan",
+  "provider": "Japan MLIT Project PLATEAU (国土交通省)",
+  "author": "Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU)",
+  "source_url": "https://www.geospatial.jp/ckan/dataset/plateau-34100-hiroshima-shi-2022",
+  "original_download_url": "https://assets.cms.plateau.reearth.io/assets/05/a724b5-aae1-47dc-9c9f-d6ab8ec29711/34100_hiroshima-shi_city_2022_3dtiles_mvt_3_op.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://www.mlit.go.jp/plateau/site-policy/",
+  "copyright_notice": "'Hiroshima PLATEAU 3D City Tile — data11 (LoD2)' by Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU) (Japan MLIT Project PLATEAU (国土交通省), https://www.geospatial.jp/ckan/dataset/plateau-34100-hiroshima-shi-2022) is licensed under CC BY 4.0 (https://www.mlit.go.jp/plateau/site-policy/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Hiroshima PLATEAU 3D City Tile — data11 (LoD2)' by Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU) (Japan MLIT Project PLATEAU (国土交通省), https://www.geospatial.jp/ckan/dataset/plateau-34100-hiroshima-shi-2022) is licensed under CC BY 4.0 (https://www.mlit.go.jp/plateau/site-policy/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "B3DM/GLB",
+    "vertices": 51276,
+    "triangles": 17092,
+    "materials": 2,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -235.7941,
+        0,
+        -421.2708
+      ],
+      "max": [
+        235.7941,
+        62.567,
+        421.2708
+      ],
+      "size": [
+        471.5882,
+        62.567,
+        842.5416
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 88.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,158,708 B (17,092 tris) -> WEB 358,772 B (17,092 tris, meshopt) / VR 376,244 B (17,092 tris, 2 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "114737c3945fae3ddb86c11447a3a54a982e3f7126fe58ababe324c0cf360a8f",
+  "downloaded_at": "2026-12-28T04:32:20Z",
+  "verified_at": "2026-12-28T04:32:20Z",
+  "tags": [
+    "japan",
+    "hiroshima",
+    "plateau",
+    "mlit",
+    "3d-tiles",
+    "b3dm",
+    "city",
+    "digital-twin",
+    "lod2",
+    "cc-by",
+    "일본",
+    "히로시마",
+    "도시",
+    "건축"
+  ],
+  "preview_image": "assets/city_tile/jp_plateau_hiroshima_data11/preview.png",
+  "turntable_image": "assets/city_tile/jp_plateau_hiroshima_data11/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 34476,
+      "vertices": 1795,
+      "triangles": 1999,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "f0189474f3e610f30090d50974b91ca87046ca3928572da1b0dea52019c6aec1",
+      "repo_file": "assets/city_tile/jp_plateau_hiroshima_data11/jp_plateau_hiroshima_data11_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_hiroshima_data11/jp_plateau_hiroshima_data11_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1455796,
+      "vertices": 51276,
+      "triangles": 17092,
+      "draw_calls": 2,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "ab90fce0ff37d957c95242275e91fb11644f87fd744f90e457c46d88688ef4cd"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1568624,
+      "vertices": 51276,
+      "triangles": 17092,
+      "draw_calls": 2,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "3dae7dafb0f3159e236e9d846e016039b0caf635344a92f8a61ad35bd0fa1d20"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 1158708,
+      "vertices": 51276,
+      "triangles": 17092,
+      "draw_calls": 2,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "114737c3945fae3ddb86c11447a3a54a982e3f7126fe58ababe324c0cf360a8f"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 376244,
+      "vertices": 51276,
+      "triangles": 17092,
+      "draw_calls": 2,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "c6490ed4b8f41eb2d0ed972016cd5ca584502a27a7cabfea4bc4faa3584ba634",
+      "repo_file": "assets/city_tile/jp_plateau_hiroshima_data11/jp_plateau_hiroshima_data11_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_hiroshima_data11/jp_plateau_hiroshima_data11_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 358772,
+      "vertices": 51276,
+      "triangles": 17092,
+      "draw_calls": 2,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "7c7b18a000f496a3e6673b511e4f0a7ff68ba6e800e6996bb37d373d8d095a37",
+      "repo_file": "assets/city_tile/jp_plateau_hiroshima_data11/jp_plateau_hiroshima_data11_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_hiroshima_data11/jp_plateau_hiroshima_data11_web.glb"
+    }
+  }
+}

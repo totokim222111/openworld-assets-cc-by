@@ -1,0 +1,157 @@
+{
+  "asset_id": "jp_plateau_kunitachi_data11",
+  "name": "Kunitachi PLATEAU 3D City Tile — data11 (LoD2)",
+  "name_ko": "일본 국토교통성 PLATEAU 3D 도시 타일 — 3D都市 data11 (LoD2)",
+  "description": "Official Japan MLIT Project PLATEAU 3D Tiles (B3DM) real-world city block (Kunitachi, LoD2, tile data11, CC BY 4.0).",
+  "description_ko": "일본 국토교통성 Project PLATEAU 공식 3D Tiles(B3DM) 실측 도시 모델 (3D都市, LoD2, data11, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "japanese_city",
+  "asset_tier": "S",
+  "country": "JP",
+  "region": "Asia",
+  "location": "Kunitachi, Japan",
+  "provider": "Japan MLIT Project PLATEAU (国土交通省)",
+  "author": "Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU)",
+  "source_url": "https://www.geospatial.jp/ckan/dataset/plateau-13215-kunitachi-shi-2025",
+  "original_download_url": "https://assets.cms.plateau.reearth.io/assets/d8/9bc213-8159-4f11-8dff-58927f7346b2/13215_kunitachi-shi_pref_2025_3dtiles_mvt_1_op.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://www.mlit.go.jp/plateau/site-policy/",
+  "copyright_notice": "'Kunitachi PLATEAU 3D City Tile — data11 (LoD2)' by Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU) (Japan MLIT Project PLATEAU (国土交通省), https://www.geospatial.jp/ckan/dataset/plateau-13215-kunitachi-shi-2025) is licensed under CC BY 4.0 (https://www.mlit.go.jp/plateau/site-policy/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Kunitachi PLATEAU 3D City Tile — data11 (LoD2)' by Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU) (Japan MLIT Project PLATEAU (国土交通省), https://www.geospatial.jp/ckan/dataset/plateau-13215-kunitachi-shi-2025) is licensed under CC BY 4.0 (https://www.mlit.go.jp/plateau/site-policy/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "B3DM/GLB",
+    "vertices": 46068,
+    "triangles": 15356,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -240.2761,
+        0,
+        -232.5738
+      ],
+      "max": [
+        240.2761,
+        17.5743,
+        232.5738
+      ],
+      "size": [
+        480.5522,
+        17.5743,
+        465.1475
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 922,540 B (15,356 tris) -> WEB 302,880 B (15,356 tris, meshopt) / VR 318,500 B (15,356 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "7469708ac65c76659e10a1cb4b8b2b17e750831b2506938e78806f24f2f58b80",
+  "downloaded_at": "2026-12-28T06:19:32Z",
+  "verified_at": "2026-12-28T06:19:32Z",
+  "tags": [
+    "japan",
+    "kunitachi",
+    "plateau",
+    "mlit",
+    "3d-tiles",
+    "b3dm",
+    "city",
+    "digital-twin",
+    "lod2",
+    "cc-by",
+    "일본",
+    "3D都市",
+    "도시",
+    "건축"
+  ],
+  "preview_image": "assets/city_tile/jp_plateau_kunitachi_data11/preview.png",
+  "turntable_image": "assets/city_tile/jp_plateau_kunitachi_data11/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 36372,
+      "vertices": 1954,
+      "triangles": 1996,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "8d4545d21302d7cfecaea25e145f09ae62eb25e2d170f9da52f2f2f7a911b830",
+      "repo_file": "assets/city_tile/jp_plateau_kunitachi_data11/jp_plateau_kunitachi_data11_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_kunitachi_data11/jp_plateau_kunitachi_data11_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1290984,
+      "vertices": 46068,
+      "triangles": 15356,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "0e45e8fe8fd01bd3a2baaef39f287fb3b974bd4ee1e77b9c74c961aa989773e0"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1290984,
+      "vertices": 46068,
+      "triangles": 15356,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "0e45e8fe8fd01bd3a2baaef39f287fb3b974bd4ee1e77b9c74c961aa989773e0"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 922540,
+      "vertices": 46068,
+      "triangles": 15356,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "7469708ac65c76659e10a1cb4b8b2b17e750831b2506938e78806f24f2f58b80"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 318500,
+      "vertices": 46068,
+      "triangles": 15356,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "25999c4eded76de408579f285fe65c26f45f29759e1c12729ba9a63d3a164c1f",
+      "repo_file": "assets/city_tile/jp_plateau_kunitachi_data11/jp_plateau_kunitachi_data11_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_kunitachi_data11/jp_plateau_kunitachi_data11_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 302880,
+      "vertices": 46068,
+      "triangles": 15356,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "faf4eb8c5f9fe53a7ef549ef460fd82877cfa46d2d4c0084a803d2a306580be6",
+      "repo_file": "assets/city_tile/jp_plateau_kunitachi_data11/jp_plateau_kunitachi_data11_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_kunitachi_data11/jp_plateau_kunitachi_data11_web.glb"
+    }
+  }
+}

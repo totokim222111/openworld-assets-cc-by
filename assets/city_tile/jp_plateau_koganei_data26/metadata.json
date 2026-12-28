@@ -1,0 +1,157 @@
+{
+  "asset_id": "jp_plateau_koganei_data26",
+  "name": "Koganei PLATEAU 3D City Tile — data26 (LoD2)",
+  "name_ko": "일본 국토교통성 PLATEAU 3D 도시 타일 — 3D都市 data26 (LoD2)",
+  "description": "Official Japan MLIT Project PLATEAU 3D Tiles (B3DM) real-world city block (Koganei, LoD2, tile data26, CC BY 4.0).",
+  "description_ko": "일본 국토교통성 Project PLATEAU 공식 3D Tiles(B3DM) 실측 도시 모델 (3D都市, LoD2, data26, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "japanese_city",
+  "asset_tier": "S",
+  "country": "JP",
+  "region": "Asia",
+  "location": "Koganei, Japan",
+  "provider": "Japan MLIT Project PLATEAU (国土交通省)",
+  "author": "Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU)",
+  "source_url": "https://www.geospatial.jp/ckan/dataset/plateau-13210-koganei-shi-2025",
+  "original_download_url": "https://assets.cms.plateau.reearth.io/assets/d6/265efa-ac2a-4419-a089-62030d897e24/13210_koganei-shi_pref_2025_3dtiles_mvt_1_op.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://www.mlit.go.jp/plateau/site-policy/",
+  "copyright_notice": "'Koganei PLATEAU 3D City Tile — data26 (LoD2)' by Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU) (Japan MLIT Project PLATEAU (国土交通省), https://www.geospatial.jp/ckan/dataset/plateau-13210-koganei-shi-2025) is licensed under CC BY 4.0 (https://www.mlit.go.jp/plateau/site-policy/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Koganei PLATEAU 3D City Tile — data26 (LoD2)' by Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU) (Japan MLIT Project PLATEAU (国土交通省), https://www.geospatial.jp/ckan/dataset/plateau-13210-koganei-shi-2025) is licensed under CC BY 4.0 (https://www.mlit.go.jp/plateau/site-policy/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "B3DM/GLB",
+    "vertices": 75504,
+    "triangles": 25168,
+    "materials": 2,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -284.9248,
+        0,
+        -246.4161
+      ],
+      "max": [
+        284.9248,
+        49.1004,
+        246.4161
+      ],
+      "size": [
+        569.8495,
+        49.1004,
+        492.8322
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 95.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 8,303,868 B (25,168 tris) -> WEB 869,780 B (25,168 tris, meshopt) / VR 686,464 B (25,168 tris, 2 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "cfc39a9b8175b2393641080a2ef8b2a076ce9ed41bccebf979f18a88de4c0f86",
+  "downloaded_at": "2026-12-28T06:30:16Z",
+  "verified_at": "2026-12-28T06:30:16Z",
+  "tags": [
+    "japan",
+    "koganei",
+    "plateau",
+    "mlit",
+    "3d-tiles",
+    "b3dm",
+    "city",
+    "digital-twin",
+    "lod2",
+    "cc-by",
+    "일본",
+    "3D都市",
+    "도시",
+    "건축"
+  ],
+  "preview_image": "assets/city_tile/jp_plateau_koganei_data26/preview.png",
+  "turntable_image": "assets/city_tile/jp_plateau_koganei_data26/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 35464,
+      "vertices": 1877,
+      "triangles": 1998,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "d8c30a980bbe4c3330a20120c452392d7b2b9d646d56565733c0905bb603f804",
+      "repo_file": "assets/city_tile/jp_plateau_koganei_data26/jp_plateau_koganei_data26_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_koganei_data26/jp_plateau_koganei_data26_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 3264304,
+      "vertices": 75504,
+      "triangles": 25168,
+      "draw_calls": 2,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "7f71ebdc75f0c2200a8c6ea67dfa3cabf4218e711ded2c9352d537c78c84bea6"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 8907572,
+      "vertices": 75504,
+      "triangles": 25168,
+      "draw_calls": 2,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "141139ad12737332376dd59806914b9418ca6a45fc02630755676fe75004abef"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 8303868,
+      "vertices": 75504,
+      "triangles": 25168,
+      "draw_calls": 2,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "cfc39a9b8175b2393641080a2ef8b2a076ce9ed41bccebf979f18a88de4c0f86"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 686464,
+      "vertices": 75504,
+      "triangles": 25168,
+      "draw_calls": 2,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "e1ef2886bc1afb156ef3f933e3304c74082ac8eb3999d546acd3d41d33dcef1d",
+      "repo_file": "assets/city_tile/jp_plateau_koganei_data26/jp_plateau_koganei_data26_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_koganei_data26/jp_plateau_koganei_data26_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 869780,
+      "vertices": 75504,
+      "triangles": 25168,
+      "draw_calls": 2,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "e76ffe008169053cf93c23878c3cdc00661afd059c7557218012509a30c7c5bb",
+      "repo_file": "assets/city_tile/jp_plateau_koganei_data26/jp_plateau_koganei_data26_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_koganei_data26/jp_plateau_koganei_data26_web.glb"
+    }
+  }
+}

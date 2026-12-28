@@ -1,0 +1,157 @@
+{
+  "asset_id": "jp_plateau_mitaka_data27",
+  "name": "Mitaka PLATEAU 3D City Tile — data27 (LoD2)",
+  "name_ko": "일본 국토교통성 PLATEAU 3D 도시 타일 — 3D都市 data27 (LoD2)",
+  "description": "Official Japan MLIT Project PLATEAU 3D Tiles (B3DM) real-world city block (Mitaka, LoD2, tile data27, CC BY 4.0).",
+  "description_ko": "일본 국토교통성 Project PLATEAU 공식 3D Tiles(B3DM) 실측 도시 모델 (3D都市, LoD2, data27, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "japanese_city",
+  "asset_tier": "S",
+  "country": "JP",
+  "region": "Asia",
+  "location": "Mitaka, Japan",
+  "provider": "Japan MLIT Project PLATEAU (国土交通省)",
+  "author": "Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU)",
+  "source_url": "https://www.geospatial.jp/ckan/dataset/plateau-13204-mitaka-shi-2025",
+  "original_download_url": "https://assets.cms.plateau.reearth.io/assets/84/da786a-3611-4495-ba98-f3fcbe030641/13204_mitaka-shi_pref_2025_3dtiles_mvt_1_op.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://www.mlit.go.jp/plateau/site-policy/",
+  "copyright_notice": "'Mitaka PLATEAU 3D City Tile — data27 (LoD2)' by Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU) (Japan MLIT Project PLATEAU (国土交通省), https://www.geospatial.jp/ckan/dataset/plateau-13204-mitaka-shi-2025) is licensed under CC BY 4.0 (https://www.mlit.go.jp/plateau/site-policy/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Mitaka PLATEAU 3D City Tile — data27 (LoD2)' by Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU) (Japan MLIT Project PLATEAU (国土交通省), https://www.geospatial.jp/ckan/dataset/plateau-13204-mitaka-shi-2025) is licensed under CC BY 4.0 (https://www.mlit.go.jp/plateau/site-policy/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "B3DM/GLB",
+    "vertices": 44760,
+    "triangles": 14920,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -201.9799,
+        0,
+        -171.9016
+      ],
+      "max": [
+        201.9799,
+        18.2445,
+        171.9016
+      ],
+      "size": [
+        403.9597,
+        18.2445,
+        343.8032
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 896,384 B (14,920 tris) -> WEB 289,744 B (14,920 tris, meshopt) / VR 304,928 B (14,920 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "e355f5f2a7c7d4ca75aed4b162643d11446333d902ac7d3d3101cf213c6fd026",
+  "downloaded_at": "2026-12-28T07:06:56Z",
+  "verified_at": "2026-12-28T07:06:56Z",
+  "tags": [
+    "japan",
+    "mitaka",
+    "plateau",
+    "mlit",
+    "3d-tiles",
+    "b3dm",
+    "city",
+    "digital-twin",
+    "lod2",
+    "cc-by",
+    "일본",
+    "3D都市",
+    "도시",
+    "건축"
+  ],
+  "preview_image": "assets/city_tile/jp_plateau_mitaka_data27/preview.png",
+  "turntable_image": "assets/city_tile/jp_plateau_mitaka_data27/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 35824,
+      "vertices": 1908,
+      "triangles": 2000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "3c65c36f9874bb0a2b071c20d465ac95915df4afdc775cec0e54e3d5c92fcf5a",
+      "repo_file": "assets/city_tile/jp_plateau_mitaka_data27/jp_plateau_mitaka_data27_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_mitaka_data27/jp_plateau_mitaka_data27_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1254364,
+      "vertices": 44760,
+      "triangles": 14920,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "c97336391c662e2db9bd2ec5a77c348e12a5aea3ae22fc0e07f5ac8ddf861e59"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1254364,
+      "vertices": 44760,
+      "triangles": 14920,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "c97336391c662e2db9bd2ec5a77c348e12a5aea3ae22fc0e07f5ac8ddf861e59"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 896384,
+      "vertices": 44760,
+      "triangles": 14920,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "e355f5f2a7c7d4ca75aed4b162643d11446333d902ac7d3d3101cf213c6fd026"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 304928,
+      "vertices": 44760,
+      "triangles": 14920,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "d0f6062a5ff90596cb1b8235466b6dca7ec0e8a5206c6eeb0ddd6f57838d5ca8",
+      "repo_file": "assets/city_tile/jp_plateau_mitaka_data27/jp_plateau_mitaka_data27_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_mitaka_data27/jp_plateau_mitaka_data27_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 289744,
+      "vertices": 44760,
+      "triangles": 14920,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "bfb69ab6ba12c5d3043e07c86021fbed3a8ce296bec6c3406ed3027747c2c015",
+      "repo_file": "assets/city_tile/jp_plateau_mitaka_data27/jp_plateau_mitaka_data27_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_mitaka_data27/jp_plateau_mitaka_data27_web.glb"
+    }
+  }
+}

@@ -1,0 +1,157 @@
+{
+  "asset_id": "jp_plateau_chino_data396",
+  "name": "Chino PLATEAU 3D City Tile — data396 (LoD1)",
+  "name_ko": "일본 국토교통성 PLATEAU 3D 도시 타일 — 3D都市 data396 (LoD1)",
+  "description": "Official Japan MLIT Project PLATEAU 3D Tiles (B3DM) real-world city block (Chino, LoD1, tile data396, CC BY 4.0).",
+  "description_ko": "일본 국토교통성 Project PLATEAU 공식 3D Tiles(B3DM) 실측 도시 모델 (3D都市, LoD1, data396, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "japanese_city",
+  "asset_tier": "S",
+  "country": "JP",
+  "region": "Asia",
+  "location": "Chino, Japan",
+  "provider": "Japan MLIT Project PLATEAU (国土交通省)",
+  "author": "Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU)",
+  "source_url": "https://www.geospatial.jp/ckan/dataset/plateau-20214-chino-shi-2020",
+  "original_download_url": "https://gsic-opendata.s3.ap-northeast-1.amazonaws.com/national-gov/mlit/city-bureau/3d-city-model/2020/plateau-20214-chino-shi-2020/20214_chino-shi_2020_3Dtiles_etc_1_op.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://www.mlit.go.jp/plateau/site-policy/",
+  "copyright_notice": "'Chino PLATEAU 3D City Tile — data396 (LoD1)' by Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU) (Japan MLIT Project PLATEAU (国土交通省), https://www.geospatial.jp/ckan/dataset/plateau-20214-chino-shi-2020) is licensed under CC BY 4.0 (https://www.mlit.go.jp/plateau/site-policy/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Chino PLATEAU 3D City Tile — data396 (LoD1)' by Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU) (Japan MLIT Project PLATEAU (国土交通省), https://www.geospatial.jp/ckan/dataset/plateau-20214-chino-shi-2020) is licensed under CC BY 4.0 (https://www.mlit.go.jp/plateau/site-policy/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "B3DM/GLB",
+    "vertices": 34620,
+    "triangles": 11540,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -1366.6893,
+        0,
+        -3363.9221
+      ],
+      "max": [
+        1366.6893,
+        556.5953,
+        3363.9221
+      ],
+      "size": [
+        2733.3787,
+        556.5953,
+        6727.8442
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 693,580 B (11,540 tris) -> WEB 167,120 B (11,540 tris, meshopt) / VR 178,924 B (11,540 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "d10573a5b36104f21d28a4d3f44c51917a75801ca18dbb8ba0603b401036ef4b",
+  "downloaded_at": "2026-12-28T05:07:33Z",
+  "verified_at": "2026-12-28T05:07:33Z",
+  "tags": [
+    "japan",
+    "chino",
+    "plateau",
+    "mlit",
+    "3d-tiles",
+    "b3dm",
+    "city",
+    "digital-twin",
+    "lod2",
+    "cc-by",
+    "일본",
+    "3D都市",
+    "도시",
+    "건축"
+  ],
+  "preview_image": "assets/city_tile/jp_plateau_chino_data396/preview.png",
+  "turntable_image": "assets/city_tile/jp_plateau_chino_data396/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 31208,
+      "vertices": 1522,
+      "triangles": 2000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "7d91708f01373fa11718354a8c51a7c3e0298911c97accd1da88059bf5672434",
+      "repo_file": "assets/city_tile/jp_plateau_chino_data396/jp_plateau_chino_data396_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_chino_data396/jp_plateau_chino_data396_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 970436,
+      "vertices": 34620,
+      "triangles": 11540,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "00dc90940e840993ee02e9e2ff3712439907feab785020d9513edd924a40cfb2"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 970436,
+      "vertices": 34620,
+      "triangles": 11540,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "00dc90940e840993ee02e9e2ff3712439907feab785020d9513edd924a40cfb2"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 693580,
+      "vertices": 34620,
+      "triangles": 11540,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "d10573a5b36104f21d28a4d3f44c51917a75801ca18dbb8ba0603b401036ef4b"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 178924,
+      "vertices": 34620,
+      "triangles": 11540,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "71d6fc5852d7a58eef63f5a62198c71b8e4068e6a174b0c642fe6fdb25985217",
+      "repo_file": "assets/city_tile/jp_plateau_chino_data396/jp_plateau_chino_data396_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_chino_data396/jp_plateau_chino_data396_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 167120,
+      "vertices": 34620,
+      "triangles": 11540,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "0c26454adfe0271a6665e978207421972fcf4d89103319c491c0925f3c645d37",
+      "repo_file": "assets/city_tile/jp_plateau_chino_data396/jp_plateau_chino_data396_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_chino_data396/jp_plateau_chino_data396_web.glb"
+    }
+  }
+}

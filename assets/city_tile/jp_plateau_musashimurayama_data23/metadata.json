@@ -1,0 +1,157 @@
+{
+  "asset_id": "jp_plateau_musashimurayama_data23",
+  "name": "Musashimurayama PLATEAU 3D City Tile — data23 (LoD1)",
+  "name_ko": "일본 국토교통성 PLATEAU 3D 도시 타일 — 3D都市 data23 (LoD1)",
+  "description": "Official Japan MLIT Project PLATEAU 3D Tiles (B3DM) real-world city block (Musashimurayama, LoD1, tile data23, CC BY 4.0).",
+  "description_ko": "일본 국토교통성 Project PLATEAU 공식 3D Tiles(B3DM) 실측 도시 모델 (3D都市, LoD1, data23, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "japanese_city",
+  "asset_tier": "S",
+  "country": "JP",
+  "region": "Asia",
+  "location": "Musashimurayama, Japan",
+  "provider": "Japan MLIT Project PLATEAU (国土交通省)",
+  "author": "Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU)",
+  "source_url": "https://www.geospatial.jp/ckan/dataset/plateau-13223-musashimurayama-shi-2025",
+  "original_download_url": "https://assets.cms.plateau.reearth.io/assets/8b/94c40f-19ff-4acb-9293-4e8ac799c796/13223_musashimurayama-shi_pref_2025_3dtiles_mvt_1_op.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://www.mlit.go.jp/plateau/site-policy/",
+  "copyright_notice": "'Musashimurayama PLATEAU 3D City Tile — data23 (LoD1)' by Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU) (Japan MLIT Project PLATEAU (国土交通省), https://www.geospatial.jp/ckan/dataset/plateau-13223-musashimurayama-shi-2025) is licensed under CC BY 4.0 (https://www.mlit.go.jp/plateau/site-policy/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Musashimurayama PLATEAU 3D City Tile — data23 (LoD1)' by Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU) (Japan MLIT Project PLATEAU (国土交通省), https://www.geospatial.jp/ckan/dataset/plateau-13223-musashimurayama-shi-2025) is licensed under CC BY 4.0 (https://www.mlit.go.jp/plateau/site-policy/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "B3DM/GLB",
+    "vertices": 77160,
+    "triangles": 25720,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -337.4849,
+        0,
+        -276.595
+      ],
+      "max": [
+        337.4849,
+        18.3468,
+        276.595
+      ],
+      "size": [
+        674.9698,
+        18.3468,
+        553.1901
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,544,384 B (25,720 tris) -> WEB 487,044 B (25,720 tris, meshopt) / VR 513,028 B (25,720 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "79b06ac3d716e35629eb5d7fa884ed663178d15b88a72f26341c8bd0d5710bd0",
+  "downloaded_at": "2026-12-28T06:11:15Z",
+  "verified_at": "2026-12-28T06:11:15Z",
+  "tags": [
+    "japan",
+    "musashimurayama",
+    "plateau",
+    "mlit",
+    "3d-tiles",
+    "b3dm",
+    "city",
+    "digital-twin",
+    "lod2",
+    "cc-by",
+    "일본",
+    "3D都市",
+    "도시",
+    "건축"
+  ],
+  "preview_image": "assets/city_tile/jp_plateau_musashimurayama_data23/preview.png",
+  "turntable_image": "assets/city_tile/jp_plateau_musashimurayama_data23/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 36884,
+      "vertices": 2001,
+      "triangles": 1992,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "3f63bfea058ce0b8f03937ea999b1b0180956912babadfb7f010e45e7c090212",
+      "repo_file": "assets/city_tile/jp_plateau_musashimurayama_data23/jp_plateau_musashimurayama_data23_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_musashimurayama_data23/jp_plateau_musashimurayama_data23_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 2161564,
+      "vertices": 77160,
+      "triangles": 25720,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "2338c13a998a3b566a3916a30c91b26201196e9ef7515c7cc88aec3517474319"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 2161564,
+      "vertices": 77160,
+      "triangles": 25720,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "2338c13a998a3b566a3916a30c91b26201196e9ef7515c7cc88aec3517474319"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 1544384,
+      "vertices": 77160,
+      "triangles": 25720,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "79b06ac3d716e35629eb5d7fa884ed663178d15b88a72f26341c8bd0d5710bd0"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 513028,
+      "vertices": 77160,
+      "triangles": 25720,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "7a73a4466681519c4b104a97d24a1fa4c3252003ad49e777b05782a1cc4bd545",
+      "repo_file": "assets/city_tile/jp_plateau_musashimurayama_data23/jp_plateau_musashimurayama_data23_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_musashimurayama_data23/jp_plateau_musashimurayama_data23_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 487044,
+      "vertices": 77160,
+      "triangles": 25720,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "7a3527b24144d28700e8cf7a3b2c7259d2d99a4bacfd58b065ce99c34d1b2d81",
+      "repo_file": "assets/city_tile/jp_plateau_musashimurayama_data23/jp_plateau_musashimurayama_data23_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_musashimurayama_data23/jp_plateau_musashimurayama_data23_web.glb"
+    }
+  }
+}

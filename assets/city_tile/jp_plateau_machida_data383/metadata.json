@@ -1,0 +1,157 @@
+{
+  "asset_id": "jp_plateau_machida_data383",
+  "name": "Machida PLATEAU 3D City Tile — data383 (LoD2)",
+  "name_ko": "일본 국토교통성 PLATEAU 3D 도시 타일 — 3D都市 data383 (LoD2)",
+  "description": "Official Japan MLIT Project PLATEAU 3D Tiles (B3DM) real-world city block (Machida, LoD2, tile data383, CC BY 4.0).",
+  "description_ko": "일본 국토교통성 Project PLATEAU 공식 3D Tiles(B3DM) 실측 도시 모델 (3D都市, LoD2, data383, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "japanese_city",
+  "asset_tier": "S",
+  "country": "JP",
+  "region": "Asia",
+  "location": "Machida, Japan",
+  "provider": "Japan MLIT Project PLATEAU (国土交通省)",
+  "author": "Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU)",
+  "source_url": "https://www.geospatial.jp/ckan/dataset/plateau-13209-machida-shi-2025",
+  "original_download_url": "https://assets.cms.plateau.reearth.io/assets/c7/f40629-7339-4126-bb1a-b24e020a3a50/13209_machida-shi_pref_2025_3dtiles_mvt_1_op.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://www.mlit.go.jp/plateau/site-policy/",
+  "copyright_notice": "'Machida PLATEAU 3D City Tile — data383 (LoD2)' by Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU) (Japan MLIT Project PLATEAU (国土交通省), https://www.geospatial.jp/ckan/dataset/plateau-13209-machida-shi-2025) is licensed under CC BY 4.0 (https://www.mlit.go.jp/plateau/site-policy/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Machida PLATEAU 3D City Tile — data383 (LoD2)' by Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU) (Japan MLIT Project PLATEAU (国土交通省), https://www.geospatial.jp/ckan/dataset/plateau-13209-machida-shi-2025) is licensed under CC BY 4.0 (https://www.mlit.go.jp/plateau/site-policy/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "B3DM/GLB",
+    "vertices": 76944,
+    "triangles": 25648,
+    "materials": 2,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -343.9146,
+        0,
+        -221.963
+      ],
+      "max": [
+        343.9146,
+        74.129,
+        221.963
+      ],
+      "size": [
+        687.8292,
+        74.129,
+        443.9261
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 95.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 6,801,984 B (25,648 tris) -> WEB 760,452 B (25,648 tris, meshopt) / VR 632,712 B (25,648 tris, 2 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "4335e83fe70f3435c5d350ad983d8f760326fc10f8678ed52c06ce901a7bda7b",
+  "downloaded_at": "2026-12-28T06:37:33Z",
+  "verified_at": "2026-12-28T06:37:33Z",
+  "tags": [
+    "japan",
+    "machida",
+    "plateau",
+    "mlit",
+    "3d-tiles",
+    "b3dm",
+    "city",
+    "digital-twin",
+    "lod2",
+    "cc-by",
+    "일본",
+    "3D都市",
+    "도시",
+    "건축"
+  ],
+  "preview_image": "assets/city_tile/jp_plateau_machida_data383/preview.png",
+  "turntable_image": "assets/city_tile/jp_plateau_machida_data383/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 37000,
+      "vertices": 2005,
+      "triangles": 1997,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "afd62463c1ba8108d355d7f9e41af23adc4db7c6c34a68f17a9c204d4aa6de9e",
+      "repo_file": "assets/city_tile/jp_plateau_machida_data383/jp_plateau_machida_data383_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_machida_data383/jp_plateau_machida_data383_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 3005352,
+      "vertices": 76944,
+      "triangles": 25648,
+      "draw_calls": 2,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "e2811a8a0d8f482aba46d8251b0991eb8bd202fc01d6db3147eb29b39c1057ef"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 7417212,
+      "vertices": 76944,
+      "triangles": 25648,
+      "draw_calls": 2,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "37bb8b09bc2a9ef03e6636acfc9f6b60063230b9c36430a877feccd1db5df01c"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 6801984,
+      "vertices": 76944,
+      "triangles": 25648,
+      "draw_calls": 2,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "4335e83fe70f3435c5d350ad983d8f760326fc10f8678ed52c06ce901a7bda7b"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 632712,
+      "vertices": 76944,
+      "triangles": 25648,
+      "draw_calls": 2,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "3fd23816c1fb864251ededd7edd31ff5ed6f0925c102388c74172d19136e8d77",
+      "repo_file": "assets/city_tile/jp_plateau_machida_data383/jp_plateau_machida_data383_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_machida_data383/jp_plateau_machida_data383_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 760452,
+      "vertices": 76944,
+      "triangles": 25648,
+      "draw_calls": 2,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "d5faaa24e35e18346835c31832cabd2bd92ab2affad4ae4e6d5dbf033258d999",
+      "repo_file": "assets/city_tile/jp_plateau_machida_data383/jp_plateau_machida_data383_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_machida_data383/jp_plateau_machida_data383_web.glb"
+    }
+  }
+}

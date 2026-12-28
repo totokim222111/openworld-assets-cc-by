@@ -1,0 +1,157 @@
+{
+  "asset_id": "jp_plateau_kodaira_data38",
+  "name": "Kodaira PLATEAU 3D City Tile — data38 (LoD2)",
+  "name_ko": "일본 국토교통성 PLATEAU 3D 도시 타일 — 3D都市 data38 (LoD2)",
+  "description": "Official Japan MLIT Project PLATEAU 3D Tiles (B3DM) real-world city block (Kodaira, LoD2, tile data38, CC BY 4.0).",
+  "description_ko": "일본 국토교통성 Project PLATEAU 공식 3D Tiles(B3DM) 실측 도시 모델 (3D都市, LoD2, data38, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "japanese_city",
+  "asset_tier": "S",
+  "country": "JP",
+  "region": "Asia",
+  "location": "Kodaira, Japan",
+  "provider": "Japan MLIT Project PLATEAU (国土交通省)",
+  "author": "Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU)",
+  "source_url": "https://www.geospatial.jp/ckan/dataset/plateau-13211-kodaira-shi-2025",
+  "original_download_url": "https://assets.cms.plateau.reearth.io/assets/aa/ac7a78-8d64-4b15-a48f-d2fd47ff3cbd/13211_kodaira-shi_pref_2025_3dtiles_mvt_1_op.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://www.mlit.go.jp/plateau/site-policy/",
+  "copyright_notice": "'Kodaira PLATEAU 3D City Tile — data38 (LoD2)' by Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU) (Japan MLIT Project PLATEAU (国土交通省), https://www.geospatial.jp/ckan/dataset/plateau-13211-kodaira-shi-2025) is licensed under CC BY 4.0 (https://www.mlit.go.jp/plateau/site-policy/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Kodaira PLATEAU 3D City Tile — data38 (LoD2)' by Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU) (Japan MLIT Project PLATEAU (国土交通省), https://www.geospatial.jp/ckan/dataset/plateau-13211-kodaira-shi-2025) is licensed under CC BY 4.0 (https://www.mlit.go.jp/plateau/site-policy/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "B3DM/GLB",
+    "vertices": 42900,
+    "triangles": 14300,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -289.9362,
+        0,
+        -135.277
+      ],
+      "max": [
+        289.9362,
+        12.5579,
+        135.277
+      ],
+      "size": [
+        579.8724,
+        12.5579,
+        270.554
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 859,180 B (14,300 tris) -> WEB 276,604 B (14,300 tris, meshopt) / VR 291,168 B (14,300 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "7f689b4add6eb9f0a74ffba97db4d1ecd90e96b9cc38e5441804b560b77b097b",
+  "downloaded_at": "2026-12-28T06:28:22Z",
+  "verified_at": "2026-12-28T06:28:22Z",
+  "tags": [
+    "japan",
+    "kodaira",
+    "plateau",
+    "mlit",
+    "3d-tiles",
+    "b3dm",
+    "city",
+    "digital-twin",
+    "lod2",
+    "cc-by",
+    "일본",
+    "3D都市",
+    "도시",
+    "건축"
+  ],
+  "preview_image": "assets/city_tile/jp_plateau_kodaira_data38/preview.png",
+  "turntable_image": "assets/city_tile/jp_plateau_kodaira_data38/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 36564,
+      "vertices": 1970,
+      "triangles": 2000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "6583dc3c5815c4d7f52ef8c3ed0b4bb82d014bdef88459648115d1cabc947af2",
+      "repo_file": "assets/city_tile/jp_plateau_kodaira_data38/jp_plateau_kodaira_data38_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_kodaira_data38/jp_plateau_kodaira_data38_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1202280,
+      "vertices": 42900,
+      "triangles": 14300,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "add448e2e057774e2df7a3713006385cc7271d7f2b20d6df295a17d0681197b9"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1202280,
+      "vertices": 42900,
+      "triangles": 14300,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "add448e2e057774e2df7a3713006385cc7271d7f2b20d6df295a17d0681197b9"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 859180,
+      "vertices": 42900,
+      "triangles": 14300,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "7f689b4add6eb9f0a74ffba97db4d1ecd90e96b9cc38e5441804b560b77b097b"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 291168,
+      "vertices": 42900,
+      "triangles": 14300,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "8963b173bd3a98b74632c450cfe10c098b83411b959887d09a06718d37eb4ae0",
+      "repo_file": "assets/city_tile/jp_plateau_kodaira_data38/jp_plateau_kodaira_data38_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_kodaira_data38/jp_plateau_kodaira_data38_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 276604,
+      "vertices": 42900,
+      "triangles": 14300,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "f4916297751b61fe45a3054c0ebb39a6b08c590c400eca305f59a8c7b038f024",
+      "repo_file": "assets/city_tile/jp_plateau_kodaira_data38/jp_plateau_kodaira_data38_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_kodaira_data38/jp_plateau_kodaira_data38_web.glb"
+    }
+  }
+}

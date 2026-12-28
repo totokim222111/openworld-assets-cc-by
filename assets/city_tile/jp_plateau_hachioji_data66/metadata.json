@@ -1,0 +1,157 @@
+{
+  "asset_id": "jp_plateau_hachioji_data66",
+  "name": "Hachioji PLATEAU 3D City Tile — data66 (LoD1)",
+  "name_ko": "일본 국토교통성 PLATEAU 3D 도시 타일 — 3D都市 data66 (LoD1)",
+  "description": "Official Japan MLIT Project PLATEAU 3D Tiles (B3DM) real-world city block (Hachioji, LoD1, tile data66, CC BY 4.0).",
+  "description_ko": "일본 국토교통성 Project PLATEAU 공식 3D Tiles(B3DM) 실측 도시 모델 (3D都市, LoD1, data66, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "japanese_city",
+  "asset_tier": "S",
+  "country": "JP",
+  "region": "Asia",
+  "location": "Hachioji, Japan",
+  "provider": "Japan MLIT Project PLATEAU (国土交通省)",
+  "author": "Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU)",
+  "source_url": "https://www.geospatial.jp/ckan/dataset/plateau-13201-hachioji-shi-2020",
+  "original_download_url": "https://gsic-opendata.s3.ap-northeast-1.amazonaws.com/national-gov/mlit/city-bureau/3d-city-model/2020/plateau-13201-hachioji-shi-2020/13201_hachioji-shi_2020_3Dtiles_etc_1_op.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://www.mlit.go.jp/plateau/site-policy/",
+  "copyright_notice": "'Hachioji PLATEAU 3D City Tile — data66 (LoD1)' by Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU) (Japan MLIT Project PLATEAU (国土交通省), https://www.geospatial.jp/ckan/dataset/plateau-13201-hachioji-shi-2020) is licensed under CC BY 4.0 (https://www.mlit.go.jp/plateau/site-policy/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Hachioji PLATEAU 3D City Tile — data66 (LoD1)' by Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU) (Japan MLIT Project PLATEAU (国土交通省), https://www.geospatial.jp/ckan/dataset/plateau-13201-hachioji-shi-2020) is licensed under CC BY 4.0 (https://www.mlit.go.jp/plateau/site-policy/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "B3DM/GLB",
+    "vertices": 30120,
+    "triangles": 10040,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -805.7387,
+        0,
+        -471.7396
+      ],
+      "max": [
+        805.7387,
+        68.468,
+        471.7396
+      ],
+      "size": [
+        1611.4774,
+        68.468,
+        943.4791
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 603,580 B (10,040 tris) -> WEB 167,968 B (10,040 tris, meshopt) / VR 178,272 B (10,040 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "86be130c4e86b6db47643a5dacc5386f27123d8f128b90e12d11ad7e7b3f88c1",
+  "downloaded_at": "2026-12-28T04:56:05Z",
+  "verified_at": "2026-12-28T04:56:05Z",
+  "tags": [
+    "japan",
+    "hachioji",
+    "plateau",
+    "mlit",
+    "3d-tiles",
+    "b3dm",
+    "city",
+    "digital-twin",
+    "lod2",
+    "cc-by",
+    "일본",
+    "3D都市",
+    "도시",
+    "건축"
+  ],
+  "preview_image": "assets/city_tile/jp_plateau_hachioji_data66/preview.png",
+  "turntable_image": "assets/city_tile/jp_plateau_hachioji_data66/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 31584,
+      "vertices": 1555,
+      "triangles": 2000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "1bcde7afcdf76d7bf9fcbd5ffc5c95011343aa2492156473f3265aef368c6777",
+      "repo_file": "assets/city_tile/jp_plateau_hachioji_data66/jp_plateau_hachioji_data66_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_hachioji_data66/jp_plateau_hachioji_data66_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 844436,
+      "vertices": 30120,
+      "triangles": 10040,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "32118f9f36e7050d03e98d5220c45eb27e27d3ef534f134d6f4e73b32e56cb44"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 844436,
+      "vertices": 30120,
+      "triangles": 10040,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "32118f9f36e7050d03e98d5220c45eb27e27d3ef534f134d6f4e73b32e56cb44"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 603580,
+      "vertices": 30120,
+      "triangles": 10040,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "86be130c4e86b6db47643a5dacc5386f27123d8f128b90e12d11ad7e7b3f88c1"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 178272,
+      "vertices": 30120,
+      "triangles": 10040,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "3b971d4b51dd5144915a6cb6ee7123b864529c398f4dafab05e1b3e3f0f6398e",
+      "repo_file": "assets/city_tile/jp_plateau_hachioji_data66/jp_plateau_hachioji_data66_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_hachioji_data66/jp_plateau_hachioji_data66_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 167968,
+      "vertices": 30120,
+      "triangles": 10040,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "6396670da98de379b7ec838284e5b2ae8b8c869a5b27ff25e5c5eaa3c3380724",
+      "repo_file": "assets/city_tile/jp_plateau_hachioji_data66/jp_plateau_hachioji_data66_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_hachioji_data66/jp_plateau_hachioji_data66_web.glb"
+    }
+  }
+}

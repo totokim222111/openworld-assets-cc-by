@@ -1,0 +1,157 @@
+{
+  "asset_id": "jp_plateau_kakogawa_data230",
+  "name": "Kakogawa PLATEAU 3D City Tile — data230 (LoD2)",
+  "name_ko": "일본 국토교통성 PLATEAU 3D 도시 타일 — 3D都市 data230 (LoD2)",
+  "description": "Official Japan MLIT Project PLATEAU 3D Tiles (B3DM) real-world city block (Kakogawa, LoD2, tile data230, CC BY 4.0).",
+  "description_ko": "일본 국토교통성 Project PLATEAU 공식 3D Tiles(B3DM) 실측 도시 모델 (3D都市, LoD2, data230, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "japanese_city",
+  "asset_tier": "S",
+  "country": "JP",
+  "region": "Asia",
+  "location": "Kakogawa, Japan",
+  "provider": "Japan MLIT Project PLATEAU (国土交通省)",
+  "author": "Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU)",
+  "source_url": "https://www.geospatial.jp/ckan/dataset/plateau-28210-kakogawa-shi-2020",
+  "original_download_url": "https://assets.cms.plateau.reearth.io/assets/0a/5f3bda-b7f8-4f19-bc7b-3b93a82e6e8b/28210_kakogawa-shi_city_2020_3dtiles_mvt_6_op.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://www.mlit.go.jp/plateau/site-policy/",
+  "copyright_notice": "'Kakogawa PLATEAU 3D City Tile — data230 (LoD2)' by Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU) (Japan MLIT Project PLATEAU (国土交通省), https://www.geospatial.jp/ckan/dataset/plateau-28210-kakogawa-shi-2020) is licensed under CC BY 4.0 (https://www.mlit.go.jp/plateau/site-policy/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Kakogawa PLATEAU 3D City Tile — data230 (LoD2)' by Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU) (Japan MLIT Project PLATEAU (国土交通省), https://www.geospatial.jp/ckan/dataset/plateau-28210-kakogawa-shi-2020) is licensed under CC BY 4.0 (https://www.mlit.go.jp/plateau/site-policy/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "B3DM/GLB",
+    "vertices": 41289,
+    "triangles": 13763,
+    "materials": 2,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -98.1071,
+        0,
+        -129.4064
+      ],
+      "max": [
+        98.1071,
+        12.4239,
+        129.4064
+      ],
+      "size": [
+        196.2141,
+        12.4239,
+        258.8129
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 3,318,504 B (13,763 tris) -> WEB 677,692 B (13,763 tris, meshopt) / VR 495,040 B (13,763 tris, 2 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "e189ef9d60a07d454dee5e6269f83002d43e4b3b3ab185965d91cd2965dd7f88",
+  "downloaded_at": "2026-12-28T05:54:36Z",
+  "verified_at": "2026-12-28T05:54:36Z",
+  "tags": [
+    "japan",
+    "kakogawa",
+    "plateau",
+    "mlit",
+    "3d-tiles",
+    "b3dm",
+    "city",
+    "digital-twin",
+    "lod2",
+    "cc-by",
+    "일본",
+    "3D都市",
+    "도시",
+    "건축"
+  ],
+  "preview_image": "assets/city_tile/jp_plateau_kakogawa_data230/preview.png",
+  "turntable_image": "assets/city_tile/jp_plateau_kakogawa_data230/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 37648,
+      "vertices": 2058,
+      "triangles": 1999,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "4b102a7451c44387e412ccdb6a7909019479c6337c5741850fa88ce3c670c4ce",
+      "repo_file": "assets/city_tile/jp_plateau_kakogawa_data230/jp_plateau_kakogawa_data230_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_kakogawa_data230/jp_plateau_kakogawa_data230_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1790888,
+      "vertices": 41289,
+      "triangles": 13763,
+      "draw_calls": 2,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "a5a2eac25ba071bae2b62bfc8455fba7301de3d035f3d727a3297d9297823c05"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 3648476,
+      "vertices": 41289,
+      "triangles": 13763,
+      "draw_calls": 2,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "6cc2181ed713d770e22dc4aef13693c5bc2c0f012555aaa9b2aab181dc98e987"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 3318504,
+      "vertices": 41289,
+      "triangles": 13763,
+      "draw_calls": 2,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "e189ef9d60a07d454dee5e6269f83002d43e4b3b3ab185965d91cd2965dd7f88"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 495040,
+      "vertices": 41289,
+      "triangles": 13763,
+      "draw_calls": 2,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "5cdf88b2cf14ca52b89aaa4b285d5d52abd77b233927236082b4bfb5d03337de",
+      "repo_file": "assets/city_tile/jp_plateau_kakogawa_data230/jp_plateau_kakogawa_data230_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_kakogawa_data230/jp_plateau_kakogawa_data230_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 677692,
+      "vertices": 41289,
+      "triangles": 13763,
+      "draw_calls": 2,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "08b2710c98df902ad33bb4a61a2448d4ede96a050303ee53ad9758ce8241420d",
+      "repo_file": "assets/city_tile/jp_plateau_kakogawa_data230/jp_plateau_kakogawa_data230_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_kakogawa_data230/jp_plateau_kakogawa_data230_web.glb"
+    }
+  }
+}

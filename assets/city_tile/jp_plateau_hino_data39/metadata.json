@@ -1,0 +1,157 @@
+{
+  "asset_id": "jp_plateau_hino_data39",
+  "name": "Hino PLATEAU 3D City Tile — data39 (LoD2)",
+  "name_ko": "일본 국토교통성 PLATEAU 3D 도시 타일 — 3D都市 data39 (LoD2)",
+  "description": "Official Japan MLIT Project PLATEAU 3D Tiles (B3DM) real-world city block (Hino, LoD2, tile data39, CC BY 4.0).",
+  "description_ko": "일본 국토교통성 Project PLATEAU 공식 3D Tiles(B3DM) 실측 도시 모델 (3D都市, LoD2, data39, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "japanese_city",
+  "asset_tier": "S",
+  "country": "JP",
+  "region": "Asia",
+  "location": "Hino, Japan",
+  "provider": "Japan MLIT Project PLATEAU (国土交通省)",
+  "author": "Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU)",
+  "source_url": "https://www.geospatial.jp/ckan/dataset/plateau-13212-hino-shi-2025",
+  "original_download_url": "https://assets.cms.plateau.reearth.io/assets/a6/44daa5-7932-4748-b898-80d593510272/13212_hino-shi_pref_2025_3dtiles_mvt_1_op.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://www.mlit.go.jp/plateau/site-policy/",
+  "copyright_notice": "'Hino PLATEAU 3D City Tile — data39 (LoD2)' by Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU) (Japan MLIT Project PLATEAU (国土交通省), https://www.geospatial.jp/ckan/dataset/plateau-13212-hino-shi-2025) is licensed under CC BY 4.0 (https://www.mlit.go.jp/plateau/site-policy/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Hino PLATEAU 3D City Tile — data39 (LoD2)' by Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU) (Japan MLIT Project PLATEAU (国土交通省), https://www.geospatial.jp/ckan/dataset/plateau-13212-hino-shi-2025) is licensed under CC BY 4.0 (https://www.mlit.go.jp/plateau/site-policy/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "B3DM/GLB",
+    "vertices": 129600,
+    "triangles": 43200,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -492.1243,
+        0,
+        -338.7982
+      ],
+      "max": [
+        492.1243,
+        63.338,
+        338.7982
+      ],
+      "size": [
+        984.2487,
+        63.338,
+        677.5963
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 2,593,188 B (43,200 tris) -> WEB 806,676 B (43,200 tris, meshopt) / VR 842,212 B (43,200 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "437c3d570f1d82de77e7b641b398f903417eb181bcaf1732df74323df85e3817",
+  "downloaded_at": "2026-12-28T06:24:25Z",
+  "verified_at": "2026-12-28T06:24:25Z",
+  "tags": [
+    "japan",
+    "hino",
+    "plateau",
+    "mlit",
+    "3d-tiles",
+    "b3dm",
+    "city",
+    "digital-twin",
+    "lod2",
+    "cc-by",
+    "일본",
+    "3D都市",
+    "도시",
+    "건축"
+  ],
+  "preview_image": "assets/city_tile/jp_plateau_hino_data39/preview.png",
+  "turntable_image": "assets/city_tile/jp_plateau_hino_data39/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 36940,
+      "vertices": 2000,
+      "triangles": 2000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "5ee37a156cb3f6fa33e0ff980ca6026fa32b860dee77fe419f77cbea9b6aa189",
+      "repo_file": "assets/city_tile/jp_plateau_hino_data39/jp_plateau_hino_data39_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_hino_data39/jp_plateau_hino_data39_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 3629884,
+      "vertices": 129600,
+      "triangles": 43200,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "39109182b9367c44bc9acfb533d1ad48dd26bbcfd9167e9074785eaaa24cf782"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 3629884,
+      "vertices": 129600,
+      "triangles": 43200,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "39109182b9367c44bc9acfb533d1ad48dd26bbcfd9167e9074785eaaa24cf782"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 2593188,
+      "vertices": 129600,
+      "triangles": 43200,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "437c3d570f1d82de77e7b641b398f903417eb181bcaf1732df74323df85e3817"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 842212,
+      "vertices": 128220,
+      "triangles": 43200,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "728a310fcb0aa2e9d381fdba645f7f2ddcdcf80ecde29656001603dadc4c2707",
+      "repo_file": "assets/city_tile/jp_plateau_hino_data39/jp_plateau_hino_data39_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_hino_data39/jp_plateau_hino_data39_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 806676,
+      "vertices": 129600,
+      "triangles": 43200,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "91da52a194ccd8400c3f98ff4162a0968926a4c8d3336b775376774f4e1c6cf8",
+      "repo_file": "assets/city_tile/jp_plateau_hino_data39/jp_plateau_hino_data39_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_hino_data39/jp_plateau_hino_data39_web.glb"
+    }
+  }
+}

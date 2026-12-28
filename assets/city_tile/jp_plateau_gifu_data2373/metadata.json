@@ -1,0 +1,157 @@
+{
+  "asset_id": "jp_plateau_gifu_data2373",
+  "name": "Gifu PLATEAU 3D City Tile — data2373 (LoD1)",
+  "name_ko": "일본 국토교통성 PLATEAU 3D 도시 타일 — 3D都市 data2373 (LoD1)",
+  "description": "Official Japan MLIT Project PLATEAU 3D Tiles (B3DM) real-world city block (Gifu, LoD1, tile data2373, CC BY 4.0).",
+  "description_ko": "일본 국토교통성 Project PLATEAU 공식 3D Tiles(B3DM) 실측 도시 모델 (3D都市, LoD1, data2373, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "japanese_city",
+  "asset_tier": "S",
+  "country": "JP",
+  "region": "Asia",
+  "location": "Gifu, Japan",
+  "provider": "Japan MLIT Project PLATEAU (国土交通省)",
+  "author": "Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU)",
+  "source_url": "https://www.geospatial.jp/ckan/dataset/plateau-21201-gifu-shi-2020",
+  "original_download_url": "https://gsic-opendata.s3.ap-northeast-1.amazonaws.com/national-gov/mlit/city-bureau/3d-city-model/2020/plateau-21201-gifu-shi-2020/21201_gifu-shi_2020_3Dtiles_etc_1_op.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://www.mlit.go.jp/plateau/site-policy/",
+  "copyright_notice": "'Gifu PLATEAU 3D City Tile — data2373 (LoD1)' by Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU) (Japan MLIT Project PLATEAU (国土交通省), https://www.geospatial.jp/ckan/dataset/plateau-21201-gifu-shi-2020) is licensed under CC BY 4.0 (https://www.mlit.go.jp/plateau/site-policy/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Gifu PLATEAU 3D City Tile — data2373 (LoD1)' by Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU) (Japan MLIT Project PLATEAU (国土交通省), https://www.geospatial.jp/ckan/dataset/plateau-21201-gifu-shi-2020) is licensed under CC BY 4.0 (https://www.mlit.go.jp/plateau/site-policy/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "B3DM/GLB",
+    "vertices": 25770,
+    "triangles": 8590,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -4058.5737,
+        0,
+        -1923.7712
+      ],
+      "max": [
+        4058.5737,
+        36.0015,
+        1923.7712
+      ],
+      "size": [
+        8117.1475,
+        36.0015,
+        3847.5425
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 516,576 B (8,590 tris) -> WEB 136,668 B (8,590 tris, meshopt) / VR 145,520 B (8,590 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "01e9c10c298c1f106b57c14fda5c4687078fe79fd3c961832fff29d78d1afe6d",
+  "downloaded_at": "2026-12-28T05:47:58Z",
+  "verified_at": "2026-12-28T05:47:58Z",
+  "tags": [
+    "japan",
+    "gifu",
+    "plateau",
+    "mlit",
+    "3d-tiles",
+    "b3dm",
+    "city",
+    "digital-twin",
+    "lod2",
+    "cc-by",
+    "일본",
+    "3D都市",
+    "도시",
+    "건축"
+  ],
+  "preview_image": "assets/city_tile/jp_plateau_gifu_data2373/preview.png",
+  "turntable_image": "assets/city_tile/jp_plateau_gifu_data2373/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 31688,
+      "vertices": 1564,
+      "triangles": 2000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "2aa6cfad44232d2926518a80eaa9eb6f481b2ccc7e381e7d53fd562ad2382445",
+      "repo_file": "assets/city_tile/jp_plateau_gifu_data2373/jp_plateau_gifu_data2373_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_gifu_data2373/jp_plateau_gifu_data2373_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 722632,
+      "vertices": 25770,
+      "triangles": 8590,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "834b4298764810174059de88fb4cda2d17e0fb3e892bcf44e5888c6700c3ea97"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 722632,
+      "vertices": 25770,
+      "triangles": 8590,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "834b4298764810174059de88fb4cda2d17e0fb3e892bcf44e5888c6700c3ea97"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 516576,
+      "vertices": 25770,
+      "triangles": 8590,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "01e9c10c298c1f106b57c14fda5c4687078fe79fd3c961832fff29d78d1afe6d"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 145520,
+      "vertices": 25770,
+      "triangles": 8590,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "6b37c8b0c26fede3c5d5af956370805eec2de707cf519bd69957c38a3c1a03ee",
+      "repo_file": "assets/city_tile/jp_plateau_gifu_data2373/jp_plateau_gifu_data2373_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_gifu_data2373/jp_plateau_gifu_data2373_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 136668,
+      "vertices": 25770,
+      "triangles": 8590,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "fdf7c8bf0fc280088dd62bdda0b16ef055daf0303e8cb4659d3ff131eb95f2fc",
+      "repo_file": "assets/city_tile/jp_plateau_gifu_data2373/jp_plateau_gifu_data2373_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_gifu_data2373/jp_plateau_gifu_data2373_web.glb"
+    }
+  }
+}

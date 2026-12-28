@@ -1,0 +1,157 @@
+{
+  "asset_id": "jp_plateau_kumamoto_data0",
+  "name": "Kumamoto PLATEAU 3D City Tile — data0 (LoD1)",
+  "name_ko": "일본 국토교통성 PLATEAU 3D 도시 타일 — 구마모토 data0 (LoD1)",
+  "description": "Official Japan MLIT Project PLATEAU 3D Tiles (B3DM) real-world city block (Kumamoto, LoD1, tile data0, CC BY 4.0).",
+  "description_ko": "일본 국토교통성 Project PLATEAU 공식 3D Tiles(B3DM) 실측 도시 모델 (구마모토, LoD1, data0, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "japanese_city",
+  "asset_tier": "S",
+  "country": "JP",
+  "region": "Asia",
+  "location": "Kumamoto, Japan",
+  "provider": "Japan MLIT Project PLATEAU (国土交通省)",
+  "author": "Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU)",
+  "source_url": "https://www.geospatial.jp/ckan/dataset/plateau-43100-kumamoto-shi-2020",
+  "original_download_url": "https://gsic-opendata.s3.ap-northeast-1.amazonaws.com/national-gov/mlit/city-bureau/3d-city-model/2020/plateau-43100-kumamoto-shi-2020/43100_kumamoto-shi_2020_3Dtiles_etc_1_op.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://www.mlit.go.jp/plateau/site-policy/",
+  "copyright_notice": "'Kumamoto PLATEAU 3D City Tile — data0 (LoD1)' by Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU) (Japan MLIT Project PLATEAU (国土交通省), https://www.geospatial.jp/ckan/dataset/plateau-43100-kumamoto-shi-2020) is licensed under CC BY 4.0 (https://www.mlit.go.jp/plateau/site-policy/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Kumamoto PLATEAU 3D City Tile — data0 (LoD1)' by Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU) (Japan MLIT Project PLATEAU (国土交通省), https://www.geospatial.jp/ckan/dataset/plateau-43100-kumamoto-shi-2020) is licensed under CC BY 4.0 (https://www.mlit.go.jp/plateau/site-policy/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "B3DM/GLB",
+    "vertices": 958020,
+    "triangles": 15967,
+    "materials": 10,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -4551.3667,
+        0,
+        -8854.8887
+      ],
+      "max": [
+        4551.3667,
+        133.5698,
+        8854.8887
+      ],
+      "size": [
+        9102.7334,
+        133.5698,
+        17709.7773
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 4,315,320 B (15,967 tris) -> WEB 588,640 B (15,967 tris, meshopt) / VR 460,468 B (15,967 tris, 10 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "5c54adf31784c7129374b02244c87a9906ab86b955991daf7cca81a230d6cfe1",
+  "downloaded_at": "2026-12-28T04:13:46Z",
+  "verified_at": "2026-12-28T04:13:46Z",
+  "tags": [
+    "japan",
+    "kumamoto",
+    "plateau",
+    "mlit",
+    "3d-tiles",
+    "b3dm",
+    "city",
+    "digital-twin",
+    "lod2",
+    "cc-by",
+    "일본",
+    "구마모토",
+    "도시",
+    "건축"
+  ],
+  "preview_image": "assets/city_tile/jp_plateau_kumamoto_data0/preview.png",
+  "turntable_image": "assets/city_tile/jp_plateau_kumamoto_data0/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 40836,
+      "vertices": 2086,
+      "triangles": 2479,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "1a8272ee2e2071645807790948dd8b969a02b0333a03bbf5bb65e514643ebb9a",
+      "repo_file": "assets/city_tile/jp_plateau_kumamoto_data0/jp_plateau_kumamoto_data0_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_kumamoto_data0/jp_plateau_kumamoto_data0_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1766328,
+      "vertices": 47901,
+      "triangles": 15967,
+      "draw_calls": 20,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "8c91a965717a0197d4edb0bcc3198af58490dd548b8632993eea6882dbc7dc3a"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 4359988,
+      "vertices": 47901,
+      "triangles": 15967,
+      "draw_calls": 20,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "1c2872425bf5c00404357c878449c890307b1a97d922a14e86ac2beeae57bb94"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 4315320,
+      "vertices": 958020,
+      "triangles": 15967,
+      "draw_calls": 20,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "5c54adf31784c7129374b02244c87a9906ab86b955991daf7cca81a230d6cfe1"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 460468,
+      "vertices": 47901,
+      "triangles": 15967,
+      "draw_calls": 10,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "b428633a7e523a89254f4f71ece784e7948ce42b43b0e039cbd37f72ae588f59",
+      "repo_file": "assets/city_tile/jp_plateau_kumamoto_data0/jp_plateau_kumamoto_data0_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_kumamoto_data0/jp_plateau_kumamoto_data0_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 588640,
+      "vertices": 47901,
+      "triangles": 15967,
+      "draw_calls": 20,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "f2a58b0777db911a007e3ef580588955b0bf65affb99914e6ed931fd0e65dafb",
+      "repo_file": "assets/city_tile/jp_plateau_kumamoto_data0/jp_plateau_kumamoto_data0_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_kumamoto_data0/jp_plateau_kumamoto_data0_web.glb"
+    }
+  }
+}

@@ -1,0 +1,157 @@
+{
+  "asset_id": "jp_plateau_iizuka_data753",
+  "name": "Iizuka PLATEAU 3D City Tile — data753 (LoD2)",
+  "name_ko": "일본 국토교통성 PLATEAU 3D 도시 타일 — 3D都市 data753 (LoD2)",
+  "description": "Official Japan MLIT Project PLATEAU 3D Tiles (B3DM) real-world city block (Iizuka, LoD2, tile data753, CC BY 4.0).",
+  "description_ko": "일본 국토교통성 Project PLATEAU 공식 3D Tiles(B3DM) 실측 도시 모델 (3D都市, LoD2, data753, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "japanese_city",
+  "asset_tier": "S",
+  "country": "JP",
+  "region": "Asia",
+  "location": "Iizuka, Japan",
+  "provider": "Japan MLIT Project PLATEAU (国土交通省)",
+  "author": "Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU)",
+  "source_url": "https://www.geospatial.jp/ckan/dataset/plateau-40205-iizuka-shi-2020",
+  "original_download_url": "https://assets.cms.plateau.reearth.io/assets/39/b74f2c-3e3c-4762-b937-40b5e40e69a3/40205_iizuka-shi_city_2020_3dtiles_mvt_9_op.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://www.mlit.go.jp/plateau/site-policy/",
+  "copyright_notice": "'Iizuka PLATEAU 3D City Tile — data753 (LoD2)' by Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU) (Japan MLIT Project PLATEAU (国土交通省), https://www.geospatial.jp/ckan/dataset/plateau-40205-iizuka-shi-2020) is licensed under CC BY 4.0 (https://www.mlit.go.jp/plateau/site-policy/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Iizuka PLATEAU 3D City Tile — data753 (LoD2)' by Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU) (Japan MLIT Project PLATEAU (国土交通省), https://www.geospatial.jp/ckan/dataset/plateau-40205-iizuka-shi-2020) is licensed under CC BY 4.0 (https://www.mlit.go.jp/plateau/site-policy/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "B3DM/GLB",
+    "vertices": 86220,
+    "triangles": 28740,
+    "materials": 2,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -167.5296,
+        0,
+        -181.0703
+      ],
+      "max": [
+        167.5296,
+        55.6398,
+        181.0703
+      ],
+      "size": [
+        335.0592,
+        55.6398,
+        362.1406
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 95.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 5,711,844 B (28,740 tris) -> WEB 858,468 B (28,740 tris, meshopt) / VR 793,216 B (28,740 tris, 2 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "9dc3e08047469cfacecc3d2cf4c16adc386b078c95cf8eba10039e3ee60ecb7b",
+  "downloaded_at": "2026-12-28T05:32:01Z",
+  "verified_at": "2026-12-28T05:32:01Z",
+  "tags": [
+    "japan",
+    "iizuka",
+    "plateau",
+    "mlit",
+    "3d-tiles",
+    "b3dm",
+    "city",
+    "digital-twin",
+    "lod2",
+    "cc-by",
+    "일본",
+    "3D都市",
+    "도시",
+    "건축"
+  ],
+  "preview_image": "assets/city_tile/jp_plateau_iizuka_data753/preview.png",
+  "turntable_image": "assets/city_tile/jp_plateau_iizuka_data753/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 36012,
+      "vertices": 1923,
+      "triangles": 1999,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "3aac7d3dac5b9807118d8eebbbf845469bf0ee797d61960ec77641fe829dcd97",
+      "repo_file": "assets/city_tile/jp_plateau_iizuka_data753/jp_plateau_iizuka_data753_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_iizuka_data753/jp_plateau_iizuka_data753_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 3500096,
+      "vertices": 86220,
+      "triangles": 28740,
+      "draw_calls": 2,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "35b4d6a9c8752d805712422964d384e9d16066854f9788c3db5f1dc61fe07faf"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 6401308,
+      "vertices": 86220,
+      "triangles": 28740,
+      "draw_calls": 2,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "cd9e988771122a06c25d4c0a52429500c53bb4b77728f78ae760564416e662ab"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 5711844,
+      "vertices": 86220,
+      "triangles": 28740,
+      "draw_calls": 2,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "9dc3e08047469cfacecc3d2cf4c16adc386b078c95cf8eba10039e3ee60ecb7b"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 793216,
+      "vertices": 86220,
+      "triangles": 28740,
+      "draw_calls": 2,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "5ebb9f1fb405e50ae3e7875275290230a8d7cb269ee570c8f2c336962332881f",
+      "repo_file": "assets/city_tile/jp_plateau_iizuka_data753/jp_plateau_iizuka_data753_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_iizuka_data753/jp_plateau_iizuka_data753_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 858468,
+      "vertices": 86220,
+      "triangles": 28740,
+      "draw_calls": 2,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "666f1f25eab3933d3b3584c7b1e065ffa7ec92581b742af90e8230b87e5f5d16",
+      "repo_file": "assets/city_tile/jp_plateau_iizuka_data753/jp_plateau_iizuka_data753_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_iizuka_data753/jp_plateau_iizuka_data753_web.glb"
+    }
+  }
+}

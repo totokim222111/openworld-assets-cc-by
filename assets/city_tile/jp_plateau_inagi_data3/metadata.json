@@ -1,0 +1,157 @@
+{
+  "asset_id": "jp_plateau_inagi_data3",
+  "name": "Inagi PLATEAU 3D City Tile — data3 (LoD2)",
+  "name_ko": "일본 국토교통성 PLATEAU 3D 도시 타일 — 3D都市 data3 (LoD2)",
+  "description": "Official Japan MLIT Project PLATEAU 3D Tiles (B3DM) real-world city block (Inagi, LoD2, tile data3, CC BY 4.0).",
+  "description_ko": "일본 국토교통성 Project PLATEAU 공식 3D Tiles(B3DM) 실측 도시 모델 (3D都市, LoD2, data3, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "japanese_city",
+  "asset_tier": "S",
+  "country": "JP",
+  "region": "Asia",
+  "location": "Inagi, Japan",
+  "provider": "Japan MLIT Project PLATEAU (国土交通省)",
+  "author": "Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU)",
+  "source_url": "https://www.geospatial.jp/ckan/dataset/plateau-13225-inagi-shi-2025",
+  "original_download_url": "https://assets.cms.plateau.reearth.io/assets/90/55cc6e-1bf6-4495-bdea-4b57091f7222/13225_inagi-shi_pref_2025_3dtiles_mvt_1_op.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://www.mlit.go.jp/plateau/site-policy/",
+  "copyright_notice": "'Inagi PLATEAU 3D City Tile — data3 (LoD2)' by Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU) (Japan MLIT Project PLATEAU (国土交通省), https://www.geospatial.jp/ckan/dataset/plateau-13225-inagi-shi-2025) is licensed under CC BY 4.0 (https://www.mlit.go.jp/plateau/site-policy/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Inagi PLATEAU 3D City Tile — data3 (LoD2)' by Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU) (Japan MLIT Project PLATEAU (国土交通省), https://www.geospatial.jp/ckan/dataset/plateau-13225-inagi-shi-2025) is licensed under CC BY 4.0 (https://www.mlit.go.jp/plateau/site-policy/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "B3DM/GLB",
+    "vertices": 95736,
+    "triangles": 31912,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -357.1352,
+        0,
+        -338.3402
+      ],
+      "max": [
+        357.1352,
+        31.859,
+        338.3402
+      ],
+      "size": [
+        714.2704,
+        31.859,
+        676.6804
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,915,904 B (31,912 tris) -> WEB 604,600 B (31,912 tris, meshopt) / VR 636,776 B (31,912 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "8fb5ecb4e2e29939db72cc41f2332b31ceb7de6c97b6d63dc4b4078d5b1bbd44",
+  "downloaded_at": "2026-12-28T06:07:42Z",
+  "verified_at": "2026-12-28T06:07:42Z",
+  "tags": [
+    "japan",
+    "inagi",
+    "plateau",
+    "mlit",
+    "3d-tiles",
+    "b3dm",
+    "city",
+    "digital-twin",
+    "lod2",
+    "cc-by",
+    "일본",
+    "3D都市",
+    "도시",
+    "건축"
+  ],
+  "preview_image": "assets/city_tile/jp_plateau_inagi_data3/preview.png",
+  "turntable_image": "assets/city_tile/jp_plateau_inagi_data3/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 36636,
+      "vertices": 1979,
+      "triangles": 1992,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "671db409628577fa25a95fcf52b4f720eb8c73aaa627b15feb4775ecd7697474",
+      "repo_file": "assets/city_tile/jp_plateau_inagi_data3/jp_plateau_inagi_data3_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_inagi_data3/jp_plateau_inagi_data3_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 2681688,
+      "vertices": 95736,
+      "triangles": 31912,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "cc051ac8c0eaae2f971ef266856efd0d01c4772fad0db82e7d98cbd6092b8a9e"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 2681688,
+      "vertices": 95736,
+      "triangles": 31912,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "cc051ac8c0eaae2f971ef266856efd0d01c4772fad0db82e7d98cbd6092b8a9e"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 1915904,
+      "vertices": 95736,
+      "triangles": 31912,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "8fb5ecb4e2e29939db72cc41f2332b31ceb7de6c97b6d63dc4b4078d5b1bbd44"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 636776,
+      "vertices": 95736,
+      "triangles": 31912,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "455bcbdd37a2edf9175c12ff6a53c1f77aa5f2473360a0e546216c9aa1244b56",
+      "repo_file": "assets/city_tile/jp_plateau_inagi_data3/jp_plateau_inagi_data3_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_inagi_data3/jp_plateau_inagi_data3_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 604600,
+      "vertices": 95736,
+      "triangles": 31912,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "7b821d31c393ac7fb10a0e242beddc1696d661692dd7230160ceb6f22987c093",
+      "repo_file": "assets/city_tile/jp_plateau_inagi_data3/jp_plateau_inagi_data3_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_inagi_data3/jp_plateau_inagi_data3_web.glb"
+    }
+  }
+}

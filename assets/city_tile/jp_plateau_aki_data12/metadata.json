@@ -1,0 +1,157 @@
+{
+  "asset_id": "jp_plateau_aki_data12",
+  "name": "Aki PLATEAU 3D City Tile — data12 (LoD2)",
+  "name_ko": "일본 국토교통성 PLATEAU 3D 도시 타일 — 3D都市 data12 (LoD2)",
+  "description": "Official Japan MLIT Project PLATEAU 3D Tiles (B3DM) real-world city block (Aki, LoD2, tile data12, CC BY 4.0).",
+  "description_ko": "일본 국토교통성 Project PLATEAU 공식 3D Tiles(B3DM) 실측 도시 모델 (3D都市, LoD2, data12, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "japanese_city",
+  "asset_tier": "S",
+  "country": "JP",
+  "region": "Asia",
+  "location": "Aki, Japan",
+  "provider": "Japan MLIT Project PLATEAU (国土交通省)",
+  "author": "Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU)",
+  "source_url": "https://www.geospatial.jp/ckan/dataset/plateau-39203-aki-shi-2025",
+  "original_download_url": "https://assets.cms.plateau.reearth.io/assets/f3/b9c358-a361-4e70-96fa-506cdc73e952/39203_aki-shi_pref_2025_3dtiles_mvt_2_op.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://www.mlit.go.jp/plateau/site-policy/",
+  "copyright_notice": "'Aki PLATEAU 3D City Tile — data12 (LoD2)' by Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU) (Japan MLIT Project PLATEAU (国土交通省), https://www.geospatial.jp/ckan/dataset/plateau-39203-aki-shi-2025) is licensed under CC BY 4.0 (https://www.mlit.go.jp/plateau/site-policy/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Aki PLATEAU 3D City Tile — data12 (LoD2)' by Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU) (Japan MLIT Project PLATEAU (国土交通省), https://www.geospatial.jp/ckan/dataset/plateau-39203-aki-shi-2025) is licensed under CC BY 4.0 (https://www.mlit.go.jp/plateau/site-policy/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "B3DM/GLB",
+    "vertices": 134904,
+    "triangles": 44968,
+    "materials": 2,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -803.2988,
+        0,
+        -365.4113
+      ],
+      "max": [
+        803.2988,
+        57.265,
+        365.4113
+      ],
+      "size": [
+        1606.5975,
+        57.265,
+        730.8226
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 95.0,
+    "game_ready_score": 85.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 4,913,012 B (44,968 tris) -> WEB 880,956 B (44,968 tris, meshopt) / VR 864,708 B (44,782 tris, 2 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "7d500df5751989202d6af49708aeb730bb6376798ed087c610c64a01814828e8",
+  "downloaded_at": "2026-12-28T04:54:46Z",
+  "verified_at": "2026-12-28T04:54:46Z",
+  "tags": [
+    "japan",
+    "aki",
+    "plateau",
+    "mlit",
+    "3d-tiles",
+    "b3dm",
+    "city",
+    "digital-twin",
+    "lod2",
+    "cc-by",
+    "일본",
+    "3D都市",
+    "도시",
+    "건축"
+  ],
+  "preview_image": "assets/city_tile/jp_plateau_aki_data12/preview.png",
+  "turntable_image": "assets/city_tile/jp_plateau_aki_data12/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 38196,
+      "vertices": 2077,
+      "triangles": 2056,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "bac2ad265a139866e344b61f2737abcff185a41dc0ff86d55ac85fb4995d11a2",
+      "repo_file": "assets/city_tile/jp_plateau_aki_data12/jp_plateau_aki_data12_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_aki_data12/jp_plateau_aki_data12_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 4016468,
+      "vertices": 134904,
+      "triangles": 44968,
+      "draw_calls": 2,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "d03cb8aad4c58071376bb1e619a9fcc30b2c50c2b697f3b348df884b4cf2cadb"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 5991912,
+      "vertices": 134904,
+      "triangles": 44968,
+      "draw_calls": 2,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "b8cba63b115dd0d245ae003e578437e6b25072276d45b69859b7e1927cd35090"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 4913012,
+      "vertices": 134904,
+      "triangles": 44968,
+      "draw_calls": 2,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "7d500df5751989202d6af49708aeb730bb6376798ed087c610c64a01814828e8"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 864708,
+      "vertices": 133202,
+      "triangles": 44782,
+      "draw_calls": 2,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "bffb30b11ee6fe8eb53e90cf0c6da2fece4014b424a087bb031a6328cd825757",
+      "repo_file": "assets/city_tile/jp_plateau_aki_data12/jp_plateau_aki_data12_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_aki_data12/jp_plateau_aki_data12_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 880956,
+      "vertices": 134904,
+      "triangles": 44968,
+      "draw_calls": 2,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "c425e09a589f88ec9691be8f8e4364079d0f42a72855cfc99d84147096013df6",
+      "repo_file": "assets/city_tile/jp_plateau_aki_data12/jp_plateau_aki_data12_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_aki_data12/jp_plateau_aki_data12_web.glb"
+    }
+  }
+}

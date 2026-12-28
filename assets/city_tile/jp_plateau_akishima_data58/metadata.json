@@ -1,0 +1,157 @@
+{
+  "asset_id": "jp_plateau_akishima_data58",
+  "name": "Akishima PLATEAU 3D City Tile — data58 (LoD2)",
+  "name_ko": "일본 국토교통성 PLATEAU 3D 도시 타일 — 3D都市 data58 (LoD2)",
+  "description": "Official Japan MLIT Project PLATEAU 3D Tiles (B3DM) real-world city block (Akishima, LoD2, tile data58, CC BY 4.0).",
+  "description_ko": "일본 국토교통성 Project PLATEAU 공식 3D Tiles(B3DM) 실측 도시 모델 (3D都市, LoD2, data58, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "japanese_city",
+  "asset_tier": "S",
+  "country": "JP",
+  "region": "Asia",
+  "location": "Akishima, Japan",
+  "provider": "Japan MLIT Project PLATEAU (国土交通省)",
+  "author": "Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU)",
+  "source_url": "https://www.geospatial.jp/ckan/dataset/plateau-13207-akishima-shi-2025",
+  "original_download_url": "https://assets.cms.plateau.reearth.io/assets/f4/01ec2a-d8a7-4cba-aa0e-d34ba715f81e/13207_akishima-shi_pref_2025_3dtiles_mvt_1_op.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://www.mlit.go.jp/plateau/site-policy/",
+  "copyright_notice": "'Akishima PLATEAU 3D City Tile — data58 (LoD2)' by Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU) (Japan MLIT Project PLATEAU (国土交通省), https://www.geospatial.jp/ckan/dataset/plateau-13207-akishima-shi-2025) is licensed under CC BY 4.0 (https://www.mlit.go.jp/plateau/site-policy/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Akishima PLATEAU 3D City Tile — data58 (LoD2)' by Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU) (Japan MLIT Project PLATEAU (国土交通省), https://www.geospatial.jp/ckan/dataset/plateau-13207-akishima-shi-2025) is licensed under CC BY 4.0 (https://www.mlit.go.jp/plateau/site-policy/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "B3DM/GLB",
+    "vertices": 75156,
+    "triangles": 25052,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -372.2727,
+        0,
+        -249.13
+      ],
+      "max": [
+        372.2727,
+        28.2815,
+        249.13
+      ],
+      "size": [
+        744.5453,
+        28.2815,
+        498.2599
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,504,300 B (25,052 tris) -> WEB 477,144 B (25,052 tris, meshopt) / VR 502,460 B (25,052 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "bebb1d9add7d6f5ea8a7e0938ddf0d6d5745bf8bf36a07552536a0c01b2071c5",
+  "downloaded_at": "2026-12-28T06:47:34Z",
+  "verified_at": "2026-12-28T06:47:34Z",
+  "tags": [
+    "japan",
+    "akishima",
+    "plateau",
+    "mlit",
+    "3d-tiles",
+    "b3dm",
+    "city",
+    "digital-twin",
+    "lod2",
+    "cc-by",
+    "일본",
+    "3D都市",
+    "도시",
+    "건축"
+  ],
+  "preview_image": "assets/city_tile/jp_plateau_akishima_data58/preview.png",
+  "turntable_image": "assets/city_tile/jp_plateau_akishima_data58/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 37760,
+      "vertices": 2069,
+      "triangles": 1998,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "a3969f20ef255f8215da43641547adfc8df96f762fb78a72ab89d148f9fc623b",
+      "repo_file": "assets/city_tile/jp_plateau_akishima_data58/jp_plateau_akishima_data58_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_akishima_data58/jp_plateau_akishima_data58_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 2105448,
+      "vertices": 75156,
+      "triangles": 25052,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "f430587472801b227e39530e6bb38460a22eb9d6a58cbc4197e142d0233415ea"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 2105448,
+      "vertices": 75156,
+      "triangles": 25052,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "f430587472801b227e39530e6bb38460a22eb9d6a58cbc4197e142d0233415ea"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 1504300,
+      "vertices": 75156,
+      "triangles": 25052,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "bebb1d9add7d6f5ea8a7e0938ddf0d6d5745bf8bf36a07552536a0c01b2071c5"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 502460,
+      "vertices": 75156,
+      "triangles": 25052,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "a27753beb2315edcf24e8700bb68e86cf1467bffcd54d79d6e4b39433bf4a62e",
+      "repo_file": "assets/city_tile/jp_plateau_akishima_data58/jp_plateau_akishima_data58_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_akishima_data58/jp_plateau_akishima_data58_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 477144,
+      "vertices": 75156,
+      "triangles": 25052,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "2a5ac88e61a214da69891b5c5dd4f7b670d30aaf0bd418d6748bcf01324dce41",
+      "repo_file": "assets/city_tile/jp_plateau_akishima_data58/jp_plateau_akishima_data58_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_akishima_data58/jp_plateau_akishima_data58_web.glb"
+    }
+  }
+}

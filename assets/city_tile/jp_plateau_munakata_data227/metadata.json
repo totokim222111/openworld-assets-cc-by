@@ -1,0 +1,157 @@
+{
+  "asset_id": "jp_plateau_munakata_data227",
+  "name": "Munakata PLATEAU 3D City Tile — data227 (LoD2)",
+  "name_ko": "일본 국토교통성 PLATEAU 3D 도시 타일 — 3D都市 data227 (LoD2)",
+  "description": "Official Japan MLIT Project PLATEAU 3D Tiles (B3DM) real-world city block (Munakata, LoD2, tile data227, CC BY 4.0).",
+  "description_ko": "일본 국토교통성 Project PLATEAU 공식 3D Tiles(B3DM) 실측 도시 모델 (3D都市, LoD2, data227, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "japanese_city",
+  "asset_tier": "S",
+  "country": "JP",
+  "region": "Asia",
+  "location": "Munakata, Japan",
+  "provider": "Japan MLIT Project PLATEAU (国土交通省)",
+  "author": "Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU)",
+  "source_url": "https://www.geospatial.jp/ckan/dataset/plateau-40220-munakata-shi-2020",
+  "original_download_url": "https://assets.cms.plateau.reearth.io/assets/2d/3b7dc6-0131-4210-bd4f-02d3d6b5b88a/40220_munakata-shi_city_2020_3dtiles_mvt_7_op.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://www.mlit.go.jp/plateau/site-policy/",
+  "copyright_notice": "'Munakata PLATEAU 3D City Tile — data227 (LoD2)' by Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU) (Japan MLIT Project PLATEAU (国土交通省), https://www.geospatial.jp/ckan/dataset/plateau-40220-munakata-shi-2020) is licensed under CC BY 4.0 (https://www.mlit.go.jp/plateau/site-policy/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Munakata PLATEAU 3D City Tile — data227 (LoD2)' by Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU) (Japan MLIT Project PLATEAU (国土交通省), https://www.geospatial.jp/ckan/dataset/plateau-40220-munakata-shi-2020) is licensed under CC BY 4.0 (https://www.mlit.go.jp/plateau/site-policy/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "B3DM/GLB",
+    "vertices": 72298,
+    "triangles": 24100,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -343.5208,
+        0,
+        -278.0877
+      ],
+      "max": [
+        343.5208,
+        57.5798,
+        278.0877
+      ],
+      "size": [
+        687.0416,
+        57.5798,
+        556.1754
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,447,152 B (24,100 tris) -> WEB 447,964 B (24,100 tris, meshopt) / VR 472,332 B (24,100 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "03578fe6c91d0bd8bf07e61cefb245324bcbe150a23091ce252dbeb9d7317f93",
+  "downloaded_at": "2026-12-28T05:08:49Z",
+  "verified_at": "2026-12-28T05:08:49Z",
+  "tags": [
+    "japan",
+    "munakata",
+    "plateau",
+    "mlit",
+    "3d-tiles",
+    "b3dm",
+    "city",
+    "digital-twin",
+    "lod2",
+    "cc-by",
+    "일본",
+    "3D都市",
+    "도시",
+    "건축"
+  ],
+  "preview_image": "assets/city_tile/jp_plateau_munakata_data227/preview.png",
+  "turntable_image": "assets/city_tile/jp_plateau_munakata_data227/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 36900,
+      "vertices": 2000,
+      "triangles": 1996,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "4354053b39d045eaec2c7fe814f253c037c9e96d89a9b42163b3c6b44edccfd1",
+      "repo_file": "assets/city_tile/jp_plateau_munakata_data227/jp_plateau_munakata_data227_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_munakata_data227/jp_plateau_munakata_data227_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 2025480,
+      "vertices": 72300,
+      "triangles": 24100,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "239e288fc3910d330d738b9ef49a47f6e1c2f3f3559aaf01133542ef198a168a"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 2025480,
+      "vertices": 72300,
+      "triangles": 24100,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "239e288fc3910d330d738b9ef49a47f6e1c2f3f3559aaf01133542ef198a168a"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 1447152,
+      "vertices": 72298,
+      "triangles": 24100,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "03578fe6c91d0bd8bf07e61cefb245324bcbe150a23091ce252dbeb9d7317f93"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 472332,
+      "vertices": 72300,
+      "triangles": 24100,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "b165838322e90acbebf8c5bcab568cee77f995577a3ba2cd55281641806c444f",
+      "repo_file": "assets/city_tile/jp_plateau_munakata_data227/jp_plateau_munakata_data227_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_munakata_data227/jp_plateau_munakata_data227_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 447964,
+      "vertices": 72300,
+      "triangles": 24100,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "4423087f6bda6ba41f54be40109e90a783cac417a7d21b4d84531bcdff767c61",
+      "repo_file": "assets/city_tile/jp_plateau_munakata_data227/jp_plateau_munakata_data227_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_munakata_data227/jp_plateau_munakata_data227_web.glb"
+    }
+  }
+}

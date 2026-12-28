@@ -1,0 +1,157 @@
+{
+  "asset_id": "jp_plateau_matsuyama_data340",
+  "name": "Matsuyama PLATEAU 3D City Tile — data340 (LoD2)",
+  "name_ko": "일본 국토교통성 PLATEAU 3D 도시 타일 — 마쓰야마 data340 (LoD2)",
+  "description": "Official Japan MLIT Project PLATEAU 3D Tiles (B3DM) real-world city block (Matsuyama, LoD2, tile data340, CC BY 4.0).",
+  "description_ko": "일본 국토교통성 Project PLATEAU 공식 3D Tiles(B3DM) 실측 도시 모델 (마쓰야마, LoD2, data340, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "japanese_city",
+  "asset_tier": "S",
+  "country": "JP",
+  "region": "Asia",
+  "location": "Matsuyama, Japan",
+  "provider": "Japan MLIT Project PLATEAU (国土交通省)",
+  "author": "Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU)",
+  "source_url": "https://www.geospatial.jp/ckan/dataset/plateau-38201-matsuyama-shi-2020",
+  "original_download_url": "https://assets.cms.plateau.reearth.io/assets/76/85a84e-28a7-4e37-83c2-23a0498255a3/38201_matsuyama-shi_city_2020_3dtiles_mvt_7_op.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://www.mlit.go.jp/plateau/site-policy/",
+  "copyright_notice": "'Matsuyama PLATEAU 3D City Tile — data340 (LoD2)' by Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU) (Japan MLIT Project PLATEAU (国土交通省), https://www.geospatial.jp/ckan/dataset/plateau-38201-matsuyama-shi-2020) is licensed under CC BY 4.0 (https://www.mlit.go.jp/plateau/site-policy/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Matsuyama PLATEAU 3D City Tile — data340 (LoD2)' by Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU) (Japan MLIT Project PLATEAU (国土交通省), https://www.geospatial.jp/ckan/dataset/plateau-38201-matsuyama-shi-2020) is licensed under CC BY 4.0 (https://www.mlit.go.jp/plateau/site-policy/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "B3DM/GLB",
+    "vertices": 55062,
+    "triangles": 18354,
+    "materials": 2,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -95.3761,
+        0,
+        -128.1325
+      ],
+      "max": [
+        95.3761,
+        50.7443,
+        128.1325
+      ],
+      "size": [
+        190.7521,
+        50.7443,
+        256.265
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 95.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 5,915,012 B (18,354 tris) -> WEB 626,224 B (18,354 tris, meshopt) / VR 537,256 B (18,354 tris, 2 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "f2a0e2fc2782faf3e3d7fda26bce9353dfdfb4b10bdd6e80dcb6703fb6699357",
+  "downloaded_at": "2026-12-28T04:52:57Z",
+  "verified_at": "2026-12-28T04:52:57Z",
+  "tags": [
+    "japan",
+    "matsuyama",
+    "plateau",
+    "mlit",
+    "3d-tiles",
+    "b3dm",
+    "city",
+    "digital-twin",
+    "lod2",
+    "cc-by",
+    "일본",
+    "마쓰야마",
+    "도시",
+    "건축"
+  ],
+  "preview_image": "assets/city_tile/jp_plateau_matsuyama_data340/preview.png",
+  "turntable_image": "assets/city_tile/jp_plateau_matsuyama_data340/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 33924,
+      "vertices": 1750,
+      "triangles": 1998,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "39579e5fe8967e798811ad45f531b1900dc6c12fd31f8221c445eb14de07c69b",
+      "repo_file": "assets/city_tile/jp_plateau_matsuyama_data340/jp_plateau_matsuyama_data340_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_matsuyama_data340/jp_plateau_matsuyama_data340_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 2487224,
+      "vertices": 55062,
+      "triangles": 18354,
+      "draw_calls": 2,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "1d93a577b8b8d701d4261e06e92ce32b5aba3115bc318698e3986dfb773a50aa"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 6355212,
+      "vertices": 55062,
+      "triangles": 18354,
+      "draw_calls": 2,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "4fa08f1647f5379c66200db88af3a0ca8f5f0444b5251d1419f6f3422072c869"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 5915012,
+      "vertices": 55062,
+      "triangles": 18354,
+      "draw_calls": 2,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "f2a0e2fc2782faf3e3d7fda26bce9353dfdfb4b10bdd6e80dcb6703fb6699357"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 537256,
+      "vertices": 55062,
+      "triangles": 18354,
+      "draw_calls": 2,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "36caf8dcd25ecb1c01a39798e56f7e63fd1e700b0f6fb57573365bc1712400e1",
+      "repo_file": "assets/city_tile/jp_plateau_matsuyama_data340/jp_plateau_matsuyama_data340_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_matsuyama_data340/jp_plateau_matsuyama_data340_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 626224,
+      "vertices": 55062,
+      "triangles": 18354,
+      "draw_calls": 2,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "1dabac42d7d58c3a1672f34a2c607e778bb7b0fcd16856a2719132eaf53cf12c",
+      "repo_file": "assets/city_tile/jp_plateau_matsuyama_data340/jp_plateau_matsuyama_data340_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_matsuyama_data340/jp_plateau_matsuyama_data340_web.glb"
+    }
+  }
+}

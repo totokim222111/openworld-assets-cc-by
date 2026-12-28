@@ -1,0 +1,157 @@
+{
+  "asset_id": "jp_plateau_kiyose_data35",
+  "name": "Kiyose PLATEAU 3D City Tile — data35 (LoD2)",
+  "name_ko": "일본 국토교통성 PLATEAU 3D 도시 타일 — 3D都市 data35 (LoD2)",
+  "description": "Official Japan MLIT Project PLATEAU 3D Tiles (B3DM) real-world city block (Kiyose, LoD2, tile data35, CC BY 4.0).",
+  "description_ko": "일본 국토교통성 Project PLATEAU 공식 3D Tiles(B3DM) 실측 도시 모델 (3D都市, LoD2, data35, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "japanese_city",
+  "asset_tier": "S",
+  "country": "JP",
+  "region": "Asia",
+  "location": "Kiyose, Japan",
+  "provider": "Japan MLIT Project PLATEAU (国土交通省)",
+  "author": "Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU)",
+  "source_url": "https://www.geospatial.jp/ckan/dataset/plateau-13221-kiyose-shi-2025",
+  "original_download_url": "https://assets.cms.plateau.reearth.io/assets/6a/b139f2-d04d-46ea-b7eb-9d537f216d93/13221_kiyose-shi_pref_2025_3dtiles_mvt_1_op.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://www.mlit.go.jp/plateau/site-policy/",
+  "copyright_notice": "'Kiyose PLATEAU 3D City Tile — data35 (LoD2)' by Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU) (Japan MLIT Project PLATEAU (国土交通省), https://www.geospatial.jp/ckan/dataset/plateau-13221-kiyose-shi-2025) is licensed under CC BY 4.0 (https://www.mlit.go.jp/plateau/site-policy/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Kiyose PLATEAU 3D City Tile — data35 (LoD2)' by Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU) (Japan MLIT Project PLATEAU (国土交通省), https://www.geospatial.jp/ckan/dataset/plateau-13221-kiyose-shi-2025) is licensed under CC BY 4.0 (https://www.mlit.go.jp/plateau/site-policy/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "B3DM/GLB",
+    "vertices": 91932,
+    "triangles": 30644,
+    "materials": 2,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -315.0992,
+        0,
+        -323.2321
+      ],
+      "max": [
+        315.0992,
+        65.3947,
+        323.2321
+      ],
+      "size": [
+        630.1985,
+        65.3947,
+        646.4642
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 95.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 7,169,780 B (30,644 tris) -> WEB 867,660 B (30,644 tris, meshopt) / VR 772,156 B (30,644 tris, 2 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "d4345601fc842639a0f837307f72f8ba597073b23352b43e88b5698db32e78be",
+  "downloaded_at": "2026-12-28T06:13:19Z",
+  "verified_at": "2026-12-28T06:13:19Z",
+  "tags": [
+    "japan",
+    "kiyose",
+    "plateau",
+    "mlit",
+    "3d-tiles",
+    "b3dm",
+    "city",
+    "digital-twin",
+    "lod2",
+    "cc-by",
+    "일본",
+    "3D都市",
+    "도시",
+    "건축"
+  ],
+  "preview_image": "assets/city_tile/jp_plateau_kiyose_data35/preview.png",
+  "turntable_image": "assets/city_tile/jp_plateau_kiyose_data35/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 39140,
+      "vertices": 2184,
+      "triangles": 1999,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "73dcfc273a705689b8e55134a330f499b5c5fe5ca708399717dc948d9671c919",
+      "repo_file": "assets/city_tile/jp_plateau_kiyose_data35/jp_plateau_kiyose_data35_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_kiyose_data35/jp_plateau_kiyose_data35_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 3381508,
+      "vertices": 91932,
+      "triangles": 30644,
+      "draw_calls": 2,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "b37c26681c599c61efef919012e4d408505e8037444833ac65ab4443b25e6c51"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 7904904,
+      "vertices": 91932,
+      "triangles": 30644,
+      "draw_calls": 2,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "735b293bbbe1b2390b91573681786f1dc4e2c97155ff83c53cbbb35c12ceda61"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 7169780,
+      "vertices": 91932,
+      "triangles": 30644,
+      "draw_calls": 2,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "d4345601fc842639a0f837307f72f8ba597073b23352b43e88b5698db32e78be"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 772156,
+      "vertices": 91932,
+      "triangles": 30644,
+      "draw_calls": 2,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "f2c65b2ad9653deb711683b857ad35325312a3c80573504c99a238e7234f9cb6",
+      "repo_file": "assets/city_tile/jp_plateau_kiyose_data35/jp_plateau_kiyose_data35_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_kiyose_data35/jp_plateau_kiyose_data35_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 867660,
+      "vertices": 91932,
+      "triangles": 30644,
+      "draw_calls": 2,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "de689e4da5fb9b7b5db0f8af5cbe06223e0c04208c733f0618fe94f1d9de3e25",
+      "repo_file": "assets/city_tile/jp_plateau_kiyose_data35/jp_plateau_kiyose_data35_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_kiyose_data35/jp_plateau_kiyose_data35_web.glb"
+    }
+  }
+}

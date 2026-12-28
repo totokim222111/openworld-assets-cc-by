@@ -1,0 +1,157 @@
+{
+  "asset_id": "jp_plateau_kawasaki_data44",
+  "name": "Kawasaki PLATEAU 3D City Tile — data44 (LoD1)",
+  "name_ko": "일본 국토교통성 PLATEAU 3D 도시 타일 — 가와사키 data44 (LoD1)",
+  "description": "Official Japan MLIT Project PLATEAU 3D Tiles (B3DM) real-world city block (Kawasaki, LoD1, tile data44, CC BY 4.0).",
+  "description_ko": "일본 국토교통성 Project PLATEAU 공식 3D Tiles(B3DM) 실측 도시 모델 (가와사키, LoD1, data44, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "japanese_city",
+  "asset_tier": "S",
+  "country": "JP",
+  "region": "Asia",
+  "location": "Kawasaki, Japan",
+  "provider": "Japan MLIT Project PLATEAU (国土交通省)",
+  "author": "Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU)",
+  "source_url": "https://www.geospatial.jp/ckan/dataset/plateau-14130-kawasaki-shi-2020",
+  "original_download_url": "https://gsic-opendata.s3.ap-northeast-1.amazonaws.com/national-gov/mlit/city-bureau/3d-city-model/2020/plateau-14130-kawasaki-shi-2020/14130_kawasaki-shi_2020_3Dtiles_etc_1_op.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://www.mlit.go.jp/plateau/site-policy/",
+  "copyright_notice": "'Kawasaki PLATEAU 3D City Tile — data44 (LoD1)' by Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU) (Japan MLIT Project PLATEAU (国土交通省), https://www.geospatial.jp/ckan/dataset/plateau-14130-kawasaki-shi-2020) is licensed under CC BY 4.0 (https://www.mlit.go.jp/plateau/site-policy/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Kawasaki PLATEAU 3D City Tile — data44 (LoD1)' by Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU) (Japan MLIT Project PLATEAU (国土交通省), https://www.geospatial.jp/ckan/dataset/plateau-14130-kawasaki-shi-2020) is licensed under CC BY 4.0 (https://www.mlit.go.jp/plateau/site-policy/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "B3DM/GLB",
+    "vertices": 55644,
+    "triangles": 18548,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -1226.1929,
+        0,
+        -1904.2462
+      ],
+      "max": [
+        1226.1929,
+        59.6704,
+        1904.2462
+      ],
+      "size": [
+        2452.3857,
+        59.6704,
+        3808.4924
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,114,060 B (18,548 tris) -> WEB 273,796 B (18,548 tris, meshopt) / VR 292,608 B (18,548 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "7ad3a2f852cf26cc4f8f6beeb9d6b0ea6a72509d68a7ef34668036ec6fd6b596",
+  "downloaded_at": "2026-12-28T04:38:20Z",
+  "verified_at": "2026-12-28T04:38:20Z",
+  "tags": [
+    "japan",
+    "kawasaki",
+    "plateau",
+    "mlit",
+    "3d-tiles",
+    "b3dm",
+    "city",
+    "digital-twin",
+    "lod2",
+    "cc-by",
+    "일본",
+    "가와사키",
+    "도시",
+    "건축"
+  ],
+  "preview_image": "assets/city_tile/jp_plateau_kawasaki_data44/preview.png",
+  "turntable_image": "assets/city_tile/jp_plateau_kawasaki_data44/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 30316,
+      "vertices": 1452,
+      "triangles": 1992,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "4b1d7ce5eca4c302bdc9219ab51a73d1bbd5ba8baafa68ae7ee605f2cc8a502c",
+      "repo_file": "assets/city_tile/jp_plateau_kawasaki_data44/jp_plateau_kawasaki_data44_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_kawasaki_data44/jp_plateau_kawasaki_data44_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1559112,
+      "vertices": 55644,
+      "triangles": 18548,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "55e5420ae980b088da53b6d83ca1f6149194786a4f36ce46e28888de31bfd6c3"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1559112,
+      "vertices": 55644,
+      "triangles": 18548,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "55e5420ae980b088da53b6d83ca1f6149194786a4f36ce46e28888de31bfd6c3"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 1114060,
+      "vertices": 55644,
+      "triangles": 18548,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "7ad3a2f852cf26cc4f8f6beeb9d6b0ea6a72509d68a7ef34668036ec6fd6b596"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 292608,
+      "vertices": 55644,
+      "triangles": 18548,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "3d00facf56a78aec4aeaba179c039570aae6c48606132854e6e7bcced008cb46",
+      "repo_file": "assets/city_tile/jp_plateau_kawasaki_data44/jp_plateau_kawasaki_data44_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_kawasaki_data44/jp_plateau_kawasaki_data44_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 273796,
+      "vertices": 55644,
+      "triangles": 18548,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "41853b08009136ff2c358806f34da7c59c51c69cb0056c53829bdc3fbf998c1b",
+      "repo_file": "assets/city_tile/jp_plateau_kawasaki_data44/jp_plateau_kawasaki_data44_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_kawasaki_data44/jp_plateau_kawasaki_data44_web.glb"
+    }
+  }
+}

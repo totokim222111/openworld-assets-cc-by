@@ -1,0 +1,157 @@
+{
+  "asset_id": "jp_plateau_kanazawa_data4850",
+  "name": "Kanazawa PLATEAU 3D City Tile — data4850 (LoD2)",
+  "name_ko": "일본 국토교통성 PLATEAU 3D 도시 타일 — 가나자와 data4850 (LoD2)",
+  "description": "Official Japan MLIT Project PLATEAU 3D Tiles (B3DM) real-world city block (Kanazawa, LoD2, tile data4850, CC BY 4.0).",
+  "description_ko": "일본 국토교통성 Project PLATEAU 공식 3D Tiles(B3DM) 실측 도시 모델 (가나자와, LoD2, data4850, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "japanese_city",
+  "asset_tier": "S",
+  "country": "JP",
+  "region": "Asia",
+  "location": "Kanazawa, Japan",
+  "provider": "Japan MLIT Project PLATEAU (国土交通省)",
+  "author": "Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU)",
+  "source_url": "https://www.geospatial.jp/ckan/dataset/plateau-17201-kanazawa-shi-2020",
+  "original_download_url": "https://assets.cms.plateau.reearth.io/assets/5c/b9a522-698f-4f4e-bf0c-8b78dc95ed1f/17201_kanazawa-shi_2020_3dtiles-mvt_4_op.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://www.mlit.go.jp/plateau/site-policy/",
+  "copyright_notice": "'Kanazawa PLATEAU 3D City Tile — data4850 (LoD2)' by Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU) (Japan MLIT Project PLATEAU (国土交通省), https://www.geospatial.jp/ckan/dataset/plateau-17201-kanazawa-shi-2020) is licensed under CC BY 4.0 (https://www.mlit.go.jp/plateau/site-policy/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Kanazawa PLATEAU 3D City Tile — data4850 (LoD2)' by Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU) (Japan MLIT Project PLATEAU (国土交通省), https://www.geospatial.jp/ckan/dataset/plateau-17201-kanazawa-shi-2020) is licensed under CC BY 4.0 (https://www.mlit.go.jp/plateau/site-policy/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "B3DM/GLB",
+    "vertices": 12420,
+    "triangles": 4140,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -86.3238,
+        0,
+        -86.274
+      ],
+      "max": [
+        86.3238,
+        15.3352,
+        86.274
+      ],
+      "size": [
+        172.6477,
+        15.3352,
+        172.548
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 249,584 B (4,140 tris) -> WEB 90,956 B (4,140 tris, meshopt) / VR 95,356 B (4,140 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "546266c5ae85212538978da90f065ab27ffd9504f763f796a3fe1f41882dcc79",
+  "downloaded_at": "2026-12-28T04:10:18Z",
+  "verified_at": "2026-12-28T04:10:18Z",
+  "tags": [
+    "japan",
+    "kanazawa",
+    "plateau",
+    "mlit",
+    "3d-tiles",
+    "b3dm",
+    "city",
+    "digital-twin",
+    "lod2",
+    "cc-by",
+    "일본",
+    "가나자와",
+    "도시",
+    "건축"
+  ],
+  "preview_image": "assets/city_tile/jp_plateau_kanazawa_data4850/preview.png",
+  "turntable_image": "assets/city_tile/jp_plateau_kanazawa_data4850/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 27368,
+      "vertices": 1204,
+      "triangles": 2000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "0c2e718f794a95987cb326425014f8e901593e50b8202d1e2d9f2df9511bf38b",
+      "repo_file": "assets/city_tile/jp_plateau_kanazawa_data4850/jp_plateau_kanazawa_data4850_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_kanazawa_data4850/jp_plateau_kanazawa_data4850_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 348836,
+      "vertices": 12420,
+      "triangles": 4140,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "f839f69699c654ba8c66c9698fea2cbee8cf3f470e99b24a4d1dabbfd612e97c"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 348836,
+      "vertices": 12420,
+      "triangles": 4140,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "f839f69699c654ba8c66c9698fea2cbee8cf3f470e99b24a4d1dabbfd612e97c"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 249584,
+      "vertices": 12420,
+      "triangles": 4140,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "546266c5ae85212538978da90f065ab27ffd9504f763f796a3fe1f41882dcc79"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 95356,
+      "vertices": 12420,
+      "triangles": 4140,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "97ba52f260bdbb4f34a2ce24040d203a1294bc249e6fe45fb807cf812b25f617",
+      "repo_file": "assets/city_tile/jp_plateau_kanazawa_data4850/jp_plateau_kanazawa_data4850_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_kanazawa_data4850/jp_plateau_kanazawa_data4850_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 90956,
+      "vertices": 12420,
+      "triangles": 4140,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "7082962d64429adc7f0f9e26f5c0fbcbfd220814501dbfaff8f3ea69618b1a4a",
+      "repo_file": "assets/city_tile/jp_plateau_kanazawa_data4850/jp_plateau_kanazawa_data4850_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_kanazawa_data4850/jp_plateau_kanazawa_data4850_web.glb"
+    }
+  }
+}

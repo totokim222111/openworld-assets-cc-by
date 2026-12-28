@@ -1,0 +1,38 @@
+# License & Provenance Record
+
+- **Asset ID**: `jp_plateau_koganei_data64`
+- **Asset Name**: Koganei PLATEAU 3D City Tile — data64 (LoD2) (일본 국토교통성 PLATEAU 3D 도시 타일 — 3D都市 data64 (LoD2))
+- **Original Author / Creator**: Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU)
+- **Provider / Institution**: Japan MLIT Project PLATEAU (国土交通省)
+- **Original Source URL**: https://www.geospatial.jp/ckan/dataset/plateau-13210-koganei-shi-2025
+- **Original Download URL**: https://assets.cms.plateau.reearth.io/assets/d6/265efa-ac2a-4419-a089-62030d897e24/13210_koganei-shi_pref_2025_3dtiles_mvt_1_op.zip
+- **License**: CC BY 4.0 (`GREEN` / `cc_by`)
+- **License URL**: https://www.mlit.go.jp/plateau/site-policy/
+- **Copyright Notice**: 'Koganei PLATEAU 3D City Tile — data64 (LoD2)' by Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU) (Japan MLIT Project PLATEAU (国土交通省), https://www.geospatial.jp/ckan/dataset/plateau-13210-koganei-shi-2025) is licensed under CC BY 4.0 (https://www.mlit.go.jp/plateau/site-policy/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.
+- **Verified Date**: 2026-12-28T06:30:04Z
+- **Downloaded Date**: 2026-12-28T06:30:04Z
+- **Original SHA-256 Checksum**: `e670d4f6a54984656d416afc98436d04fecc06c1f622f9b851b76c88ae67abb6`
+
+## Usage Rights Matrix
+
+| Right / Obligation | Status |
+| :--- | :--- |
+| Free Download | `allowed` |
+| Commercial Use | `allowed` |
+| Modification & Optimization | `allowed` |
+| YouTube Monetized Video | `allowed` |
+| Commercial Game | `allowed` |
+| Web / WebXR Client Distribution | `allowed` |
+| Original Asset Redistribution | `allowed` |
+| Derived / Optimized Redistribution | `allowed` |
+| AI Training | `allowed` |
+| Attribution Required | `allowed` |
+| ShareAlike Required | `denied` |
+
+## Required Attribution / Credits
+
+> 'Koganei PLATEAU 3D City Tile — data64 (LoD2)' by Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU) (Japan MLIT Project PLATEAU (国土交通省), https://www.geospatial.jp/ckan/dataset/plateau-13210-koganei-shi-2025) is licensed under CC BY 4.0 (https://www.mlit.go.jp/plateau/site-policy/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.
+
+## Modifications & Optimization History
+
+Normalized (meter-scale preserved); SOURCE 1,427,024 B (23,764 tris) -> WEB 459,968 B (23,764 tris, meshopt) / VR 484,000 B (23,764 tris, 1 drawcalls) + COLLISION mesh.

@@ -1,0 +1,157 @@
+{
+  "asset_id": "jp_plateau_kaga_data521",
+  "name": "Kaga PLATEAU 3D City Tile — data521 (LoD1)",
+  "name_ko": "일본 국토교통성 PLATEAU 3D 도시 타일 — 3D都市 data521 (LoD1)",
+  "description": "Official Japan MLIT Project PLATEAU 3D Tiles (B3DM) real-world city block (Kaga, LoD1, tile data521, CC BY 4.0).",
+  "description_ko": "일본 국토교통성 Project PLATEAU 공식 3D Tiles(B3DM) 실측 도시 모델 (3D都市, LoD1, data521, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "japanese_city",
+  "asset_tier": "S",
+  "country": "JP",
+  "region": "Asia",
+  "location": "Kaga, Japan",
+  "provider": "Japan MLIT Project PLATEAU (国土交通省)",
+  "author": "Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU)",
+  "source_url": "https://www.geospatial.jp/ckan/dataset/plateau-17206-kaga-shi-2021",
+  "original_download_url": "https://gsic-opendata.s3.ap-northeast-1.amazonaws.com/national-gov/mlit/city-bureau/3d-city-model/2021/plateau-17206-kaga-shi-2021/17206_kaga-shi_2021_3Dtiles_etc_1_op.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://www.mlit.go.jp/plateau/site-policy/",
+  "copyright_notice": "'Kaga PLATEAU 3D City Tile — data521 (LoD1)' by Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU) (Japan MLIT Project PLATEAU (国土交通省), https://www.geospatial.jp/ckan/dataset/plateau-17206-kaga-shi-2021) is licensed under CC BY 4.0 (https://www.mlit.go.jp/plateau/site-policy/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Kaga PLATEAU 3D City Tile — data521 (LoD1)' by Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU) (Japan MLIT Project PLATEAU (国土交通省), https://www.geospatial.jp/ckan/dataset/plateau-17206-kaga-shi-2021) is licensed under CC BY 4.0 (https://www.mlit.go.jp/plateau/site-policy/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "B3DM/GLB",
+    "vertices": 25464,
+    "triangles": 8488,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -469.7368,
+        0,
+        -927.1633
+      ],
+      "max": [
+        469.7368,
+        53.8435,
+        927.1633
+      ],
+      "size": [
+        939.4736,
+        53.8435,
+        1854.3265
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 510,460 B (8,488 tris) -> WEB 139,276 B (8,488 tris, meshopt) / VR 148,028 B (8,488 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "20bacdd52be013517ffd8845d9fe9742388dde846735c3f7a992ed0eb0c7535d",
+  "downloaded_at": "2026-12-28T05:05:20Z",
+  "verified_at": "2026-12-28T05:05:20Z",
+  "tags": [
+    "japan",
+    "kaga",
+    "plateau",
+    "mlit",
+    "3d-tiles",
+    "b3dm",
+    "city",
+    "digital-twin",
+    "lod2",
+    "cc-by",
+    "일본",
+    "3D都市",
+    "도시",
+    "건축"
+  ],
+  "preview_image": "assets/city_tile/jp_plateau_kaga_data521/preview.png",
+  "turntable_image": "assets/city_tile/jp_plateau_kaga_data521/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 31568,
+      "vertices": 1552,
+      "triangles": 2000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b818d0392f9c55be8ba866cd339872bfd973e1b1433295f504f045b59addbcc7",
+      "repo_file": "assets/city_tile/jp_plateau_kaga_data521/jp_plateau_kaga_data521_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_kaga_data521/jp_plateau_kaga_data521_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 714068,
+      "vertices": 25464,
+      "triangles": 8488,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "bef4ac51652391f5e51d14aa7b9654411b382b6f61447300a827086693c453c9"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 714068,
+      "vertices": 25464,
+      "triangles": 8488,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "bef4ac51652391f5e51d14aa7b9654411b382b6f61447300a827086693c453c9"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 510460,
+      "vertices": 25464,
+      "triangles": 8488,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "20bacdd52be013517ffd8845d9fe9742388dde846735c3f7a992ed0eb0c7535d"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 148028,
+      "vertices": 25464,
+      "triangles": 8488,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "c486531cd241a122d7a43aff2fdd49fa379137212fa037c6261b1d5ddcf588ea",
+      "repo_file": "assets/city_tile/jp_plateau_kaga_data521/jp_plateau_kaga_data521_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_kaga_data521/jp_plateau_kaga_data521_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 139276,
+      "vertices": 25464,
+      "triangles": 8488,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "10587aa52a91ebba97466b306464cec92cbec2068164dc9f397af05f05df0e75",
+      "repo_file": "assets/city_tile/jp_plateau_kaga_data521/jp_plateau_kaga_data521_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_kaga_data521/jp_plateau_kaga_data521_web.glb"
+    }
+  }
+}

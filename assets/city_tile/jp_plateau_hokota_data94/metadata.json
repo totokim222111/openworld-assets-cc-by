@@ -1,0 +1,157 @@
+{
+  "asset_id": "jp_plateau_hokota_data94",
+  "name": "Hokota PLATEAU 3D City Tile — data94 (LoD1)",
+  "name_ko": "일본 국토교통성 PLATEAU 3D 도시 타일 — 3D都市 data94 (LoD1)",
+  "description": "Official Japan MLIT Project PLATEAU 3D Tiles (B3DM) real-world city block (Hokota, LoD1, tile data94, CC BY 4.0).",
+  "description_ko": "일본 국토교통성 Project PLATEAU 공식 3D Tiles(B3DM) 실측 도시 모델 (3D都市, LoD1, data94, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "japanese_city",
+  "asset_tier": "S",
+  "country": "JP",
+  "region": "Asia",
+  "location": "Hokota, Japan",
+  "provider": "Japan MLIT Project PLATEAU (国土交通省)",
+  "author": "Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU)",
+  "source_url": "https://www.geospatial.jp/ckan/dataset/plateau-08234-hokota-shi-2020",
+  "original_download_url": "https://gsic-opendata.s3.ap-northeast-1.amazonaws.com/national-gov/mlit/city-bureau/3d-city-model/2020/plateau-08234-hokota-shi-2020/08234_hokota-shi_2020_3Dtiles_etc_1_op.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://www.mlit.go.jp/plateau/site-policy/",
+  "copyright_notice": "'Hokota PLATEAU 3D City Tile — data94 (LoD1)' by Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU) (Japan MLIT Project PLATEAU (国土交通省), https://www.geospatial.jp/ckan/dataset/plateau-08234-hokota-shi-2020) is licensed under CC BY 4.0 (https://www.mlit.go.jp/plateau/site-policy/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Hokota PLATEAU 3D City Tile — data94 (LoD1)' by Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU) (Japan MLIT Project PLATEAU (国土交通省), https://www.geospatial.jp/ckan/dataset/plateau-08234-hokota-shi-2020) is licensed under CC BY 4.0 (https://www.mlit.go.jp/plateau/site-policy/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "B3DM/GLB",
+    "vertices": 37296,
+    "triangles": 12432,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -2213.8999,
+        0,
+        -4579.1782
+      ],
+      "max": [
+        2213.8999,
+        47.7832,
+        4579.1782
+      ],
+      "size": [
+        4427.7998,
+        47.7832,
+        9158.3564
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 747,092 B (12,432 tris) -> WEB 164,468 B (12,432 tris, meshopt) / VR 177,164 B (12,432 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "3d48aee895648e095759716c0936d911e3fefce26c82c0572e3a579aa6e9ac88",
+  "downloaded_at": "2026-12-28T04:59:48Z",
+  "verified_at": "2026-12-28T04:59:48Z",
+  "tags": [
+    "japan",
+    "hokota",
+    "plateau",
+    "mlit",
+    "3d-tiles",
+    "b3dm",
+    "city",
+    "digital-twin",
+    "lod2",
+    "cc-by",
+    "일본",
+    "3D都市",
+    "도시",
+    "건축"
+  ],
+  "preview_image": "assets/city_tile/jp_plateau_hokota_data94/preview.png",
+  "turntable_image": "assets/city_tile/jp_plateau_hokota_data94/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 31880,
+      "vertices": 1580,
+      "triangles": 2000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "f1ff8393e8e32d1fdf92c8a640570f536c08a151d819c9cc671f701b6c484ae2",
+      "repo_file": "assets/city_tile/jp_plateau_hokota_data94/jp_plateau_hokota_data94_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_hokota_data94/jp_plateau_hokota_data94_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1045360,
+      "vertices": 37296,
+      "triangles": 12432,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "63fd243399774212a06acd9009c15bacc1a1d29af381a03fb9404b8b7c6e6bf9"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1045360,
+      "vertices": 37296,
+      "triangles": 12432,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "63fd243399774212a06acd9009c15bacc1a1d29af381a03fb9404b8b7c6e6bf9"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 747092,
+      "vertices": 37296,
+      "triangles": 12432,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "3d48aee895648e095759716c0936d911e3fefce26c82c0572e3a579aa6e9ac88"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 177164,
+      "vertices": 37296,
+      "triangles": 12432,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "fc46e76e6ecb348cd22b799130d1fd7d046415e2720d9747ff17049603d2d759",
+      "repo_file": "assets/city_tile/jp_plateau_hokota_data94/jp_plateau_hokota_data94_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_hokota_data94/jp_plateau_hokota_data94_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 164468,
+      "vertices": 37296,
+      "triangles": 12432,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "9124a402d5e7a3842935fd7706335fa6fef78eb8a5d895ac6987174109394e4f",
+      "repo_file": "assets/city_tile/jp_plateau_hokota_data94/jp_plateau_hokota_data94_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_hokota_data94/jp_plateau_hokota_data94_web.glb"
+    }
+  }
+}

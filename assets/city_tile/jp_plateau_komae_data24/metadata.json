@@ -1,0 +1,157 @@
+{
+  "asset_id": "jp_plateau_komae_data24",
+  "name": "Komae PLATEAU 3D City Tile — data24 (LoD2)",
+  "name_ko": "일본 국토교통성 PLATEAU 3D 도시 타일 — 3D都市 data24 (LoD2)",
+  "description": "Official Japan MLIT Project PLATEAU 3D Tiles (B3DM) real-world city block (Komae, LoD2, tile data24, CC BY 4.0).",
+  "description_ko": "일본 국토교통성 Project PLATEAU 공식 3D Tiles(B3DM) 실측 도시 모델 (3D都市, LoD2, data24, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "japanese_city",
+  "asset_tier": "S",
+  "country": "JP",
+  "region": "Asia",
+  "location": "Komae, Japan",
+  "provider": "Japan MLIT Project PLATEAU (国土交通省)",
+  "author": "Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU)",
+  "source_url": "https://www.geospatial.jp/ckan/dataset/plateau-13219-komae-shi-2025",
+  "original_download_url": "https://assets.cms.plateau.reearth.io/assets/29/64e1f8-bc19-4c71-92d8-4caaa24d5924/13219_komae-shi_pref_2025_3dtiles_mvt_1_op.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://www.mlit.go.jp/plateau/site-policy/",
+  "copyright_notice": "'Komae PLATEAU 3D City Tile — data24 (LoD2)' by Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU) (Japan MLIT Project PLATEAU (国土交通省), https://www.geospatial.jp/ckan/dataset/plateau-13219-komae-shi-2025) is licensed under CC BY 4.0 (https://www.mlit.go.jp/plateau/site-policy/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Komae PLATEAU 3D City Tile — data24 (LoD2)' by Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU) (Japan MLIT Project PLATEAU (国土交通省), https://www.geospatial.jp/ckan/dataset/plateau-13219-komae-shi-2025) is licensed under CC BY 4.0 (https://www.mlit.go.jp/plateau/site-policy/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "B3DM/GLB",
+    "vertices": 127722,
+    "triangles": 42574,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -181.9655,
+        0,
+        -213.3067
+      ],
+      "max": [
+        181.9655,
+        20.9329,
+        213.3067
+      ],
+      "size": [
+        363.9309,
+        20.9329,
+        426.6135
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 95.0,
+    "game_ready_score": 85.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 12,403,628 B (42,574 tris) -> WEB 1,496,460 B (42,574 tris, meshopt) / VR 1,241,648 B (42,542 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "69d0286a694876154fb9834601f57d287364259a8abc4442c7f8b9acb1e3d5d9",
+  "downloaded_at": "2026-12-28T06:15:19Z",
+  "verified_at": "2026-12-28T06:15:19Z",
+  "tags": [
+    "japan",
+    "komae",
+    "plateau",
+    "mlit",
+    "3d-tiles",
+    "b3dm",
+    "city",
+    "digital-twin",
+    "lod2",
+    "cc-by",
+    "일본",
+    "3D都市",
+    "도시",
+    "건축"
+  ],
+  "preview_image": "assets/city_tile/jp_plateau_komae_data24/preview.png",
+  "turntable_image": "assets/city_tile/jp_plateau_komae_data24/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 37256,
+      "vertices": 2028,
+      "triangles": 1996,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "7e41ae472e3b80d80519b24b1e5ba1e4213f1e547219a543f9034918d9498a45",
+      "repo_file": "assets/city_tile/jp_plateau_komae_data24/jp_plateau_komae_data24_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_komae_data24/jp_plateau_komae_data24_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 6077588,
+      "vertices": 127722,
+      "triangles": 42574,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "6263885495f7b11d33bf2900bec357c47ab0676781e99bb5275bad123e5f4fee"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 13425208,
+      "vertices": 127722,
+      "triangles": 42574,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "d70bffe63f36a6fb5871f5f15a761ea14581429b905f76c9cc8091ca2c972aad"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 12403628,
+      "vertices": 127722,
+      "triangles": 42574,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "69d0286a694876154fb9834601f57d287364259a8abc4442c7f8b9acb1e3d5d9"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 1241648,
+      "vertices": 126896,
+      "triangles": 42542,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "6212cd6c836ebf2d6b894c8e7d8511e7cb13f16fc1b16a7431e1b727d7c086fc",
+      "repo_file": "assets/city_tile/jp_plateau_komae_data24/jp_plateau_komae_data24_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_komae_data24/jp_plateau_komae_data24_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1496460,
+      "vertices": 127722,
+      "triangles": 42574,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "9b37e29395af21d7375221a1615db5d5e755a74886c3803537b53e090944c36f",
+      "repo_file": "assets/city_tile/jp_plateau_komae_data24/jp_plateau_komae_data24_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_komae_data24/jp_plateau_komae_data24_web.glb"
+    }
+  }
+}

@@ -1,0 +1,157 @@
+{
+  "asset_id": "jp_plateau_kokubunji_data26",
+  "name": "Kokubunji PLATEAU 3D City Tile — data26 (LoD2)",
+  "name_ko": "일본 국토교통성 PLATEAU 3D 도시 타일 — 3D都市 data26 (LoD2)",
+  "description": "Official Japan MLIT Project PLATEAU 3D Tiles (B3DM) real-world city block (Kokubunji, LoD2, tile data26, CC BY 4.0).",
+  "description_ko": "일본 국토교통성 Project PLATEAU 공식 3D Tiles(B3DM) 실측 도시 모델 (3D都市, LoD2, data26, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "japanese_city",
+  "asset_tier": "S",
+  "country": "JP",
+  "region": "Asia",
+  "location": "Kokubunji, Japan",
+  "provider": "Japan MLIT Project PLATEAU (国土交通省)",
+  "author": "Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU)",
+  "source_url": "https://www.geospatial.jp/ckan/dataset/plateau-13214-kokubunji-shi-2025",
+  "original_download_url": "https://assets.cms.plateau.reearth.io/assets/23/60ac29-2ac6-4472-a99a-4891fe084d0f/13214_kokubunji-shi_pref_2025_3dtiles_mvt_1_op.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://www.mlit.go.jp/plateau/site-policy/",
+  "copyright_notice": "'Kokubunji PLATEAU 3D City Tile — data26 (LoD2)' by Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU) (Japan MLIT Project PLATEAU (国土交通省), https://www.geospatial.jp/ckan/dataset/plateau-13214-kokubunji-shi-2025) is licensed under CC BY 4.0 (https://www.mlit.go.jp/plateau/site-policy/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Kokubunji PLATEAU 3D City Tile — data26 (LoD2)' by Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU) (Japan MLIT Project PLATEAU (国土交通省), https://www.geospatial.jp/ckan/dataset/plateau-13214-kokubunji-shi-2025) is licensed under CC BY 4.0 (https://www.mlit.go.jp/plateau/site-policy/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "B3DM/GLB",
+    "vertices": 81036,
+    "triangles": 27012,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -362.3782,
+        0,
+        -247.9697
+      ],
+      "max": [
+        362.3782,
+        18.4522,
+        247.9697
+      ],
+      "size": [
+        724.7565,
+        18.4522,
+        495.9394
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,621,904 B (27,012 tris) -> WEB 528,484 B (27,012 tris, meshopt) / VR 555,764 B (27,012 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "d40166318f7a6a944c707ec37c82c8a50db693d035b75e1949939e634a85fcbc",
+  "downloaded_at": "2026-12-28T06:21:12Z",
+  "verified_at": "2026-12-28T06:21:12Z",
+  "tags": [
+    "japan",
+    "kokubunji",
+    "plateau",
+    "mlit",
+    "3d-tiles",
+    "b3dm",
+    "city",
+    "digital-twin",
+    "lod2",
+    "cc-by",
+    "일본",
+    "3D都市",
+    "도시",
+    "건축"
+  ],
+  "preview_image": "assets/city_tile/jp_plateau_kokubunji_data26/preview.png",
+  "turntable_image": "assets/city_tile/jp_plateau_kokubunji_data26/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 39884,
+      "vertices": 2246,
+      "triangles": 1998,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "51440228215da0f4119f45653fc20aea0d1db165b8225a30aa5d48eba067d720",
+      "repo_file": "assets/city_tile/jp_plateau_kokubunji_data26/jp_plateau_kokubunji_data26_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_kokubunji_data26/jp_plateau_kokubunji_data26_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 2270092,
+      "vertices": 81036,
+      "triangles": 27012,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "4731e96848b221bed2144b41288541cd8b5cd8d11e8fa25eded0df218651ac13"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 2270092,
+      "vertices": 81036,
+      "triangles": 27012,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "4731e96848b221bed2144b41288541cd8b5cd8d11e8fa25eded0df218651ac13"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 1621904,
+      "vertices": 81036,
+      "triangles": 27012,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "d40166318f7a6a944c707ec37c82c8a50db693d035b75e1949939e634a85fcbc"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 555764,
+      "vertices": 81036,
+      "triangles": 27012,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "eefbcd89be6eeddcd1679e76f557d462ddc6517509870b25936a621d23fd9def",
+      "repo_file": "assets/city_tile/jp_plateau_kokubunji_data26/jp_plateau_kokubunji_data26_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_kokubunji_data26/jp_plateau_kokubunji_data26_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 528484,
+      "vertices": 81036,
+      "triangles": 27012,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "7682e848facf3d21f1484aeb2fa2f60a92fde1ed6b7044970c4825064539e6dd",
+      "repo_file": "assets/city_tile/jp_plateau_kokubunji_data26/jp_plateau_kokubunji_data26_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_kokubunji_data26/jp_plateau_kokubunji_data26_web.glb"
+    }
+  }
+}

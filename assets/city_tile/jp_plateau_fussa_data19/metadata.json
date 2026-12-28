@@ -1,0 +1,157 @@
+{
+  "asset_id": "jp_plateau_fussa_data19",
+  "name": "Fussa PLATEAU 3D City Tile — data19 (LoD2)",
+  "name_ko": "일본 국토교통성 PLATEAU 3D 도시 타일 — 3D都市 data19 (LoD2)",
+  "description": "Official Japan MLIT Project PLATEAU 3D Tiles (B3DM) real-world city block (Fussa, LoD2, tile data19, CC BY 4.0).",
+  "description_ko": "일본 국토교통성 Project PLATEAU 공식 3D Tiles(B3DM) 실측 도시 모델 (3D都市, LoD2, data19, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "japanese_city",
+  "asset_tier": "S",
+  "country": "JP",
+  "region": "Asia",
+  "location": "Fussa, Japan",
+  "provider": "Japan MLIT Project PLATEAU (国土交通省)",
+  "author": "Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU)",
+  "source_url": "https://www.geospatial.jp/ckan/dataset/plateau-13218-fussa-shi-2025",
+  "original_download_url": "https://assets.cms.plateau.reearth.io/assets/6c/f1618b-ab32-414b-84da-9446a01fe1fc/13218_fussa-shi_pref_2025_3dtiles_mvt_1_op.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://www.mlit.go.jp/plateau/site-policy/",
+  "copyright_notice": "'Fussa PLATEAU 3D City Tile — data19 (LoD2)' by Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU) (Japan MLIT Project PLATEAU (国土交通省), https://www.geospatial.jp/ckan/dataset/plateau-13218-fussa-shi-2025) is licensed under CC BY 4.0 (https://www.mlit.go.jp/plateau/site-policy/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Fussa PLATEAU 3D City Tile — data19 (LoD2)' by Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU) (Japan MLIT Project PLATEAU (国土交通省), https://www.geospatial.jp/ckan/dataset/plateau-13218-fussa-shi-2025) is licensed under CC BY 4.0 (https://www.mlit.go.jp/plateau/site-policy/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "B3DM/GLB",
+    "vertices": 61338,
+    "triangles": 20446,
+    "materials": 2,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -231.5907,
+        0,
+        -290.0129
+      ],
+      "max": [
+        231.5907,
+        48.4899,
+        290.0129
+      ],
+      "size": [
+        463.1813,
+        48.4899,
+        580.0259
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 95.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 7,046,452 B (20,446 tris) -> WEB 716,212 B (20,446 tris, meshopt) / VR 593,860 B (20,446 tris, 2 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "f302e3daf5e3ccbc05195aa436f3afad2e6632939697929d81f2bf99b1945dcd",
+  "downloaded_at": "2026-12-28T06:16:39Z",
+  "verified_at": "2026-12-28T06:16:39Z",
+  "tags": [
+    "japan",
+    "fussa",
+    "plateau",
+    "mlit",
+    "3d-tiles",
+    "b3dm",
+    "city",
+    "digital-twin",
+    "lod2",
+    "cc-by",
+    "일본",
+    "3D都市",
+    "도시",
+    "건축"
+  ],
+  "preview_image": "assets/city_tile/jp_plateau_fussa_data19/preview.png",
+  "turntable_image": "assets/city_tile/jp_plateau_fussa_data19/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 38556,
+      "vertices": 2139,
+      "triangles": 1992,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "c945cff3af2879b0e4d23a822c42b9176c2b584821e617aa52203e39e50bec5f",
+      "repo_file": "assets/city_tile/jp_plateau_fussa_data19/jp_plateau_fussa_data19_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_fussa_data19/jp_plateau_fussa_data19_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 2639496,
+      "vertices": 61338,
+      "triangles": 20446,
+      "draw_calls": 2,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "e143d48d09025cbb3cb835e2acd8e714671014db8ffd8b9179673d4d724dd5ca"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 7536828,
+      "vertices": 61338,
+      "triangles": 20446,
+      "draw_calls": 2,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "811736b89517eeb06a2feba675fe9894caa529042f43fefaa47c4df30bec8a3e"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 7046452,
+      "vertices": 61338,
+      "triangles": 20446,
+      "draw_calls": 2,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "f302e3daf5e3ccbc05195aa436f3afad2e6632939697929d81f2bf99b1945dcd"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 593860,
+      "vertices": 61338,
+      "triangles": 20446,
+      "draw_calls": 2,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "efe19719c212ad4d51da0726ca8aea444eb4c6219e2998f203688ae9e46fda2a",
+      "repo_file": "assets/city_tile/jp_plateau_fussa_data19/jp_plateau_fussa_data19_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_fussa_data19/jp_plateau_fussa_data19_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 716212,
+      "vertices": 61338,
+      "triangles": 20446,
+      "draw_calls": 2,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "dedbd2f550b07577a8d2bb4348bd30344ba29cd39e2df0b52de31fbaa23b0587",
+      "repo_file": "assets/city_tile/jp_plateau_fussa_data19/jp_plateau_fussa_data19_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_fussa_data19/jp_plateau_fussa_data19_web.glb"
+    }
+  }
+}

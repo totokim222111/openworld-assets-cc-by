@@ -1,0 +1,157 @@
+{
+  "asset_id": "jp_plateau_ina_data768",
+  "name": "Ina PLATEAU 3D City Tile — data768 (LoD2)",
+  "name_ko": "일본 국토교통성 PLATEAU 3D 도시 타일 — 3D都市 data768 (LoD2)",
+  "description": "Official Japan MLIT Project PLATEAU 3D Tiles (B3DM) real-world city block (Ina, LoD2, tile data768, CC BY 4.0).",
+  "description_ko": "일본 국토교통성 Project PLATEAU 공식 3D Tiles(B3DM) 실측 도시 모델 (3D都市, LoD2, data768, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "japanese_city",
+  "asset_tier": "S",
+  "country": "JP",
+  "region": "Asia",
+  "location": "Ina, Japan",
+  "provider": "Japan MLIT Project PLATEAU (国土交通省)",
+  "author": "Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU)",
+  "source_url": "https://www.geospatial.jp/ckan/dataset/plateau-20209-ina-shi-2020",
+  "original_download_url": "https://assets.cms.plateau.reearth.io/assets/78/7ae978-ee88-45f3-b3db-d9c490d39b8e/20209_ina-shi_city_2020_3dtiles_mvt_8_op.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://www.mlit.go.jp/plateau/site-policy/",
+  "copyright_notice": "'Ina PLATEAU 3D City Tile — data768 (LoD2)' by Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU) (Japan MLIT Project PLATEAU (国土交通省), https://www.geospatial.jp/ckan/dataset/plateau-20209-ina-shi-2020) is licensed under CC BY 4.0 (https://www.mlit.go.jp/plateau/site-policy/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Ina PLATEAU 3D City Tile — data768 (LoD2)' by Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU) (Japan MLIT Project PLATEAU (国土交通省), https://www.geospatial.jp/ckan/dataset/plateau-20209-ina-shi-2020) is licensed under CC BY 4.0 (https://www.mlit.go.jp/plateau/site-policy/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "B3DM/GLB",
+    "vertices": 110412,
+    "triangles": 36804,
+    "materials": 2,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -208.068,
+        0,
+        -206.9656
+      ],
+      "max": [
+        208.068,
+        37.685,
+        206.9656
+      ],
+      "size": [
+        416.136,
+        37.685,
+        413.9311
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 95.0,
+    "game_ready_score": 85.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 8,819,548 B (36,804 tris) -> WEB 1,124,684 B (36,804 tris, meshopt) / VR 1,010,528 B (36,804 tris, 2 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "a64a45843dd5eb20a5eec49de9b5875de5946e400479352dd84e5b05f410fa7a",
+  "downloaded_at": "2026-12-28T05:21:06Z",
+  "verified_at": "2026-12-28T05:21:06Z",
+  "tags": [
+    "japan",
+    "ina",
+    "plateau",
+    "mlit",
+    "3d-tiles",
+    "b3dm",
+    "city",
+    "digital-twin",
+    "lod2",
+    "cc-by",
+    "일본",
+    "3D都市",
+    "도시",
+    "건축"
+  ],
+  "preview_image": "assets/city_tile/jp_plateau_ina_data768/preview.png",
+  "turntable_image": "assets/city_tile/jp_plateau_ina_data768/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 38280,
+      "vertices": 2114,
+      "triangles": 1995,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "d6748f49e624f1fea2b0ca8acf6b24e079210b28d739e47289fb8ad4e5e34b7b",
+      "repo_file": "assets/city_tile/jp_plateau_ina_data768/jp_plateau_ina_data768_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_ina_data768/jp_plateau_ina_data768_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 4532888,
+      "vertices": 110412,
+      "triangles": 36804,
+      "draw_calls": 2,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "30653f4f95826c1f5a056a85b4520a80f5bf957e372d7a4ac0e79cb45a1bd437"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 9702548,
+      "vertices": 110412,
+      "triangles": 36804,
+      "draw_calls": 2,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "e13e6128ee1968be776180c19a3e5eb376170be2312641e9075417f9ff7ae917"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 8819548,
+      "vertices": 110412,
+      "triangles": 36804,
+      "draw_calls": 2,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "a64a45843dd5eb20a5eec49de9b5875de5946e400479352dd84e5b05f410fa7a"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 1010528,
+      "vertices": 110412,
+      "triangles": 36804,
+      "draw_calls": 2,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "6f8c8a0dcaef23a99be18f3bb28af050bf48aebcfeac30a731c87bbe16ebec1a",
+      "repo_file": "assets/city_tile/jp_plateau_ina_data768/jp_plateau_ina_data768_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_ina_data768/jp_plateau_ina_data768_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1124684,
+      "vertices": 110412,
+      "triangles": 36804,
+      "draw_calls": 2,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "650033460d77b6bbfb1cbf4cda8f2f529143c3c975473e0f2678579b1588d25c",
+      "repo_file": "assets/city_tile/jp_plateau_ina_data768/jp_plateau_ina_data768_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_ina_data768/jp_plateau_ina_data768_web.glb"
+    }
+  }
+}

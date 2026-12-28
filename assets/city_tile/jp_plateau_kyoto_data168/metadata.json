@@ -1,0 +1,157 @@
+{
+  "asset_id": "jp_plateau_kyoto_data168",
+  "name": "Kyoto PLATEAU 3D City Tile — data168 (LoD2)",
+  "name_ko": "일본 국토교통성 PLATEAU 3D 도시 타일 — 교토 data168 (LoD2)",
+  "description": "Official Japan MLIT Project PLATEAU 3D Tiles (B3DM) real-world city block (Kyoto, LoD2, tile data168, CC BY 4.0).",
+  "description_ko": "일본 국토교통성 Project PLATEAU 공식 3D Tiles(B3DM) 실측 도시 모델 (교토, LoD2, data168, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "japanese_city",
+  "asset_tier": "S",
+  "country": "JP",
+  "region": "Asia",
+  "location": "Kyoto, Japan",
+  "provider": "Japan MLIT Project PLATEAU (国土交通省)",
+  "author": "Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU)",
+  "source_url": "https://www.geospatial.jp/ckan/dataset/plateau-26100-kyoto-shi-2022",
+  "original_download_url": "https://assets.cms.plateau.reearth.io/assets/3c/f912d5-980d-4c10-a037-6a9e87874a4e/26100_kyoto-shi_2022_3dtiles-mvt_1_op.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://www.mlit.go.jp/plateau/site-policy/",
+  "copyright_notice": "'Kyoto PLATEAU 3D City Tile — data168 (LoD2)' by Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU) (Japan MLIT Project PLATEAU (国土交通省), https://www.geospatial.jp/ckan/dataset/plateau-26100-kyoto-shi-2022) is licensed under CC BY 4.0 (https://www.mlit.go.jp/plateau/site-policy/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Kyoto PLATEAU 3D City Tile — data168 (LoD2)' by Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU) (Japan MLIT Project PLATEAU (国土交通省), https://www.geospatial.jp/ckan/dataset/plateau-26100-kyoto-shi-2022) is licensed under CC BY 4.0 (https://www.mlit.go.jp/plateau/site-policy/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "B3DM/GLB",
+    "vertices": 25470,
+    "triangles": 8490,
+    "materials": 2,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -91.7591,
+        0,
+        -112.7082
+      ],
+      "max": [
+        91.7591,
+        14.7355,
+        112.7082
+      ],
+      "size": [
+        183.5183,
+        14.7355,
+        225.4165
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 95.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 6,054,592 B (8,490 tris) -> WEB 463,952 B (8,490 tris, meshopt) / VR 323,208 B (8,490 tris, 2 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "2b3fed4bbc636de46f827523f9e025158c79d0eac371885297bb051780eea171",
+  "downloaded_at": "2026-12-28T04:26:05Z",
+  "verified_at": "2026-12-28T04:26:05Z",
+  "tags": [
+    "japan",
+    "kyoto",
+    "plateau",
+    "mlit",
+    "3d-tiles",
+    "b3dm",
+    "city",
+    "digital-twin",
+    "lod2",
+    "cc-by",
+    "일본",
+    "교토",
+    "도시",
+    "건축"
+  ],
+  "preview_image": "assets/city_tile/jp_plateau_kyoto_data168/preview.png",
+  "turntable_image": "assets/city_tile/jp_plateau_kyoto_data168/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 38536,
+      "vertices": 2132,
+      "triangles": 1999,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "f9adb79a8140f14bfa002235f39dfd49cabe8a3317fd25eefeaf1c67a93d6f1d",
+      "repo_file": "assets/city_tile/jp_plateau_kyoto_data168/jp_plateau_kyoto_data168_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_kyoto_data168/jp_plateau_kyoto_data168_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1521660,
+      "vertices": 25470,
+      "triangles": 8490,
+      "draw_calls": 2,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "87512b5fa34bdeeb3b3946f87fd99a8f27374a63c2e57a5c143948ea0e84f321"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 6258048,
+      "vertices": 25470,
+      "triangles": 8490,
+      "draw_calls": 2,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "fd00ec6dd53efbd663a7d75dfde5ee4a1832c8523260eabadf21f04bf770c7d8"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 6054592,
+      "vertices": 25470,
+      "triangles": 8490,
+      "draw_calls": 2,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "2b3fed4bbc636de46f827523f9e025158c79d0eac371885297bb051780eea171"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 323208,
+      "vertices": 25470,
+      "triangles": 8490,
+      "draw_calls": 2,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "c19f6c5889acb17a7d64cea7c8059e566cd3b072014c42a09eaa39d1e01be9c2",
+      "repo_file": "assets/city_tile/jp_plateau_kyoto_data168/jp_plateau_kyoto_data168_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_kyoto_data168/jp_plateau_kyoto_data168_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 463952,
+      "vertices": 25470,
+      "triangles": 8490,
+      "draw_calls": 2,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "651c5f3dc34fdfd7b8c8846ad15b6d61527cd6fe3bf742ad03dcaf1445af6a2a",
+      "repo_file": "assets/city_tile/jp_plateau_kyoto_data168/jp_plateau_kyoto_data168_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_kyoto_data168/jp_plateau_kyoto_data168_web.glb"
+    }
+  }
+}

@@ -1,0 +1,157 @@
+{
+  "asset_id": "jp_plateau_chofu_data187",
+  "name": "Chofu PLATEAU 3D City Tile — data187 (LoD2)",
+  "name_ko": "일본 국토교통성 PLATEAU 3D 도시 타일 — 3D都市 data187 (LoD2)",
+  "description": "Official Japan MLIT Project PLATEAU 3D Tiles (B3DM) real-world city block (Chofu, LoD2, tile data187, CC BY 4.0).",
+  "description_ko": "일본 국토교통성 Project PLATEAU 공식 3D Tiles(B3DM) 실측 도시 모델 (3D都市, LoD2, data187, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "japanese_city",
+  "asset_tier": "S",
+  "country": "JP",
+  "region": "Asia",
+  "location": "Chofu, Japan",
+  "provider": "Japan MLIT Project PLATEAU (国土交通省)",
+  "author": "Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU)",
+  "source_url": "https://www.geospatial.jp/ckan/dataset/plateau-13208-chofu-shi-2023",
+  "original_download_url": "https://assets.cms.plateau.reearth.io/assets/bb/5abd8a-eab9-4ff6-be20-97e63433b7f7/13208_chofu-shi_pref_2023_3dtiles_mvt_2_op.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://www.mlit.go.jp/plateau/site-policy/",
+  "copyright_notice": "'Chofu PLATEAU 3D City Tile — data187 (LoD2)' by Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU) (Japan MLIT Project PLATEAU (国土交通省), https://www.geospatial.jp/ckan/dataset/plateau-13208-chofu-shi-2023) is licensed under CC BY 4.0 (https://www.mlit.go.jp/plateau/site-policy/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Chofu PLATEAU 3D City Tile — data187 (LoD2)' by Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU) (Japan MLIT Project PLATEAU (国土交通省), https://www.geospatial.jp/ckan/dataset/plateau-13208-chofu-shi-2023) is licensed under CC BY 4.0 (https://www.mlit.go.jp/plateau/site-policy/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "B3DM/GLB",
+    "vertices": 56436,
+    "triangles": 18812,
+    "materials": 2,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -239.925,
+        0,
+        -189.8541
+      ],
+      "max": [
+        239.925,
+        67.4326,
+        189.8541
+      ],
+      "size": [
+        479.85,
+        67.4326,
+        379.7081
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 95.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 8,540,976 B (18,812 tris) -> WEB 790,560 B (18,812 tris, meshopt) / VR 581,076 B (18,812 tris, 2 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "4518de00dff4084cf601bea0a9a7c8c65d97b01f4dde5e6622c46d56b1f3ed97",
+  "downloaded_at": "2026-12-28T06:42:32Z",
+  "verified_at": "2026-12-28T06:42:32Z",
+  "tags": [
+    "japan",
+    "chofu",
+    "plateau",
+    "mlit",
+    "3d-tiles",
+    "b3dm",
+    "city",
+    "digital-twin",
+    "lod2",
+    "cc-by",
+    "일본",
+    "3D都市",
+    "도시",
+    "건축"
+  ],
+  "preview_image": "assets/city_tile/jp_plateau_chofu_data187/preview.png",
+  "turntable_image": "assets/city_tile/jp_plateau_chofu_data187/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 29356,
+      "vertices": 1370,
+      "triangles": 1996,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "63b922b603bffd8a6dd964a6b5be58e8993585eb03bad5ec090719fd020f3a93",
+      "repo_file": "assets/city_tile/jp_plateau_chofu_data187/jp_plateau_chofu_data187_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_chofu_data187/jp_plateau_chofu_data187_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 3073272,
+      "vertices": 56436,
+      "triangles": 18812,
+      "draw_calls": 2,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "edc0c5b17da39d8e88aee2ebaf760b688444cd802a02fe9e05adff9d50ef8bb4"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 8992132,
+      "vertices": 56436,
+      "triangles": 18812,
+      "draw_calls": 2,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "1b890cb05eed3b9267c60a20daff048ee70f451e71b11583e6f6dbe074cfb7ec"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 8540976,
+      "vertices": 56436,
+      "triangles": 18812,
+      "draw_calls": 2,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "4518de00dff4084cf601bea0a9a7c8c65d97b01f4dde5e6622c46d56b1f3ed97"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 581076,
+      "vertices": 56436,
+      "triangles": 18812,
+      "draw_calls": 2,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "7b3845eb921813d7550a89c4a0d0103f81dcc68cec00df2305d12cccf96daad0",
+      "repo_file": "assets/city_tile/jp_plateau_chofu_data187/jp_plateau_chofu_data187_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_chofu_data187/jp_plateau_chofu_data187_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 790560,
+      "vertices": 56436,
+      "triangles": 18812,
+      "draw_calls": 2,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "86b2bc6b994119acdf8513afa61ad9c37e06222b5dd637adef90fe5e541e3de5",
+      "repo_file": "assets/city_tile/jp_plateau_chofu_data187/jp_plateau_chofu_data187_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_chofu_data187/jp_plateau_chofu_data187_web.glb"
+    }
+  }
+}

@@ -1,0 +1,38 @@
+# License & Provenance Record
+
+- **Asset ID**: `jp_plateau_matsuyama_data340`
+- **Asset Name**: Matsuyama PLATEAU 3D City Tile — data340 (LoD2) (일본 국토교통성 PLATEAU 3D 도시 타일 — 마쓰야마 data340 (LoD2))
+- **Original Author / Creator**: Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU)
+- **Provider / Institution**: Japan MLIT Project PLATEAU (国土交通省)
+- **Original Source URL**: https://www.geospatial.jp/ckan/dataset/plateau-38201-matsuyama-shi-2020
+- **Original Download URL**: https://assets.cms.plateau.reearth.io/assets/76/85a84e-28a7-4e37-83c2-23a0498255a3/38201_matsuyama-shi_city_2020_3dtiles_mvt_7_op.zip
+- **License**: CC BY 4.0 (`GREEN` / `cc_by`)
+- **License URL**: https://www.mlit.go.jp/plateau/site-policy/
+- **Copyright Notice**: 'Matsuyama PLATEAU 3D City Tile — data340 (LoD2)' by Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU) (Japan MLIT Project PLATEAU (国土交通省), https://www.geospatial.jp/ckan/dataset/plateau-38201-matsuyama-shi-2020) is licensed under CC BY 4.0 (https://www.mlit.go.jp/plateau/site-policy/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.
+- **Verified Date**: 2026-12-28T04:52:57Z
+- **Downloaded Date**: 2026-12-28T04:52:57Z
+- **Original SHA-256 Checksum**: `f2a0e2fc2782faf3e3d7fda26bce9353dfdfb4b10bdd6e80dcb6703fb6699357`
+
+## Usage Rights Matrix
+
+| Right / Obligation | Status |
+| :--- | :--- |
+| Free Download | `allowed` |
+| Commercial Use | `allowed` |
+| Modification & Optimization | `allowed` |
+| YouTube Monetized Video | `allowed` |
+| Commercial Game | `allowed` |
+| Web / WebXR Client Distribution | `allowed` |
+| Original Asset Redistribution | `allowed` |
+| Derived / Optimized Redistribution | `allowed` |
+| AI Training | `allowed` |
+| Attribution Required | `allowed` |
+| ShareAlike Required | `denied` |
+
+## Required Attribution / Credits
+
+> 'Matsuyama PLATEAU 3D City Tile — data340 (LoD2)' by Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU) (Japan MLIT Project PLATEAU (国土交通省), https://www.geospatial.jp/ckan/dataset/plateau-38201-matsuyama-shi-2020) is licensed under CC BY 4.0 (https://www.mlit.go.jp/plateau/site-policy/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.
+
+## Modifications & Optimization History
+
+Normalized (meter-scale preserved); SOURCE 5,915,012 B (18,354 tris) -> WEB 626,224 B (18,354 tris, meshopt) / VR 537,256 B (18,354 tris, 2 drawcalls) + COLLISION mesh.

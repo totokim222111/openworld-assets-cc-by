@@ -1,0 +1,157 @@
+{
+  "asset_id": "jp_plateau_fukuoka_data7",
+  "name": "Fukuoka PLATEAU 3D City Tile — data7 (LoD2)",
+  "name_ko": "일본 국토교통성 PLATEAU 3D 도시 타일 — 후쿠오카 data7 (LoD2)",
+  "description": "Official Japan MLIT Project PLATEAU 3D Tiles (B3DM) real-world city block (Fukuoka, LoD2, tile data7, CC BY 4.0).",
+  "description_ko": "일본 국토교통성 Project PLATEAU 공식 3D Tiles(B3DM) 실측 도시 모델 (후쿠오카, LoD2, data7, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "japanese_city",
+  "asset_tier": "S",
+  "country": "JP",
+  "region": "Asia",
+  "location": "Fukuoka, Japan",
+  "provider": "Japan MLIT Project PLATEAU (国土交通省)",
+  "author": "Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU)",
+  "source_url": "https://www.geospatial.jp/ckan/dataset/plateau-40130-fukuoka-shi-2022",
+  "original_download_url": "https://assets.cms.plateau.reearth.io/assets/fe/b565b3-1664-4c8c-860f-81379f3f432f/40130_fukuoka-shi_city_2022_3dtiles_mvt_3_op.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://www.mlit.go.jp/plateau/site-policy/",
+  "copyright_notice": "'Fukuoka PLATEAU 3D City Tile — data7 (LoD2)' by Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU) (Japan MLIT Project PLATEAU (国土交通省), https://www.geospatial.jp/ckan/dataset/plateau-40130-fukuoka-shi-2022) is licensed under CC BY 4.0 (https://www.mlit.go.jp/plateau/site-policy/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Fukuoka PLATEAU 3D City Tile — data7 (LoD2)' by Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU) (Japan MLIT Project PLATEAU (国土交通省), https://www.geospatial.jp/ckan/dataset/plateau-40130-fukuoka-shi-2022) is licensed under CC BY 4.0 (https://www.mlit.go.jp/plateau/site-policy/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "B3DM/GLB",
+    "vertices": 100056,
+    "triangles": 33352,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -344.579,
+        0,
+        -393.6908
+      ],
+      "max": [
+        344.579,
+        69.4004,
+        393.6908
+      ],
+      "size": [
+        689.158,
+        69.4004,
+        787.3815
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 2,002,304 B (33,352 tris) -> WEB 628,072 B (33,352 tris, meshopt) / VR 661,688 B (33,352 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "f25ecf86bafa6a048be7fead12001c31c1207e8f7b53b0cefd09b9a15aecbe68",
+  "downloaded_at": "2026-12-28T04:16:05Z",
+  "verified_at": "2026-12-28T04:16:05Z",
+  "tags": [
+    "japan",
+    "fukuoka",
+    "plateau",
+    "mlit",
+    "3d-tiles",
+    "b3dm",
+    "city",
+    "digital-twin",
+    "lod2",
+    "cc-by",
+    "일본",
+    "후쿠오카",
+    "도시",
+    "건축"
+  ],
+  "preview_image": "assets/city_tile/jp_plateau_fukuoka_data7/preview.png",
+  "turntable_image": "assets/city_tile/jp_plateau_fukuoka_data7/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 32020,
+      "vertices": 1590,
+      "triangles": 2000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "565b0b2c91733516bdc955da0da2a028eb818e1c0accfe1a2f1f8ad19ac75fdd",
+      "repo_file": "assets/city_tile/jp_plateau_fukuoka_data7/jp_plateau_fukuoka_data7_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_fukuoka_data7/jp_plateau_fukuoka_data7_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 2802648,
+      "vertices": 100056,
+      "triangles": 33352,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "e67b9491aff48058a41272a2826581c99958b01b637989773b2318222568c4e6"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 2802648,
+      "vertices": 100056,
+      "triangles": 33352,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "e67b9491aff48058a41272a2826581c99958b01b637989773b2318222568c4e6"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 2002304,
+      "vertices": 100056,
+      "triangles": 33352,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "f25ecf86bafa6a048be7fead12001c31c1207e8f7b53b0cefd09b9a15aecbe68"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 661688,
+      "vertices": 100056,
+      "triangles": 33352,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "b9837f8775ff5aada33f93938646a087c5fd6da6226647642af05fd41d72dda5",
+      "repo_file": "assets/city_tile/jp_plateau_fukuoka_data7/jp_plateau_fukuoka_data7_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_fukuoka_data7/jp_plateau_fukuoka_data7_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 628072,
+      "vertices": 100056,
+      "triangles": 33352,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "4f0207663dbf9d52d81966b81704dd9e65393f713baedecff23a8be10f726914",
+      "repo_file": "assets/city_tile/jp_plateau_fukuoka_data7/jp_plateau_fukuoka_data7_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_fukuoka_data7/jp_plateau_fukuoka_data7_web.glb"
+    }
+  }
+}

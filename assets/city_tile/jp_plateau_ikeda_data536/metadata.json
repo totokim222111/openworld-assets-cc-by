@@ -1,0 +1,157 @@
+{
+  "asset_id": "jp_plateau_ikeda_data536",
+  "name": "Ikeda PLATEAU 3D City Tile — data536 (LoD2)",
+  "name_ko": "일본 국토교통성 PLATEAU 3D 도시 타일 — 3D都市 data536 (LoD2)",
+  "description": "Official Japan MLIT Project PLATEAU 3D Tiles (B3DM) real-world city block (Ikeda, LoD2, tile data536, CC BY 4.0).",
+  "description_ko": "일본 국토교통성 Project PLATEAU 공식 3D Tiles(B3DM) 실측 도시 모델 (3D都市, LoD2, data536, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "japanese_city",
+  "asset_tier": "S",
+  "country": "JP",
+  "region": "Asia",
+  "location": "Ikeda, Japan",
+  "provider": "Japan MLIT Project PLATEAU (国土交通省)",
+  "author": "Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU)",
+  "source_url": "https://www.geospatial.jp/ckan/dataset/plateau-27204-ikeda-shi-2020",
+  "original_download_url": "https://assets.cms.plateau.reearth.io/assets/16/0690ad-3a87-4eed-9f82-e8e491f124d4/27204_ikeda-shi_city_2020_3dtiles_mvt_7_op.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://www.mlit.go.jp/plateau/site-policy/",
+  "copyright_notice": "'Ikeda PLATEAU 3D City Tile — data536 (LoD2)' by Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU) (Japan MLIT Project PLATEAU (国土交通省), https://www.geospatial.jp/ckan/dataset/plateau-27204-ikeda-shi-2020) is licensed under CC BY 4.0 (https://www.mlit.go.jp/plateau/site-policy/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Ikeda PLATEAU 3D City Tile — data536 (LoD2)' by Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU) (Japan MLIT Project PLATEAU (国土交通省), https://www.geospatial.jp/ckan/dataset/plateau-27204-ikeda-shi-2020) is licensed under CC BY 4.0 (https://www.mlit.go.jp/plateau/site-policy/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "B3DM/GLB",
+    "vertices": 52902,
+    "triangles": 17634,
+    "materials": 2,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -67.507,
+        0,
+        -173.7351
+      ],
+      "max": [
+        67.507,
+        44.0699,
+        173.7351
+      ],
+      "size": [
+        135.0139,
+        44.0699,
+        347.4702
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 95.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 7,038,664 B (17,634 tris) -> WEB 665,588 B (17,634 tris, meshopt) / VR 542,732 B (17,634 tris, 2 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "49ca6e60252171add8778e8fce20edfb84c6e682f84af1af5662679e33256bbb",
+  "downloaded_at": "2026-12-28T05:17:33Z",
+  "verified_at": "2026-12-28T05:17:33Z",
+  "tags": [
+    "japan",
+    "ikeda",
+    "plateau",
+    "mlit",
+    "3d-tiles",
+    "b3dm",
+    "city",
+    "digital-twin",
+    "lod2",
+    "cc-by",
+    "일본",
+    "3D都市",
+    "도시",
+    "건축"
+  ],
+  "preview_image": "assets/city_tile/jp_plateau_ikeda_data536/preview.png",
+  "turntable_image": "assets/city_tile/jp_plateau_ikeda_data536/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 32408,
+      "vertices": 1623,
+      "triangles": 1999,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "caaabce5b4a0ba03cc50c18cc559b47e219dd587481b6ca4296c1cc7567a8948",
+      "repo_file": "assets/city_tile/jp_plateau_ikeda_data536/jp_plateau_ikeda_data536_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_ikeda_data536/jp_plateau_ikeda_data536_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 2539388,
+      "vertices": 52902,
+      "triangles": 17634,
+      "draw_calls": 2,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "a45f48f11ed6c9373ed0a8d2bc2e0ef86f1fc78771beafc033bb67f3f344bfe4"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 7461560,
+      "vertices": 52902,
+      "triangles": 17634,
+      "draw_calls": 2,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "523cb140f86a2c84041d4e9ec773f4a3372f39808f874bb4db868d32e2c37155"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 7038664,
+      "vertices": 52902,
+      "triangles": 17634,
+      "draw_calls": 2,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "49ca6e60252171add8778e8fce20edfb84c6e682f84af1af5662679e33256bbb"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 542732,
+      "vertices": 52902,
+      "triangles": 17634,
+      "draw_calls": 2,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "8988d3fee951d8d3fb7eb8474edd459d2707a7279b77cee31a80eae94ea3c731",
+      "repo_file": "assets/city_tile/jp_plateau_ikeda_data536/jp_plateau_ikeda_data536_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_ikeda_data536/jp_plateau_ikeda_data536_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 665588,
+      "vertices": 52902,
+      "triangles": 17634,
+      "draw_calls": 2,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "f4cf7d35e75d016bf57e6c9ea06a7003cb40705f46f2a587c58d39723821b62d",
+      "repo_file": "assets/city_tile/jp_plateau_ikeda_data536/jp_plateau_ikeda_data536_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_ikeda_data536/jp_plateau_ikeda_data536_web.glb"
+    }
+  }
+}

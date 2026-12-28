@@ -1,0 +1,157 @@
+{
+  "asset_id": "jp_plateau_hita_data422",
+  "name": "Hita PLATEAU 3D City Tile — data422 (LoD2)",
+  "name_ko": "일본 국토교통성 PLATEAU 3D 도시 타일 — 3D都市 data422 (LoD2)",
+  "description": "Official Japan MLIT Project PLATEAU 3D Tiles (B3DM) real-world city block (Hita, LoD2, tile data422, CC BY 4.0).",
+  "description_ko": "일본 국토교통성 Project PLATEAU 공식 3D Tiles(B3DM) 실측 도시 모델 (3D都市, LoD2, data422, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "japanese_city",
+  "asset_tier": "S",
+  "country": "JP",
+  "region": "Asia",
+  "location": "Hita, Japan",
+  "provider": "Japan MLIT Project PLATEAU (国土交通省)",
+  "author": "Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU)",
+  "source_url": "https://www.geospatial.jp/ckan/dataset/plateau-44204-hita-shi-2020",
+  "original_download_url": "https://assets.cms.plateau.reearth.io/assets/90/99fcfe-b420-4998-9834-fefa2c148757/44204_hita-shi_city_2020_3dtiles_mvt_7_op.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://www.mlit.go.jp/plateau/site-policy/",
+  "copyright_notice": "'Hita PLATEAU 3D City Tile — data422 (LoD2)' by Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU) (Japan MLIT Project PLATEAU (国土交通省), https://www.geospatial.jp/ckan/dataset/plateau-44204-hita-shi-2020) is licensed under CC BY 4.0 (https://www.mlit.go.jp/plateau/site-policy/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Hita PLATEAU 3D City Tile — data422 (LoD2)' by Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU) (Japan MLIT Project PLATEAU (国土交通省), https://www.geospatial.jp/ckan/dataset/plateau-44204-hita-shi-2020) is licensed under CC BY 4.0 (https://www.mlit.go.jp/plateau/site-policy/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "B3DM/GLB",
+    "vertices": 89070,
+    "triangles": 29690,
+    "materials": 2,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -161.6256,
+        0,
+        -174.2511
+      ],
+      "max": [
+        161.6256,
+        13.9086,
+        174.2511
+      ],
+      "size": [
+        323.2513,
+        13.9086,
+        348.5022
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 95.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 8,135,056 B (29,690 tris) -> WEB 1,025,876 B (29,690 tris, meshopt) / VR 880,432 B (29,690 tris, 2 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "8b83de4c0ae63d22c9639d9dcee1d761a37fc576e4b89e73439037e41794cfde",
+  "downloaded_at": "2026-12-28T05:23:52Z",
+  "verified_at": "2026-12-28T05:23:52Z",
+  "tags": [
+    "japan",
+    "hita",
+    "plateau",
+    "mlit",
+    "3d-tiles",
+    "b3dm",
+    "city",
+    "digital-twin",
+    "lod2",
+    "cc-by",
+    "일본",
+    "3D都市",
+    "도시",
+    "건축"
+  ],
+  "preview_image": "assets/city_tile/jp_plateau_hita_data422/preview.png",
+  "turntable_image": "assets/city_tile/jp_plateau_hita_data422/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 40440,
+      "vertices": 2295,
+      "triangles": 1994,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "c6cf62468b5dff57efe0696493e2775d40353918e5fcdcdb9db5009efed6d63c",
+      "repo_file": "assets/city_tile/jp_plateau_hita_data422/jp_plateau_hita_data422_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_hita_data422/jp_plateau_hita_data422_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 3870132,
+      "vertices": 89070,
+      "triangles": 29690,
+      "draw_calls": 2,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "937bb92a3c8d404f82ce7ce47b8daff85d50f12cd76518bf89fa61a29b06236d"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 8847328,
+      "vertices": 89070,
+      "triangles": 29690,
+      "draw_calls": 2,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "f42aed8c9c759740bac84c6368b94538dda4f5c52fbd7e85d83c8ce7d36c2d93"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 8135056,
+      "vertices": 89070,
+      "triangles": 29690,
+      "draw_calls": 2,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "8b83de4c0ae63d22c9639d9dcee1d761a37fc576e4b89e73439037e41794cfde"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 880432,
+      "vertices": 89070,
+      "triangles": 29690,
+      "draw_calls": 2,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "ace4225227cf46a924f47032098196d408ed84f15e3666fa2e0a6bf9f7a9df18",
+      "repo_file": "assets/city_tile/jp_plateau_hita_data422/jp_plateau_hita_data422_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_hita_data422/jp_plateau_hita_data422_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1025876,
+      "vertices": 89070,
+      "triangles": 29690,
+      "draw_calls": 2,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "e15fd872a6f6c755819dee7170439d3ce89aa9910b0f2605ef635be0a717f2e9",
+      "repo_file": "assets/city_tile/jp_plateau_hita_data422/jp_plateau_hita_data422_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_hita_data422/jp_plateau_hita_data422_web.glb"
+    }
+  }
+}

@@ -1,0 +1,157 @@
+{
+  "asset_id": "jp_plateau_akiruno_data88",
+  "name": "Akiruno PLATEAU 3D City Tile — data88 (LoD1)",
+  "name_ko": "일본 국토교통성 PLATEAU 3D 도시 타일 — 3D都市 data88 (LoD1)",
+  "description": "Official Japan MLIT Project PLATEAU 3D Tiles (B3DM) real-world city block (Akiruno, LoD1, tile data88, CC BY 4.0).",
+  "description_ko": "일본 국토교통성 Project PLATEAU 공식 3D Tiles(B3DM) 실측 도시 모델 (3D都市, LoD1, data88, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "japanese_city",
+  "asset_tier": "S",
+  "country": "JP",
+  "region": "Asia",
+  "location": "Akiruno, Japan",
+  "provider": "Japan MLIT Project PLATEAU (国土交通省)",
+  "author": "Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU)",
+  "source_url": "https://www.geospatial.jp/ckan/dataset/plateau-13228-akiruno-shi-2025",
+  "original_download_url": "https://assets.cms.plateau.reearth.io/assets/1f/d7a9ca-c2e6-4ee7-bd7b-fea394db03db/13228_akiruno-shi_pref_2025_3dtiles_mvt_1_op.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://www.mlit.go.jp/plateau/site-policy/",
+  "copyright_notice": "'Akiruno PLATEAU 3D City Tile — data88 (LoD1)' by Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU) (Japan MLIT Project PLATEAU (国土交通省), https://www.geospatial.jp/ckan/dataset/plateau-13228-akiruno-shi-2025) is licensed under CC BY 4.0 (https://www.mlit.go.jp/plateau/site-policy/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Akiruno PLATEAU 3D City Tile — data88 (LoD1)' by Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU) (Japan MLIT Project PLATEAU (国土交通省), https://www.geospatial.jp/ckan/dataset/plateau-13228-akiruno-shi-2025) is licensed under CC BY 4.0 (https://www.mlit.go.jp/plateau/site-policy/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "B3DM/GLB",
+    "vertices": 91896,
+    "triangles": 30632,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -523.8839,
+        0,
+        -275.1242
+      ],
+      "max": [
+        523.8839,
+        41.5104,
+        275.1242
+      ],
+      "size": [
+        1047.7678,
+        41.5104,
+        550.2485
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,839,100 B (30,632 tris) -> WEB 563,056 B (30,632 tris, meshopt) / VR 593,952 B (30,632 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "5f6ee7aab7090d450f0c365012909862a3851ce70f64008392d10eb9cfa0b780",
+  "downloaded_at": "2026-12-28T06:05:44Z",
+  "verified_at": "2026-12-28T06:05:44Z",
+  "tags": [
+    "japan",
+    "akiruno",
+    "plateau",
+    "mlit",
+    "3d-tiles",
+    "b3dm",
+    "city",
+    "digital-twin",
+    "lod2",
+    "cc-by",
+    "일본",
+    "3D都市",
+    "도시",
+    "건축"
+  ],
+  "preview_image": "assets/city_tile/jp_plateau_akiruno_data88/preview.png",
+  "turntable_image": "assets/city_tile/jp_plateau_akiruno_data88/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 37804,
+      "vertices": 2073,
+      "triangles": 1998,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "a535c783dbd455244c8d8956e09f97c4d353ac6a2d9f6bbb8974b6000208c988",
+      "repo_file": "assets/city_tile/jp_plateau_akiruno_data88/jp_plateau_akiruno_data88_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_akiruno_data88/jp_plateau_akiruno_data88_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 2574164,
+      "vertices": 91896,
+      "triangles": 30632,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "417b7754127749ee59aa90139dc37118a4cb2de217faae2db5a9ffd2fdb4c210"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 2574164,
+      "vertices": 91896,
+      "triangles": 30632,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "417b7754127749ee59aa90139dc37118a4cb2de217faae2db5a9ffd2fdb4c210"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 1839100,
+      "vertices": 91896,
+      "triangles": 30632,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "5f6ee7aab7090d450f0c365012909862a3851ce70f64008392d10eb9cfa0b780"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 593952,
+      "vertices": 91896,
+      "triangles": 30632,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "ee603cc82ba02d314f55e1f3baf4c15f15c2db83ef2e11c50f1532a2c0b89741",
+      "repo_file": "assets/city_tile/jp_plateau_akiruno_data88/jp_plateau_akiruno_data88_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_akiruno_data88/jp_plateau_akiruno_data88_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 563056,
+      "vertices": 91896,
+      "triangles": 30632,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "1a5aa1c345af7cd1ea5ea74981cf774f55e781c11937823b7203f58aeaafa3d2",
+      "repo_file": "assets/city_tile/jp_plateau_akiruno_data88/jp_plateau_akiruno_data88_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_akiruno_data88/jp_plateau_akiruno_data88_web.glb"
+    }
+  }
+}

@@ -1,0 +1,157 @@
+{
+  "asset_id": "jp_plateau_arao_data93",
+  "name": "Arao PLATEAU 3D City Tile — data93 (LoD2)",
+  "name_ko": "일본 국토교통성 PLATEAU 3D 도시 타일 — 3D都市 data93 (LoD2)",
+  "description": "Official Japan MLIT Project PLATEAU 3D Tiles (B3DM) real-world city block (Arao, LoD2, tile data93, CC BY 4.0).",
+  "description_ko": "일본 국토교통성 Project PLATEAU 공식 3D Tiles(B3DM) 실측 도시 모델 (3D都市, LoD2, data93, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "japanese_city",
+  "asset_tier": "S",
+  "country": "JP",
+  "region": "Asia",
+  "location": "Arao, Japan",
+  "provider": "Japan MLIT Project PLATEAU (国土交通省)",
+  "author": "Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU)",
+  "source_url": "https://www.geospatial.jp/ckan/dataset/plateau-43204-arao-shi-2020",
+  "original_download_url": "https://assets.cms.plateau.reearth.io/assets/f2/dc8434-f7ee-4eec-b9d5-dfc75e1d66aa/43204_arao-shi_city_2020_3dtiles_mvt_9_op.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://www.mlit.go.jp/plateau/site-policy/",
+  "copyright_notice": "'Arao PLATEAU 3D City Tile — data93 (LoD2)' by Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU) (Japan MLIT Project PLATEAU (国土交通省), https://www.geospatial.jp/ckan/dataset/plateau-43204-arao-shi-2020) is licensed under CC BY 4.0 (https://www.mlit.go.jp/plateau/site-policy/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Arao PLATEAU 3D City Tile — data93 (LoD2)' by Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU) (Japan MLIT Project PLATEAU (国土交通省), https://www.geospatial.jp/ckan/dataset/plateau-43204-arao-shi-2020) is licensed under CC BY 4.0 (https://www.mlit.go.jp/plateau/site-policy/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "B3DM/GLB",
+    "vertices": 63108,
+    "triangles": 21036,
+    "materials": 2,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -330.4253,
+        0,
+        -262.8748
+      ],
+      "max": [
+        330.4253,
+        37.4868,
+        262.8748
+      ],
+      "size": [
+        660.8506,
+        37.4868,
+        525.7495
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 2,510,420 B (21,036 tris) -> WEB 506,480 B (21,036 tris, meshopt) / VR 472,696 B (21,036 tris, 2 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "10b47ec1bcf52dc0760f08ca42fd865e05931aabf9a795c3d49e8b47d3a9ece6",
+  "downloaded_at": "2026-12-28T05:01:14Z",
+  "verified_at": "2026-12-28T05:01:14Z",
+  "tags": [
+    "japan",
+    "arao",
+    "plateau",
+    "mlit",
+    "3d-tiles",
+    "b3dm",
+    "city",
+    "digital-twin",
+    "lod2",
+    "cc-by",
+    "일본",
+    "3D都市",
+    "도시",
+    "건축"
+  ],
+  "preview_image": "assets/city_tile/jp_plateau_arao_data93/preview.png",
+  "turntable_image": "assets/city_tile/jp_plateau_arao_data93/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 35896,
+      "vertices": 1915,
+      "triangles": 1994,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "4faa0cb86f8db480716db00e73370e2b078615c88f47478f7097b24f4f895de2",
+      "repo_file": "assets/city_tile/jp_plateau_arao_data93/jp_plateau_arao_data93_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_arao_data93/jp_plateau_arao_data93_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1892320,
+      "vertices": 63108,
+      "triangles": 21036,
+      "draw_calls": 2,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "3a7d6dfae99e7520acea87e57d207a6b8cf59e200b34be9de4bdf0bb4079acf1"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 3014964,
+      "vertices": 63108,
+      "triangles": 21036,
+      "draw_calls": 2,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "b77ff2e846b190bda0a9bfc61f03fb49b210f071fa446002b97ba547a912856c"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 2510420,
+      "vertices": 63108,
+      "triangles": 21036,
+      "draw_calls": 2,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "10b47ec1bcf52dc0760f08ca42fd865e05931aabf9a795c3d49e8b47d3a9ece6"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 472696,
+      "vertices": 63108,
+      "triangles": 21036,
+      "draw_calls": 2,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "c30c64e28acf2c040685c6bd4bf1c120f7f68dea49fcdbddf960b06d14346995",
+      "repo_file": "assets/city_tile/jp_plateau_arao_data93/jp_plateau_arao_data93_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_arao_data93/jp_plateau_arao_data93_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 506480,
+      "vertices": 63108,
+      "triangles": 21036,
+      "draw_calls": 2,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "3c17fbc0f144b991ba8eaf7238790e058e099a392a9f785e9f6b99ab5990e6d9",
+      "repo_file": "assets/city_tile/jp_plateau_arao_data93/jp_plateau_arao_data93_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_arao_data93/jp_plateau_arao_data93_web.glb"
+    }
+  }
+}

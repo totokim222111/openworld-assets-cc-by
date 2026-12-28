@@ -1,0 +1,157 @@
+{
+  "asset_id": "jp_plateau_higashiyamato_data47",
+  "name": "Higashiyamato PLATEAU 3D City Tile — data47 (LoD1)",
+  "name_ko": "일본 국토교통성 PLATEAU 3D 도시 타일 — 3D都市 data47 (LoD1)",
+  "description": "Official Japan MLIT Project PLATEAU 3D Tiles (B3DM) real-world city block (Higashiyamato, LoD1, tile data47, CC BY 4.0).",
+  "description_ko": "일본 국토교통성 Project PLATEAU 공식 3D Tiles(B3DM) 실측 도시 모델 (3D都市, LoD1, data47, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "japanese_city",
+  "asset_tier": "S",
+  "country": "JP",
+  "region": "Asia",
+  "location": "Higashiyamato, Japan",
+  "provider": "Japan MLIT Project PLATEAU (国土交通省)",
+  "author": "Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU)",
+  "source_url": "https://www.geospatial.jp/ckan/dataset/plateau-13220-higashiyamato-shi-2025",
+  "original_download_url": "https://assets.cms.plateau.reearth.io/assets/10/cb0595-d06f-4861-97a7-c6d9a9becbbd/13220_higashiyamato-shi_pref_2025_3dtiles_mvt_1_op.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://www.mlit.go.jp/plateau/site-policy/",
+  "copyright_notice": "'Higashiyamato PLATEAU 3D City Tile — data47 (LoD1)' by Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU) (Japan MLIT Project PLATEAU (国土交通省), https://www.geospatial.jp/ckan/dataset/plateau-13220-higashiyamato-shi-2025) is licensed under CC BY 4.0 (https://www.mlit.go.jp/plateau/site-policy/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Higashiyamato PLATEAU 3D City Tile — data47 (LoD1)' by Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU) (Japan MLIT Project PLATEAU (国土交通省), https://www.geospatial.jp/ckan/dataset/plateau-13220-higashiyamato-shi-2025) is licensed under CC BY 4.0 (https://www.mlit.go.jp/plateau/site-policy/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "B3DM/GLB",
+    "vertices": 83820,
+    "triangles": 27940,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -293.8912,
+        0,
+        -271.4698
+      ],
+      "max": [
+        293.8912,
+        18.0199,
+        271.4698
+      ],
+      "size": [
+        587.7823,
+        18.0199,
+        542.9395
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,677,584 B (27,940 tris) -> WEB 549,724 B (27,940 tris, meshopt) / VR 577,928 B (27,940 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "ba8f99a61c300b012599e7741e85c1db575f603ffe95b2fc3bcf506c3700bde6",
+  "downloaded_at": "2026-12-28T06:13:57Z",
+  "verified_at": "2026-12-28T06:13:57Z",
+  "tags": [
+    "japan",
+    "higashiyamato",
+    "plateau",
+    "mlit",
+    "3d-tiles",
+    "b3dm",
+    "city",
+    "digital-twin",
+    "lod2",
+    "cc-by",
+    "일본",
+    "3D都市",
+    "도시",
+    "건축"
+  ],
+  "preview_image": "assets/city_tile/jp_plateau_higashiyamato_data47/preview.png",
+  "turntable_image": "assets/city_tile/jp_plateau_higashiyamato_data47/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 37708,
+      "vertices": 2066,
+      "triangles": 1996,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "3ac84798c622c1e04e1624e67537c6578b57acf26c62f4544292cf8616c60894",
+      "repo_file": "assets/city_tile/jp_plateau_higashiyamato_data47/jp_plateau_higashiyamato_data47_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_higashiyamato_data47/jp_plateau_higashiyamato_data47_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 2348040,
+      "vertices": 83820,
+      "triangles": 27940,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "a76e19f795b4ef66af2b8ebe2a1fce7df1a3af4db7a5507b14b19444994db672"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 2348040,
+      "vertices": 83820,
+      "triangles": 27940,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "a76e19f795b4ef66af2b8ebe2a1fce7df1a3af4db7a5507b14b19444994db672"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 1677584,
+      "vertices": 83820,
+      "triangles": 27940,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "ba8f99a61c300b012599e7741e85c1db575f603ffe95b2fc3bcf506c3700bde6"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 577928,
+      "vertices": 83820,
+      "triangles": 27940,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "d00c3a8265e2b087016a06ed462fe1e8b686c2b4d84ef35ce43fb8ab2a491370",
+      "repo_file": "assets/city_tile/jp_plateau_higashiyamato_data47/jp_plateau_higashiyamato_data47_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_higashiyamato_data47/jp_plateau_higashiyamato_data47_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 549724,
+      "vertices": 83820,
+      "triangles": 27940,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "48a149ef733a99c8b861f072c5493062a238e1597e221272bff0ca9cef0d70f3",
+      "repo_file": "assets/city_tile/jp_plateau_higashiyamato_data47/jp_plateau_higashiyamato_data47_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_higashiyamato_data47/jp_plateau_higashiyamato_data47_web.glb"
+    }
+  }
+}

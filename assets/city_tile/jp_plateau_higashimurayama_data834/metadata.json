@@ -1,0 +1,157 @@
+{
+  "asset_id": "jp_plateau_higashimurayama_data834",
+  "name": "Higashimurayama PLATEAU 3D City Tile — data834 (LoD2)",
+  "name_ko": "일본 국토교통성 PLATEAU 3D 도시 타일 — 3D都市 data834 (LoD2)",
+  "description": "Official Japan MLIT Project PLATEAU 3D Tiles (B3DM) real-world city block (Higashimurayama, LoD2, tile data834, CC BY 4.0).",
+  "description_ko": "일본 국토교통성 Project PLATEAU 공식 3D Tiles(B3DM) 실측 도시 모델 (3D都市, LoD2, data834, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "japanese_city",
+  "asset_tier": "S",
+  "country": "JP",
+  "region": "Asia",
+  "location": "Higashimurayama, Japan",
+  "provider": "Japan MLIT Project PLATEAU (国土交通省)",
+  "author": "Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU)",
+  "source_url": "https://www.geospatial.jp/ckan/dataset/plateau-13213-higashimurayama-shi-2020",
+  "original_download_url": "https://assets.cms.plateau.reearth.io/assets/b8/ecc94c-6a8b-4656-a6c8-8063569a5231/13213_higashimurayama-shi_2020_3dtiles-mvt_4_op.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://www.mlit.go.jp/plateau/site-policy/",
+  "copyright_notice": "'Higashimurayama PLATEAU 3D City Tile — data834 (LoD2)' by Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU) (Japan MLIT Project PLATEAU (国土交通省), https://www.geospatial.jp/ckan/dataset/plateau-13213-higashimurayama-shi-2020) is licensed under CC BY 4.0 (https://www.mlit.go.jp/plateau/site-policy/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Higashimurayama PLATEAU 3D City Tile — data834 (LoD2)' by Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU) (Japan MLIT Project PLATEAU (国土交通省), https://www.geospatial.jp/ckan/dataset/plateau-13213-higashimurayama-shi-2020) is licensed under CC BY 4.0 (https://www.mlit.go.jp/plateau/site-policy/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "B3DM/GLB",
+    "vertices": 10224,
+    "triangles": 3408,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -92.915,
+        0,
+        -85.5816
+      ],
+      "max": [
+        92.915,
+        9.8332,
+        85.5816
+      ],
+      "size": [
+        185.83,
+        9.8332,
+        171.1633
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 205,664 B (3,408 tris) -> WEB 76,444 B (3,408 tris, meshopt) / VR 80,112 B (3,408 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "605e3ad7e0806636ed5bbda6ee0e847740d2c25f9f076e17a14a9675532ef58a",
+  "downloaded_at": "2026-12-28T05:00:43Z",
+  "verified_at": "2026-12-28T05:00:43Z",
+  "tags": [
+    "japan",
+    "higashimurayama",
+    "plateau",
+    "mlit",
+    "3d-tiles",
+    "b3dm",
+    "city",
+    "digital-twin",
+    "lod2",
+    "cc-by",
+    "일본",
+    "3D都市",
+    "도시",
+    "건축"
+  ],
+  "preview_image": "assets/city_tile/jp_plateau_higashimurayama_data834/preview.png",
+  "turntable_image": "assets/city_tile/jp_plateau_higashimurayama_data834/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 28800,
+      "vertices": 1323,
+      "triangles": 2000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "d4093db9463a276b8dfd5b5f093b0edbabcb577793b642f94e512ec6cd8a16bc",
+      "repo_file": "assets/city_tile/jp_plateau_higashimurayama_data834/jp_plateau_higashimurayama_data834_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_higashimurayama_data834/jp_plateau_higashimurayama_data834_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 287348,
+      "vertices": 10224,
+      "triangles": 3408,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "598018f39b6be1bc0134030ee0785c688a4229213b2c2c987be562e5d949b780"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 287348,
+      "vertices": 10224,
+      "triangles": 3408,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "598018f39b6be1bc0134030ee0785c688a4229213b2c2c987be562e5d949b780"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 205664,
+      "vertices": 10224,
+      "triangles": 3408,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "605e3ad7e0806636ed5bbda6ee0e847740d2c25f9f076e17a14a9675532ef58a"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 80112,
+      "vertices": 10224,
+      "triangles": 3408,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "bd251c66606f11f12643276d8f16f5b636a371846ba9c5ad4e5c56ac6fd856dc",
+      "repo_file": "assets/city_tile/jp_plateau_higashimurayama_data834/jp_plateau_higashimurayama_data834_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_higashimurayama_data834/jp_plateau_higashimurayama_data834_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 76444,
+      "vertices": 10224,
+      "triangles": 3408,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "819764187e0ae1f2f9bf708189e968d416fa0403e29ed8f0a574a6d5b639cae7",
+      "repo_file": "assets/city_tile/jp_plateau_higashimurayama_data834/jp_plateau_higashimurayama_data834_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_higashimurayama_data834/jp_plateau_higashimurayama_data834_web.glb"
+    }
+  }
+}

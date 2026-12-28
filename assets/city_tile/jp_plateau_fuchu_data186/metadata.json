@@ -1,0 +1,157 @@
+{
+  "asset_id": "jp_plateau_fuchu_data186",
+  "name": "Fuchu PLATEAU 3D City Tile — data186 (LoD2)",
+  "name_ko": "일본 국토교통성 PLATEAU 3D 도시 타일 — 3D都市 data186 (LoD2)",
+  "description": "Official Japan MLIT Project PLATEAU 3D Tiles (B3DM) real-world city block (Fuchu, LoD2, tile data186, CC BY 4.0).",
+  "description_ko": "일본 국토교통성 Project PLATEAU 공식 3D Tiles(B3DM) 실측 도시 모델 (3D都市, LoD2, data186, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "japanese_city",
+  "asset_tier": "S",
+  "country": "JP",
+  "region": "Asia",
+  "location": "Fuchu, Japan",
+  "provider": "Japan MLIT Project PLATEAU (国土交通省)",
+  "author": "Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU)",
+  "source_url": "https://www.geospatial.jp/ckan/dataset/plateau-13206-fuchu-shi-2025",
+  "original_download_url": "https://assets.cms.plateau.reearth.io/assets/21/227959-796e-4119-a11a-1560db1d42c9/13206_fuchu-shi_pref_2025_3dtiles_mvt_1_op.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://www.mlit.go.jp/plateau/site-policy/",
+  "copyright_notice": "'Fuchu PLATEAU 3D City Tile — data186 (LoD2)' by Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU) (Japan MLIT Project PLATEAU (国土交通省), https://www.geospatial.jp/ckan/dataset/plateau-13206-fuchu-shi-2025) is licensed under CC BY 4.0 (https://www.mlit.go.jp/plateau/site-policy/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Fuchu PLATEAU 3D City Tile — data186 (LoD2)' by Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU) (Japan MLIT Project PLATEAU (国土交通省), https://www.geospatial.jp/ckan/dataset/plateau-13206-fuchu-shi-2025) is licensed under CC BY 4.0 (https://www.mlit.go.jp/plateau/site-policy/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "B3DM/GLB",
+    "vertices": 55134,
+    "triangles": 18378,
+    "materials": 2,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -279.7791,
+        0,
+        -182.7302
+      ],
+      "max": [
+        279.7791,
+        52.4542,
+        182.7302
+      ],
+      "size": [
+        559.5583,
+        52.4542,
+        365.4604
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 95.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 7,267,596 B (18,378 tris) -> WEB 676,216 B (18,378 tris, meshopt) / VR 516,924 B (18,378 tris, 2 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "a8e8267627dc155adee273cb48885fd700c56912fe9fe345d661caad33a17698",
+  "downloaded_at": "2026-12-28T06:51:17Z",
+  "verified_at": "2026-12-28T06:51:17Z",
+  "tags": [
+    "japan",
+    "fuchu",
+    "plateau",
+    "mlit",
+    "3d-tiles",
+    "b3dm",
+    "city",
+    "digital-twin",
+    "lod2",
+    "cc-by",
+    "일본",
+    "3D都市",
+    "도시",
+    "건축"
+  ],
+  "preview_image": "assets/city_tile/jp_plateau_fuchu_data186/preview.png",
+  "turntable_image": "assets/city_tile/jp_plateau_fuchu_data186/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 33740,
+      "vertices": 1736,
+      "triangles": 1995,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b7034343fa256a417428ebb0733eceedc7bb23d261cf1ed80e307195c34649bc",
+      "repo_file": "assets/city_tile/jp_plateau_fuchu_data186/jp_plateau_fuchu_data186_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_fuchu_data186/jp_plateau_fuchu_data186_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 2616068,
+      "vertices": 55134,
+      "triangles": 18378,
+      "draw_calls": 2,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "92027fdd526aa014359a5ec81dbaca3bfe68b5b5e3e42ca6958bd7b181a1d220"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 7708336,
+      "vertices": 55134,
+      "triangles": 18378,
+      "draw_calls": 2,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "1ecb9e5931fba1c17274c02879b6fa80ad4829556ebfa1c35e5bd725f78535be"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 7267596,
+      "vertices": 55134,
+      "triangles": 18378,
+      "draw_calls": 2,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "a8e8267627dc155adee273cb48885fd700c56912fe9fe345d661caad33a17698"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 516924,
+      "vertices": 55134,
+      "triangles": 18378,
+      "draw_calls": 2,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "c3b2faae6110a2722eb24a65e3b9ef65a0445dab8ad70c85c9372ecc0f8e9801",
+      "repo_file": "assets/city_tile/jp_plateau_fuchu_data186/jp_plateau_fuchu_data186_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_fuchu_data186/jp_plateau_fuchu_data186_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 676216,
+      "vertices": 55134,
+      "triangles": 18378,
+      "draw_calls": 2,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "0b35cd2f4d2619e95a2e940023c080a49b5ace1853ce73e7bdd67db67f4b1076",
+      "repo_file": "assets/city_tile/jp_plateau_fuchu_data186/jp_plateau_fuchu_data186_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_fuchu_data186/jp_plateau_fuchu_data186_web.glb"
+    }
+  }
+}

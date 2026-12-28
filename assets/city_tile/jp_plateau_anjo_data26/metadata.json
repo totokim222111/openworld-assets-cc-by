@@ -1,0 +1,157 @@
+{
+  "asset_id": "jp_plateau_anjo_data26",
+  "name": "Anjo PLATEAU 3D City Tile — data26 (LoD2)",
+  "name_ko": "일본 국토교통성 PLATEAU 3D 도시 타일 — 3D都市 data26 (LoD2)",
+  "description": "Official Japan MLIT Project PLATEAU 3D Tiles (B3DM) real-world city block (Anjo, LoD2, tile data26, CC BY 4.0).",
+  "description_ko": "일본 국토교통성 Project PLATEAU 공식 3D Tiles(B3DM) 실측 도시 모델 (3D都市, LoD2, data26, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "japanese_city",
+  "asset_tier": "S",
+  "country": "JP",
+  "region": "Asia",
+  "location": "Anjo, Japan",
+  "provider": "Japan MLIT Project PLATEAU (国土交通省)",
+  "author": "Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU)",
+  "source_url": "https://www.geospatial.jp/ckan/dataset/plateau-23212-anjo-shi-2020",
+  "original_download_url": "https://assets.cms.plateau.reearth.io/assets/97/28495c-94f2-4ee3-9b7e-e7105df61a8d/23212_anjo-shi_city_2020_3dtiles_mvt_7_op.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://www.mlit.go.jp/plateau/site-policy/",
+  "copyright_notice": "'Anjo PLATEAU 3D City Tile — data26 (LoD2)' by Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU) (Japan MLIT Project PLATEAU (国土交通省), https://www.geospatial.jp/ckan/dataset/plateau-23212-anjo-shi-2020) is licensed under CC BY 4.0 (https://www.mlit.go.jp/plateau/site-policy/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Anjo PLATEAU 3D City Tile — data26 (LoD2)' by Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU) (Japan MLIT Project PLATEAU (国土交通省), https://www.geospatial.jp/ckan/dataset/plateau-23212-anjo-shi-2020) is licensed under CC BY 4.0 (https://www.mlit.go.jp/plateau/site-policy/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "B3DM/GLB",
+    "vertices": 131442,
+    "triangles": 43814,
+    "materials": 2,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -343.291,
+        0,
+        -437.55
+      ],
+      "max": [
+        343.291,
+        55.5228,
+        437.55
+      ],
+      "size": [
+        686.582,
+        55.5228,
+        875.0999
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 95.0,
+    "game_ready_score": 85.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 7,768,124 B (43,814 tris) -> WEB 1,033,500 B (43,814 tris, meshopt) / VR 928,752 B (42,565 tris, 2 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "5fb845519e6438fac0396cfd1590ec18c2d4a8c4a83c817aaa7f944423fa8092",
+  "downloaded_at": "2026-12-28T05:12:01Z",
+  "verified_at": "2026-12-28T05:12:01Z",
+  "tags": [
+    "japan",
+    "anjo",
+    "plateau",
+    "mlit",
+    "3d-tiles",
+    "b3dm",
+    "city",
+    "digital-twin",
+    "lod2",
+    "cc-by",
+    "일본",
+    "3D都市",
+    "도시",
+    "건축"
+  ],
+  "preview_image": "assets/city_tile/jp_plateau_anjo_data26/preview.png",
+  "turntable_image": "assets/city_tile/jp_plateau_anjo_data26/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 40244,
+      "vertices": 2294,
+      "triangles": 1962,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "daede8e10688d317673c57bb628c0b6e128f5b1af3ea4b44aec070baf6b8bfc9",
+      "repo_file": "assets/city_tile/jp_plateau_anjo_data26/jp_plateau_anjo_data26_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_anjo_data26/jp_plateau_anjo_data26_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 4441792,
+      "vertices": 131442,
+      "triangles": 43814,
+      "draw_calls": 3,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "ec8e08bfa53293c3eafbac4a4e926da5b7f6b4975102d21f57827ad83698104d"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 8819260,
+      "vertices": 131442,
+      "triangles": 43814,
+      "draw_calls": 3,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "4a91ca677e4929bbe23f5da1705b4d37d61d44bc3052cd43b9f61daeb7d2a80e"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 7768124,
+      "vertices": 131442,
+      "triangles": 43814,
+      "draw_calls": 3,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "5fb845519e6438fac0396cfd1590ec18c2d4a8c4a83c817aaa7f944423fa8092"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 928752,
+      "vertices": 126611,
+      "triangles": 42565,
+      "draw_calls": 2,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "fb6438f1b759563fba643b058b2111e071cbb544b74da84058dc008801be18cb",
+      "repo_file": "assets/city_tile/jp_plateau_anjo_data26/jp_plateau_anjo_data26_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_anjo_data26/jp_plateau_anjo_data26_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1033500,
+      "vertices": 131442,
+      "triangles": 43814,
+      "draw_calls": 3,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "aa82f88debe99e6b440e6cc9cbcc1791b9440bad62594b9aa0358f8848c9f5c1",
+      "repo_file": "assets/city_tile/jp_plateau_anjo_data26/jp_plateau_anjo_data26_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_anjo_data26/jp_plateau_anjo_data26_web.glb"
+    }
+  }
+}

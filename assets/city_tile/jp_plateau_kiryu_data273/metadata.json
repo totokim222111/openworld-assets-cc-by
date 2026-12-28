@@ -1,0 +1,157 @@
+{
+  "asset_id": "jp_plateau_kiryu_data273",
+  "name": "Kiryu PLATEAU 3D City Tile — data273 (LoD2)",
+  "name_ko": "일본 국토교통성 PLATEAU 3D 도시 타일 — 3D都市 data273 (LoD2)",
+  "description": "Official Japan MLIT Project PLATEAU 3D Tiles (B3DM) real-world city block (Kiryu, LoD2, tile data273, CC BY 4.0).",
+  "description_ko": "일본 국토교통성 Project PLATEAU 공식 3D Tiles(B3DM) 실측 도시 모델 (3D都市, LoD2, data273, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "japanese_city",
+  "asset_tier": "S",
+  "country": "JP",
+  "region": "Asia",
+  "location": "Kiryu, Japan",
+  "provider": "Japan MLIT Project PLATEAU (国土交通省)",
+  "author": "Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU)",
+  "source_url": "https://www.geospatial.jp/ckan/dataset/plateau-10203-kiryu-shi-2020",
+  "original_download_url": "https://assets.cms.plateau.reearth.io/assets/56/59c8da-25b1-44bd-a56e-882eb6cd77e7/10203_kiryu-shi_city_2020_3dtiles_mvt_7_op.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://www.mlit.go.jp/plateau/site-policy/",
+  "copyright_notice": "'Kiryu PLATEAU 3D City Tile — data273 (LoD2)' by Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU) (Japan MLIT Project PLATEAU (国土交通省), https://www.geospatial.jp/ckan/dataset/plateau-10203-kiryu-shi-2020) is licensed under CC BY 4.0 (https://www.mlit.go.jp/plateau/site-policy/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Kiryu PLATEAU 3D City Tile — data273 (LoD2)' by Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU) (Japan MLIT Project PLATEAU (国土交通省), https://www.geospatial.jp/ckan/dataset/plateau-10203-kiryu-shi-2020) is licensed under CC BY 4.0 (https://www.mlit.go.jp/plateau/site-policy/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "B3DM/GLB",
+    "vertices": 68772,
+    "triangles": 22924,
+    "materials": 2,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -341.3937,
+        0,
+        -308.4634
+      ],
+      "max": [
+        341.3937,
+        51.7043,
+        308.4634
+      ],
+      "size": [
+        682.7874,
+        51.7043,
+        616.9268
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 88.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,659,824 B (22,924 tris) -> WEB 468,692 B (22,924 tris, meshopt) / VR 492,212 B (22,924 tris, 2 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "f9a7ee3cd567642790f4122678086a0f8f49f7e05d2f9bb4bbd3ace454875c46",
+  "downloaded_at": "2026-12-28T05:19:02Z",
+  "verified_at": "2026-12-28T05:19:02Z",
+  "tags": [
+    "japan",
+    "kiryu",
+    "plateau",
+    "mlit",
+    "3d-tiles",
+    "b3dm",
+    "city",
+    "digital-twin",
+    "lod2",
+    "cc-by",
+    "일본",
+    "3D都市",
+    "도시",
+    "건축"
+  ],
+  "preview_image": "assets/city_tile/jp_plateau_kiryu_data273/preview.png",
+  "turntable_image": "assets/city_tile/jp_plateau_kiryu_data273/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 35708,
+      "vertices": 1901,
+      "triangles": 1990,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "5f8eb62540ba7888c2ff6b98e254eaa298e068603f22957c38ee70c95e52076c",
+      "repo_file": "assets/city_tile/jp_plateau_kiryu_data273/jp_plateau_kiryu_data273_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_kiryu_data273/jp_plateau_kiryu_data273_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1973148,
+      "vertices": 68772,
+      "triangles": 22924,
+      "draw_calls": 2,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "bfb0249f388385339bb37d109884c4608be4ae801e29a2bfc5c0edb06cdd8a18"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 2209680,
+      "vertices": 68772,
+      "triangles": 22924,
+      "draw_calls": 2,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "2b805821fb716dbee2c53e612e05e05e0f75d2b5a7a9d2853f0579989029ba75"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 1659824,
+      "vertices": 68772,
+      "triangles": 22924,
+      "draw_calls": 2,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "f9a7ee3cd567642790f4122678086a0f8f49f7e05d2f9bb4bbd3ace454875c46"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 492212,
+      "vertices": 68772,
+      "triangles": 22924,
+      "draw_calls": 2,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "a4f78d09fc2ff4da8b32ce0f1e1b69f4f862f4eaf200d3a7e34b88d7e542ca7a",
+      "repo_file": "assets/city_tile/jp_plateau_kiryu_data273/jp_plateau_kiryu_data273_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_kiryu_data273/jp_plateau_kiryu_data273_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 468692,
+      "vertices": 68772,
+      "triangles": 22924,
+      "draw_calls": 2,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "a13fc99fb39dff71483c91cb1db4088a86ced00a4ff587d0c9b2dff9fb40cb5e",
+      "repo_file": "assets/city_tile/jp_plateau_kiryu_data273/jp_plateau_kiryu_data273_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_kiryu_data273/jp_plateau_kiryu_data273_web.glb"
+    }
+  }
+}
