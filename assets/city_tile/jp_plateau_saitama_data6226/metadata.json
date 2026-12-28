@@ -1,0 +1,157 @@
+{
+  "asset_id": "jp_plateau_saitama_data6226",
+  "name": "Saitama PLATEAU 3D City Tile — data6226 (LoD1)",
+  "name_ko": "일본 국토교통성 PLATEAU 3D 도시 타일 — 사이타마 data6226 (LoD1)",
+  "description": "Official Japan MLIT Project PLATEAU 3D Tiles (B3DM) real-world city block (Saitama, LoD1, tile data6226, CC BY 4.0).",
+  "description_ko": "일본 국토교통성 Project PLATEAU 공식 3D Tiles(B3DM) 실측 도시 모델 (사이타마, LoD1, data6226, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "japanese_city",
+  "asset_tier": "S",
+  "country": "JP",
+  "region": "Asia",
+  "location": "Saitama, Japan",
+  "provider": "Japan MLIT Project PLATEAU (国土交通省)",
+  "author": "Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU)",
+  "source_url": "https://www.geospatial.jp/ckan/dataset/plateau-11100-saitama-shi-2020",
+  "original_download_url": "https://gsic-opendata.s3.ap-northeast-1.amazonaws.com/national-gov/mlit/city-bureau/3d-city-model/2020/plateau-11100-saitama-shi-2020/11100_saitama-shi_2020_3Dtiles_etc_1_op.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://www.mlit.go.jp/plateau/site-policy/",
+  "copyright_notice": "'Saitama PLATEAU 3D City Tile — data6226 (LoD1)' by Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU) (Japan MLIT Project PLATEAU (国土交通省), https://www.geospatial.jp/ckan/dataset/plateau-11100-saitama-shi-2020) is licensed under CC BY 4.0 (https://www.mlit.go.jp/plateau/site-policy/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Saitama PLATEAU 3D City Tile — data6226 (LoD1)' by Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU) (Japan MLIT Project PLATEAU (国土交通省), https://www.geospatial.jp/ckan/dataset/plateau-11100-saitama-shi-2020) is licensed under CC BY 4.0 (https://www.mlit.go.jp/plateau/site-policy/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "B3DM/GLB",
+    "vertices": 62232,
+    "triangles": 20744,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -4589.0034,
+        0,
+        -2894.7639
+      ],
+      "max": [
+        4589.0034,
+        46.9463,
+        2894.7639
+      ],
+      "size": [
+        9178.0068,
+        46.9463,
+        5789.5278
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,245,816 B (20,744 tris) -> WEB 277,800 B (20,744 tris, meshopt) / VR 298,808 B (20,744 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "ab09c49781f8bbb3a5458d0cfec0587d2baa05f01d3752bc7fb1c0d92ec0e7f8",
+  "downloaded_at": "2026-12-28T04:48:57Z",
+  "verified_at": "2026-12-28T04:48:57Z",
+  "tags": [
+    "japan",
+    "saitama",
+    "plateau",
+    "mlit",
+    "3d-tiles",
+    "b3dm",
+    "city",
+    "digital-twin",
+    "lod2",
+    "cc-by",
+    "일본",
+    "사이타마",
+    "도시",
+    "건축"
+  ],
+  "preview_image": "assets/city_tile/jp_plateau_saitama_data6226/preview.png",
+  "turntable_image": "assets/city_tile/jp_plateau_saitama_data6226/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 30200,
+      "vertices": 1442,
+      "triangles": 1994,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "d16395bcd0a5ceea83c489e73d95197d202ad0fe9f8234b865069d3a82d7e7a0",
+      "repo_file": "assets/city_tile/jp_plateau_saitama_data6226/jp_plateau_saitama_data6226_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_saitama_data6226/jp_plateau_saitama_data6226_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1743572,
+      "vertices": 62232,
+      "triangles": 20744,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "13842eca44a77227200a5bbaac16a5e82bcb57f3ec4cebe3908de48e6711c02f"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1743572,
+      "vertices": 62232,
+      "triangles": 20744,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "13842eca44a77227200a5bbaac16a5e82bcb57f3ec4cebe3908de48e6711c02f"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 1245816,
+      "vertices": 62232,
+      "triangles": 20744,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "ab09c49781f8bbb3a5458d0cfec0587d2baa05f01d3752bc7fb1c0d92ec0e7f8"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 298808,
+      "vertices": 62232,
+      "triangles": 20744,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "6b728a9d7d43b5ec6186be5d9c0c3fadd52ecf461f59403d9bdf97aa29ae9f03",
+      "repo_file": "assets/city_tile/jp_plateau_saitama_data6226/jp_plateau_saitama_data6226_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_saitama_data6226/jp_plateau_saitama_data6226_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 277800,
+      "vertices": 62232,
+      "triangles": 20744,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "e47ec751bd91f18b1e58733f0273a5b8985caa171403e1a61dcfc65865cda6a5",
+      "repo_file": "assets/city_tile/jp_plateau_saitama_data6226/jp_plateau_saitama_data6226_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_saitama_data6226/jp_plateau_saitama_data6226_web.glb"
+    }
+  }
+}

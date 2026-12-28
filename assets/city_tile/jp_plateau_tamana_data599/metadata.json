@@ -1,0 +1,157 @@
+{
+  "asset_id": "jp_plateau_tamana_data599",
+  "name": "Tamana PLATEAU 3D City Tile — data599 (LoD2)",
+  "name_ko": "일본 국토교통성 PLATEAU 3D 도시 타일 — 3D都市 data599 (LoD2)",
+  "description": "Official Japan MLIT Project PLATEAU 3D Tiles (B3DM) real-world city block (Tamana, LoD2, tile data599, CC BY 4.0).",
+  "description_ko": "일본 국토교통성 Project PLATEAU 공식 3D Tiles(B3DM) 실측 도시 모델 (3D都市, LoD2, data599, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "japanese_city",
+  "asset_tier": "S",
+  "country": "JP",
+  "region": "Asia",
+  "location": "Tamana, Japan",
+  "provider": "Japan MLIT Project PLATEAU (国土交通省)",
+  "author": "Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU)",
+  "source_url": "https://www.geospatial.jp/ckan/dataset/plateau-43206-tamana-shi-2020",
+  "original_download_url": "https://assets.cms.plateau.reearth.io/assets/d8/52c9e5-c633-4cea-81d4-ebd6235c3051/43206_tamana-shi_2020_3dtiles-mvt_4_op.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://www.mlit.go.jp/plateau/site-policy/",
+  "copyright_notice": "'Tamana PLATEAU 3D City Tile — data599 (LoD2)' by Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU) (Japan MLIT Project PLATEAU (国土交通省), https://www.geospatial.jp/ckan/dataset/plateau-43206-tamana-shi-2020) is licensed under CC BY 4.0 (https://www.mlit.go.jp/plateau/site-policy/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Tamana PLATEAU 3D City Tile — data599 (LoD2)' by Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU) (Japan MLIT Project PLATEAU (国土交通省), https://www.geospatial.jp/ckan/dataset/plateau-43206-tamana-shi-2020) is licensed under CC BY 4.0 (https://www.mlit.go.jp/plateau/site-policy/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "B3DM/GLB",
+    "vertices": 23472,
+    "triangles": 7824,
+    "materials": 2,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -105.9786,
+        0,
+        -121.7398
+      ],
+      "max": [
+        105.9786,
+        58.1646,
+        121.7398
+      ],
+      "size": [
+        211.9573,
+        58.1646,
+        243.4796
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,691,620 B (7,824 tris) -> WEB 325,248 B (7,824 tris, meshopt) / VR 237,920 B (7,824 tris, 2 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "35a7af19be1a9b0d6aceea4493066a7015d2ba3c1b951e9f427810f9a7f49aa4",
+  "downloaded_at": "2026-12-28T05:15:55Z",
+  "verified_at": "2026-12-28T05:15:55Z",
+  "tags": [
+    "japan",
+    "tamana",
+    "plateau",
+    "mlit",
+    "3d-tiles",
+    "b3dm",
+    "city",
+    "digital-twin",
+    "lod2",
+    "cc-by",
+    "일본",
+    "3D都市",
+    "도시",
+    "건축"
+  ],
+  "preview_image": "assets/city_tile/jp_plateau_tamana_data599/preview.png",
+  "turntable_image": "assets/city_tile/jp_plateau_tamana_data599/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 36656,
+      "vertices": 1993,
+      "triangles": 1963,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b7dccad5c90f5a67cffc3d53c61d43a528e866055e21c230516a82c920357410",
+      "repo_file": "assets/city_tile/jp_plateau_tamana_data599/jp_plateau_tamana_data599_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_tamana_data599/jp_plateau_tamana_data599_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 878420,
+      "vertices": 23472,
+      "triangles": 7824,
+      "draw_calls": 2,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "3506d62cbf3d52f9efe405701c1e2a00bd07be1269a0fca2b1215d499cc19ce3"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1879068,
+      "vertices": 23472,
+      "triangles": 7824,
+      "draw_calls": 2,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "c73bda9e491fbd78b61277fb63809652dd6b78f623a8a4e147163515a6baa91e"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 1691620,
+      "vertices": 23472,
+      "triangles": 7824,
+      "draw_calls": 2,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "35a7af19be1a9b0d6aceea4493066a7015d2ba3c1b951e9f427810f9a7f49aa4"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 237920,
+      "vertices": 23472,
+      "triangles": 7824,
+      "draw_calls": 2,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "169cbf9cb1805a65823bf7027867ed58662a7a982847c17f5b4c1da5e8172e87",
+      "repo_file": "assets/city_tile/jp_plateau_tamana_data599/jp_plateau_tamana_data599_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_tamana_data599/jp_plateau_tamana_data599_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 325248,
+      "vertices": 23472,
+      "triangles": 7824,
+      "draw_calls": 2,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "368069c0f70b30272a798518e7be4e88f37dfe21891a9601971be33f44b0f10f",
+      "repo_file": "assets/city_tile/jp_plateau_tamana_data599/jp_plateau_tamana_data599_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_tamana_data599/jp_plateau_tamana_data599_web.glb"
+    }
+  }
+}

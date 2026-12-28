@@ -1,0 +1,157 @@
+{
+  "asset_id": "jp_plateau_tatebayashi_data182",
+  "name": "Tatebayashi PLATEAU 3D City Tile — data182 (LoD2)",
+  "name_ko": "일본 국토교통성 PLATEAU 3D 도시 타일 — 3D都市 data182 (LoD2)",
+  "description": "Official Japan MLIT Project PLATEAU 3D Tiles (B3DM) real-world city block (Tatebayashi, LoD2, tile data182, CC BY 4.0).",
+  "description_ko": "일본 국토교통성 Project PLATEAU 공식 3D Tiles(B3DM) 실측 도시 모델 (3D都市, LoD2, data182, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "japanese_city",
+  "asset_tier": "S",
+  "country": "JP",
+  "region": "Asia",
+  "location": "Tatebayashi, Japan",
+  "provider": "Japan MLIT Project PLATEAU (国土交通省)",
+  "author": "Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU)",
+  "source_url": "https://www.geospatial.jp/ckan/dataset/plateau-10207-tatebayashi-shi-2020",
+  "original_download_url": "https://assets.cms.plateau.reearth.io/assets/45/d10b40-e03d-4c1a-90a8-c006285f3ea0/10207_tatebayashi-shi_city_2020_3dtiles_mvt_8_op.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://www.mlit.go.jp/plateau/site-policy/",
+  "copyright_notice": "'Tatebayashi PLATEAU 3D City Tile — data182 (LoD2)' by Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU) (Japan MLIT Project PLATEAU (国土交通省), https://www.geospatial.jp/ckan/dataset/plateau-10207-tatebayashi-shi-2020) is licensed under CC BY 4.0 (https://www.mlit.go.jp/plateau/site-policy/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Tatebayashi PLATEAU 3D City Tile — data182 (LoD2)' by Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU) (Japan MLIT Project PLATEAU (国土交通省), https://www.geospatial.jp/ckan/dataset/plateau-10207-tatebayashi-shi-2020) is licensed under CC BY 4.0 (https://www.mlit.go.jp/plateau/site-policy/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "B3DM/GLB",
+    "vertices": 71388,
+    "triangles": 23796,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -454.6685,
+        0,
+        -257.8683
+      ],
+      "max": [
+        454.6685,
+        14.824,
+        257.8683
+      ],
+      "size": [
+        909.337,
+        14.824,
+        515.7366
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,428,944 B (23,796 tris) -> WEB 445,584 B (23,796 tris, meshopt) / VR 469,648 B (23,796 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "5edc62d547be2e32b9c61857edf1807f6f6879b0e31ee25d94f3ccb86f2cc432",
+  "downloaded_at": "2026-12-28T05:28:28Z",
+  "verified_at": "2026-12-28T05:28:28Z",
+  "tags": [
+    "japan",
+    "tatebayashi",
+    "plateau",
+    "mlit",
+    "3d-tiles",
+    "b3dm",
+    "city",
+    "digital-twin",
+    "lod2",
+    "cc-by",
+    "일본",
+    "3D都市",
+    "도시",
+    "건축"
+  ],
+  "preview_image": "assets/city_tile/jp_plateau_tatebayashi_data182/preview.png",
+  "turntable_image": "assets/city_tile/jp_plateau_tatebayashi_data182/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 37764,
+      "vertices": 2070,
+      "triangles": 2000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "8df4cbecc19b328d8eb43b0f60e4be45c5297d50c54e67dfb0d9d0724297f5d3",
+      "repo_file": "assets/city_tile/jp_plateau_tatebayashi_data182/jp_plateau_tatebayashi_data182_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_tatebayashi_data182/jp_plateau_tatebayashi_data182_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1999944,
+      "vertices": 71388,
+      "triangles": 23796,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "e6f3a9ff7ee036334d20b3d9e1d6780a66eb6f3736e57c3f5b677989782397fb"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1999944,
+      "vertices": 71388,
+      "triangles": 23796,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "e6f3a9ff7ee036334d20b3d9e1d6780a66eb6f3736e57c3f5b677989782397fb"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 1428944,
+      "vertices": 71388,
+      "triangles": 23796,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "5edc62d547be2e32b9c61857edf1807f6f6879b0e31ee25d94f3ccb86f2cc432"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 469648,
+      "vertices": 71388,
+      "triangles": 23796,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "08046ad3ca2b1bc725a0a59794627779b6042442a6b2d005bc71c32e46165beb",
+      "repo_file": "assets/city_tile/jp_plateau_tatebayashi_data182/jp_plateau_tatebayashi_data182_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_tatebayashi_data182/jp_plateau_tatebayashi_data182_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 445584,
+      "vertices": 71388,
+      "triangles": 23796,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "279781dbe9d84c123fa308016f3ad6353f417e90cff244385d6841da1cab7282",
+      "repo_file": "assets/city_tile/jp_plateau_tatebayashi_data182/jp_plateau_tatebayashi_data182_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_tatebayashi_data182/jp_plateau_tatebayashi_data182_web.glb"
+    }
+  }
+}

@@ -1,0 +1,157 @@
+{
+  "asset_id": "jp_plateau_ome_data147",
+  "name": "Ome PLATEAU 3D City Tile — data147 (LoD2)",
+  "name_ko": "일본 국토교통성 PLATEAU 3D 도시 타일 — 3D都市 data147 (LoD2)",
+  "description": "Official Japan MLIT Project PLATEAU 3D Tiles (B3DM) real-world city block (Ome, LoD2, tile data147, CC BY 4.0).",
+  "description_ko": "일본 국토교통성 Project PLATEAU 공식 3D Tiles(B3DM) 실측 도시 모델 (3D都市, LoD2, data147, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "japanese_city",
+  "asset_tier": "S",
+  "country": "JP",
+  "region": "Asia",
+  "location": "Ome, Japan",
+  "provider": "Japan MLIT Project PLATEAU (国土交通省)",
+  "author": "Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU)",
+  "source_url": "https://www.geospatial.jp/ckan/dataset/plateau-13205-ome-shi-2025",
+  "original_download_url": "https://assets.cms.plateau.reearth.io/assets/6e/4af6ef-0d10-4364-af8a-6b163d4b20ed/13205_ome-shi_pref_2025_3dtiles_mvt_1_op.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://www.mlit.go.jp/plateau/site-policy/",
+  "copyright_notice": "'Ome PLATEAU 3D City Tile — data147 (LoD2)' by Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU) (Japan MLIT Project PLATEAU (国土交通省), https://www.geospatial.jp/ckan/dataset/plateau-13205-ome-shi-2025) is licensed under CC BY 4.0 (https://www.mlit.go.jp/plateau/site-policy/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Ome PLATEAU 3D City Tile — data147 (LoD2)' by Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU) (Japan MLIT Project PLATEAU (国土交通省), https://www.geospatial.jp/ckan/dataset/plateau-13205-ome-shi-2025) is licensed under CC BY 4.0 (https://www.mlit.go.jp/plateau/site-policy/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "B3DM/GLB",
+    "vertices": 123474,
+    "triangles": 41158,
+    "materials": 2,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -540.4624,
+        0,
+        -317.8789
+      ],
+      "max": [
+        540.4624,
+        84.3789,
+        317.8789
+      ],
+      "size": [
+        1080.9248,
+        84.3789,
+        635.7579
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 95.0,
+    "game_ready_score": 85.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 7,281,108 B (41,158 tris) -> WEB 964,540 B (41,158 tris, meshopt) / VR 898,128 B (40,609 tris, 2 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "a1486b06c7e1770b5def1255e2e19d3dce55d55bd85fecef197b8aca5dd0bb8c",
+  "downloaded_at": "2026-12-28T06:54:34Z",
+  "verified_at": "2026-12-28T06:54:34Z",
+  "tags": [
+    "japan",
+    "ome",
+    "plateau",
+    "mlit",
+    "3d-tiles",
+    "b3dm",
+    "city",
+    "digital-twin",
+    "lod2",
+    "cc-by",
+    "일본",
+    "3D都市",
+    "도시",
+    "건축"
+  ],
+  "preview_image": "assets/city_tile/jp_plateau_ome_data147/preview.png",
+  "turntable_image": "assets/city_tile/jp_plateau_ome_data147/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 38880,
+      "vertices": 2167,
+      "triangles": 1987,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "2ab6430d61e9ff5b1c36ecd53546adfa8755cdb22b480531540083b47e9346f4",
+      "repo_file": "assets/city_tile/jp_plateau_ome_data147/jp_plateau_ome_data147_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_ome_data147/jp_plateau_ome_data147_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 4074260,
+      "vertices": 123474,
+      "triangles": 41158,
+      "draw_calls": 2,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "c64a29a3dcf13a482a50f3394e654ba6988755ed97fcbd726b5bee15ac48908a"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 8268568,
+      "vertices": 123474,
+      "triangles": 41158,
+      "draw_calls": 2,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "21657a303b999f04c26a923dc061c01da7b51d35320ac758752a35330f5b2e07"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 7281108,
+      "vertices": 123474,
+      "triangles": 41158,
+      "draw_calls": 2,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "a1486b06c7e1770b5def1255e2e19d3dce55d55bd85fecef197b8aca5dd0bb8c"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 898128,
+      "vertices": 120499,
+      "triangles": 40609,
+      "draw_calls": 2,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "fdf0d639d594294bd3b442effb9797ef1afb5502ab455e85000f0556d5c27dd2",
+      "repo_file": "assets/city_tile/jp_plateau_ome_data147/jp_plateau_ome_data147_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_ome_data147/jp_plateau_ome_data147_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 964540,
+      "vertices": 123474,
+      "triangles": 41158,
+      "draw_calls": 2,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "5109b2c687573a3948950e090bcda5aab03837e1cd7210c7c0bc9bc95f66e6f8",
+      "repo_file": "assets/city_tile/jp_plateau_ome_data147/jp_plateau_ome_data147_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_ome_data147/jp_plateau_ome_data147_web.glb"
+    }
+  }
+}

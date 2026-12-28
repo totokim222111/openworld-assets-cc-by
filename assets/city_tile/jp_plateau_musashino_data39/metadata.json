@@ -1,0 +1,157 @@
+{
+  "asset_id": "jp_plateau_musashino_data39",
+  "name": "Musashino PLATEAU 3D City Tile — data39 (LoD2)",
+  "name_ko": "일본 국토교통성 PLATEAU 3D 도시 타일 — 3D都市 data39 (LoD2)",
+  "description": "Official Japan MLIT Project PLATEAU 3D Tiles (B3DM) real-world city block (Musashino, LoD2, tile data39, CC BY 4.0).",
+  "description_ko": "일본 국토교통성 Project PLATEAU 공식 3D Tiles(B3DM) 실측 도시 모델 (3D都市, LoD2, data39, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "japanese_city",
+  "asset_tier": "S",
+  "country": "JP",
+  "region": "Asia",
+  "location": "Musashino, Japan",
+  "provider": "Japan MLIT Project PLATEAU (国土交通省)",
+  "author": "Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU)",
+  "source_url": "https://www.geospatial.jp/ckan/dataset/plateau-13203-musashino-shi-2025",
+  "original_download_url": "https://assets.cms.plateau.reearth.io/assets/fa/fcdddb-1e2a-45f2-a24a-e061082343e1/13203_musashino-shi_pref_2025_3dtiles_mvt_1_op.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://www.mlit.go.jp/plateau/site-policy/",
+  "copyright_notice": "'Musashino PLATEAU 3D City Tile — data39 (LoD2)' by Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU) (Japan MLIT Project PLATEAU (国土交通省), https://www.geospatial.jp/ckan/dataset/plateau-13203-musashino-shi-2025) is licensed under CC BY 4.0 (https://www.mlit.go.jp/plateau/site-policy/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Musashino PLATEAU 3D City Tile — data39 (LoD2)' by Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU) (Japan MLIT Project PLATEAU (国土交通省), https://www.geospatial.jp/ckan/dataset/plateau-13203-musashino-shi-2025) is licensed under CC BY 4.0 (https://www.mlit.go.jp/plateau/site-policy/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "B3DM/GLB",
+    "vertices": 103014,
+    "triangles": 34338,
+    "materials": 2,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -409.4931,
+        0,
+        -201.4702
+      ],
+      "max": [
+        409.4931,
+        55.1643,
+        201.4702
+      ],
+      "size": [
+        818.9863,
+        55.1643,
+        402.9404
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 95.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 10,159,376 B (34,338 tris) -> WEB 1,152,408 B (34,338 tris, meshopt) / VR 931,260 B (34,338 tris, 2 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "2f4b9b73f88905ac461bdf0f26995810a04e2d477f70d7c2f6c5f37e717569ff",
+  "downloaded_at": "2026-12-28T07:11:40Z",
+  "verified_at": "2026-12-28T07:11:40Z",
+  "tags": [
+    "japan",
+    "musashino",
+    "plateau",
+    "mlit",
+    "3d-tiles",
+    "b3dm",
+    "city",
+    "digital-twin",
+    "lod2",
+    "cc-by",
+    "일본",
+    "3D都市",
+    "도시",
+    "건축"
+  ],
+  "preview_image": "assets/city_tile/jp_plateau_musashino_data39/preview.png",
+  "turntable_image": "assets/city_tile/jp_plateau_musashino_data39/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 34480,
+      "vertices": 1797,
+      "triangles": 1994,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "263f32471094092f90173df2d2d4b7f2794a39eccfebc62ec865cb73b3dd6a4f",
+      "repo_file": "assets/city_tile/jp_plateau_musashino_data39/jp_plateau_musashino_data39_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_musashino_data39/jp_plateau_musashino_data39_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 4558680,
+      "vertices": 103014,
+      "triangles": 34338,
+      "draw_calls": 2,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "6652412f9e9f4db266288dfd7977177fc6f67a4bea716cbceab9857b6079fb89"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 10983164,
+      "vertices": 103014,
+      "triangles": 34338,
+      "draw_calls": 2,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "f830fbdb8454aadce6167ac8206f9ef1ea7fef1010b8e4b4be7870a31f56b828"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 10159376,
+      "vertices": 103014,
+      "triangles": 34338,
+      "draw_calls": 2,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "2f4b9b73f88905ac461bdf0f26995810a04e2d477f70d7c2f6c5f37e717569ff"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 931260,
+      "vertices": 103014,
+      "triangles": 34338,
+      "draw_calls": 2,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "b9baa32664439d4c893469dadca80b90a09df30d8e97eae5bad07911defdbdf1",
+      "repo_file": "assets/city_tile/jp_plateau_musashino_data39/jp_plateau_musashino_data39_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_musashino_data39/jp_plateau_musashino_data39_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1152408,
+      "vertices": 103014,
+      "triangles": 34338,
+      "draw_calls": 2,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "25c6ea9f7cd9f63737968648df136d500ec015f9b5fa268a8f3715488246002b",
+      "repo_file": "assets/city_tile/jp_plateau_musashino_data39/jp_plateau_musashino_data39_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_musashino_data39/jp_plateau_musashino_data39_web.glb"
+    }
+  }
+}

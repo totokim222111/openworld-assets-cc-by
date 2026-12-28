@@ -1,0 +1,157 @@
+{
+  "asset_id": "jp_plateau_niiza_data188",
+  "name": "Niiza PLATEAU 3D City Tile — data188 (LoD2)",
+  "name_ko": "일본 국토교통성 PLATEAU 3D 도시 타일 — 3D都市 data188 (LoD2)",
+  "description": "Official Japan MLIT Project PLATEAU 3D Tiles (B3DM) real-world city block (Niiza, LoD2, tile data188, CC BY 4.0).",
+  "description_ko": "일본 국토교통성 Project PLATEAU 공식 3D Tiles(B3DM) 실측 도시 모델 (3D都市, LoD2, data188, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "japanese_city",
+  "asset_tier": "S",
+  "country": "JP",
+  "region": "Asia",
+  "location": "Niiza, Japan",
+  "provider": "Japan MLIT Project PLATEAU (国土交通省)",
+  "author": "Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU)",
+  "source_url": "https://www.geospatial.jp/ckan/dataset/plateau-11230-niiza-shi-2020",
+  "original_download_url": "https://assets.cms.plateau.reearth.io/assets/51/88d971-ac52-4893-9d5f-7ec3a41a4409/11230_niiza-shi_city_2020_3dtiles_mvt_6_op.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://www.mlit.go.jp/plateau/site-policy/",
+  "copyright_notice": "'Niiza PLATEAU 3D City Tile — data188 (LoD2)' by Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU) (Japan MLIT Project PLATEAU (国土交通省), https://www.geospatial.jp/ckan/dataset/plateau-11230-niiza-shi-2020) is licensed under CC BY 4.0 (https://www.mlit.go.jp/plateau/site-policy/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Niiza PLATEAU 3D City Tile — data188 (LoD2)' by Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU) (Japan MLIT Project PLATEAU (国土交通省), https://www.geospatial.jp/ckan/dataset/plateau-11230-niiza-shi-2020) is licensed under CC BY 4.0 (https://www.mlit.go.jp/plateau/site-policy/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "B3DM/GLB",
+    "vertices": 53616,
+    "triangles": 17872,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -225.1349,
+        0,
+        -255.434
+      ],
+      "max": [
+        225.1349,
+        36.8646,
+        255.434
+      ],
+      "size": [
+        450.2698,
+        36.8646,
+        510.8679
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,073,500 B (17,872 tris) -> WEB 352,048 B (17,872 tris, meshopt) / VR 370,184 B (17,872 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "0b01ea70a00ee50ccdf0b8218b7ea9d7a323bb8d7e0f5a4a4dcc5b0a468c870b",
+  "downloaded_at": "2026-12-28T04:57:25Z",
+  "verified_at": "2026-12-28T04:57:25Z",
+  "tags": [
+    "japan",
+    "niiza",
+    "plateau",
+    "mlit",
+    "3d-tiles",
+    "b3dm",
+    "city",
+    "digital-twin",
+    "lod2",
+    "cc-by",
+    "일본",
+    "3D都市",
+    "도시",
+    "건축"
+  ],
+  "preview_image": "assets/city_tile/jp_plateau_niiza_data188/preview.png",
+  "turntable_image": "assets/city_tile/jp_plateau_niiza_data188/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 37132,
+      "vertices": 2016,
+      "triangles": 2000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "597e3966b6dcf7b2f0fd9df92b735e3356b9b927860900f61eab5d2012943fe9",
+      "repo_file": "assets/city_tile/jp_plateau_niiza_data188/jp_plateau_niiza_data188_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_niiza_data188/jp_plateau_niiza_data188_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1502328,
+      "vertices": 53616,
+      "triangles": 17872,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "4193aea092c46f9b45e510219e9703e1a9244f71332ddace052b5576aa4b7897"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1502328,
+      "vertices": 53616,
+      "triangles": 17872,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "4193aea092c46f9b45e510219e9703e1a9244f71332ddace052b5576aa4b7897"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 1073500,
+      "vertices": 53616,
+      "triangles": 17872,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "0b01ea70a00ee50ccdf0b8218b7ea9d7a323bb8d7e0f5a4a4dcc5b0a468c870b"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 370184,
+      "vertices": 53616,
+      "triangles": 17872,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "46a44fa4f492e6f94b4ca7d7eb52fca0698ea0ac6d388a770f3a73e08484d1bc",
+      "repo_file": "assets/city_tile/jp_plateau_niiza_data188/jp_plateau_niiza_data188_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_niiza_data188/jp_plateau_niiza_data188_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 352048,
+      "vertices": 53616,
+      "triangles": 17872,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "41715a72881a505ae9a200b352b593ae80f32469b9a0a266180cd6aaddc389c3",
+      "repo_file": "assets/city_tile/jp_plateau_niiza_data188/jp_plateau_niiza_data188_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_niiza_data188/jp_plateau_niiza_data188_web.glb"
+    }
+  }
+}

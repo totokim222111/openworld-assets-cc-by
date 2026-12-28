@@ -1,0 +1,157 @@
+{
+  "asset_id": "jp_plateau_tsushima_data116",
+  "name": "Tsushima PLATEAU 3D City Tile — data116 (LoD2)",
+  "name_ko": "일본 국토교통성 PLATEAU 3D 도시 타일 — 3D都市 data116 (LoD2)",
+  "description": "Official Japan MLIT Project PLATEAU 3D Tiles (B3DM) real-world city block (Tsushima, LoD2, tile data116, CC BY 4.0).",
+  "description_ko": "일본 국토교통성 Project PLATEAU 공식 3D Tiles(B3DM) 실측 도시 모델 (3D都市, LoD2, data116, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "japanese_city",
+  "asset_tier": "S",
+  "country": "JP",
+  "region": "Asia",
+  "location": "Tsushima, Japan",
+  "provider": "Japan MLIT Project PLATEAU (国土交通省)",
+  "author": "Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU)",
+  "source_url": "https://www.geospatial.jp/ckan/dataset/plateau-23208-tsushima-shi-2020",
+  "original_download_url": "https://assets.cms.plateau.reearth.io/assets/7c/8d4051-8314-4842-99e2-42b5f9b806a4/23208_tsushima-shi_city_2020_3dtiles_mvt_7_op.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://www.mlit.go.jp/plateau/site-policy/",
+  "copyright_notice": "'Tsushima PLATEAU 3D City Tile — data116 (LoD2)' by Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU) (Japan MLIT Project PLATEAU (国土交通省), https://www.geospatial.jp/ckan/dataset/plateau-23208-tsushima-shi-2020) is licensed under CC BY 4.0 (https://www.mlit.go.jp/plateau/site-policy/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Tsushima PLATEAU 3D City Tile — data116 (LoD2)' by Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU) (Japan MLIT Project PLATEAU (国土交通省), https://www.geospatial.jp/ckan/dataset/plateau-23208-tsushima-shi-2020) is licensed under CC BY 4.0 (https://www.mlit.go.jp/plateau/site-policy/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "B3DM/GLB",
+    "vertices": 42444,
+    "triangles": 14148,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -228.488,
+        0,
+        -238.8017
+      ],
+      "max": [
+        228.488,
+        13.2679,
+        238.8017
+      ],
+      "size": [
+        456.9761,
+        13.2679,
+        477.6035
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 850,060 B (14,148 tris) -> WEB 281,004 B (14,148 tris, meshopt) / VR 295,416 B (14,148 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "b086ed1eff4acca8abee954c2699129e8adb47e76aa6de80438ab964ef7585ce",
+  "downloaded_at": "2026-12-28T05:03:30Z",
+  "verified_at": "2026-12-28T05:03:30Z",
+  "tags": [
+    "japan",
+    "tsushima",
+    "plateau",
+    "mlit",
+    "3d-tiles",
+    "b3dm",
+    "city",
+    "digital-twin",
+    "lod2",
+    "cc-by",
+    "일본",
+    "3D都市",
+    "도시",
+    "건축"
+  ],
+  "preview_image": "assets/city_tile/jp_plateau_tsushima_data116/preview.png",
+  "turntable_image": "assets/city_tile/jp_plateau_tsushima_data116/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 35436,
+      "vertices": 1882,
+      "triangles": 1988,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "da0d6fe2183093e2bf70e9444808b040d79613c969e07e0527cee761300b91a1",
+      "repo_file": "assets/city_tile/jp_plateau_tsushima_data116/jp_plateau_tsushima_data116_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_tsushima_data116/jp_plateau_tsushima_data116_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1189512,
+      "vertices": 42444,
+      "triangles": 14148,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "3fb97aaccb810dfaadb77425baf41cbec67acde2a26e850aa56597efed1e1afc"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1189512,
+      "vertices": 42444,
+      "triangles": 14148,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "3fb97aaccb810dfaadb77425baf41cbec67acde2a26e850aa56597efed1e1afc"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 850060,
+      "vertices": 42444,
+      "triangles": 14148,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "b086ed1eff4acca8abee954c2699129e8adb47e76aa6de80438ab964ef7585ce"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 295416,
+      "vertices": 42444,
+      "triangles": 14148,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "09e9bb524b6275f49327d35a4f8a4ef9ba5467d26a452b52c6780111cce11c5e",
+      "repo_file": "assets/city_tile/jp_plateau_tsushima_data116/jp_plateau_tsushima_data116_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_tsushima_data116/jp_plateau_tsushima_data116_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 281004,
+      "vertices": 42444,
+      "triangles": 14148,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "8d06c5c21cfed35ea2f34e2f291ceb5b36e496e970fcafab990a1a7ee6f387d7",
+      "repo_file": "assets/city_tile/jp_plateau_tsushima_data116/jp_plateau_tsushima_data116_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_tsushima_data116/jp_plateau_tsushima_data116_web.glb"
+    }
+  }
+}

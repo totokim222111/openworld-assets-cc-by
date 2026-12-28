@@ -1,0 +1,157 @@
+{
+  "asset_id": "jp_plateau_okaya_data1",
+  "name": "Okaya PLATEAU 3D City Tile — data1 (LoD1)",
+  "name_ko": "일본 국토교통성 PLATEAU 3D 도시 타일 — 3D都市 data1 (LoD1)",
+  "description": "Official Japan MLIT Project PLATEAU 3D Tiles (B3DM) real-world city block (Okaya, LoD1, tile data1, CC BY 4.0).",
+  "description_ko": "일본 국토교통성 Project PLATEAU 공식 3D Tiles(B3DM) 실측 도시 모델 (3D都市, LoD1, data1, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "japanese_city",
+  "asset_tier": "S",
+  "country": "JP",
+  "region": "Asia",
+  "location": "Okaya, Japan",
+  "provider": "Japan MLIT Project PLATEAU (国土交通省)",
+  "author": "Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU)",
+  "source_url": "https://www.geospatial.jp/ckan/dataset/plateau-20204-okaya-shi-2020",
+  "original_download_url": "https://gsic-opendata.s3.ap-northeast-1.amazonaws.com/national-gov/mlit/city-bureau/3d-city-model/2020/plateau-20204-okaya-shi-2020/20204_okaya-shi_2020_3Dtiles_etc_1_op.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://www.mlit.go.jp/plateau/site-policy/",
+  "copyright_notice": "'Okaya PLATEAU 3D City Tile — data1 (LoD1)' by Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU) (Japan MLIT Project PLATEAU (国土交通省), https://www.geospatial.jp/ckan/dataset/plateau-20204-okaya-shi-2020) is licensed under CC BY 4.0 (https://www.mlit.go.jp/plateau/site-policy/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Okaya PLATEAU 3D City Tile — data1 (LoD1)' by Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU) (Japan MLIT Project PLATEAU (国土交通省), https://www.geospatial.jp/ckan/dataset/plateau-20204-okaya-shi-2020) is licensed under CC BY 4.0 (https://www.mlit.go.jp/plateau/site-policy/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "B3DM/GLB",
+    "vertices": 177690,
+    "triangles": 11846,
+    "materials": 5,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -2164.2649,
+        0,
+        -3148.2166
+      ],
+      "max": [
+        2164.2649,
+        348.3171,
+        3148.2166
+      ],
+      "size": [
+        4328.5298,
+        348.3171,
+        6296.4331
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,966,756 B (11,846 tris) -> WEB 263,220 B (11,846 tris, meshopt) / VR 251,348 B (11,846 tris, 5 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "f133f32118387cfe1e6426e39cfe13f4e0d3e55dd6e7a085bc23d8f827e743cc",
+  "downloaded_at": "2026-12-28T05:02:30Z",
+  "verified_at": "2026-12-28T05:02:30Z",
+  "tags": [
+    "japan",
+    "okaya",
+    "plateau",
+    "mlit",
+    "3d-tiles",
+    "b3dm",
+    "city",
+    "digital-twin",
+    "lod2",
+    "cc-by",
+    "일본",
+    "3D都市",
+    "도시",
+    "건축"
+  ],
+  "preview_image": "assets/city_tile/jp_plateau_okaya_data1/preview.png",
+  "turntable_image": "assets/city_tile/jp_plateau_okaya_data1/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 31060,
+      "vertices": 1503,
+      "triangles": 2012,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "bdc58d0ce195aa829d6f02c0779a85a888859825e6363e8f1f672ad51078d5b7",
+      "repo_file": "assets/city_tile/jp_plateau_okaya_data1/jp_plateau_okaya_data1_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_okaya_data1/jp_plateau_okaya_data1_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1100816,
+      "vertices": 35538,
+      "triangles": 11846,
+      "draw_calls": 5,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "8667f3d6f21cfa014c29c198a04f1e1dd3a3c7f9758cf9a7121e7ba8fdff4644"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1969760,
+      "vertices": 35538,
+      "triangles": 11846,
+      "draw_calls": 5,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "14b2f3171407715791ddbbd01d30551b74d0ab954387381338f4d489fcf2eb9d"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 1966756,
+      "vertices": 177690,
+      "triangles": 11846,
+      "draw_calls": 5,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "f133f32118387cfe1e6426e39cfe13f4e0d3e55dd6e7a085bc23d8f827e743cc"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 251348,
+      "vertices": 35538,
+      "triangles": 11846,
+      "draw_calls": 5,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "77d1514b2c704c214784352f0b97dd8cccb898cc09b78d65cac8eff38e13bc5e",
+      "repo_file": "assets/city_tile/jp_plateau_okaya_data1/jp_plateau_okaya_data1_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_okaya_data1/jp_plateau_okaya_data1_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 263220,
+      "vertices": 35538,
+      "triangles": 11846,
+      "draw_calls": 5,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "408978b968c210118a4279d90207e19a72d833ab3b9e51058115ffd14a760c60",
+      "repo_file": "assets/city_tile/jp_plateau_okaya_data1/jp_plateau_okaya_data1_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_okaya_data1/jp_plateau_okaya_data1_web.glb"
+    }
+  }
+}

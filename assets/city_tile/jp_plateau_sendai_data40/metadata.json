@@ -1,0 +1,157 @@
+{
+  "asset_id": "jp_plateau_sendai_data40",
+  "name": "Sendai PLATEAU 3D City Tile — data40 (LoD2)",
+  "name_ko": "일본 국토교통성 PLATEAU 3D 도시 타일 — 센다이 data40 (LoD2)",
+  "description": "Official Japan MLIT Project PLATEAU 3D Tiles (B3DM) real-world city block (Sendai, LoD2, tile data40, CC BY 4.0).",
+  "description_ko": "일본 국토교통성 Project PLATEAU 공식 3D Tiles(B3DM) 실측 도시 모델 (센다이, LoD2, data40, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "japanese_city",
+  "asset_tier": "S",
+  "country": "JP",
+  "region": "Asia",
+  "location": "Sendai, Japan",
+  "provider": "Japan MLIT Project PLATEAU (国土交通省)",
+  "author": "Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU)",
+  "source_url": "https://www.geospatial.jp/ckan/dataset/plateau-04100-sendai-shi-2022",
+  "original_download_url": "https://assets.cms.plateau.reearth.io/assets/b7/c5f966-ea07-4478-a541-6da25ce7e8e1/04100_sendai-shi_city_2022_3dtiles_mvt_3_op.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://www.mlit.go.jp/plateau/site-policy/",
+  "copyright_notice": "'Sendai PLATEAU 3D City Tile — data40 (LoD2)' by Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU) (Japan MLIT Project PLATEAU (国土交通省), https://www.geospatial.jp/ckan/dataset/plateau-04100-sendai-shi-2022) is licensed under CC BY 4.0 (https://www.mlit.go.jp/plateau/site-policy/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Sendai PLATEAU 3D City Tile — data40 (LoD2)' by Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU) (Japan MLIT Project PLATEAU (国土交通省), https://www.geospatial.jp/ckan/dataset/plateau-04100-sendai-shi-2022) is licensed under CC BY 4.0 (https://www.mlit.go.jp/plateau/site-policy/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "B3DM/GLB",
+    "vertices": 124092,
+    "triangles": 41364,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -485.2985,
+        0,
+        -296.1645
+      ],
+      "max": [
+        485.2985,
+        77.8988,
+        296.1645
+      ],
+      "size": [
+        970.597,
+        77.8988,
+        592.3289
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 2,483,024 B (41,364 tris) -> WEB 769,924 B (41,364 tris, meshopt) / VR 802,504 B (41,364 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "11a096d6a045c2c4d761ded9dbbfadb50b6396fe044dafd7dec9a2aa80b294b1",
+  "downloaded_at": "2026-12-28T04:20:42Z",
+  "verified_at": "2026-12-28T04:20:42Z",
+  "tags": [
+    "japan",
+    "sendai",
+    "plateau",
+    "mlit",
+    "3d-tiles",
+    "b3dm",
+    "city",
+    "digital-twin",
+    "lod2",
+    "cc-by",
+    "일본",
+    "센다이",
+    "도시",
+    "건축"
+  ],
+  "preview_image": "assets/city_tile/jp_plateau_sendai_data40/preview.png",
+  "turntable_image": "assets/city_tile/jp_plateau_sendai_data40/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 39892,
+      "vertices": 2249,
+      "triangles": 1994,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "234122044994b9ce8942cf0160f93564dc9783799f5256660676af79eee6f7b4",
+      "repo_file": "assets/city_tile/jp_plateau_sendai_data40/jp_plateau_sendai_data40_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_sendai_data40/jp_plateau_sendai_data40_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 3475656,
+      "vertices": 124092,
+      "triangles": 41364,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "2af093864bc9b75a5a04255586f627057170c530cb0920cb7edc9bc7206b0f69"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 3475656,
+      "vertices": 124092,
+      "triangles": 41364,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "2af093864bc9b75a5a04255586f627057170c530cb0920cb7edc9bc7206b0f69"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 2483024,
+      "vertices": 124092,
+      "triangles": 41364,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "11a096d6a045c2c4d761ded9dbbfadb50b6396fe044dafd7dec9a2aa80b294b1"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 802504,
+      "vertices": 122550,
+      "triangles": 41364,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "5c8adcccc25c586f72fe687c6af4e1a064ad0f2b23fc20bb650f7a84b080e107",
+      "repo_file": "assets/city_tile/jp_plateau_sendai_data40/jp_plateau_sendai_data40_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_sendai_data40/jp_plateau_sendai_data40_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 769924,
+      "vertices": 124092,
+      "triangles": 41364,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "22f7430b7fa003d6989ab149f96f08967fcc2bb99e3a7922933e3926460c53cb",
+      "repo_file": "assets/city_tile/jp_plateau_sendai_data40/jp_plateau_sendai_data40_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_sendai_data40/jp_plateau_sendai_data40_web.glb"
+    }
+  }
+}

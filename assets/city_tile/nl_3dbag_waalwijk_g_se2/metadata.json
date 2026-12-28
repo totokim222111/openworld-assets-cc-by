@@ -1,0 +1,156 @@
+{
+  "asset_id": "nl_3dbag_waalwijk_g_se2",
+  "name": "Waalwijk Outer Southeast District 3DBAG LoD2.2 Tile",
+  "name_ko": "네덜란드 발베이크 외곽 남동 지구 3DBAG 실측 타일",
+  "description": "Real-world LoD 2.2 3D city building tile from Netherlands 3DBAG OGC Features API (Waalwijk Outer Southeast District, CC BY 4.0).",
+  "description_ko": "네덜란드 3DBAG 공식 API 실측 LoD2.2 3D 도시 건축 타일 (발베이크 외곽 남동 지구, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "european_city",
+  "asset_tier": "S",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Waalwijk, Netherlands",
+  "provider": "3DBAG (TU Delft / 3D Geoinformation)",
+  "author": "3D Geoinformation Research Group, TU Delft (3DBAG)",
+  "source_url": "https://3dbag.nl/en/download",
+  "original_download_url": "https://api.3dbag.nl/collections/pand/items?bbox=134175,410225,134625,410675&limit=45",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Waalwijk Outer Southeast District 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Waalwijk Outer Southeast District 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "CityJSON/GLB",
+    "vertices": 1574,
+    "triangles": 2697,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -47.016,
+        0,
+        -167.138
+      ],
+      "max": [
+        47.016,
+        11.264,
+        167.138
+      ],
+      "size": [
+        94.032,
+        11.264,
+        334.276
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 294,691 B (2,697 tris) -> WEB 49,944 B (2,697 tris, meshopt) / VR 52,792 B (2,697 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "fedc92c775273b7223715e5cf00307295ff431a3584663d9cfa9b3c76d5dfc24",
+  "downloaded_at": "2026-12-28T06:16:53Z",
+  "verified_at": "2026-12-28T06:16:53Z",
+  "tags": [
+    "3dbag",
+    "netherlands",
+    "waalwijk",
+    "city",
+    "digital-twin",
+    "cityjson",
+    "lod2",
+    "europe",
+    "cc-by",
+    "도시",
+    "건축",
+    "유럽",
+    "발베이크"
+  ],
+  "preview_image": "assets/city_tile/nl_3dbag_waalwijk_g_se2/preview.png",
+  "turntable_image": "assets/city_tile/nl_3dbag_waalwijk_g_se2/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 27444,
+      "vertices": 1204,
+      "triangles": 1999,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "d6cf4072c3d4f24b1a98a1e6b379ec54bbcbe0f97c71f9fa41fd0c3b98284089",
+      "repo_file": "assets/city_tile/nl_3dbag_waalwijk_g_se2/nl_3dbag_waalwijk_g_se2_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_waalwijk_g_se2/nl_3dbag_waalwijk_g_se2_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 195240,
+      "vertices": 8091,
+      "triangles": 2697,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "07c1d0e599ce8336337996e5308021c2f316416975272bffb9ce3d96d46803a1"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 195240,
+      "vertices": 8091,
+      "triangles": 2697,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "07c1d0e599ce8336337996e5308021c2f316416975272bffb9ce3d96d46803a1"
+    },
+    "SOURCE": {
+      "format": "JSON",
+      "file_size": 294691,
+      "vertices": 1574,
+      "triangles": 2697,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "fedc92c775273b7223715e5cf00307295ff431a3584663d9cfa9b3c76d5dfc24"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 52792,
+      "vertices": 8091,
+      "triangles": 2697,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "b3bb0269a830338048816ba231bcf88898e264d87afaa4c5c1a952874fd7e293",
+      "repo_file": "assets/city_tile/nl_3dbag_waalwijk_g_se2/nl_3dbag_waalwijk_g_se2_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_waalwijk_g_se2/nl_3dbag_waalwijk_g_se2_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 49944,
+      "vertices": 8091,
+      "triangles": 2697,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "89834ae21f7df3b44fccbbdf2a1c6c4dbfd003f1ba214bcf88dc6fb03df09dc9",
+      "repo_file": "assets/city_tile/nl_3dbag_waalwijk_g_se2/nl_3dbag_waalwijk_g_se2_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_waalwijk_g_se2/nl_3dbag_waalwijk_g_se2_web.glb"
+    }
+  }
+}

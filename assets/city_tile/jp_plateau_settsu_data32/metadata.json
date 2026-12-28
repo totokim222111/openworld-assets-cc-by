@@ -1,0 +1,157 @@
+{
+  "asset_id": "jp_plateau_settsu_data32",
+  "name": "Settsu PLATEAU 3D City Tile — data32 (LoD2)",
+  "name_ko": "일본 국토교통성 PLATEAU 3D 도시 타일 — 3D都市 data32 (LoD2)",
+  "description": "Official Japan MLIT Project PLATEAU 3D Tiles (B3DM) real-world city block (Settsu, LoD2, tile data32, CC BY 4.0).",
+  "description_ko": "일본 국토교통성 Project PLATEAU 공식 3D Tiles(B3DM) 실측 도시 모델 (3D都市, LoD2, data32, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "japanese_city",
+  "asset_tier": "S",
+  "country": "JP",
+  "region": "Asia",
+  "location": "Settsu, Japan",
+  "provider": "Japan MLIT Project PLATEAU (国土交通省)",
+  "author": "Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU)",
+  "source_url": "https://www.geospatial.jp/ckan/dataset/plateau-27224-settsu-shi-2020",
+  "original_download_url": "https://assets.cms.plateau.reearth.io/assets/dd/2d5155-7347-47f3-aa50-b3e25acd9576/27224_settsu-shi_city_2020_3dtiles_mvt_7_op.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://www.mlit.go.jp/plateau/site-policy/",
+  "copyright_notice": "'Settsu PLATEAU 3D City Tile — data32 (LoD2)' by Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU) (Japan MLIT Project PLATEAU (国土交通省), https://www.geospatial.jp/ckan/dataset/plateau-27224-settsu-shi-2020) is licensed under CC BY 4.0 (https://www.mlit.go.jp/plateau/site-policy/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Settsu PLATEAU 3D City Tile — data32 (LoD2)' by Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU) (Japan MLIT Project PLATEAU (国土交通省), https://www.geospatial.jp/ckan/dataset/plateau-27224-settsu-shi-2020) is licensed under CC BY 4.0 (https://www.mlit.go.jp/plateau/site-policy/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "B3DM/GLB",
+    "vertices": 70896,
+    "triangles": 23632,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -387.5258,
+        0,
+        -319.6489
+      ],
+      "max": [
+        387.5258,
+        56.4646,
+        319.6489
+      ],
+      "size": [
+        775.0517,
+        56.4646,
+        639.2978
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,419,100 B (23,632 tris) -> WEB 450,012 B (23,632 tris, meshopt) / VR 473,908 B (23,632 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "3f5df909c5bb98fa9ec8ed2fed4a8f2bb82c7bea5c2a19385a7b58f85cac248d",
+  "downloaded_at": "2026-12-28T04:56:46Z",
+  "verified_at": "2026-12-28T04:56:46Z",
+  "tags": [
+    "japan",
+    "settsu",
+    "plateau",
+    "mlit",
+    "3d-tiles",
+    "b3dm",
+    "city",
+    "digital-twin",
+    "lod2",
+    "cc-by",
+    "일본",
+    "3D都市",
+    "도시",
+    "건축"
+  ],
+  "preview_image": "assets/city_tile/jp_plateau_settsu_data32/preview.png",
+  "turntable_image": "assets/city_tile/jp_plateau_settsu_data32/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 34548,
+      "vertices": 1803,
+      "triangles": 1998,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "edc4517f3e1428ca3dd86b45a6543690c531c9a6cc8a6f076bf1c58719e5bfc5",
+      "repo_file": "assets/city_tile/jp_plateau_settsu_data32/jp_plateau_settsu_data32_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_settsu_data32/jp_plateau_settsu_data32_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1986164,
+      "vertices": 70896,
+      "triangles": 23632,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "afe35a9916bad4f0145aa599ff1fd955752c316a7c9254fe55cb52682eb6fbb3"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1986164,
+      "vertices": 70896,
+      "triangles": 23632,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "afe35a9916bad4f0145aa599ff1fd955752c316a7c9254fe55cb52682eb6fbb3"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 1419100,
+      "vertices": 70896,
+      "triangles": 23632,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "3f5df909c5bb98fa9ec8ed2fed4a8f2bb82c7bea5c2a19385a7b58f85cac248d"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 473908,
+      "vertices": 70896,
+      "triangles": 23632,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "85bd0a6b7025472f730cc37d98f3d9897efae5b60248f11ec8c418be2305ad9f",
+      "repo_file": "assets/city_tile/jp_plateau_settsu_data32/jp_plateau_settsu_data32_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_settsu_data32/jp_plateau_settsu_data32_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 450012,
+      "vertices": 70896,
+      "triangles": 23632,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "e070ec32c6f3f95d2010cb56efc9dea4acee74744c57b230cdaa20e781e3243c",
+      "repo_file": "assets/city_tile/jp_plateau_settsu_data32/jp_plateau_settsu_data32_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_settsu_data32/jp_plateau_settsu_data32_web.glb"
+    }
+  }
+}

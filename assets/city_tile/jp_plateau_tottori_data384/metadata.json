@@ -1,0 +1,157 @@
+{
+  "asset_id": "jp_plateau_tottori_data384",
+  "name": "Tottori PLATEAU 3D City Tile — data384 (LoD2)",
+  "name_ko": "일본 국토교통성 PLATEAU 3D 도시 타일 — 3D都市 data384 (LoD2)",
+  "description": "Official Japan MLIT Project PLATEAU 3D Tiles (B3DM) real-world city block (Tottori, LoD2, tile data384, CC BY 4.0).",
+  "description_ko": "일본 국토교통성 Project PLATEAU 공식 3D Tiles(B3DM) 실측 도시 모델 (3D都市, LoD2, data384, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "japanese_city",
+  "asset_tier": "S",
+  "country": "JP",
+  "region": "Asia",
+  "location": "Tottori, Japan",
+  "provider": "Japan MLIT Project PLATEAU (国土交通省)",
+  "author": "Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU)",
+  "source_url": "https://www.geospatial.jp/ckan/dataset/plateau-31201-tottori-shi-2020",
+  "original_download_url": "https://assets.cms.plateau.reearth.io/assets/41/bd648c-3eba-41d5-b24e-3eea043d864b/31201_tottori-shi_city_2020_3dtiles_mvt_7_op.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://www.mlit.go.jp/plateau/site-policy/",
+  "copyright_notice": "'Tottori PLATEAU 3D City Tile — data384 (LoD2)' by Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU) (Japan MLIT Project PLATEAU (国土交通省), https://www.geospatial.jp/ckan/dataset/plateau-31201-tottori-shi-2020) is licensed under CC BY 4.0 (https://www.mlit.go.jp/plateau/site-policy/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Tottori PLATEAU 3D City Tile — data384 (LoD2)' by Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU) (Japan MLIT Project PLATEAU (国土交通省), https://www.geospatial.jp/ckan/dataset/plateau-31201-tottori-shi-2020) is licensed under CC BY 4.0 (https://www.mlit.go.jp/plateau/site-policy/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "B3DM/GLB",
+    "vertices": 55188,
+    "triangles": 18396,
+    "materials": 2,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -212.037,
+        0,
+        -188.6152
+      ],
+      "max": [
+        212.037,
+        17.9391,
+        188.6152
+      ],
+      "size": [
+        424.0739,
+        17.9391,
+        377.2304
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 3,598,400 B (18,396 tris) -> WEB 778,600 B (18,396 tris, meshopt) / VR 610,232 B (18,396 tris, 2 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "6e85b7822107172e265eb70d6e4415b61a832eecde5e1ad6cc5d3e7dd9fc7d9e",
+  "downloaded_at": "2026-12-28T05:51:17Z",
+  "verified_at": "2026-12-28T05:51:17Z",
+  "tags": [
+    "japan",
+    "tottori",
+    "plateau",
+    "mlit",
+    "3d-tiles",
+    "b3dm",
+    "city",
+    "digital-twin",
+    "lod2",
+    "cc-by",
+    "일본",
+    "3D都市",
+    "도시",
+    "건축"
+  ],
+  "preview_image": "assets/city_tile/jp_plateau_tottori_data384/preview.png",
+  "turntable_image": "assets/city_tile/jp_plateau_tottori_data384/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 46896,
+      "vertices": 2832,
+      "triangles": 1992,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "e73a35c9604edc8f12cdf869ea3fecb1d3a652ab1e25f5a52c86c22ba0adaf8d",
+      "repo_file": "assets/city_tile/jp_plateau_tottori_data384/jp_plateau_tottori_data384_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_tottori_data384/jp_plateau_tottori_data384_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 2196008,
+      "vertices": 55188,
+      "triangles": 18396,
+      "draw_calls": 2,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "4c376a1bc0353e0ea3cd9cfb5b832e8354e0b6445cef73cad6c94d440cfd38de"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 4039580,
+      "vertices": 55188,
+      "triangles": 18396,
+      "draw_calls": 2,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "ebff6cf4f5551efba0c2195469de47f9c5525e86c413ebd56905b8092e82f47e"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 3598400,
+      "vertices": 55188,
+      "triangles": 18396,
+      "draw_calls": 2,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "6e85b7822107172e265eb70d6e4415b61a832eecde5e1ad6cc5d3e7dd9fc7d9e"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 610232,
+      "vertices": 55188,
+      "triangles": 18396,
+      "draw_calls": 2,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "a37e99d458589bc3ef4378460dac1c790b9e71af3595f0644a14d211c7d3c77f",
+      "repo_file": "assets/city_tile/jp_plateau_tottori_data384/jp_plateau_tottori_data384_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_tottori_data384/jp_plateau_tottori_data384_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 778600,
+      "vertices": 55188,
+      "triangles": 18396,
+      "draw_calls": 2,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "85b87b7193b3e69057596fbb22b29c38def659e6ab86fc6387565f94c62f3aa4",
+      "repo_file": "assets/city_tile/jp_plateau_tottori_data384/jp_plateau_tottori_data384_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_tottori_data384/jp_plateau_tottori_data384_web.glb"
+    }
+  }
+}

@@ -1,0 +1,157 @@
+{
+  "asset_id": "jp_plateau_tachikawa_data146",
+  "name": "Tachikawa PLATEAU 3D City Tile — data146 (LoD2)",
+  "name_ko": "일본 국토교통성 PLATEAU 3D 도시 타일 — 3D都市 data146 (LoD2)",
+  "description": "Official Japan MLIT Project PLATEAU 3D Tiles (B3DM) real-world city block (Tachikawa, LoD2, tile data146, CC BY 4.0).",
+  "description_ko": "일본 국토교통성 Project PLATEAU 공식 3D Tiles(B3DM) 실측 도시 모델 (3D都市, LoD2, data146, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "japanese_city",
+  "asset_tier": "S",
+  "country": "JP",
+  "region": "Asia",
+  "location": "Tachikawa, Japan",
+  "provider": "Japan MLIT Project PLATEAU (国土交通省)",
+  "author": "Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU)",
+  "source_url": "https://www.geospatial.jp/ckan/dataset/plateau-13202-tachikawa-shi-2025",
+  "original_download_url": "https://assets.cms.plateau.reearth.io/assets/9b/66c55a-4499-44ca-857d-b54d4eece5ba/13202_tachikawa-shi_pref_2025_3dtiles_mvt_1_op.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://www.mlit.go.jp/plateau/site-policy/",
+  "copyright_notice": "'Tachikawa PLATEAU 3D City Tile — data146 (LoD2)' by Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU) (Japan MLIT Project PLATEAU (国土交通省), https://www.geospatial.jp/ckan/dataset/plateau-13202-tachikawa-shi-2025) is licensed under CC BY 4.0 (https://www.mlit.go.jp/plateau/site-policy/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Tachikawa PLATEAU 3D City Tile — data146 (LoD2)' by Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU) (Japan MLIT Project PLATEAU (国土交通省), https://www.geospatial.jp/ckan/dataset/plateau-13202-tachikawa-shi-2025) is licensed under CC BY 4.0 (https://www.mlit.go.jp/plateau/site-policy/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "B3DM/GLB",
+    "vertices": 72012,
+    "triangles": 24004,
+    "materials": 2,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -273.3853,
+        0,
+        -188.6788
+      ],
+      "max": [
+        273.3853,
+        47.4011,
+        188.6788
+      ],
+      "size": [
+        546.7706,
+        47.4011,
+        377.3577
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 95.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 7,908,144 B (24,004 tris) -> WEB 921,304 B (24,004 tris, meshopt) / VR 774,500 B (24,004 tris, 2 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "f60fd5dde69e2f2681159aece989606c2b11659c3931d32dfbacfe1a2cb8fe8e",
+  "downloaded_at": "2026-12-28T07:16:12Z",
+  "verified_at": "2026-12-28T07:16:12Z",
+  "tags": [
+    "japan",
+    "tachikawa",
+    "plateau",
+    "mlit",
+    "3d-tiles",
+    "b3dm",
+    "city",
+    "digital-twin",
+    "lod2",
+    "cc-by",
+    "일본",
+    "3D都市",
+    "도시",
+    "건축"
+  ],
+  "preview_image": "assets/city_tile/jp_plateau_tachikawa_data146/preview.png",
+  "turntable_image": "assets/city_tile/jp_plateau_tachikawa_data146/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 34620,
+      "vertices": 1808,
+      "triangles": 1997,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "767761fe8c85e0aa5f29f4c145057e2e6570381a5a8653850a6b32a1da1a2845",
+      "repo_file": "assets/city_tile/jp_plateau_tachikawa_data146/jp_plateau_tachikawa_data146_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_tachikawa_data146/jp_plateau_tachikawa_data146_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 3362760,
+      "vertices": 72012,
+      "triangles": 24004,
+      "draw_calls": 2,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "864b2adbb485b08ef2ebc18d51e00b0120c3d7a24c3df61aa938a41da4885a67"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 8483916,
+      "vertices": 72012,
+      "triangles": 24004,
+      "draw_calls": 2,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "249f4fb9bcbe98390a5b4c7d34436f1c7194e107c2ce2af3ea2cdfd38e194f95"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 7908144,
+      "vertices": 72012,
+      "triangles": 24004,
+      "draw_calls": 2,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "f60fd5dde69e2f2681159aece989606c2b11659c3931d32dfbacfe1a2cb8fe8e"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 774500,
+      "vertices": 72012,
+      "triangles": 24004,
+      "draw_calls": 2,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "7a0d10d667d6fe782ae94ec15d3b00c9e55d0e921e85a30fd32ce527a37edbdd",
+      "repo_file": "assets/city_tile/jp_plateau_tachikawa_data146/jp_plateau_tachikawa_data146_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_tachikawa_data146/jp_plateau_tachikawa_data146_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 921304,
+      "vertices": 72012,
+      "triangles": 24004,
+      "draw_calls": 2,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "de50c0aabeaf662c9fa3f81c721dcee9b73a754507b6c8a4edb8667a1d086781",
+      "repo_file": "assets/city_tile/jp_plateau_tachikawa_data146/jp_plateau_tachikawa_data146_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_tachikawa_data146/jp_plateau_tachikawa_data146_web.glb"
+    }
+  }
+}

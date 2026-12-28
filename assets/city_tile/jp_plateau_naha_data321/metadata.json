@@ -1,0 +1,157 @@
+{
+  "asset_id": "jp_plateau_naha_data321",
+  "name": "Naha (Okinawa) PLATEAU 3D City Tile — data321 (LoD2)",
+  "name_ko": "일본 국토교통성 PLATEAU 3D 도시 타일 — 오키나와 나하 data321 (LoD2)",
+  "description": "Official Japan MLIT Project PLATEAU 3D Tiles (B3DM) real-world city block (Naha (Okinawa), LoD2, tile data321, CC BY 4.0).",
+  "description_ko": "일본 국토교통성 Project PLATEAU 공식 3D Tiles(B3DM) 실측 도시 모델 (오키나와 나하, LoD2, data321, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "japanese_city",
+  "asset_tier": "S",
+  "country": "JP",
+  "region": "Asia",
+  "location": "Naha (Okinawa), Japan",
+  "provider": "Japan MLIT Project PLATEAU (国土交通省)",
+  "author": "Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU)",
+  "source_url": "https://www.geospatial.jp/ckan/dataset/plateau-47201-naha-shi-2020",
+  "original_download_url": "https://assets.cms.plateau.reearth.io/assets/53/03cb6a-5944-4e77-9454-33a9d8a58be9/47201_naha-shi_city_2020_3dtiles_mvt_7_op.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://www.mlit.go.jp/plateau/site-policy/",
+  "copyright_notice": "'Naha (Okinawa) PLATEAU 3D City Tile — data321 (LoD2)' by Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU) (Japan MLIT Project PLATEAU (国土交通省), https://www.geospatial.jp/ckan/dataset/plateau-47201-naha-shi-2020) is licensed under CC BY 4.0 (https://www.mlit.go.jp/plateau/site-policy/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Naha (Okinawa) PLATEAU 3D City Tile — data321 (LoD2)' by Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU) (Japan MLIT Project PLATEAU (国土交通省), https://www.geospatial.jp/ckan/dataset/plateau-47201-naha-shi-2020) is licensed under CC BY 4.0 (https://www.mlit.go.jp/plateau/site-policy/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "B3DM/GLB",
+    "vertices": 25650,
+    "triangles": 8550,
+    "materials": 2,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -163.118,
+        0,
+        -126.0066
+      ],
+      "max": [
+        163.118,
+        53.9493,
+        126.0066
+      ],
+      "size": [
+        326.2359,
+        53.9493,
+        252.0132
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 95.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 5,106,836 B (8,550 tris) -> WEB 394,540 B (8,550 tris, meshopt) / VR 287,600 B (8,550 tris, 2 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "a181f5aae5abd699322c4560044e4b3e6712faff8dd76751ebc6dedc48b5644f",
+  "downloaded_at": "2026-12-28T04:08:34Z",
+  "verified_at": "2026-12-28T04:08:34Z",
+  "tags": [
+    "japan",
+    "naha",
+    "plateau",
+    "mlit",
+    "3d-tiles",
+    "b3dm",
+    "city",
+    "digital-twin",
+    "lod2",
+    "cc-by",
+    "일본",
+    "오키나와 나하",
+    "도시",
+    "건축"
+  ],
+  "preview_image": "assets/city_tile/jp_plateau_naha_data321/preview.png",
+  "turntable_image": "assets/city_tile/jp_plateau_naha_data321/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 34248,
+      "vertices": 1776,
+      "triangles": 1999,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "3f28505a3ae7a84ab13f6d571ec5dca2e8352be443c852eaefceefebb8ca7252",
+      "repo_file": "assets/city_tile/jp_plateau_naha_data321/jp_plateau_naha_data321_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_naha_data321/jp_plateau_naha_data321_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1472652,
+      "vertices": 25650,
+      "triangles": 8550,
+      "draw_calls": 2,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "ba58cfab8bbd3c70f7d5430b74654cb1b0606a29c4023496fdc814d0f853d791"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 5311704,
+      "vertices": 25650,
+      "triangles": 8550,
+      "draw_calls": 2,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "a854bcc93573fd565ab99fe41d39e5e25076601361f3e5a64129fb9403330037"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 5106836,
+      "vertices": 25650,
+      "triangles": 8550,
+      "draw_calls": 2,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "a181f5aae5abd699322c4560044e4b3e6712faff8dd76751ebc6dedc48b5644f"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 287600,
+      "vertices": 25650,
+      "triangles": 8550,
+      "draw_calls": 2,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "b8f83a2b9e8bfbe01fbf8278c7071fcb09d242ac8637cb92c947cdfa692bd826",
+      "repo_file": "assets/city_tile/jp_plateau_naha_data321/jp_plateau_naha_data321_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_naha_data321/jp_plateau_naha_data321_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 394540,
+      "vertices": 25650,
+      "triangles": 8550,
+      "draw_calls": 2,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "e11899cb2e2d3bcb18de11d93751ed64bd3a43f7f769e654ebce60c56f7617c8",
+      "repo_file": "assets/city_tile/jp_plateau_naha_data321/jp_plateau_naha_data321_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_naha_data321/jp_plateau_naha_data321_web.glb"
+    }
+  }
+}

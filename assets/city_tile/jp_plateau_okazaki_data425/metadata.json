@@ -1,0 +1,157 @@
+{
+  "asset_id": "jp_plateau_okazaki_data425",
+  "name": "Okazaki PLATEAU 3D City Tile — data425 (LoD2)",
+  "name_ko": "일본 국토교통성 PLATEAU 3D 도시 타일 — 3D都市 data425 (LoD2)",
+  "description": "Official Japan MLIT Project PLATEAU 3D Tiles (B3DM) real-world city block (Okazaki, LoD2, tile data425, CC BY 4.0).",
+  "description_ko": "일본 국토교통성 Project PLATEAU 공식 3D Tiles(B3DM) 실측 도시 모델 (3D都市, LoD2, data425, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "japanese_city",
+  "asset_tier": "S",
+  "country": "JP",
+  "region": "Asia",
+  "location": "Okazaki, Japan",
+  "provider": "Japan MLIT Project PLATEAU (国土交通省)",
+  "author": "Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU)",
+  "source_url": "https://www.geospatial.jp/ckan/dataset/plateau-23202-okazaki-shi-2020",
+  "original_download_url": "https://assets.cms.plateau.reearth.io/assets/9e/cf4bcd-20a9-4c97-8a6d-41a666a2eff7/23202_okazaki-shi_city_2020_3dtiles_mvt_8_op.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://www.mlit.go.jp/plateau/site-policy/",
+  "copyright_notice": "'Okazaki PLATEAU 3D City Tile — data425 (LoD2)' by Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU) (Japan MLIT Project PLATEAU (国土交通省), https://www.geospatial.jp/ckan/dataset/plateau-23202-okazaki-shi-2020) is licensed under CC BY 4.0 (https://www.mlit.go.jp/plateau/site-policy/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Okazaki PLATEAU 3D City Tile — data425 (LoD2)' by Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU) (Japan MLIT Project PLATEAU (国土交通省), https://www.geospatial.jp/ckan/dataset/plateau-23202-okazaki-shi-2020) is licensed under CC BY 4.0 (https://www.mlit.go.jp/plateau/site-policy/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "B3DM/GLB",
+    "vertices": 40398,
+    "triangles": 13466,
+    "materials": 2,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -201.0567,
+        0,
+        -168.1123
+      ],
+      "max": [
+        201.0567,
+        16.0132,
+        168.1123
+      ],
+      "size": [
+        402.1133,
+        16.0132,
+        336.2246
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 95.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 7,550,556 B (13,466 tris) -> WEB 657,016 B (13,466 tris, meshopt) / VR 479,220 B (13,466 tris, 2 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "10b7d4e317544f3cf7e5fb7fe0db7ff9c06a0db66d3fb6eedd00e76ae7317961",
+  "downloaded_at": "2026-12-28T06:12:34Z",
+  "verified_at": "2026-12-28T06:12:34Z",
+  "tags": [
+    "japan",
+    "okazaki",
+    "plateau",
+    "mlit",
+    "3d-tiles",
+    "b3dm",
+    "city",
+    "digital-twin",
+    "lod2",
+    "cc-by",
+    "일본",
+    "3D都市",
+    "도시",
+    "건축"
+  ],
+  "preview_image": "assets/city_tile/jp_plateau_okazaki_data425/preview.png",
+  "turntable_image": "assets/city_tile/jp_plateau_okazaki_data425/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 47336,
+      "vertices": 2869,
+      "triangles": 1992,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "fbc5cc2737c5025fb5ea77e95f5f65044eaf3952d855b18be61b04059bfb4404",
+      "repo_file": "assets/city_tile/jp_plateau_okazaki_data425/jp_plateau_okazaki_data425_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_okazaki_data425/jp_plateau_okazaki_data425_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 2140340,
+      "vertices": 40398,
+      "triangles": 13466,
+      "draw_calls": 2,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "678085f8b787b97c48376f6fd6349500d13d18ab803da2629576ec28f3ddbbc4"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 7873408,
+      "vertices": 40398,
+      "triangles": 13466,
+      "draw_calls": 2,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "eadab771fad376739c1fdf9b80f955011607d24648e3568d71ca2cd6943a0e3a"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 7550556,
+      "vertices": 40398,
+      "triangles": 13466,
+      "draw_calls": 2,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "10b7d4e317544f3cf7e5fb7fe0db7ff9c06a0db66d3fb6eedd00e76ae7317961"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 479220,
+      "vertices": 40398,
+      "triangles": 13466,
+      "draw_calls": 2,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "8f8b5af7497d8b693cc25dffe09e652c6548c0e1deca5f88b1755d7fcfa59cbc",
+      "repo_file": "assets/city_tile/jp_plateau_okazaki_data425/jp_plateau_okazaki_data425_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_okazaki_data425/jp_plateau_okazaki_data425_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 657016,
+      "vertices": 40398,
+      "triangles": 13466,
+      "draw_calls": 2,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "b9554a7f2ae2d4de52a6c57644f54b2aa495575a662a96df1a3d7a08b6c57b34",
+      "repo_file": "assets/city_tile/jp_plateau_okazaki_data425/jp_plateau_okazaki_data425_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_okazaki_data425/jp_plateau_okazaki_data425_web.glb"
+    }
+  }
+}

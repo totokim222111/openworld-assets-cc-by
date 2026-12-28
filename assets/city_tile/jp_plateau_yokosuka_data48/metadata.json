@@ -1,0 +1,157 @@
+{
+  "asset_id": "jp_plateau_yokosuka_data48",
+  "name": "Yokosuka PLATEAU 3D City Tile — data48 (LoD2)",
+  "name_ko": "일본 국토교통성 PLATEAU 3D 도시 타일 — 3D都市 data48 (LoD2)",
+  "description": "Official Japan MLIT Project PLATEAU 3D Tiles (B3DM) real-world city block (Yokosuka, LoD2, tile data48, CC BY 4.0).",
+  "description_ko": "일본 국토교통성 Project PLATEAU 공식 3D Tiles(B3DM) 실측 도시 모델 (3D都市, LoD2, data48, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "japanese_city",
+  "asset_tier": "S",
+  "country": "JP",
+  "region": "Asia",
+  "location": "Yokosuka, Japan",
+  "provider": "Japan MLIT Project PLATEAU (国土交通省)",
+  "author": "Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU)",
+  "source_url": "https://www.geospatial.jp/ckan/dataset/plateau-14201-yokosuka-shi-2020",
+  "original_download_url": "https://assets.cms.plateau.reearth.io/assets/a3/929512-c938-4228-a38f-e9c09cce932d/14201_yokosuka-shi_city_2020_3dtiles_mvt_7_op.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://www.mlit.go.jp/plateau/site-policy/",
+  "copyright_notice": "'Yokosuka PLATEAU 3D City Tile — data48 (LoD2)' by Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU) (Japan MLIT Project PLATEAU (国土交通省), https://www.geospatial.jp/ckan/dataset/plateau-14201-yokosuka-shi-2020) is licensed under CC BY 4.0 (https://www.mlit.go.jp/plateau/site-policy/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Yokosuka PLATEAU 3D City Tile — data48 (LoD2)' by Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU) (Japan MLIT Project PLATEAU (国土交通省), https://www.geospatial.jp/ckan/dataset/plateau-14201-yokosuka-shi-2020) is licensed under CC BY 4.0 (https://www.mlit.go.jp/plateau/site-policy/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "B3DM/GLB",
+    "vertices": 63084,
+    "triangles": 21028,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -234.9414,
+        0,
+        -264.1006
+      ],
+      "max": [
+        234.9414,
+        40.6231,
+        264.1006
+      ],
+      "size": [
+        469.8828,
+        40.6231,
+        528.2011
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,262,864 B (21,028 tris) -> WEB 413,340 B (21,028 tris, meshopt) / VR 434,632 B (21,028 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "24365bc102de3803c11b6e61a5d082b2d2a24e698682943b2451be24d27d623d",
+  "downloaded_at": "2026-12-28T05:34:02Z",
+  "verified_at": "2026-12-28T05:34:02Z",
+  "tags": [
+    "japan",
+    "yokosuka",
+    "plateau",
+    "mlit",
+    "3d-tiles",
+    "b3dm",
+    "city",
+    "digital-twin",
+    "lod2",
+    "cc-by",
+    "일본",
+    "3D都市",
+    "도시",
+    "건축"
+  ],
+  "preview_image": "assets/city_tile/jp_plateau_yokosuka_data48/preview.png",
+  "turntable_image": "assets/city_tile/jp_plateau_yokosuka_data48/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 36488,
+      "vertices": 1962,
+      "triangles": 2000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "608aedcede9b7fa0efe5b04d05d057315ed6ec2678cd3acfd41d492297f978f7",
+      "repo_file": "assets/city_tile/jp_plateau_yokosuka_data48/jp_plateau_yokosuka_data48_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_yokosuka_data48/jp_plateau_yokosuka_data48_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1767432,
+      "vertices": 63084,
+      "triangles": 21028,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "90c7da65515d15d380cbed7090b70edd1a79de235f64e71401d6ade7560a9a04"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1767432,
+      "vertices": 63084,
+      "triangles": 21028,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "90c7da65515d15d380cbed7090b70edd1a79de235f64e71401d6ade7560a9a04"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 1262864,
+      "vertices": 63084,
+      "triangles": 21028,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "24365bc102de3803c11b6e61a5d082b2d2a24e698682943b2451be24d27d623d"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 434632,
+      "vertices": 63084,
+      "triangles": 21028,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "3d76e4864ce4908d99119253c08d85dbc6f56c45f4c45ae173bb0ec0ef11a878",
+      "repo_file": "assets/city_tile/jp_plateau_yokosuka_data48/jp_plateau_yokosuka_data48_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_yokosuka_data48/jp_plateau_yokosuka_data48_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 413340,
+      "vertices": 63084,
+      "triangles": 21028,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "fcd85eaa631565c17ae42fca121332fd93a35cd4adf426250e11d914001ad9fe",
+      "repo_file": "assets/city_tile/jp_plateau_yokosuka_data48/jp_plateau_yokosuka_data48_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_yokosuka_data48/jp_plateau_yokosuka_data48_web.glb"
+    }
+  }
+}

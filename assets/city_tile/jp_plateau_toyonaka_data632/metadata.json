@@ -1,0 +1,157 @@
+{
+  "asset_id": "jp_plateau_toyonaka_data632",
+  "name": "Toyonaka PLATEAU 3D City Tile — data632 (LoD2)",
+  "name_ko": "일본 국토교통성 PLATEAU 3D 도시 타일 — 3D都市 data632 (LoD2)",
+  "description": "Official Japan MLIT Project PLATEAU 3D Tiles (B3DM) real-world city block (Toyonaka, LoD2, tile data632, CC BY 4.0).",
+  "description_ko": "일본 국토교통성 Project PLATEAU 공식 3D Tiles(B3DM) 실측 도시 모델 (3D都市, LoD2, data632, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "japanese_city",
+  "asset_tier": "S",
+  "country": "JP",
+  "region": "Asia",
+  "location": "Toyonaka, Japan",
+  "provider": "Japan MLIT Project PLATEAU (国土交通省)",
+  "author": "Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU)",
+  "source_url": "https://www.geospatial.jp/ckan/dataset/plateau-27203-toyonaka-shi-2020",
+  "original_download_url": "https://assets.cms.plateau.reearth.io/assets/55/99cd16-93cc-42da-aa2f-723bd43168ed/27203_toyonaka-shi_city_2020_3dtiles_mvt_7_op.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://www.mlit.go.jp/plateau/site-policy/",
+  "copyright_notice": "'Toyonaka PLATEAU 3D City Tile — data632 (LoD2)' by Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU) (Japan MLIT Project PLATEAU (国土交通省), https://www.geospatial.jp/ckan/dataset/plateau-27203-toyonaka-shi-2020) is licensed under CC BY 4.0 (https://www.mlit.go.jp/plateau/site-policy/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Toyonaka PLATEAU 3D City Tile — data632 (LoD2)' by Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU) (Japan MLIT Project PLATEAU (国土交通省), https://www.geospatial.jp/ckan/dataset/plateau-27203-toyonaka-shi-2020) is licensed under CC BY 4.0 (https://www.mlit.go.jp/plateau/site-policy/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "B3DM/GLB",
+    "vertices": 118722,
+    "triangles": 39574,
+    "materials": 2,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -107.4192,
+        0,
+        -168.0796
+      ],
+      "max": [
+        107.4192,
+        45.2237,
+        168.0796
+      ],
+      "size": [
+        214.8384,
+        45.2237,
+        336.1591
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 95.0,
+    "game_ready_score": 85.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 9,806,312 B (39,574 tris) -> WEB 1,251,528 B (39,574 tris, meshopt) / VR 1,108,644 B (39,574 tris, 2 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "c4a367105c50d0bd57ec5e499ce8b3aaa41863993963e8a80a14ddfe61af27d0",
+  "downloaded_at": "2026-12-28T05:43:23Z",
+  "verified_at": "2026-12-28T05:43:23Z",
+  "tags": [
+    "japan",
+    "toyonaka",
+    "plateau",
+    "mlit",
+    "3d-tiles",
+    "b3dm",
+    "city",
+    "digital-twin",
+    "lod2",
+    "cc-by",
+    "일본",
+    "3D都市",
+    "도시",
+    "건축"
+  ],
+  "preview_image": "assets/city_tile/jp_plateau_toyonaka_data632/preview.png",
+  "turntable_image": "assets/city_tile/jp_plateau_toyonaka_data632/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 37764,
+      "vertices": 2068,
+      "triangles": 1998,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "a3bfa21514e73fe0caaed3a6efcebb7ba2645f2617a1b5f9e484ad65c1789e32",
+      "repo_file": "assets/city_tile/jp_plateau_toyonaka_data632/jp_plateau_toyonaka_data632_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_toyonaka_data632/jp_plateau_toyonaka_data632_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 5133008,
+      "vertices": 118722,
+      "triangles": 39574,
+      "draw_calls": 2,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "756aced53583e9131b75b560a53e9d647171d9b0e26c09a77c0b8ca4f1cf19c7"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 10755792,
+      "vertices": 118722,
+      "triangles": 39574,
+      "draw_calls": 2,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "89f58654b5029c97606f98ae8ba7230b9feccb1cb55dbcaf5439189a7bec93a5"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 9806312,
+      "vertices": 118722,
+      "triangles": 39574,
+      "draw_calls": 2,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "c4a367105c50d0bd57ec5e499ce8b3aaa41863993963e8a80a14ddfe61af27d0"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 1108644,
+      "vertices": 118722,
+      "triangles": 39574,
+      "draw_calls": 2,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "f8b288ee5a7e2005fd7a73dc9a08d0ca986ffb5822867e44964c3152d84821f2",
+      "repo_file": "assets/city_tile/jp_plateau_toyonaka_data632/jp_plateau_toyonaka_data632_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_toyonaka_data632/jp_plateau_toyonaka_data632_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1251528,
+      "vertices": 118722,
+      "triangles": 39574,
+      "draw_calls": 2,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "80e9bfd44b63f29dbd63d5a557fa3c61a7578ed2afeb8e708164a92f714c2065",
+      "repo_file": "assets/city_tile/jp_plateau_toyonaka_data632/jp_plateau_toyonaka_data632_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_toyonaka_data632/jp_plateau_toyonaka_data632_web.glb"
+    }
+  }
+}

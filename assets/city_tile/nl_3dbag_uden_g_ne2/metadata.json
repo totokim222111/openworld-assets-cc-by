@@ -1,0 +1,156 @@
+{
+  "asset_id": "nl_3dbag_uden_g_ne2",
+  "name": "Uden Outer Northeast District 3DBAG LoD2.2 Tile",
+  "name_ko": "네덜란드 위던 외곽 북동 지구 3DBAG 실측 타일",
+  "description": "Real-world LoD 2.2 3D city building tile from Netherlands 3DBAG OGC Features API (Uden Outer Northeast District, CC BY 4.0).",
+  "description_ko": "네덜란드 3DBAG 공식 API 실측 LoD2.2 3D 도시 건축 타일 (위던 외곽 북동 지구, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "european_city",
+  "asset_tier": "S",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Uden, Netherlands",
+  "provider": "3DBAG (TU Delft / 3D Geoinformation)",
+  "author": "3D Geoinformation Research Group, TU Delft (3DBAG)",
+  "source_url": "https://3dbag.nl/en/download",
+  "original_download_url": "https://api.3dbag.nl/collections/pand/items?bbox=171775,408425,172225,408875&limit=45",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright_notice": "'Uden Outer Northeast District 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Uden Outer Northeast District 3DBAG LoD2.2 Tile' by 3D Geoinformation Research Group, TU Delft (3DBAG) (3DBAG (TU Delft / 3D Geoinformation), https://3dbag.nl/en/download) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "CityJSON/GLB",
+    "vertices": 509,
+    "triangles": 678,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -130.3695,
+        0,
+        -106.9505
+      ],
+      "max": [
+        130.3695,
+        22.769,
+        106.9505
+      ],
+      "size": [
+        260.739,
+        22.769,
+        213.901
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 198,009 B (678 tris) -> WEB 14,896 B (678 tris, meshopt) / VR 15,720 B (678 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "3d4a78d3a67c6ca8df181ff013c1843857aa5e7decb1e1f5e16e8a2c55a3a778",
+  "downloaded_at": "2026-12-28T06:18:10Z",
+  "verified_at": "2026-12-28T06:18:10Z",
+  "tags": [
+    "3dbag",
+    "netherlands",
+    "uden",
+    "city",
+    "digital-twin",
+    "cityjson",
+    "lod2",
+    "europe",
+    "cc-by",
+    "도시",
+    "건축",
+    "유럽",
+    "위던"
+  ],
+  "preview_image": "assets/city_tile/nl_3dbag_uden_g_ne2/preview.png",
+  "turntable_image": "assets/city_tile/nl_3dbag_uden_g_ne2/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 11172,
+      "vertices": 509,
+      "triangles": 678,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "2ae0d237387de076d545dea48fc1067cd976db5c412163b108c161942b8a7e50",
+      "repo_file": "assets/city_tile/nl_3dbag_uden_g_ne2/nl_3dbag_uden_g_ne2_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_uden_g_ne2/nl_3dbag_uden_g_ne2_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 49872,
+      "vertices": 2034,
+      "triangles": 678,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "647f7699d26b2abafa5ee175188fb44b964197b9e96b5cb0d1408f493e7e48dc"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 49872,
+      "vertices": 2034,
+      "triangles": 678,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "647f7699d26b2abafa5ee175188fb44b964197b9e96b5cb0d1408f493e7e48dc"
+    },
+    "SOURCE": {
+      "format": "JSON",
+      "file_size": 198009,
+      "vertices": 509,
+      "triangles": 678,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "3d4a78d3a67c6ca8df181ff013c1843857aa5e7decb1e1f5e16e8a2c55a3a778"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 15720,
+      "vertices": 2034,
+      "triangles": 678,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "47c0189768e904527c53c14c973ff4cba2e04eb87c13404ed5fea83ed3627a33",
+      "repo_file": "assets/city_tile/nl_3dbag_uden_g_ne2/nl_3dbag_uden_g_ne2_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_uden_g_ne2/nl_3dbag_uden_g_ne2_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 14896,
+      "vertices": 2034,
+      "triangles": 678,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "df7e75640491632349993b35f5bbfb3647f23f6aa32b0830d349b7fdcb636246",
+      "repo_file": "assets/city_tile/nl_3dbag_uden_g_ne2/nl_3dbag_uden_g_ne2_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/nl_3dbag_uden_g_ne2/nl_3dbag_uden_g_ne2_web.glb"
+    }
+  }
+}

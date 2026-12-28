@@ -1,0 +1,157 @@
+{
+  "asset_id": "jp_plateau_shirakawa_data213",
+  "name": "Shirakawa PLATEAU 3D City Tile — data213 (LoD2)",
+  "name_ko": "일본 국토교통성 PLATEAU 3D 도시 타일 — 3D都市 data213 (LoD2)",
+  "description": "Official Japan MLIT Project PLATEAU 3D Tiles (B3DM) real-world city block (Shirakawa, LoD2, tile data213, CC BY 4.0).",
+  "description_ko": "일본 국토교통성 Project PLATEAU 공식 3D Tiles(B3DM) 실측 도시 모델 (3D都市, LoD2, data213, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "japanese_city",
+  "asset_tier": "S",
+  "country": "JP",
+  "region": "Asia",
+  "location": "Shirakawa, Japan",
+  "provider": "Japan MLIT Project PLATEAU (国土交通省)",
+  "author": "Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU)",
+  "source_url": "https://www.geospatial.jp/ckan/dataset/plateau-07205-shirakawa-shi-2020",
+  "original_download_url": "https://assets.cms.plateau.reearth.io/assets/50/acf03d-569c-4150-b1f4-e28115e70636/07205_shirakawa-shi_city_2020_3dtiles_mvt_8_op.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://www.mlit.go.jp/plateau/site-policy/",
+  "copyright_notice": "'Shirakawa PLATEAU 3D City Tile — data213 (LoD2)' by Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU) (Japan MLIT Project PLATEAU (国土交通省), https://www.geospatial.jp/ckan/dataset/plateau-07205-shirakawa-shi-2020) is licensed under CC BY 4.0 (https://www.mlit.go.jp/plateau/site-policy/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Shirakawa PLATEAU 3D City Tile — data213 (LoD2)' by Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU) (Japan MLIT Project PLATEAU (国土交通省), https://www.geospatial.jp/ckan/dataset/plateau-07205-shirakawa-shi-2020) is licensed under CC BY 4.0 (https://www.mlit.go.jp/plateau/site-policy/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "B3DM/GLB",
+    "vertices": 69000,
+    "triangles": 23000,
+    "materials": 2,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -190.7354,
+        0,
+        -196.0749
+      ],
+      "max": [
+        190.7354,
+        27.3965,
+        196.0749
+      ],
+      "size": [
+        381.4709,
+        27.3965,
+        392.1498
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 95.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 6,569,448 B (23,000 tris) -> WEB 782,220 B (23,000 tris, meshopt) / VR 672,112 B (23,000 tris, 2 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "65eb6f7b040425a3a74db2d12f3662e64831176fce1be713652762c8fe5e65d6",
+  "downloaded_at": "2026-12-28T05:10:07Z",
+  "verified_at": "2026-12-28T05:10:07Z",
+  "tags": [
+    "japan",
+    "shirakawa",
+    "plateau",
+    "mlit",
+    "3d-tiles",
+    "b3dm",
+    "city",
+    "digital-twin",
+    "lod2",
+    "cc-by",
+    "일본",
+    "3D都市",
+    "도시",
+    "건축"
+  ],
+  "preview_image": "assets/city_tile/jp_plateau_shirakawa_data213/preview.png",
+  "turntable_image": "assets/city_tile/jp_plateau_shirakawa_data213/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 37508,
+      "vertices": 2049,
+      "triangles": 1993,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "afec1a652bc6d746789e00e98dbfe2ebdd807c331129c160ac305afc9d6196c6",
+      "repo_file": "assets/city_tile/jp_plateau_shirakawa_data213/jp_plateau_shirakawa_data213_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_shirakawa_data213/jp_plateau_shirakawa_data213_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 3077828,
+      "vertices": 69000,
+      "triangles": 23000,
+      "draw_calls": 2,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "1903da72a91efd9ae55ceb05be9540085b4d0005bbf3bc2eb70535e029aa974f"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 7121152,
+      "vertices": 69000,
+      "triangles": 23000,
+      "draw_calls": 2,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "d4d7b635c093ded189a8e734546004813b97d52bae15f56199e68602d871ddd4"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 6569448,
+      "vertices": 69000,
+      "triangles": 23000,
+      "draw_calls": 2,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "65eb6f7b040425a3a74db2d12f3662e64831176fce1be713652762c8fe5e65d6"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 672112,
+      "vertices": 69000,
+      "triangles": 23000,
+      "draw_calls": 2,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "a3ab5602f9068150ec37faf11f4dc30fdf2aed5cd530d7dfcefa39d90718e98a",
+      "repo_file": "assets/city_tile/jp_plateau_shirakawa_data213/jp_plateau_shirakawa_data213_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_shirakawa_data213/jp_plateau_shirakawa_data213_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 782220,
+      "vertices": 69000,
+      "triangles": 23000,
+      "draw_calls": 2,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "e14ad6405caa5d2e82126c7e5a110eb18290c6720bb3b6582e227ab467ca3ae5",
+      "repo_file": "assets/city_tile/jp_plateau_shirakawa_data213/jp_plateau_shirakawa_data213_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_shirakawa_data213/jp_plateau_shirakawa_data213_web.glb"
+    }
+  }
+}

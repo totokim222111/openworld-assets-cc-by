@@ -1,0 +1,157 @@
+{
+  "asset_id": "jp_plateau_nishitokyo_data731",
+  "name": "Nishitokyo PLATEAU 3D City Tile — data731 (LoD1)",
+  "name_ko": "일본 국토교통성 PLATEAU 3D 도시 타일 — 3D都市 data731 (LoD1)",
+  "description": "Official Japan MLIT Project PLATEAU 3D Tiles (B3DM) real-world city block (Nishitokyo, LoD1, tile data731, CC BY 4.0).",
+  "description_ko": "일본 국토교통성 Project PLATEAU 공식 3D Tiles(B3DM) 실측 도시 모델 (3D都市, LoD1, data731, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "japanese_city",
+  "asset_tier": "S",
+  "country": "JP",
+  "region": "Asia",
+  "location": "Nishitokyo, Japan",
+  "provider": "Japan MLIT Project PLATEAU (国土交通省)",
+  "author": "Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU)",
+  "source_url": "https://www.geospatial.jp/ckan/dataset/plateau-13229-nishitokyo-shi-2022",
+  "original_download_url": "https://assets.cms.plateau.reearth.io/assets/3a/e21d29-c466-4d35-8924-8f527c17756c/13229_nishitokyo-shi_2022_3dtiles-mvt_1_op.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://www.mlit.go.jp/plateau/site-policy/",
+  "copyright_notice": "'Nishitokyo PLATEAU 3D City Tile — data731 (LoD1)' by Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU) (Japan MLIT Project PLATEAU (国土交通省), https://www.geospatial.jp/ckan/dataset/plateau-13229-nishitokyo-shi-2022) is licensed under CC BY 4.0 (https://www.mlit.go.jp/plateau/site-policy/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Nishitokyo PLATEAU 3D City Tile — data731 (LoD1)' by Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU) (Japan MLIT Project PLATEAU (国土交通省), https://www.geospatial.jp/ckan/dataset/plateau-13229-nishitokyo-shi-2022) is licensed under CC BY 4.0 (https://www.mlit.go.jp/plateau/site-policy/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "B3DM/GLB",
+    "vertices": 10800,
+    "triangles": 3600,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -81.8753,
+        0,
+        -92.2679
+      ],
+      "max": [
+        81.8753,
+        10.9833,
+        92.2679
+      ],
+      "size": [
+        163.7506,
+        10.9833,
+        184.5359
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 217,180 B (3,600 tris) -> WEB 79,088 B (3,600 tris, meshopt) / VR 82,948 B (3,600 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "422d09f3f594972079978a0a866fdd89014bb5095ddd97ff9660867e87a439b4",
+  "downloaded_at": "2026-12-28T05:29:36Z",
+  "verified_at": "2026-12-28T05:29:36Z",
+  "tags": [
+    "japan",
+    "nishitokyo",
+    "plateau",
+    "mlit",
+    "3d-tiles",
+    "b3dm",
+    "city",
+    "digital-twin",
+    "lod2",
+    "cc-by",
+    "일본",
+    "3D都市",
+    "도시",
+    "건축"
+  ],
+  "preview_image": "assets/city_tile/jp_plateau_nishitokyo_data731/preview.png",
+  "turntable_image": "assets/city_tile/jp_plateau_nishitokyo_data731/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 28664,
+      "vertices": 1312,
+      "triangles": 2000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "d737b7e71bdd1f5159d4ca24929315f6c5b9b66491faafda8472f9bad0c65c4e",
+      "repo_file": "assets/city_tile/jp_plateau_nishitokyo_data731/jp_plateau_nishitokyo_data731_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_nishitokyo_data731/jp_plateau_nishitokyo_data731_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 303476,
+      "vertices": 10800,
+      "triangles": 3600,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "81892db5b64188de5f0eb94fcf42f7eb211fba2414883713e88132e8c3980140"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 303476,
+      "vertices": 10800,
+      "triangles": 3600,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "81892db5b64188de5f0eb94fcf42f7eb211fba2414883713e88132e8c3980140"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 217180,
+      "vertices": 10800,
+      "triangles": 3600,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "422d09f3f594972079978a0a866fdd89014bb5095ddd97ff9660867e87a439b4"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 82948,
+      "vertices": 10800,
+      "triangles": 3600,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "34219ad55640d052d9ad0a31ec06f36cfb1d098c803c1ba06b89831506d27aae",
+      "repo_file": "assets/city_tile/jp_plateau_nishitokyo_data731/jp_plateau_nishitokyo_data731_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_nishitokyo_data731/jp_plateau_nishitokyo_data731_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 79088,
+      "vertices": 10800,
+      "triangles": 3600,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "adf73c6cb6eeaa606ad827f0610b0a594e974e9adc214784e6d037e7633785a6",
+      "repo_file": "assets/city_tile/jp_plateau_nishitokyo_data731/jp_plateau_nishitokyo_data731_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_nishitokyo_data731/jp_plateau_nishitokyo_data731_web.glb"
+    }
+  }
+}

@@ -1,0 +1,157 @@
+{
+  "asset_id": "jp_plateau_numazu_data5907",
+  "name": "Numazu PLATEAU 3D City Tile — data5907 (LoD1)",
+  "name_ko": "일본 국토교통성 PLATEAU 3D 도시 타일 — 3D都市 data5907 (LoD1)",
+  "description": "Official Japan MLIT Project PLATEAU 3D Tiles (B3DM) real-world city block (Numazu, LoD1, tile data5907, CC BY 4.0).",
+  "description_ko": "일본 국토교통성 Project PLATEAU 공식 3D Tiles(B3DM) 실측 도시 모델 (3D都市, LoD1, data5907, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "japanese_city",
+  "asset_tier": "S",
+  "country": "JP",
+  "region": "Asia",
+  "location": "Numazu, Japan",
+  "provider": "Japan MLIT Project PLATEAU (国土交通省)",
+  "author": "Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU)",
+  "source_url": "https://www.geospatial.jp/ckan/dataset/plateau-22203-numazu-shi-2020",
+  "original_download_url": "https://gsic-opendata.s3.ap-northeast-1.amazonaws.com/national-gov/mlit/city-bureau/3d-city-model/2020/plateau-22203-numazu-shi-2020/22203_numazu-shi_2020_3Dtiles_etc_1_op.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://www.mlit.go.jp/plateau/site-policy/",
+  "copyright_notice": "'Numazu PLATEAU 3D City Tile — data5907 (LoD1)' by Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU) (Japan MLIT Project PLATEAU (国土交通省), https://www.geospatial.jp/ckan/dataset/plateau-22203-numazu-shi-2020) is licensed under CC BY 4.0 (https://www.mlit.go.jp/plateau/site-policy/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Numazu PLATEAU 3D City Tile — data5907 (LoD1)' by Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU) (Japan MLIT Project PLATEAU (国土交通省), https://www.geospatial.jp/ckan/dataset/plateau-22203-numazu-shi-2020) is licensed under CC BY 4.0 (https://www.mlit.go.jp/plateau/site-policy/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "B3DM/GLB",
+    "vertices": 1157280,
+    "triangles": 19288,
+    "materials": 20,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -258.8897,
+        0,
+        -418.133
+      ],
+      "max": [
+        258.8897,
+        81.3042,
+        418.133
+      ],
+      "size": [
+        517.7794,
+        81.3042,
+        836.2661
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 88.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,919,704 B (19,288 tris) -> WEB 610,388 B (19,288 tris, meshopt) / VR 632,232 B (19,288 tris, 20 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "67f628df3f85b8acdc27d350e4af5d5d1525c74e4089c175f008d5b598cd66c9",
+  "downloaded_at": "2026-12-28T06:07:28Z",
+  "verified_at": "2026-12-28T06:07:28Z",
+  "tags": [
+    "japan",
+    "numazu",
+    "plateau",
+    "mlit",
+    "3d-tiles",
+    "b3dm",
+    "city",
+    "digital-twin",
+    "lod2",
+    "cc-by",
+    "일본",
+    "3D都市",
+    "도시",
+    "건축"
+  ],
+  "preview_image": "assets/city_tile/jp_plateau_numazu_data5907/preview.png",
+  "turntable_image": "assets/city_tile/jp_plateau_numazu_data5907/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 27512,
+      "vertices": 1216,
+      "triangles": 1995,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b63d2c530ec11d40ae871315782172cf370541ef90a13c2cba43bfb6a8da1409",
+      "repo_file": "assets/city_tile/jp_plateau_numazu_data5907/jp_plateau_numazu_data5907_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_numazu_data5907/jp_plateau_numazu_data5907_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 2138984,
+      "vertices": 57864,
+      "triangles": 19288,
+      "draw_calls": 20,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "4ee5aaf04223705fbff0fa83829c812f6537a1cc12b1f34aacfc7bb4b9b283be"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 2374028,
+      "vertices": 57864,
+      "triangles": 19288,
+      "draw_calls": 20,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "73ad549f2d96ff4ca2f59b98bc0c4d74e296b45b3d8f1db4180c5110eff0a937"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 1919704,
+      "vertices": 1157280,
+      "triangles": 19288,
+      "draw_calls": 20,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "67f628df3f85b8acdc27d350e4af5d5d1525c74e4089c175f008d5b598cd66c9"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 632232,
+      "vertices": 57864,
+      "triangles": 19288,
+      "draw_calls": 20,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "689c5b7856072a4fbbddf44d346d12f2cf6869eba286254ee8dc588fe77e81d6",
+      "repo_file": "assets/city_tile/jp_plateau_numazu_data5907/jp_plateau_numazu_data5907_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_numazu_data5907/jp_plateau_numazu_data5907_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 610388,
+      "vertices": 57864,
+      "triangles": 19288,
+      "draw_calls": 20,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "55e63ed277c1ece8ff56b136803f540a426ff486dc4fb89cac154de04fd721c5",
+      "repo_file": "assets/city_tile/jp_plateau_numazu_data5907/jp_plateau_numazu_data5907_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_numazu_data5907/jp_plateau_numazu_data5907_web.glb"
+    }
+  }
+}

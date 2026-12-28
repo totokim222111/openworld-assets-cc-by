@@ -1,0 +1,157 @@
+{
+  "asset_id": "jp_plateau_takatsuki_data182",
+  "name": "Takatsuki PLATEAU 3D City Tile — data182 (LoD2)",
+  "name_ko": "일본 국토교통성 PLATEAU 3D 도시 타일 — 3D都市 data182 (LoD2)",
+  "description": "Official Japan MLIT Project PLATEAU 3D Tiles (B3DM) real-world city block (Takatsuki, LoD2, tile data182, CC BY 4.0).",
+  "description_ko": "일본 국토교통성 Project PLATEAU 공식 3D Tiles(B3DM) 실측 도시 모델 (3D都市, LoD2, data182, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "japanese_city",
+  "asset_tier": "S",
+  "country": "JP",
+  "region": "Asia",
+  "location": "Takatsuki, Japan",
+  "provider": "Japan MLIT Project PLATEAU (国土交通省)",
+  "author": "Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU)",
+  "source_url": "https://www.geospatial.jp/ckan/dataset/plateau-27207-takatsuki-shi-2020",
+  "original_download_url": "https://assets.cms.plateau.reearth.io/assets/94/1c8419-3ef8-41f4-b422-5e5fa355216e/27207_takatsuki-shi_city_2020_3dtiles_mvt_7_op.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://www.mlit.go.jp/plateau/site-policy/",
+  "copyright_notice": "'Takatsuki PLATEAU 3D City Tile — data182 (LoD2)' by Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU) (Japan MLIT Project PLATEAU (国土交通省), https://www.geospatial.jp/ckan/dataset/plateau-27207-takatsuki-shi-2020) is licensed under CC BY 4.0 (https://www.mlit.go.jp/plateau/site-policy/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Takatsuki PLATEAU 3D City Tile — data182 (LoD2)' by Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU) (Japan MLIT Project PLATEAU (国土交通省), https://www.geospatial.jp/ckan/dataset/plateau-27207-takatsuki-shi-2020) is licensed under CC BY 4.0 (https://www.mlit.go.jp/plateau/site-policy/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "B3DM/GLB",
+    "vertices": 95928,
+    "triangles": 31976,
+    "materials": 2,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -157.9218,
+        0,
+        -193.1757
+      ],
+      "max": [
+        157.9218,
+        35.4167,
+        193.1757
+      ],
+      "size": [
+        315.8436,
+        35.4167,
+        386.3514
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 95.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 7,640,396 B (31,976 tris) -> WEB 867,012 B (31,976 tris, meshopt) / VR 756,948 B (31,976 tris, 2 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "8316092228c7a95d1fca4a58d8dba9de0c609003178d20806f9825eced920f13",
+  "downloaded_at": "2026-12-28T05:41:03Z",
+  "verified_at": "2026-12-28T05:41:03Z",
+  "tags": [
+    "japan",
+    "takatsuki",
+    "plateau",
+    "mlit",
+    "3d-tiles",
+    "b3dm",
+    "city",
+    "digital-twin",
+    "lod2",
+    "cc-by",
+    "일본",
+    "3D都市",
+    "도시",
+    "건축"
+  ],
+  "preview_image": "assets/city_tile/jp_plateau_takatsuki_data182/preview.png",
+  "turntable_image": "assets/city_tile/jp_plateau_takatsuki_data182/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 47800,
+      "vertices": 2581,
+      "triangles": 2645,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "d46007a739ef2399b9177d748ca6cc8ac6b03f42cfc80ce544e407a2e915441f",
+      "repo_file": "assets/city_tile/jp_plateau_takatsuki_data182/jp_plateau_takatsuki_data182_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_takatsuki_data182/jp_plateau_takatsuki_data182_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 3664112,
+      "vertices": 95928,
+      "triangles": 31976,
+      "draw_calls": 2,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "98396840883756b5ef07977deefa6c2b0e63c2b431a8847e5c85b3a2e1eecaa0"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 8407492,
+      "vertices": 95928,
+      "triangles": 31976,
+      "draw_calls": 2,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "212c35d8b72c639d9b7a387ce4af2de9f3910807c928aad3275454665ad8f97c"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 7640396,
+      "vertices": 95928,
+      "triangles": 31976,
+      "draw_calls": 2,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "8316092228c7a95d1fca4a58d8dba9de0c609003178d20806f9825eced920f13"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 756948,
+      "vertices": 95928,
+      "triangles": 31976,
+      "draw_calls": 2,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "249ce3613d8e6ff83cf09c7f5b8df791408b7adcd6a0751e57b04b4ecae294ca",
+      "repo_file": "assets/city_tile/jp_plateau_takatsuki_data182/jp_plateau_takatsuki_data182_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_takatsuki_data182/jp_plateau_takatsuki_data182_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 867012,
+      "vertices": 95928,
+      "triangles": 31976,
+      "draw_calls": 2,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "18eca9514cb220639a4ded4b7e88cbcf1eb82fceef5a4cde87d32de4cc204d51",
+      "repo_file": "assets/city_tile/jp_plateau_takatsuki_data182/jp_plateau_takatsuki_data182_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_takatsuki_data182/jp_plateau_takatsuki_data182_web.glb"
+    }
+  }
+}

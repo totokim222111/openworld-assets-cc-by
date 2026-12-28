@@ -1,0 +1,157 @@
+{
+  "asset_id": "jp_plateau_tama_data48",
+  "name": "Tama PLATEAU 3D City Tile — data48 (LoD2)",
+  "name_ko": "일본 국토교통성 PLATEAU 3D 도시 타일 — 3D都市 data48 (LoD2)",
+  "description": "Official Japan MLIT Project PLATEAU 3D Tiles (B3DM) real-world city block (Tama, LoD2, tile data48, CC BY 4.0).",
+  "description_ko": "일본 국토교통성 Project PLATEAU 공식 3D Tiles(B3DM) 실측 도시 모델 (3D都市, LoD2, data48, CC BY 4.0).",
+  "category": "city_tile",
+  "subcategory": "japanese_city",
+  "asset_tier": "S",
+  "country": "JP",
+  "region": "Asia",
+  "location": "Tama, Japan",
+  "provider": "Japan MLIT Project PLATEAU (国土交通省)",
+  "author": "Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU)",
+  "source_url": "https://www.geospatial.jp/ckan/dataset/plateau-13224-tama-shi-2025",
+  "original_download_url": "https://assets.cms.plateau.reearth.io/assets/63/07055d-3ddf-4fe3-9948-190d24e198d8/13224_tama-shi_pref_2025_3dtiles_mvt_1_op.zip",
+  "license": "CC BY 4.0",
+  "license_bucket": "cc_by",
+  "license_grade": "GREEN",
+  "license_url": "https://www.mlit.go.jp/plateau/site-policy/",
+  "copyright_notice": "'Tama PLATEAU 3D City Tile — data48 (LoD2)' by Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU) (Japan MLIT Project PLATEAU (国土交通省), https://www.geospatial.jp/ckan/dataset/plateau-13224-tama-shi-2025) is licensed under CC BY 4.0 (https://www.mlit.go.jp/plateau/site-policy/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "attribution": "'Tama PLATEAU 3D City Tile — data48 (LoD2)' by Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan — Project PLATEAU) (Japan MLIT Project PLATEAU (国土交通省), https://www.geospatial.jp/ckan/dataset/plateau-13224-tama-shi-2025) is licensed under CC BY 4.0 (https://www.mlit.go.jp/plateau/site-policy/). Changes: Converted to glTF/GLB and optimized for Desktop/Web/VR tiers.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "B3DM/GLB",
+    "vertices": 89364,
+    "triangles": 29788,
+    "materials": 2,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -469.8118,
+        0,
+        -367.7332
+      ],
+      "max": [
+        469.8118,
+        114.7868,
+        367.7332
+      ],
+      "size": [
+        939.6236,
+        114.7868,
+        735.4663
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 95.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 9,382,468 B (29,788 tris) -> WEB 981,284 B (29,788 tris, meshopt) / VR 807,068 B (29,788 tris, 2 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "eb7a835fdc4c54b5b603d2221fd3dcc4fee426e5c4c1ffb10c4ad043805888de",
+  "downloaded_at": "2026-12-28T06:09:49Z",
+  "verified_at": "2026-12-28T06:09:49Z",
+  "tags": [
+    "japan",
+    "tama",
+    "plateau",
+    "mlit",
+    "3d-tiles",
+    "b3dm",
+    "city",
+    "digital-twin",
+    "lod2",
+    "cc-by",
+    "일본",
+    "3D都市",
+    "도시",
+    "건축"
+  ],
+  "preview_image": "assets/city_tile/jp_plateau_tama_data48/preview.png",
+  "turntable_image": "assets/city_tile/jp_plateau_tama_data48/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 30736,
+      "vertices": 1486,
+      "triangles": 1992,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "8a79153c1c8d93961425115150bb2ce5f4d76bc7d4ceeaf80033060d48419d99",
+      "repo_file": "assets/city_tile/jp_plateau_tama_data48/jp_plateau_tama_data48_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_tama_data48/jp_plateau_tama_data48_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 4080268,
+      "vertices": 89364,
+      "triangles": 29788,
+      "draw_calls": 2,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "0914a7142c1d7655ed5cfb2eb133a520148e2b8292957f0b89d6e79a39757367"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 10097048,
+      "vertices": 89364,
+      "triangles": 29788,
+      "draw_calls": 2,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "55bf9d11c8d702949c19eb471840ff4b6d276ba77762c7ee6c096f5666b7fca1"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 9382468,
+      "vertices": 89364,
+      "triangles": 29788,
+      "draw_calls": 2,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "eb7a835fdc4c54b5b603d2221fd3dcc4fee426e5c4c1ffb10c4ad043805888de"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 807068,
+      "vertices": 89364,
+      "triangles": 29788,
+      "draw_calls": 2,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "5500b9007e9c1ba133ea2f6a953f6238c60f50f75073c7d94fc75ccc356429f4",
+      "repo_file": "assets/city_tile/jp_plateau_tama_data48/jp_plateau_tama_data48_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_tama_data48/jp_plateau_tama_data48_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 981284,
+      "vertices": 89364,
+      "triangles": 29788,
+      "draw_calls": 2,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "27f698d0deed2967d3ab158b0090b8617efbd852e9c2b7e9771b1fe7d046a07c",
+      "repo_file": "assets/city_tile/jp_plateau_tama_data48/jp_plateau_tama_data48_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc-by/main/assets/city_tile/jp_plateau_tama_data48/jp_plateau_tama_data48_web.glb"
+    }
+  }
+}
